@@ -58,7 +58,7 @@ export type JourneyInput = {
   grade: number;
 };
 
-export type JourneyStage = { n: 1 | 2 | 3 | 4; name: string; rule: string; state: string; done: boolean; current: boolean; href: string };
+export type JourneyStage = { n: 1 | 2 | 3 | 4; name: string; rule: string; state: string; done: boolean; current: boolean; href: string; /** 0–100, số thật. */ percent: number; /** Chữ trên lối vào chặng. */ action: string };
 export type JourneyTask = { title: string; text: string; cta: string; href: string };
 export type Journey = { stages: JourneyStage[]; doneCount: number; /** 0–3: chặng đang học; 4: đã lên đỉnh. */ at: number; task: JourneyTask };
 
@@ -77,13 +77,13 @@ export function buildJourney(i: JourneyInput): Journey {
 
   const reviewHref = noMistakes ? examHref : i.reviewableNow > 0 ? reviewSession : "/student/review";
   const skillTo = missing.length ? skillHref(missing[0], i.grade) : "/student/practice";
-  const defs: Omit<JourneyStage, "done" | "current" | "n">[] = [
-    { name: "Kiểm tra đầu vào", rule: "Làm xong bài đầu vào", state: "Khoảng 20 phút", href: "/student/placement" },
-    { name: "Ôn câu sai", rule: noMistakes || goal === REVIEW_GOAL ? `Ôn đúng ${REVIEW_GOAL} câu đã làm sai` : `Ôn đúng ${goal} câu đã làm sai`, state: noMistakes ? "Chưa có câu sai nào" : `${i.reviewed}/${goal} câu`, href: reviewHref },
-    { name: "Luyện kĩ năng", rule: "Luyện mỗi kĩ năng ít nhất một bài", state: `${practised}/${JOURNEY_SKILLS.length} kĩ năng`, href: skillTo },
-    { name: "Thi thử", rule: "Nộp một đề thi thử", state: "Chưa nộp đề nào", href: examHref },
+  const defs: (Omit<JourneyStage, "done" | "current" | "n"> & { again: string })[] = [
+    { name: "Kiểm tra đầu vào", rule: "Làm xong bài đầu vào", state: "Khoảng 20 phút", href: "/student/placement", percent: 0, action: "Bắt đầu", again: "Xem kết quả" },
+    { name: "Ôn câu sai", rule: noMistakes || goal === REVIEW_GOAL ? `Ôn đúng ${REVIEW_GOAL} câu đã làm sai` : `Ôn đúng ${goal} câu đã làm sai`, state: noMistakes ? "Chưa có câu sai nào" : `${i.reviewed}/${goal} câu`, href: reviewHref, percent: noMistakes ? 0 : Math.round((i.reviewed / goal) * 100), action: noMistakes ? "Làm đề" : "Ôn câu sai", again: noMistakes ? "Làm đề" : "Ôn tiếp" },
+    { name: "Luyện kĩ năng", rule: "Luyện mỗi kĩ năng ít nhất một bài", state: `${practised}/${JOURNEY_SKILLS.length} kĩ năng`, href: skillTo, percent: Math.round((practised / JOURNEY_SKILLS.length) * 100), action: practised ? "Luyện tiếp" : "Luyện ngay", again: "Luyện tiếp" },
+    { name: "Thi thử", rule: "Nộp một đề thi thử", state: "Chưa nộp đề nào", href: examHref, percent: 0, action: "Chọn đề", again: "Làm đề mới" },
   ];
-  const stages = defs.map((d, k): JourneyStage => ({ ...d, n: (k + 1) as JourneyStage["n"], done: done[k], current: k === at, state: done[k] ? "Đã xong" : d.state }));
+  const stages = defs.map(({ again, ...d }, k): JourneyStage => ({ ...d, n: (k + 1) as JourneyStage["n"], done: done[k], current: k === at, state: done[k] ? "Đã xong" : d.state, percent: done[k] ? 100 : d.percent, action: done[k] ? again : d.action }));
 
   const tasks: (() => JourneyTask)[] = [
     () => ({ title: "Làm bài kiểm tra đầu vào", text: "Khoảng 20 phút. Làm xong, em biết mình nên luyện gì trước.", cta: "Bắt đầu chặng 1", href: "/student/placement" }),

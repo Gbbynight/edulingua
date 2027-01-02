@@ -1,16 +1,22 @@
+import { Suspense } from "react";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { ArrowRight, Flame, PlayCircle, CalendarClock, Users, Award, GraduationCap, CheckCircle2, Trophy, Mic, BookOpen, Languages } from "lucide-react";
+import { ArrowRight, Backpack, BookOpen, CalendarClock, Check, GraduationCap, Languages, ListChecks, Mic, PlayCircle, Trophy } from "lucide-react";
 import { Hoi } from "@/components/brand/Hoi";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { MODULE_HREF } from "@/lib/assignment-links";
+import { activityDays } from "@/server/services/activity.service";
+import { getJourneyData } from "@/server/services/journey.service";
 import { getStudentPath } from "@/server/services/path.service";
 import { RecommendationList, SkillProgress } from "@/components/student/PathViews";
+import { JourneyStrip, WeekCard } from "@/components/student/TodayCards";
 import { getStudentDashboard } from "@/server/services/student.service";
 import { JoinClassForm } from "@/components/student/JoinClassForm";
 import type { GradeLevel } from "@/lib/placement";
-import { callName, formatDue } from "@/lib/learning";
+import type { Recommendation } from "@/lib/path";
+import { buildJourney, initialGrade } from "@/lib/journey";
+import { callName, formatDue, localDate, weekDays } from "@/lib/learning";
 import { InstallHint } from "@/components/pwa/InstallGuide";
 import { XuLangAppEntry } from "@/components/discover/DiscoverEntry";
 import { reviewSummaryForRequest } from "@/server/services/review.service";
@@ -18,7 +24,7 @@ import { GivenCard } from "@/components/given-exam/GivenCard";
 import { examsToDo } from "@/server/services/teacher-exam-assign.service";
 import { ReviewTodayCard } from "@/components/review/ReviewTodayCard";
 
-export const metadata: Metadata = { title: "Hành trình học tập" };
+export const metadata: Metadata = { title: "Hôm nay" };
 
 const MODULE_LABEL: Record<string, string> = {
   LESSONS: "Bài học",
@@ -40,214 +46,190 @@ const KIND_VI: Record<string, string> = {
   STORY: "Đọc truyện", MISTAKES: "Ôn câu sai", PRONUNCIATION: "Phát âm", CHALLENGE: "Thử thách",
 };
 
+/** Chữ trên nút chính theo loại việc. */
+const CTA_VI: Record<string, string> = { PLACEMENT: "Bắt đầu kiểm tra", MISTAKES: "Ôn ngay", ASSIGNMENT: "Làm bài", STORY: "Đọc truyện", REVIEW_WORDS: "Ôn từ" };
+
+async function JourneyNow({ userId, grade }: { userId: string; grade: number | null }) {
+  const data = await getJourneyData(getDb(), userId);
+  return <JourneyStrip journey={buildJourney({ ...data, grade: initialGrade(undefined, userId, grade) })} />;
+}
+
+/** Trang Hôm nay: một việc chính, ba thẻ trong ngày, bài thầy cô giao, bốn chặng, lối tắt. Mọi số lấy từ kết quả học thật. */
 export default async function StudentHome() {
   const user = await requireRole(["STUDENT"], "/student");
   const db = getDb();
-  const [d, path, review, given] = await Promise.all([getStudentDashboard(db, user.id), getStudentPath(db, user.id), reviewSummaryForRequest(db, user.id), examsToDo(db, user.id)]);
-  const firstName = callName(user.fullName);
+  const [d, path, review, days, given] = await Promise.all([getStudentDashboard(db, user.id), getStudentPath(db, user.id), reviewSummaryForRequest(db, user.id), activityDays(db, user.id), examsToDo(db, user.id)]);
 
-  // Nhiệm vụ hôm nay = 3 đề xuất đầu của lộ trình cá nhân (đánh dấu theo hoạt động thật trong ngày)
-  const quests = path.missions;
+  // Việc hôm nay = 3 đề xuất đầu của lộ trình (đánh dấu theo hoạt động thật trong ngày); ôn câu sai chia lượt 10 câu cho vừa sức
+  const batch = Math.min(10, review.toReview);
+  const quests = path.missions.map((m): Recommendation => (m.kind === "MISTAKES" && batch > 0 ? { ...m, title: `Ôn ${batch} câu sai`, href: "/student/review/session?n=10", reason: "Làm lại câu mình từng sai là cách nhớ nhanh nhất." } : m.kind === "PLACEMENT" ? { ...m, title: "Làm bài kiểm tra đầu vào", reason: "Khoảng 20 phút. Làm xong, em biết mình nên luyện gì trước." } : m));
   const doneCount = quests.filter((q) => q.doneToday).length;
-  const questPct = quests.length ? Math.round((doneCount / quests.length) * 100) : 0;
-  const firstTodo = quests.find((q) => !q.doneToday);
-  const cta = firstTodo ? { href: firstTodo.href, label: firstTodo.title } : { href: "/student/stories", label: "Đọc thêm một truyện" };
-
-  const modules = [
-    { href: "/student/hsg", Icon: Trophy, tile: "bg-sky-100 text-sky-800", title: "Ôn luyện HSG", desc: `${d.catalog.examSets} đề theo khối và dạng bài`, cta: "Vào phòng thi", ctaCls: "text-sky-800" },
-    { href: "/student/speaking", Icon: Mic, tile: "bg-violet-100 text-violet-800", title: "Luyện nói AI", desc: `${d.catalog.speakingTopics.length} chủ đề · phát âm IPA`, cta: "Chọn chủ đề", ctaCls: "text-violet-800" },
-    { href: "/student/stories", Icon: BookOpen, tile: "bg-emerald-100 text-emerald-800", title: "Kho truyện", desc: `${d.catalog.storiesPublished} truyện kèm bài tập`, cta: "Đọc truyện", ctaCls: "text-emerald-800" },
-    { href: "/student/dictionary", Icon: Languages, tile: "bg-orange-100 text-orange-800", title: "Từ điển IPA", desc: `${d.catalog.dictionaryEntries} mục từ`, cta: d.notebook.due > 0 ? `Ôn ${d.notebook.due} thẻ đến hạn` : `Sổ tay: ${d.notebook.total} từ`, ctaCls: "text-orange-800" },
-  ];
-
-  const today = new Intl.DateTimeFormat("vi-VN", { weekday: "long", day: "2-digit", month: "2-digit", timeZone: "Asia/Ho_Chi_Minh" }).format(new Date());
-  const allDone = quests.length > 0 && doneCount === quests.length;
-  // "Dành cho em": các đề xuất còn lại của lộ trình, không lặp lại việc đã có trong "Hôm nay"
+  const todo = quests.find((q) => !q.doneToday);
+  const allDone = quests.length > 0 && !todo;
   const questIds = new Set(quests.map((q) => q.id));
   const moreRecs = path.recommendations.filter((r) => !questIds.has(r.id));
+
+  const modules = [
+    { href: "/student/hsg", Icon: Trophy, card: "bg-[#d9effc]", coin: "bg-[#0369a1]", ink: "text-[#035c8c]", title: "Ôn luyện HSG", desc: `${d.catalog.examSets} đề theo khối và dạng bài` },
+    { href: "/student/speaking", Icon: Mic, card: "bg-[#fbe3fb]", coin: "bg-[#a21caf]", ink: "text-[#8d1899]", title: "Luyện nói AI", desc: `${d.catalog.speakingTopics.length} chủ đề · phát âm IPA` },
+    { href: "/student/stories", Icon: BookOpen, card: "bg-[#d5f5e5]", coin: "bg-[#047857]", ink: "text-[#046a4d]", title: "Kho truyện", desc: `${d.catalog.storiesPublished} truyện kèm bài tập` },
+    { href: "/student/dictionary", Icon: Languages, card: "bg-[#ffe8cf]", coin: "bg-[#b4500f]", ink: "text-[#96430c]", title: "Từ điển IPA", desc: `${d.catalog.dictionaryEntries} mục từ` },
+  ];
+  const today = new Intl.DateTimeFormat("vi-VN", { weekday: "long", day: "2-digit", month: "2-digit", timeZone: "Asia/Ho_Chi_Minh" }).format(new Date());
   const className = d.classes[0]?.name;
+
+  const due = given.length + d.assignments.length > 0;
+  const teacher = (
+    <section className="flex flex-col gap-3 rounded-3xl bg-white p-4 shadow-sm sm:p-5" aria-labelledby="teacher-h">
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+        <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-[#1f63b5] text-white"><Backpack className="h-6 w-6" aria-hidden /></span>
+        <div className="flex min-w-[200px] flex-1 flex-col">
+          <h2 id="teacher-h" className="font-headline text-xl font-semibold">Thầy cô giao</h2>
+          <p className="text-[15px] text-ink-muted" data-testid={due ? undefined : "no-assignments"}>
+            {due ? "Em có bài cần làm." : d.classes.length ? "Chưa có bài tập nào sắp đến hạn." : "Em chưa tham gia lớp nào. Nhập mã lớp do thầy cô cung cấp để nhận bài tập."}
+          </p>
+        </div>
+        <Link href="/student/exams" className="inline-flex min-h-11 items-center gap-2 text-[15px] font-bold text-[#1a589f] underline underline-offset-4" data-testid="given-link">
+          <CalendarClock className="h-5 w-5" aria-hidden /> Đề của thầy cô
+        </Link>
+        {d.classes.length > 0 && (
+          <Link href="/student/lessons" className="inline-flex min-h-11 items-center gap-2 text-[15px] font-bold text-[#1a589f] underline underline-offset-4" data-testid="lessons-link">
+            <GraduationCap className="h-5 w-5" aria-hidden /> Tất cả bài học của thầy cô
+          </Link>
+        )}
+      </div>
+      {given.length > 0 && <ul className="flex flex-col gap-2" data-testid="given-list">{given.map((r) => <GivenCard key={r.id} r={r} />)}</ul>}
+      {d.assignments.length > 0 && (
+        <ul className="grid gap-2 lg:grid-cols-2" data-testid="assignment-list">
+          {d.assignments.map((a) => (
+            <li key={a.id} className="flex items-center justify-between gap-4 rounded-2xl bg-[#e0edfc] p-4">
+              <div className="min-w-0">
+                <h3 className="font-headline text-base font-semibold">{a.title}</h3>
+                <p className="text-sm font-semibold text-[#1a589f]">Hạn {formatDue(a.dueAt)} · {MODULE_LABEL[a.module]} · {a.className}</p>
+              </div>
+              <Link href={MODULE_HREF[a.module](a.resourceRef)} className="inline-flex min-h-11 shrink-0 items-center rounded-2xl bg-[#1f63b5] px-4 text-[15px] font-bold text-white">Làm ngay</Link>
+            </li>
+          ))}
+        </ul>
+      )}
+      {d.classes.length > 0 && <p className="text-[15px] text-ink-muted">Lớp của em: {d.classes.map((c) => `${c.name} (${c.teacherName})`).join(", ")}</p>}
+      {/* Cùng một biểu mẫu trước và sau khi vào lớp, để lời báo "Đã tham gia lớp" không mất khi trang cập nhật */}
+      <JoinClassForm compact={d.classes.length > 0} collapsible />
+    </section>
+  );
 
   return (
     <>
-
-      {/* Đầu trang: lời chào + chuỗi ngày học (dữ liệu thật) */}
-      <section className="relative overflow-hidden bg-cham text-white" aria-labelledby="hello">
-        <svg className="absolute inset-x-0 bottom-0 h-24 w-full sm:h-28" viewBox="0 0 390 100" preserveAspectRatio="none" aria-hidden>
-          <path d="M0 62 L70 26 L130 54 L200 12 L270 50 L330 26 L390 44 V100 H0Z" fill="#24406A" />
-          <path d="M0 82 L90 54 L170 78 L250 50 L330 78 L390 64 V100 H0Z" fill="#0E6B62" />
-          <path d="M0 96 L120 82 L240 94 L390 80 V100 H0Z" fill="#12857A" />
-        </svg>
-        <div className="relative mx-auto flex max-w-5xl items-start justify-between gap-4 px-4 pb-24 pt-6 sm:px-6 sm:pb-28 sm:pt-8">
-          <div className="flex flex-col gap-2">
-            <span className="text-sm text-[#D3DCEC] first-letter:uppercase">{today}{className ? ` · ${className}` : user.grade ? ` · Lớp ${user.grade}` : ""}</span>
-            <h1 id="hello" className="font-headline text-3xl font-bold leading-tight sm:text-4xl">Chào {firstName}!</h1>
-            <div className="flex flex-wrap gap-2">
-              <span className="inline-flex min-h-8 items-center gap-1.5 rounded-full bg-cham-2 px-3 text-sm font-bold" data-testid="streak">
-                <Flame className="h-4 w-4 text-lua" aria-hidden fill="currentColor" />
-                {d.streakDays > 0 ? `${d.streakDays} ngày học liên tiếp` : "Học hôm nay để bắt đầu chuỗi ngày"}
-              </span>
-              <span className="inline-flex min-h-8 items-center rounded-full bg-white/10 px-3 text-sm font-semibold text-[#D3DCEC]"><span data-testid="level-chip">{bandFor(user.level, path.gradeLevel)}</span></span>
+      {/* Đầu trang: lời chào và việc nên làm ngay trên tranh hai bạn học sinh (ảnh AI do chủ dự án cung cấp) */}
+      <section className="relative overflow-hidden bg-[#c8f2fe] text-cham md:bg-gradient-to-b md:from-[#c8f2fe] md:from-[calc(100vw/3)] md:to-nen md:to-[calc(100vw/3)] xl:min-h-[clamp(450px,31vw,560px)] xl:bg-none xl:pb-8" aria-labelledby="hello">
+        <div className="relative mx-auto flex max-w-7xl flex-col md:min-h-[calc(100vw/3+150px)] xl:static xl:min-h-0">
+          <div className="relative z-10 flex items-center gap-3 px-4 py-4 sm:px-6 md:max-w-[36vw] md:flex-col md:items-start md:pt-8 xl:max-w-[560px] xl:pb-3 xl:pt-7">
+            <Hoi state={allDone ? "celebrate" : "welcome"} size={60} className="shrink-0 md:hidden xl:hidden" />
+            <div className="flex min-w-0 flex-col gap-1">
+              <span className="text-[15px] font-bold text-ngoc-dam first-letter:uppercase">{today}{className ? ` · ${className}` : user.grade ? ` · Lớp ${user.grade}` : ""}</span>
+              <h1 id="hello" className="text-balance font-headline text-3xl font-bold leading-tight xl:text-[40px]">Chào {callName(user.fullName)}!</h1>
+              <span className="text-[15px] font-semibold"><span data-testid="level-chip">{bandFor(user.level, path.gradeLevel)}</span></span>
             </div>
           </div>
-          <Hoi state={allDone ? "celebrate" : "welcome"} size={64} className="shrink-0 sm:h-28 sm:w-28" />
+          <picture>
+            <source media="(min-width: 768px)" srcSet="/images/student/hoc-sinh.webp" />
+            <img src="/images/student/hoc-sinh-phone.webp" alt="" fetchPriority="high" className="h-48 w-full object-cover object-[50%_22%] sm:h-60 md:absolute md:right-1/2 md:top-0 md:h-auto md:w-screen md:max-w-none md:translate-x-1/2 xl:right-0 xl:h-full xl:w-[max(100%,1350px)] xl:translate-x-0 xl:object-[100%_40%]" />
+          </picture>
+          <div className="absolute inset-y-0 left-0 hidden w-[560px] bg-gradient-to-r from-[#c8f2fe] from-55% to-transparent xl:block" aria-hidden />
+          <div className="relative z-10 px-4 pb-1 sm:px-6 md:mt-auto xl:mt-0 xl:max-w-[500px]">
+            <div className="-mt-8 flex flex-col gap-2 rounded-3xl bg-white p-5 shadow-[0_6px_18px_rgb(20_60_90/0.18)] md:mt-0" data-testid="next-card">
+              <span className="text-[15px] font-bold text-ngoc-dam">{allDone ? "Hôm nay em đã xong hết" : todo ? `Việc nên làm trước · ${KIND_VI[todo.kind] ?? "Học"}` : "Gợi ý cho em"}</span>
+              <h2 className="font-headline text-2xl font-bold leading-snug">{allDone ? "Tuyệt vời! Giữ nhịp này nhé." : todo?.title ?? "Đọc thêm một truyện"}</h2>
+              {todo && <p className="text-base">{todo.reason}</p>}
+              <Link href={todo?.href ?? "/student/stories"} className="btn-quest mt-1 w-full text-lg sm:w-auto sm:self-start sm:px-7" data-testid="next-cta">
+                <PlayCircle className="h-6 w-6" aria-hidden /> {todo ? CTA_VI[todo.kind] ?? "Học ngay" : "Đọc truyện"}
+              </Link>
+            </div>
+          </div>
         </div>
       </section>
 
-      <div className="mx-auto flex max-w-5xl flex-col gap-7 px-4 pb-10 sm:px-6">
-        {/* Việc tiếp theo */}
-        <section className="relative -mt-20 flex flex-col gap-3 rounded-3xl bg-white p-5 shadow-[0_2px_10px_rgb(27_42_74/0.18)] sm:p-6" aria-labelledby="next-h" data-testid="next-card">
-          <span className="text-sm font-bold uppercase tracking-wide text-ngoc-dam">{allDone ? "Hôm nay em đã xong hết" : firstTodo ? `Việc tiếp theo · ${KIND_VI[firstTodo.kind] ?? "Học"}` : "Gợi ý cho em"}</span>
-          <h2 id="next-h" className="font-headline text-xl font-semibold leading-snug sm:text-2xl">{allDone ? "Tuyệt vời! Giữ nhịp này nhé." : cta.label}</h2>
-          {firstTodo?.reason && !allDone && <p className="text-base text-ink-muted">{firstTodo.reason}</p>}
-          <div className="flex items-center gap-3">
-            <div className="h-2.5 flex-1 overflow-hidden rounded-full bg-[#E6EAE2]" role="progressbar" aria-valuenow={questPct} aria-valuemin={0} aria-valuemax={100} aria-label="Tiến độ việc hôm nay">
-              <div className="h-full rounded-full bg-ngoc" style={{ width: `${Math.max(questPct, 3)}%` }} />
-            </div>
-            <span className="text-sm font-semibold tabular">{doneCount}/{quests.length} việc hôm nay</span>
-          </div>
-          <Link href={cta.href} className="mt-1 inline-flex min-h-14 items-center justify-center gap-2 rounded-2xl bg-hoi px-6 text-lg font-extrabold text-cham shadow-[0_5px_0_#A8561A] transition active:translate-y-[3px] active:shadow-[0_2px_0_#A8561A] motion-reduce:transition-none sm:self-start">
-            <PlayCircle className="h-6 w-6" aria-hidden /> {allDone ? "Đọc thêm một truyện" : "Tiếp tục học"}
-          </Link>
-        </section>
+      <div className="mx-auto flex max-w-7xl flex-col gap-5 px-4 pb-10 pt-5 sm:px-6 xl:gap-6">
+        {/* Có bài sắp đến hạn thì đưa lên trước */}
+        {due && teacher}
 
-        {/* Hôm nay: nhiệm vụ theo lộ trình + bài thầy cô giao */}
-        <section className="flex flex-col gap-3" aria-labelledby="missions-h">
-          <div className="flex items-baseline justify-between gap-2">
-            <h2 id="missions-h" className="font-headline text-2xl font-semibold">Hôm nay</h2>
-            <span className="text-sm font-bold tabular">{doneCount}/{quests.length} việc</span>
-          </div>
-          {quests.length ? (
-            <ol className="flex flex-col overflow-hidden rounded-3xl bg-white shadow-sm" data-testid="missions">
+        <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3 xl:gap-5">
+          <ReviewTodayCard s={review} />
+          <WeekCard streak={d.streakDays} week={weekDays(days, localDate())} />
+          <section className="flex flex-col gap-3 rounded-3xl bg-[#d3f3ea] p-5 md:col-span-2 lg:col-span-1" aria-labelledby="missions-h">
+            <div className="flex items-center gap-3">
+              <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-ngoc-dam text-white"><ListChecks className="h-6 w-6" aria-hidden /></span>
+              <h2 id="missions-h" className="flex-1 font-headline text-xl font-semibold">Việc hôm nay</h2>
+              <span className="text-lg font-bold tabular text-ngoc-dam">{doneCount}/{quests.length} việc</span>
+            </div>
+            <ol className="flex flex-col gap-2" data-testid="missions">
               {quests.map((m) => (
-                <li key={m.id} className="border-b border-[#E6EAE2] last:border-b-0">
-                  <Link href={m.href} className="flex min-h-16 items-center gap-4 px-4 py-3 hover:bg-nen sm:px-5" data-testid="mission">
-                    <span className={`grid h-10 w-10 shrink-0 place-items-center rounded-full ${m.doneToday ? "bg-[#DDEFEC] text-ngoc-dam" : "bg-[#FBE4D2] text-[#7A3409]"}`}>
-                      {m.doneToday ? <CheckCircle2 className="h-5 w-5" aria-hidden /> : <PlayCircle className="h-5 w-5" aria-hidden />}
-                    </span>
-                    <span className="flex min-w-0 flex-1 flex-col">
-                      <span className={`text-base font-semibold ${m.doneToday ? "text-ink-muted line-through" : ""}`}>{m.title}</span>
-                      <span className="text-sm text-ink-muted">{KIND_VI[m.kind]}</span>
-                    </span>
-                    <span className={`shrink-0 text-sm font-bold ${m.doneToday ? "text-ngoc-dam" : "text-[#7A3409]"}`}>{m.doneToday ? "✓ Xong" : "Chưa làm"}</span>
+                <li key={m.id}>
+                  <Link href={m.href} className="flex min-h-12 items-center gap-3 rounded-2xl bg-white px-3 py-2" data-testid="mission">
+                    <span className={`grid h-7 w-7 shrink-0 place-items-center rounded-full border-2 ${m.doneToday ? "border-ngoc-dam bg-ngoc-dam text-white" : "border-[#7fb5a8]"}`}>{m.doneToday && <Check className="h-4 w-4" strokeWidth={3} aria-hidden />}</span>
+                    <span className="min-w-0 flex-1 text-base font-semibold">{m.title}<span className="sr-only">{m.doneToday ? ", đã xong" : ", chưa làm"}</span></span>
+                    <ArrowRight className="h-4 w-4 shrink-0 text-ngoc-dam" aria-hidden />
                   </Link>
                 </li>
               ))}
             </ol>
-          ) : (
-            <p className="rounded-3xl bg-white p-5 text-base text-ink-muted">Chưa có nhiệm vụ – em hãy làm bài kiểm tra đầu vào để hệ thống chọn bài phù hợp.</p>
-          )}
-
-          {/* v0.13 Smart Review: câu sai đến hạn ôn (số liệu tổng hợp, không tải lịch sử) */}
-          <ReviewTodayCard s={review} />
-
-          {/* Bài thầy cô giao */}
-          <div className="flex flex-col gap-3 rounded-3xl bg-white p-4 shadow-sm sm:p-5">
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <h3 className="flex items-center gap-2 font-headline text-lg font-semibold"><CalendarClock className="h-5 w-5 text-[#7A3409]" aria-hidden /> Thầy cô giao</h3>
-              {d.classes.length > 0 && (
-                <span className="flex items-center gap-1 text-sm font-semibold text-ink-muted">
-                  <Users className="h-4 w-4" aria-hidden /> {d.classes.map((c) => `${c.name} · ${c.teacherName}`).join(" | ")}
-                </span>
-              )}
-            </div>
-            {given.length > 0 && <ul className="flex flex-col gap-2" data-testid="given-list">{given.map((r) => <GivenCard key={r.id} r={r} />)}</ul>}
-            {d.assignments.length === 0 ? given.length > 0 ? null : (
-              <p className="rounded-2xl bg-nen p-4 text-base text-ink-muted" data-testid="no-assignments">
-                {d.classes.length === 0 ? "Em chưa tham gia lớp nào. Nhập mã lớp do thầy cô cung cấp để nhận bài tập." : "Chưa có bài tập nào sắp đến hạn."}
-              </p>
-            ) : (
-              <ul className="flex flex-col gap-2" data-testid="assignment-list">
-                {d.assignments.map((a) => (
-                  <li key={a.id} className="flex items-center justify-between gap-4 rounded-2xl border-l-[6px] border-l-hoi bg-[#FDF5EE] p-4">
-                    <div className="min-w-0">
-                      <h4 className="font-headline text-base font-semibold">{a.title}</h4>
-                      <p className="text-sm font-semibold text-[#7A3409]">Hạn {formatDue(a.dueAt)} · {MODULE_LABEL[a.module]} · {a.className}</p>
-                    </div>
-                    <Link href={MODULE_HREF[a.module](a.resourceRef)} className="inline-flex min-h-11 shrink-0 items-center rounded-xl bg-cham px-4 text-sm font-bold text-white">Làm ngay</Link>
-                  </li>
-                ))}
-              </ul>
-            )}
-            <div className="flex flex-wrap gap-2">
-              <Link href="/student/exams" className="btn-ghost" data-testid="given-link"><CalendarClock className="h-4 w-4" aria-hidden /> Đề của thầy cô</Link>
-              {d.classes.length > 0 && <Link href="/student/lessons" className="btn-ghost" data-testid="lessons-link">
-                <GraduationCap className="h-4 w-4" aria-hidden /> Tất cả bài học của thầy cô
-              </Link>}
-            </div>
-            <JoinClassForm compact={d.classes.length > 0} />
-          </div>
-        </section>
-
-        <div className="grid grid-cols-1 gap-7 lg:grid-cols-5">
-          {/* Kỹ năng */}
-          <section className="flex flex-col gap-3 lg:col-span-3" aria-labelledby="skills-h" data-testid="placement-card">
-            <div className="flex flex-wrap items-baseline justify-between gap-2">
-              <h2 id="skills-h" className="font-headline text-2xl font-semibold">Kỹ năng</h2>
-              <Link href="/student/placement" className="inline-flex min-h-11 items-center text-sm font-bold text-ngoc-dam underline underline-offset-4">{path.hasProfile ? "Xem chi tiết / làm lại" : "Làm bài kiểm tra đầu vào"}</Link>
-            </div>
-            <div className="flex flex-col gap-3 rounded-3xl bg-white p-4 shadow-sm sm:p-5">
-              {path.skills.length ? (
-                <>
-                  <SkillProgress skills={path.skills} />
-                  <p className="text-xs text-ink-muted">Tính từ câu trả lời thật: bài kiểm tra đầu vào{path.profileAt ? ` (${new Intl.DateTimeFormat("vi-VN", { dateStyle: "short", timeZone: "Asia/Ho_Chi_Minh" }).format(path.profileAt)})` : ""} cộng bài học và bài tập truyện 30 ngày gần đây.</p>
-                </>
-              ) : (
-                <>
-                  <p className="text-base text-ink-muted">Làm bài kiểm tra ngắn (~20 phút) để biết em đang ở mức lớp mấy và mạnh, yếu ở kỹ năng nào: từ vựng, ngữ pháp, đọc, nghe, phát âm, viết câu.</p>
-                  <ul className="flex flex-wrap gap-2" aria-label="Các kỹ năng sẽ được đánh giá">
-                    {["Từ vựng", "Ngữ pháp", "Đọc", "Nghe", "Phát âm", "Viết câu"].map((k, i) => (
-                      <li key={k} className={`rounded-full px-3 py-1 text-sm font-semibold ${["bg-sky-100 text-sky-900", "bg-violet-100 text-violet-900", "bg-emerald-100 text-emerald-900", "bg-orange-100 text-orange-900", "bg-rose-100 text-rose-900", "bg-amber-100 text-amber-900"][i]}`}>{k}</li>
-                    ))}
-                  </ul>
-                </>
-              )}
-            </div>
-          </section>
-          {/* Dành cho em */}
-          <section className="flex flex-col gap-3 lg:col-span-2" aria-labelledby="path-title">
-            <div className="flex flex-wrap items-baseline justify-between gap-2">
-              <h2 id="path-title" className="font-headline text-2xl font-semibold">Dành cho em</h2>
-              <Link href="/student/notebook" className="inline-flex min-h-11 items-center text-sm font-bold text-ngoc-dam underline underline-offset-4">Sổ từ: {d.notebook.total} · {d.notebook.due} đến hạn</Link>
-            </div>
-            {moreRecs.length ? (
-              <RecommendationList recs={moreRecs} />
-            ) : quests.length ? (
-              <>
-                <p className="text-sm text-ink-muted">Lộ trình hiện chỉ có các việc ở mục Hôm nay. Đây là lý do hệ thống chọn chúng cho em:</p>
-                <RecommendationList recs={quests} />
-              </>
-            ) : (
-              <p className="rounded-3xl bg-white p-5 text-base text-ink-muted">Chưa có đề xuất.</p>
-            )}
+            {quests.length === 0 && <p className="text-base">Chưa có việc nào. Em chọn một mục ở phần Khám phá thêm nhé.</p>}
           </section>
         </div>
 
-        {/* Khám phá Xứ Lạng */}
-        <XuLangAppEntry />
+        {!due && teacher}
+
+        {/* Tải sau nội dung chính: số liệu bốn chặng cần nhiều truy vấn, không để chậm việc nên làm trước */}
+        <Suspense fallback={<div className="h-56 rounded-3xl bg-[#a9d9ea]" aria-hidden />}>
+          <JourneyNow userId={user.id} grade={user.grade} />
+        </Suspense>
+
+        {(path.skills.length > 0 || moreRecs.length > 0) && (
+          <div className={`grid gap-5 ${path.skills.length && moreRecs.length ? "lg:grid-cols-5" : ""}`}>
+            {path.skills.length > 0 && (
+              <section className="flex flex-col gap-3 lg:col-span-3" aria-labelledby="skills-h" data-testid="placement-card">
+                <div className="flex flex-wrap items-baseline justify-between gap-x-3">
+                  <h2 id="skills-h" className="font-headline text-2xl font-semibold">Kĩ năng của em</h2>
+                  {path.hasProfile && <Link href="/student/placement" className="inline-flex min-h-11 items-center text-[15px] font-bold text-ngoc-dam underline underline-offset-4">Xem chi tiết / làm lại</Link>}
+                </div>
+                <div className="flex flex-col gap-3 rounded-3xl bg-white p-4 shadow-sm sm:p-5">
+                  <SkillProgress skills={path.skills} />
+                  <p className="text-sm text-ink-muted">Tính từ câu trả lời thật: bài đầu vào{path.profileAt ? ` (${new Intl.DateTimeFormat("vi-VN", { dateStyle: "short", timeZone: "Asia/Ho_Chi_Minh" }).format(path.profileAt)})` : ""}, bài học và bài tập truyện 30 ngày gần đây.</p>
+                </div>
+              </section>
+            )}
+            {moreRecs.length > 0 && (
+              <section className="flex flex-col gap-3 lg:col-span-2" aria-labelledby="path-title">
+                <h2 id="path-title" className="flex min-h-11 items-center font-headline text-2xl font-semibold">Dành cho em</h2>
+                <RecommendationList recs={moreRecs} />
+              </section>
+            )}
+          </div>
+        )}
 
         {/* Lối tắt vào 4 phân hệ */}
         <section className="flex flex-col gap-3" aria-labelledby="modules-title">
-          <h2 id="modules-title" className="font-headline text-2xl font-semibold">Lối tắt</h2>
-          <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+          <div className="flex flex-wrap items-baseline justify-between gap-x-3">
+            <h2 id="modules-title" className="font-headline text-2xl font-semibold">Khám phá thêm</h2>
+            <Link href="/student/notebook" className="inline-flex min-h-11 items-center text-[15px] font-bold text-ngoc-dam underline underline-offset-4">Sổ từ: {d.notebook.total} · {d.notebook.due} đến hạn</Link>
+          </div>
+          <div className="grid grid-cols-2 gap-3 lg:grid-cols-4 lg:gap-4">
             {modules.map((m) => (
-              <Link key={m.href} href={m.href} className="hover-lift flex flex-col items-start gap-3 rounded-3xl bg-white p-4 shadow-sm" data-testid="module-card">
-                <span className={`grid h-12 w-12 shrink-0 place-items-center rounded-2xl ${m.tile}`}><m.Icon className="h-6 w-6" aria-hidden /></span>
-                <span className="flex min-w-0 flex-1 flex-col gap-1">
-                  <span className="font-headline text-base font-semibold">{m.title}</span>
-                  <span className="text-sm text-ink-muted">{m.desc}</span>
-                  <span className={`flex items-center gap-1 text-sm font-bold ${m.ctaCls}`}>{m.cta} <ArrowRight className="h-4 w-4" aria-hidden /></span>
+              <Link key={m.href} href={m.href} className={`hover-lift flex flex-col items-start gap-3 rounded-3xl p-4 sm:p-5 ${m.card}`} data-testid="module-card">
+                <span className={`grid h-12 w-12 shrink-0 place-items-center rounded-2xl text-white ${m.coin}`}><m.Icon className="h-6 w-6" aria-hidden /></span>
+                <span className="flex min-w-0 flex-col gap-0.5">
+                  <span className={`flex items-center gap-1 font-headline text-lg font-semibold leading-tight ${m.ink}`}>{m.title}</span>
+                  <span className="text-[15px]">{m.desc}</span>
                 </span>
               </Link>
             ))}
           </div>
         </section>
 
+        <XuLangAppEntry />
+
         {/* Gợi ý cài ứng dụng: đặt cuối trang. Gợi ý chỉ hiện sau khi trình duyệt chạy JS, nếu đặt ở đầu sẽ đẩy cả trang xuống (giật bố cục, chậm LCP). */}
         <InstallHint />
-        <p className="flex items-center gap-2 rounded-2xl border border-dashed border-amber-300 bg-amber-50/60 p-3 text-sm text-on-warning-container">
-          <Award className="h-4 w-4 shrink-0" aria-hidden />
-          Chuỗi ngày học tính từ hoạt động học thật. Điểm XP, huy hiệu và thử thách đang ở mức thiết kế (chờ phê duyệt phạm vi) nên chưa được tính.
-        </p>
       </div>
     </>
   );
