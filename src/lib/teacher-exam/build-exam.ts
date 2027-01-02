@@ -3,6 +3,7 @@ import { answersFromCopy, inlineMarks, type CopyAnswer } from "./answers-copy";
 import { acceptedFrom, choiceOf, parseAnswers, type AnswerEntry } from "./parse-answers";
 import { parseExam, type RawExam, type RawGroup, type RawQuestion } from "./parse-exam";
 import { examContentSchema, MAX_QUESTIONS, round, type ExamContent, type ExamMeta, type FileRole, type Group, type OriginalDoc, type Passage, type Question } from "./model";
+import { roleByName } from "./uploads";
 
 /** Ghép mọi nguồn (đề, đáp án, lời bài nghe, file nghe, hình) thành nội dung đề hoàn chỉnh. */
 export type SourceDoc = { name: string; role: FileRole; blocks: Block[]; warnings?: string[]; /** mã hình trong file → mã file đã lưu */ images?: Record<string, string> };
@@ -51,7 +52,7 @@ export function buildExam(docs: readonly SourceDoc[], audios: readonly AudioRef[
   meta.scale ??= guessScale(groups) ?? (meta.kind === "HSG" ? 20 : undefined);
   if (meta.scale === undefined) delete meta.scale;
   const content = examContentSchema.parse({ groups: groups.slice(0, 80), notes: [...new Set(notes)].slice(0, 40).map((x) => x.slice(0, 600)) });
-  return { content, meta, original: docs.map(toOriginal), tests };
+  return { content, meta, original: docs.map((d) => ({ ...toOriginal(d), ...(tests.length && d.role === "EXAM" ? { tests: tests.slice(0, 200).map((t) => t.slice(0, 120)), test: Math.min(opts.test ?? 0, tests.length - 1) } : {}) })), tests };
 }
 
 /** Đề không ghi thang điểm nhưng cộng điểm các câu ra 10, 20 hay 100. */
@@ -380,18 +381,7 @@ export function toOriginal(d: SourceDoc): OriginalDoc {
 }
 
 // ---------- Nhận vai trò file ----------
-
-const IMAGE_RE = /\.(?:png|jpe?g|webp|gif)$/i;
-const AUDIO_RE = /\.(?:mp3|wav|m4a)$/i;
-export function roleByName(fileName: string): FileRole {
-  const f = fold(fileName).replace(/[_\-.]+/g, " ");
-  if (AUDIO_RE.test(fileName)) return "AUDIO";
-  if (IMAGE_RE.test(fileName)) return "IMAGE";
-  if (/scrip|transcript|loi (?:bai )?nghe|kich ban/.test(f)) return "SCRIPT";
-  if (/huong dan cham|hdc|\brubric|bieu diem/.test(f)) return "GUIDE";
-  if (/dap an|\bda\b|dapan|answer|\bkeys?\b|loi giai/.test(f) && !/^de (?:thi )?(?:va|kem|co) dap an|de (?:va|\+|kem|co) (?:dap an|da)\b/.test(f)) return "ANSWER";
-  return "EXAM";
-}
+export { roleByName };
 
 /** Tên file không nói rõ: nhìn nội dung. Nhiều dòng "1. B" và không có phương án → đáp án. */
 export function roleByContent(fileName: string, blocks: readonly Block[]): FileRole {

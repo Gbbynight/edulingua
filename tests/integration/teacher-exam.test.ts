@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { createHash, randomUUID } from "node:crypto";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { sql } from "drizzle-orm";
@@ -58,7 +59,7 @@ describe("Tạo và lưu bản thảo", () => {
     expect(await status(svc.saveExam(db, T(), id, { version, meta, content: { groups: [], notes: [] } }))).toBe("409 VERSION_CONFLICT");
     const e = await svc.getExam(db, T(), id);
     expect(allQuestions(e.content)).toHaveLength(2);
-    expect(e.meta.title).toBe(svc.UNTITLED);
+    expect(e.meta.title).toBe("");
     const two = await Promise.all([1, 2].map(() => status(svc.saveExam(db, T(), id, { version: a.version, meta, content }))));
     expect(two.sort()).toEqual([200, "409 VERSION_CONFLICT"]);
     expect((await svc.listExams(db, T())).find((x) => x.id === id)).toMatchObject({ questionCount: 2, issueCount: 1 });
@@ -186,6 +187,11 @@ describe("Nhân bản", () => {
   });
 
   it("từ kho đề đã phát hành: đủ câu, đáp án; đề chưa phát hành thì không", async () => {
+    const imp = await import("@/server/services/exam-import.service");
+    const sample = JSON.parse(readFileSync("tests/fixtures/hsg-import-sample.json", "utf8"));
+    await imp.importExam(db, { ...sample, code: "LIB-1" }, ids["admin"]);
+    expect(await svc.listLibrary(db)).toEqual([]);
+    await db.execute(sql`update exam_sets set status = 'PUBLISHED' where code = 'LIB-1'`);
     const lib = await svc.listLibrary(db);
     expect(lib.length).toBeGreaterThan(0);
     const r = await svc.copyExam(db, T(), { clientKey: randomUUID(), from: "library", code: lib[0].code });

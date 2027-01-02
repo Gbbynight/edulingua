@@ -156,7 +156,6 @@ class Parser {
   private seenQuestion = false;
   private explaining = false;
   private mode: "exam" | "script" = "exam";
-  private extraAnswers: { number: number; value: string }[] = [];
 
   constructor(
     private exam: RawExam,
@@ -401,7 +400,6 @@ class Parser {
 
   private object(l: Exclude<Line, { kind: "text" }>) {
     if (l.kind === "table" && l.answers) {
-      this.extraAnswers.push(...l.answers);
       this.exam.answerBlocks.push(this.blocks[l.src]);
       return;
     }

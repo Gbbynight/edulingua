@@ -5,7 +5,7 @@
  * - File lưu trong kho riêng tư, chỉ trả qua API sau khi kiểm tra người sở hữu.
  */
 import { createHash, randomUUID } from "node:crypto";
-import { and, asc, desc, eq, inArray, sql } from "drizzle-orm";
+import { and, asc, count, desc, eq, inArray, sql } from "drizzle-orm";
 import { z } from "zod";
 import type { DB } from "../db/client";
 import { examQuestionGroups, examQuestions, examSets, teacherExamFiles, teacherExams } from "../db/schema";
@@ -14,16 +14,15 @@ import { ApiError } from "../http";
 import { storage } from "../storage";
 import { audit } from "./audit";
 import { blocksSchema } from "@/lib/teacher-exam/blocks";
-import { buildExam, roleByContent, roleByName, type SourceDoc } from "@/lib/teacher-exam/build-exam";
+import { buildExam, roleByContent, type SourceDoc } from "@/lib/teacher-exam/build-exam";
 import { checkExam } from "@/lib/teacher-exam/check-exam";
-import { allQuestions, blankGroup, blankQuestion, DEFAULT_META, examContentSchema, examMetaSchema, EXAM_KINDS, FILE_ROLES, type ExamContent, type ExamMeta, type FileRole, type Level, type ExamKind } from "@/lib/teacher-exam/model";
+import { allQuestions, blankGroup, blankQuestion, DEFAULT_META, examContentSchema, examMetaSchema, EXAM_KINDS, FILE_ROLES, UNTITLED, type ExamContent, type ExamMeta, type FileRole, type Level, type ExamKind } from "@/lib/teacher-exam/model";
 import { fillPoints } from "@/lib/teacher-exam/points";
 import { contentFromTemplate, TEMPLATES } from "@/lib/teacher-exam/templates";
 import { familyOfRole, fmtSize, LIMITS, PART_BYTES, type FileFamily } from "@/lib/teacher-exam/uploads";
 
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const notFound = () => new ApiError(404, "NOT_FOUND", "Không tìm thấy đề.");
-export const UNTITLED = "Đề chưa đặt tên";
 type Exam = typeof teacherExams.$inferSelect;
 type ExamFile = typeof teacherExamFiles.$inferSelect;
 
@@ -87,7 +86,7 @@ export const createSchema = z
   })
   .strict();
 
-const columnsOf = (m: ExamMeta) => ({ title: m.title || UNTITLED, grade: m.grade, kind: m.kind, level: m.level, durationMinutes: m.durationMinutes, scale: m.scale, schoolYear: m.schoolYear || null });
+const columnsOf = (m: ExamMeta) => ({ title: m.title, grade: m.grade, kind: m.kind, level: m.level, durationMinutes: m.durationMinutes, scale: m.scale, schoolYear: m.schoolYear || null });
 const countsOf = (c: ExamContent, scale: number) => {
   const r = checkExam(c, scale);
   return { questionCount: r.total, issueCount: r.missing + r.review };
@@ -222,9 +221,11 @@ function remapFiles(c: ExamContent, ids: Map<string, string>): ExamContent {
 /** Đề đã phát hành trong kho EduLingua mà giáo viên được nhân bản (giáo viên vốn xem được đáp án khi trình chiếu). */
 export async function listLibrary(db: DB) {
   return db
-    .select({ code: examSets.code, title: examSets.title, grade: examSets.grade, questionCount: sql<number>`(select count(*) from ${examQuestions} q where q.exam_set_id = ${examSets.id})`.mapWith(Number) })
+    .select({ code: examSets.code, title: examSets.title, grade: examSets.grade, questionCount: count(examQuestions.id) })
     .from(examSets)
-    .where(and(eq(examSets.status, "PUBLISHED"), sql`exists (select 1 from ${examQuestions} q where q.exam_set_id = ${examSets.id})`))
+    .innerJoin(examQuestions, eq(examQuestions.examSetId, examSets.id))
+    .where(eq(examSets.status, "PUBLISHED"))
+    .groupBy(examSets.id)
     .orderBy(asc(examSets.grade), asc(examSets.title), asc(examSets.code));
 }
 
@@ -490,7 +491,7 @@ export async function analyzeExam(db: DB, ownerId: string, id: string, raw: z.in
     const title = fields.title ?? now.title;
     await tx
       .update(teacherExams)
-      .set({ ...fields, title: title || UNTITLED, schoolYear: fields.schoolYear ?? now.schoolYear, content, original: built.original, ...countsOf(content, scale), version: now.version + 1, updatedAt: new Date() })
+      .set({ ...fields, title, schoolYear: fields.schoolYear ?? now.schoolYear, content, original: built.original, ...countsOf(content, scale), version: now.version + 1, updatedAt: new Date() })
       .where(eq(teacherExams.id, id));
     await audit(t, { actorId: ownerId, action: "teacher_exam.analyze", subject: id, meta: { files: docs.length, questions: allQuestions(content).length } });
     return { exam: examView(await ownExam(t, ownerId, id), await filesOf(t, id)), tests: built.tests };

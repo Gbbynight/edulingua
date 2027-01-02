@@ -40,7 +40,7 @@ function tableLines(cells: Rich[][][], src: number): Line[] {
   const plain = flat.map((r) => r.map((c) => c.text.trim()));
   // Bảng đáp án nằm ngay trong đề
   const ans = tableEntries(plain);
-  if (ans && ans.length >= 3 && ans.every((a) => /^[A-H]$/.test(a.value.trim()))) return [{ kind: "table", rows: flat, src, answers: ans }];
+  if (ans && (ans.length >= 3 || plain.some((r) => r.some((c) => /^(?:đáp án|answers?|key)\W*$/i.test(c)))) && ans.every((a) => /^[A-H]$/.test(a.value.trim()))) return [{ kind: "table", rows: flat, src, answers: ans }];
   const starts = (c: Rich) => QUESTION_RE.test(c.text.trim());
   // Nối cột: bên trái đánh số, bên phải đánh chữ cái
   const two = plain.filter((r) => r.length >= 2 && r.some(Boolean));

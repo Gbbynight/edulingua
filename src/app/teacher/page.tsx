@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { Users, KeyRound, ClipboardList, ArrowRight } from "lucide-react";
+import { Users, KeyRound, ClipboardList, ArrowRight, FilePlus2 } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { listTeacherClasses } from "@/server/services/class.service";
@@ -21,6 +21,16 @@ export default async function TeacherDashboard() {
         <h1 className="font-headline text-2xl font-bold sm:text-3xl">Tổng quan Lớp học &amp; Đội tuyển HSG</h1>
         <p className="mt-0.5 text-sm text-ink-muted">Chào {user.fullName}. Bạn chỉ xem được dữ liệu các lớp mình phụ trách.</p>
       </div>
+      <section className="card flex flex-col gap-4 p-5 sm:flex-row sm:items-center sm:justify-between" aria-labelledby="post-h">
+        <div>
+          <h2 id="post-h" className="font-headline text-lg font-bold">Đăng đề của thầy cô</h2>
+          <p className="text-base text-ink-muted">Tải file Word lên, hệ thống tự tách câu hỏi và ghép đáp án.</p>
+        </div>
+        <div className="flex flex-wrap gap-3">
+          <Link href="/teacher/exams/new" className="btn-quest" data-testid="dash-new-exam"><FilePlus2 className="h-5 w-5" aria-hidden /> Đăng đề</Link>
+          <Link href="/teacher/exams" className="btn-ghost min-h-12">Đề của tôi</Link>
+        </div>
+      </section>
       <section className="grid grid-cols-1 gap-4 sm:grid-cols-3">
         {[
           { Icon: Users, label: "Lớp đang phụ trách", value: classes.length },

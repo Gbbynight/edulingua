@@ -133,6 +133,7 @@ export const examMetaSchema = z
   })
   .strict();
 export type ExamMeta = z.infer<typeof examMetaSchema>;
+export const UNTITLED = "Đề chưa đặt tên";
 export const DEFAULT_META: ExamMeta = { title: "", grade: null, kind: "PRACTICE", level: null, durationMinutes: null, scale: 10, schoolYear: "" };
 
 /** Bản gốc dạng rút gọn để hiện bên trái màn đối chiếu. */
@@ -140,6 +141,9 @@ export const originalSchema = z.array(
   z.object({
     name: z.string().max(255),
     role: z.enum(FILE_ROLES),
+    /** File gom nhiều đề: tên các đề và đề đang đọc. */
+    tests: z.array(z.string()).optional(),
+    test: z.number().int().optional(),
     lines: z.array(z.union([z.object({ t: z.string() }), z.object({ rows: z.array(z.array(z.string())) }), z.object({ img: z.string() })])),
   }),
 );

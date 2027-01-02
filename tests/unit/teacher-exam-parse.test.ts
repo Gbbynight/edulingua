@@ -187,7 +187,7 @@ describe("File hỏng, file nguy hiểm", () => {
     expect(codeOf(Buffer.from("không phải file Word"))).toBe("BROKEN");
   });
   it("file nén nổ dung lượng bị chặn", () => {
-    expect(["TOO_LARGE", "BROKEN"]).toContain(codeOf(makeDocx(["1. a"], { extra: { "word/document.xml": Buffer.alloc(80 * 1024 * 1024, 0x20) } })));
+    expect(["TOO_LARGE", "BROKEN"]).toContain(codeOf(makeDocx(["1. a"], { extra: { "word/document.xml": " ".repeat(80 * 1024 * 1024) } })));
   });
   it("dòng lặp bất thường không làm treo máy chủ", () => {
     for (const p of ["_", "_ ", "…", ". ", "A. ", "1. ", "1. A. x B. ", "(1) ", "( ", "/ ", "- ", "\t", "Part 1 "]) {

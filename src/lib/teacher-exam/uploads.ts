@@ -1,3 +1,4 @@
+import { fold } from "./blocks";
 import type { FileRole } from "./model";
 
 /** Giới hạn file tải lên – dùng chung cho trình duyệt (báo sớm) và máy chủ (kiểm tra thật). */
@@ -20,4 +21,17 @@ export function fileProblem(name: string, size: number): string | null {
   if (!size) return "File này trống.";
   if (size > LIMITS[fam]) return `File lớn quá mức cho phép (tối đa ${fmtSize(LIMITS[fam])}, file này ${fmtSize(size)}).${fam === "audio" ? " Hãy cắt bớt hoặc lưu lại dạng .mp3 dung lượng nhỏ hơn." : ""}`;
   return null;
+}
+
+/** Đoán loại file theo tên; giáo viên đổi được. */
+const IMAGE_RE = /\.(?:png|jpe?g|webp|gif)$/i;
+const AUDIO_RE = /\.(?:mp3|wav|m4a)$/i;
+export function roleByName(fileName: string): FileRole {
+  const f = fold(fileName).replace(/[_\-.]+/g, " ");
+  if (AUDIO_RE.test(fileName)) return "AUDIO";
+  if (IMAGE_RE.test(fileName)) return "IMAGE";
+  if (/scrip|transcript|loi (?:bai )?nghe|kich ban/.test(f)) return "SCRIPT";
+  if (/huong dan cham|hdc|\brubric|bieu diem/.test(f)) return "GUIDE";
+  if (/dap an|\bda\b|dapan|answer|\bkeys?\b|loi giai/.test(f) && !/^de (?:thi )?(?:va|kem|co) dap an|de (?:va|\+|kem|co) (?:dap an|da)\b/.test(f)) return "ANSWER";
+  return "EXAM";
 }
