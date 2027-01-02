@@ -21,7 +21,7 @@ export type Kind = (typeof KINDS)[number];
 /** Số mục tối đa trong một lần gọi AI. Nhỏ vừa phải: lỗi một lượt không làm mất cả đề. */
 export const PER_CALL: Record<Kind, number> = { SOLVE: 10, EXPLAIN: 6, OPEN: 2, NEW: 10, STRUCT: 1 };
 /** Phần có bài đọc hoặc bài nghe phải viết lại trọn vẹn trong một lượt. */
-export const MAX_NEW_WITH_PASSAGE = 30;
+export const MAX_NEW_WITH_PASSAGE = 15;
 
 export const ISSUES = ["NONE", "AMBIGUOUS", "MANY_CORRECT", "NO_CORRECT", "BROKEN"] as const;
 export type AiIssue = (typeof ISSUES)[number];
@@ -39,7 +39,7 @@ export const DIFFICULTY_VI: Record<Difficulty, string> = { NB: "Nhận biết", 
 const answer = { correct: z.array(z.number().int().min(0).max(LETTERS.length - 1)).max(LETTERS.length), accepted: z.array(z.string().max(1000)).max(8) };
 export const solveSchema = z.object({ ...answer, confident: z.boolean(), issue: z.enum(ISSUES), issueNote: z.string().max(600), reason: z.string().max(1500), level: z.enum(DIFFICULTY), topic: z.string().max(80) });
 export type Solve = z.infer<typeof solveSchema>;
-export const explainSchema = z.object({ ...answer, /** false: AI cho rằng đáp án của giáo viên có thể sai */ agree: z.boolean(), reason: z.string().max(1500), text: z.string().max(6000), translation: z.string().max(3000) });
+export const explainSchema = z.object({ ...answer, /** false: AI cho rằng đáp án của giáo viên có thể sai */ agree: z.boolean(), confident: z.boolean(), issue: z.enum(ISSUES), issueNote: z.string().max(600), reason: z.string().max(1500), text: z.string().max(6000), translation: z.string().max(3000) });
 export type Explain = z.infer<typeof explainSchema>;
 export const openSchema = z.object({ guide: z.string().max(6000), sample: z.string().max(8000), rubric: z.string().max(4000) });
 export type Open = z.infer<typeof openSchema>;
@@ -91,6 +91,9 @@ export type Scope = z.infer<typeof scopeSchema>;
 export const SOURCE_NOTE = "Câu này còn nguyên văn đề tham khảo. Hãy nhờ AI tạo câu mới hoặc tự thay trước khi giao cho học sinh.";
 
 export const hasText = (s: string) => s.trim().length > 0;
+/** Câu đã thay nhưng bài đọc, lời bài nghe dùng chung vẫn là của đề tham khảo. */
+export const SOURCE_PASSAGE_NOTE = "Bài đọc hoặc lời bài nghe của câu này còn nguyên văn đề tham khảo. Hãy nhờ AI soạn lại cả phần, hoặc tự thay trước khi giao cho học sinh.";
+export const isCopied = (q: { notes: readonly string[] }) => q.notes.includes(SOURCE_NOTE) || q.notes.includes(SOURCE_PASSAGE_NOTE);
 
 /** Băm nội dung để biết câu đã đổi sau khi AI trả lời (không dùng cho bảo mật). */
 export function contentHash(v: unknown): string {

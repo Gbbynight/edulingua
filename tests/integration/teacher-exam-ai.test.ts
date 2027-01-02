@@ -1,6 +1,6 @@
 import { randomUUID } from "node:crypto";
 import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it } from "vitest";
-import { sql } from "drizzle-orm";
+import { eq, sql } from "drizzle-orm";
 import { freshDatabase } from "../helpers/db";
 import { defaultReply, startFakeAnthropic } from "../../scripts/lib/fake-anthropic";
 import type { DB } from "@/server/db/client";
@@ -115,6 +115,26 @@ describe("Gợi ý của AI", () => {
     const s = out[0] as Extract<Suggestion, { kind: "STRUCT" }>;
     expect(s.payload.groups[0].questions.map((q) => q.notes.length)).toEqual([0, 1]);
     expect(fake.calls[0].messages[0].content).not.toContain("Bình");
+  });
+
+  it("số điện thoại, email trong đề không gửi đi nhưng chữ trong đề không bị hỏng", async () => {
+    const e = await make(one());
+    await db.update(teacherExams).set({ original: [{ name: "de.docx", role: "EXAM", lines: [{ t: "* Call the sports club on 0912 345 678 or write to info@club.com" }] }] }).where(eq(teacherExams.id, e.id));
+    const { out } = await all(T(), e.id, "STRUCT");
+    expect(fake.calls[0].messages[0].content).not.toMatch(/0912|info@/);
+    expect((out[0] as Extract<Suggestion, { kind: "STRUCT" }>).payload.groups[0].questions[0]).toMatchObject({ prompt: "Call the sports club on 0912 345 678 or write to info@club.com", notes: [] });
+  });
+
+  it("nhờ lại một câu khi gợi ý còn đang chờ: không tốn tiền lần hai; đã bỏ qua thì hỏi lại", async () => {
+    const q = mcq(1, { correct: [1] });
+    const e = await make(one(q));
+    const run = () => ai.runAi(db, T(), e.id, { task: "EXPLAIN", scope: { questionId: q.id }, targets: [q.id] });
+    const first = await run();
+    await run();
+    expect(fake.calls).toHaveLength(1);
+    await ai.decideAi(db, T(), e.id, { ids: [first.suggestions[0].id], state: "REJECTED" });
+    await run();
+    expect(fake.calls).toHaveLength(2);
   });
 
   it("đề của giáo viên khác: 404 ở mọi thao tác", async () => {

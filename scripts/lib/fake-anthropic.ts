@@ -21,7 +21,7 @@ export function defaultReply(b: Body): Reply {
         items: d.questions.map((q) => {
           const a = ans(q);
           const agree = !q.teacherAnswer || !q.options || q.teacherAnswer[0].startsWith(a.letters[0]);
-          return { ref: q.ref, agree, reason: agree ? "" : "Chủ ngữ số ít nên động từ phải chia.", ...a, translation: "Bản dịch câu hỏi.", knowledge: "Thì hiện tại đơn.", formula: "S + V(s/es)", clue: "every day", why: "Chủ ngữ số ít.", wrong: (q.options ?? []).filter((o) => !o.startsWith(a.letters[0])).map((option) => ({ option, why: "Sai dạng động từ." })), evidence: "", mistake: "Quên thêm s.", example: "She walks to school. (Cô ấy đi bộ tới trường.)" };
+          return { ref: q.ref, agree, confident: true, issue: "NONE", issueNote: "", reason: agree ? "" : "Chủ ngữ số ít nên động từ phải chia.", ...a, translation: "Bản dịch câu hỏi.", knowledge: "Thì hiện tại đơn.", formula: "S + V(s/es)", clue: "every day", why: "Chủ ngữ số ít.", wrong: (q.options ?? []).filter((o) => !o.startsWith(a.letters[0])).map((option) => ({ option, why: "Sai dạng động từ." })), evidence: "", mistake: "Quên thêm s.", example: "She walks to school. (Cô ấy đi bộ tới trường.)" };
         }),
       },
     };

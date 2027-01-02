@@ -1,6 +1,6 @@
 import { missingAnswer } from "../check-exam";
 import { allQuestions, isChoice, type ExamContent, type Group, type OriginalDoc, type Passage, type Question } from "../model";
-import { contentHash, MAX_NEW_WITH_PASSAGE, PER_CALL, SOURCE_NOTE, type AiOptions, type AiTask, type Kind, type Scope } from "./model";
+import { contentHash, MAX_NEW_WITH_PASSAGE, PER_CALL, isCopied, type AiOptions, type AiTask, type Kind, type Scope } from "./model";
 
 /** Một việc nhỏ nhất: một câu (hoặc một cụm câu viết lại cùng nhau, một khúc của bản gốc). */
 export type Job = { kind: Kind; target: string; hash: string; /** mã các câu thuộc việc này */ ids: string[] };
@@ -12,9 +12,9 @@ const context = (g: Group) => [g.instructions, passageText(g.passage), g.transcr
 const body = (q: Question) => [q.type, q.prompt, q.options];
 
 /** AI chỉ đọc chữ: câu dựa vào hình, hoặc bài nghe chưa có lời, thì không làm được. */
+const hiddenContext = (q: Question, g: Group) => g.passage.some((p) => p.kind === "image") || ((g.part === "LISTENING" || Boolean(g.audioId || g.audioUrl || q.audioId)) && !g.transcript.trim());
 export function unreadable(q: Question, g: Group): boolean {
-  if (q.imageIds.length || g.passage.some((p) => p.kind === "image")) return true;
-  if ((g.part === "LISTENING" || g.audioId || g.audioUrl || q.audioId) && !g.transcript.trim()) return true;
+  if (q.imageIds.length || hiddenContext(q, g)) return true;
   return !q.prompt.trim() && !q.options.some((o) => o.trim());
 }
 export const needsExplain = (q: Question) => (isOpen(q) ? !q.sample.trim() || !q.rubric.trim() : !q.explanation.trim());
@@ -41,10 +41,13 @@ export function findJobs(c: ExamContent, task: Exclude<AiTask, "STRUCT">, scope:
     if (!list.length) continue;
     if (task === "SIMILAR") {
       // Cả đề: chỉ những câu còn nguyên văn đề tham khảo, nên làm dở rồi bấm tiếp không làm lại từ đầu
-      const todo = scope ? list : list.filter((q) => q.notes.includes(SOURCE_NOTE));
+      const todo = scope ? list : list.filter((q) => isCopied(q));
       if (!todo.length) continue;
       const whole = !one && wholeGroup(g);
-      if (whole && g.questions.length > MAX_NEW_WITH_PASSAGE) {
+      // Phần quá dài thì AI viết không hết trong một lượt: báo ngay, không gọi để rồi mất tiền
+      const tooLong = whole && (g.questions.length > MAX_NEW_WITH_PASSAGE || guessOutput("NEW", g.questions.length, context(g).join("").length + g.questions.reduce((n, q) => n + q.prompt.length + q.options.join("").length, 0)) > 14_000);
+      // Giữ lại bài đọc, bài nghe mà AI không xem được thì câu mới sẽ không khớp
+      if (tooLong || (!whole && todo.some((q) => hiddenContext(q, g)))) {
         unable.push(...todo.map((q) => q.id));
         continue;
       }

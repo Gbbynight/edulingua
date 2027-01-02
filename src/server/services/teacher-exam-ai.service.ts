@@ -44,14 +44,14 @@ function jobsFor(e: ExamView, p: Plan) {
   if (jobs.length > MAX_STRUCT_CHUNKS) throw new ApiError(422, "TOO_LONG", "File quá dài cho một đề. Hãy tách riêng đề cần đăng ra một file Word.");
   return { jobs, unable: [] as string[] };
 }
-/** Đã có gợi ý cho đúng nội dung này → không hỏi lại. Làm riêng một câu, một phần là yêu cầu làm mới. */
-function split(jobs: readonly Job[], rows: readonly Row[], force: boolean) {
+/** Đã có gợi ý cho đúng nội dung này → không hỏi lại. Làm riêng một câu, một phần: chỉ hỏi lại khi gợi ý cũ đã được dùng hoặc bỏ qua. */
+function split(jobs: readonly Job[], rows: readonly Row[], again: boolean) {
   const by = new Map(rows.map((r) => [`${r.kind}:${r.target}`, r]));
   const known = (j: Job) => {
     const r = by.get(`${j.kind}:${j.target}`);
-    return Boolean(r && r.hash === j.hash && (j.kind !== "NEW" || r.state === "PENDING"));
+    return Boolean(r && r.hash === j.hash && ((j.kind !== "NEW" && !again) || r.state === "PENDING"));
   };
-  return { cached: force ? [] : jobs.filter(known), todo: force ? [...jobs] : jobs.filter((j) => !known(j)) };
+  return { cached: jobs.filter(known), todo: jobs.filter((j) => !known(j)) };
 }
 
 function requestOf(e: ExamView, chunk: readonly Job[], options: AiOptions) {
@@ -59,7 +59,7 @@ function requestOf(e: ExamView, chunk: readonly Job[], options: AiOptions) {
   if (kind === "STRUCT") {
     const text = splitSource(sourceLines(e.original))[Number(chunk[0].target.slice(1))];
     const r = redactDeep({ text });
-    return { kind, target: chunk[0].target, g: null, qs: [] as Question[], keep: false, text: r.value.text, input: JSON.stringify(r.value), system: STRUCT.system };
+    return { kind, target: chunk[0].target, g: null, qs: [] as Question[], keep: false, back: r.back, text, input: JSON.stringify(r.value), system: STRUCT.system };
   }
   const ids = new Set(chunk.flatMap((j) => j.ids));
   const g = e.content.groups.find((x) => x.questions.some((q) => ids.has(q.id)))!;
@@ -67,7 +67,7 @@ function requestOf(e: ExamView, chunk: readonly Job[], options: AiOptions) {
   const keep = kind === "NEW" && qs.length < g.questions.length && Boolean(passageText(g.passage).trim() || g.transcript.trim());
   const more = kind === "NEW" ? { ...fresh.wishes(options), ...(keep ? { note: "Keep the passage and the script. Write new questions about them; return empty passage and transcript." } : {}) } : {};
   const r = redactDeep(groupInput(g, qs, e.meta.grade, more, kind === "EXPLAIN"));
-  return { kind, target: chunk[0].target, g, qs, keep, text: "", input: JSON.stringify(r.value), system: { SOLVE, EXPLAIN, OPEN, NEW: fresh }[kind].system };
+  return { kind, target: chunk[0].target, g, qs, keep, back: r.back, text: "", input: JSON.stringify(r.value), system: { SOLVE, EXPLAIN, OPEN, NEW: fresh }[kind].system };
 }
 const SCHEMA_CHARS = 2500; // khung trả lời cũng tính vào phần gửi đi
 
@@ -109,19 +109,16 @@ export async function runAi(db: DB, ownerId: string, examId: string, raw: z.inpu
   if (!jobs.length) throw new ApiError(409, "AI_CHANGED", "Câu hỏi đã thay đổi so với lúc xem dự tính. Hãy bấm lại nút AI.");
   const rows = await rowsOf(db, examId);
   const { cached, todo } = split(jobs, rows, p.scope !== null);
-  if (cached.length)
-    await db
-      .update(teacherExamSuggestions)
-      .set({ state: "PENDING", updatedAt: new Date() })
-      .where(and(eq(teacherExamSuggestions.examId, examId), inArray(teacherExamSuggestions.target, cached.map((j) => j.target)), eq(teacherExamSuggestions.kind, cached[0].kind), sql`${teacherExamSuggestions.state} <> 'PENDING'`));
-  if (todo.length) await ask(db, ownerId, e, todo, p.task, p.options);
+  const reopen = rows.filter((r) => r.state !== "PENDING" && cached.some((j) => j.target === r.target && j.kind === r.kind)).map((r) => r.id);
+  if (reopen.length) await db.update(teacherExamSuggestions).set({ state: "PENDING", updatedAt: new Date() }).where(inArray(teacherExamSuggestions.id, reopen));
+  if (todo.length) await ask(db, ownerId, e, todo, p);
   const targets = jobs.map((j) => j.target);
   const now = (await rowsOf(db, examId)).filter((r) => targets.includes(r.target) && jobs.some((j) => j.kind === r.kind));
   const done = new Set(now.filter((r) => jobs.some((j) => j.target === r.target && j.kind === r.kind && j.hash === r.hash)).map((r) => r.target));
   return { suggestions: now.sort((a, b) => targets.indexOf(a.target) - targets.indexOf(b.target)).map(view), missed: targets.filter((t) => !done.has(t)).length, budget: await budgetView(db, ownerId) };
 }
 
-async function ask(db: DB, ownerId: string, e: ExamView, jobs: Job[], task: string, options: AiOptions) {
+async function ask(db: DB, ownerId: string, e: ExamView, jobs: Job[], { task, scope, options }: z.output<typeof runSchema>) {
   const llm = getLlm();
   if (!llm) throw new ApiError(503, "AI_OFF", "AI chưa được bật. Thầy cô vẫn soạn và giao đề như thường.");
   if (chunkJobs(e.content, jobs).length > 1) throw new ApiError(422, "TOO_MANY", "Lượt này quá nhiều câu. Hãy bấm lại nút AI để chia nhỏ.");
@@ -131,10 +128,17 @@ async function ask(db: DB, ownerId: string, e: ExamView, jobs: Job[], task: stri
   const usage = await reserve(db, { userId: ownerId, examId: e.id, task, model: llm.model, requestKey: contentHash([e.id, jobs.map((j) => [j.kind, j.target])]), items: req.qs.length || 1, maxCost });
   let paid: Answer<unknown> | null = null;
   try {
+    // Một yêu cầu giống hệt có thể vừa xong ngay trước khi giữ được chỗ
+    if (!split(jobs, await rowsOf(db, e.id), scope !== null).todo.length) return await settle(db, usage, { cost: 0 });
     const { answer, out } = await call(llm, req);
     paid = answer;
-    if (req.kind === "NEW") await compare(db, ownerId, e, req.g!, req.qs, out[0]?.[1] as NewPart | undefined);
-    await settle(db, usage, { cost: answer.cost, input: answer.input, output: answer.output });
+    if (req.kind === "NEW") {
+      const part = out[0]![1] as NewPart;
+      await compare(db, ownerId, e, req.g!, req.qs, part).catch((err) => {
+        console.error("[ai] chưa so được nội dung trùng", err);
+        part.similar.push("Hệ thống chưa so được với các đề đang có. Thầy cô hãy tự kiểm tra chỗ trùng.");
+      });
+    }
     const hashes = new Map(jobs.map((j) => [j.target, j]));
     const values = out.flatMap(([target, payload]) => {
       const j = hashes.get(target);
@@ -148,6 +152,8 @@ async function ask(db: DB, ownerId: string, e: ExamView, jobs: Job[], task: stri
           target: [teacherExamSuggestions.examId, teacherExamSuggestions.target, teacherExamSuggestions.kind],
           set: { hash: sql`excluded.hash`, payload: sql`excluded.payload`, model: sql`excluded.model`, state: "PENDING", updatedAt: new Date() },
         });
+    // Ghi gợi ý trước, trả chỗ sau: ai bấm trùng lúc này vẫn thấy "đang chạy", không gọi AI lần nữa
+    await settle(db, usage, { cost: answer.cost, input: answer.input, output: answer.output });
   } catch (err) {
     const known = err instanceof LlmError;
     await settle(db, usage, paid ? { cost: paid.cost, input: paid.input, output: paid.output, error: "SAVE" } : known ? { cost: err.cost, input: err.input, output: err.output, error: err.code } : { cost: null, error: "UNKNOWN" }).catch((x) => console.error("[ai] chưa ghi được sổ chi phí", x));
@@ -172,7 +178,11 @@ const refs = (qs: readonly Question[]) => new Map(qs.map((q, i) => [`q${i + 1}`,
 type Out = [string, Payload[Kind]][];
 async function call(llm: Llm, req: ReturnType<typeof requestOf>): Promise<{ answer: Answer<unknown>; out: Out }> {
   const by = refs(req.qs);
-  const base = { system: req.system, input: req.input, maxTokens: MAX_OUTPUT };
+  /** Gọi AI rồi trả lại các chữ đã che trước khi gửi. */
+  const askBack = async <T>(schema: z.ZodType<T>): Promise<Answer<T>> => {
+    const a = await llm.ask({ system: req.system, input: req.input, maxTokens: MAX_OUTPUT, schema });
+    return { ...a, data: req.back(a.data) };
+  };
   const each = <T extends { ref: string }>(items: readonly T[], f: (q: Question, x: T) => Payload[Kind]): Out => {
     const out = new Map<string, Payload[Kind]>();
     for (const x of items) {
@@ -182,7 +192,7 @@ async function call(llm: Llm, req: ReturnType<typeof requestOf>): Promise<{ answ
     return [...out];
   };
   if (req.kind === "SOLVE") {
-    const a = await llm.ask({ ...base, schema: SOLVE.schema });
+    const a = await askBack(SOLVE.schema);
     return {
       answer: a,
       out: each(a.data.items, (q, x): Solve => {
@@ -193,7 +203,7 @@ async function call(llm: Llm, req: ReturnType<typeof requestOf>): Promise<{ answ
     };
   }
   if (req.kind === "EXPLAIN") {
-    const a = await llm.ask({ ...base, schema: EXPLAIN.schema });
+    const a = await askBack(EXPLAIN.schema);
     return {
       answer: a,
       out: each(a.data.items, (q, x): Explain => {
@@ -210,12 +220,12 @@ async function call(llm: Llm, req: ReturnType<typeof requestOf>): Promise<{ answ
           ["Lỗi thường gặp", x.mistake],
           ["Ví dụ", x.example],
         ]);
-        return { ...got, agree: x.agree, reason: cut(x.reason, 1500), text: cut(text, 6000), translation: cut(x.translation, 3000) };
+        return { ...got, agree: x.agree, confident: x.confident && (got.correct.length > 0 || got.accepted.length > 0), issue: x.issue, issueNote: cut(x.issueNote, 600), reason: cut(x.reason, 1500), text: cut(text, 6000), translation: cut(x.translation, 3000) };
       }),
     };
   }
   if (req.kind === "OPEN") {
-    const a = await llm.ask({ ...base, schema: OPEN.schema });
+    const a = await askBack(OPEN.schema);
     return {
       answer: a,
       out: each(a.data.items, (_q, x): Open => ({
@@ -226,7 +236,7 @@ async function call(llm: Llm, req: ReturnType<typeof requestOf>): Promise<{ answ
     };
   }
   if (req.kind === "STRUCT") {
-    const a = await llm.ask({ ...base, schema: STRUCT.schema });
+    const a = await askBack(STRUCT.schema);
     const source = flat(req.text);
     const payload: Struct = {
       groups: a.data.groups.map((g) => ({
@@ -236,16 +246,16 @@ async function call(llm: Llm, req: ReturnType<typeof requestOf>): Promise<{ answ
         title: cut(g.title, 200),
         instructions: cut(g.instructions, 4000),
         passage: cut(g.passage, 30_000),
-        questions: g.questions.map((q) => {
+        questions: g.questions.map((q, i) => {
           const options = isChoice(q.type) ? q.options.slice(0, LETTERS.length).map((o) => cut(o, 1000)) : [];
           const foreign = [q.prompt, ...options].some((t) => !isIn(source, t));
-          return { number: cut(q.number, 8), type: q.type, prompt: cut(q.prompt, 6000), options, ...answerOf({ type: q.type, options }, q), notes: foreign ? ["Chữ của câu này không khớp hẳn với bản gốc. Hãy đối chiếu lại."] : [] };
+          return { number: cut(q.number, 8), type: q.type, prompt: cut(q.prompt, 6000), options, ...answerOf({ type: q.type, options }, q), notes: [...(foreign ? ["Chữ của câu này không khớp hẳn với bản gốc. Hãy đối chiếu lại."] : []), ...(i === 0 && !isIn(source, g.passage) ? ["Bài đọc hoặc lời bài nghe của phần này không khớp hẳn với bản gốc. Hãy đối chiếu lại."] : [])] };
         }),
       })),
     };
     return { answer: a, out: [[req.target, payload]] };
   }
-  const a = await llm.ask({ ...base, schema: fresh.schema });
+  const a = await askBack(fresh.schema);
   const made = new Map(a.data.questions.map((x) => [by.get(x.ref)?.id, x]));
   const questions = req.qs.map((q) => {
     const x = made.get(q.id);
@@ -281,8 +291,7 @@ function isIn(source: string, text: string): boolean {
 // ---------- So với đề gốc và kho có sẵn ----------
 
 /** Ghi vào `part.similar` những chỗ trùng chữ với đề gốc, kho EduLingua hoặc đề khác của chính giáo viên. */
-async function compare(db: DB, ownerId: string, e: ExamView, g: Group, source: readonly Question[], part: NewPart | undefined) {
-  if (!part) return;
+async function compare(db: DB, ownerId: string, e: ExamView, g: Group, source: readonly Question[], part: NewPart) {
   const number = new Map(source.map((q) => [q.id, q.number || "?"]));
   const all = [...source.map((q) => signature(q.prompt, q.options)), passageText(g.passage), g.transcript].join("\n");
   for (const text of [part.passage, part.transcript]) if (text && overlap(text, all) >= PASSAGE_CLOSE) part.similar.push("Bài đọc hoặc lời bài nghe mới còn nhiều cụm từ giống đề gốc.");

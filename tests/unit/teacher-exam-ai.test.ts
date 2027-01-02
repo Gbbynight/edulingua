@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
-import { applySuggestion, bulkSafe, contentFromStruct, differs, isStale, matrixOf, similarShell, verdict } from "@/lib/teacher-exam/ai/apply";
-import { MAX_NEW_WITH_PASSAGE, SOURCE_NOTE, type Solve, type Suggestion } from "@/lib/teacher-exam/ai/model";
+import { applyBulk, applySuggestion, bulkList, bulkSafe, contentFromStruct, differs, isStale, matrixOf, similarShell, verdict } from "@/lib/teacher-exam/ai/apply";
+import { MAX_NEW_WITH_PASSAGE, SOURCE_NOTE, SOURCE_PASSAGE_NOTE, type Solve, type Suggestion } from "@/lib/teacher-exam/ai/model";
 import { chunkJobs, findJobs, fmtUsd, hashOf, newHash, splitSource } from "@/lib/teacher-exam/ai/plan";
-import { redact } from "@/lib/teacher-exam/ai/redact";
+import { redactDeep } from "@/lib/teacher-exam/ai/redact";
 import { overlap, probes } from "@/lib/teacher-exam/ai/similarity";
 import { releaseBlockers } from "@/lib/teacher-exam/assign";
 import { allQuestions, blankGroup, blankQuestion, type ExamContent, type Group, type Question } from "@/lib/teacher-exam/model";
@@ -76,7 +76,7 @@ describe("Giáo viên quyết định cuối cùng", () => {
   });
   it("lời giải khác đáp án giáo viên: nhận thì đổi cả hai; khớp thì giữ đáp án giáo viên", () => {
     const g = c.groups[0];
-    const mk = (id: string, agree: boolean, correct: number[]): Suggestion => ({ id, target: id, kind: "EXPLAIN", state: "PENDING", hash: hashOf("EXPLAIN", g.questions.find((q) => q.id === id)!, g), payload: { agree, correct, accepted: [], reason: "", text: "Vì sao", translation: "" } });
+    const mk = (id: string, agree: boolean, correct: number[]): Suggestion => ({ id, target: id, kind: "EXPLAIN", state: "PENDING", hash: hashOf("EXPLAIN", g.questions.find((q) => q.id === id)!, g), payload: { agree, confident: true, issue: "NONE", issueNote: "", correct, accepted: [], reason: "", text: "Vì sao", translation: "" } });
     expect(verdict(c, mk("m1", true, [1]))).toBe("OFFER");
     expect(verdict(c, mk("m2", false, [1]))).toBe("CONFLICT");
     // Câu điền chữ: AI đồng ý thì không báo mâu thuẫn dù viết khác, và giữ nguyên đáp án giáo viên
@@ -89,7 +89,34 @@ describe("Giáo viên quyết định cuối cùng", () => {
   });
 });
 
+describe("Nhận hàng loạt", () => {
+  const g = blankGroup("LANGUAGE", { questions: [mcq(1), mcq(2, { correct: [1], explanation: "Cô tự viết" }), mcq(3)] });
+  const c = exam(g);
+  const ex = (id: string, correct: number[], over = {}): Suggestion => ({ id: `x${id}`, target: id, kind: "EXPLAIN", state: "PENDING", hash: hashOf("EXPLAIN", g.questions.find((q) => q.id === id)!, g), payload: { agree: true, confident: true, issue: "NONE", issueNote: "", correct, accepted: [], reason: "", text: `Đáp án đúng: ${correct}`, translation: "", ...over } });
+  it("hai gợi ý khác đáp án cho một câu: không nhận cái nào; cùng đáp án: không lẫn lời giải", () => {
+    expect(bulkList(c, [sug(c, "m1", solve()), ex("m1", [2])])).toEqual([]);
+    const r = applyBulk(c, bulkList(c, [sug(c, "m1", solve()), ex("m1", [1])]));
+    expect(allQuestions(r.content)[0]).toMatchObject({ correct: [1], explanation: "Đáp án đúng: 1" });
+    expect(r.used.map((s) => s.kind)).toEqual(["EXPLAIN"]);
+  });
+  it("không thay chữ giáo viên đã viết; AI không chắc hoặc không có đáp án thì không nhận hàng loạt", () => {
+    expect(bulkList(c, [ex("m2", [1]), ex("m3", [1], { confident: false }), ex("m1", [])])).toEqual([]);
+    expect(verdict(c, ex("m3", [1], { issue: "AMBIGUOUS" }))).toBe("DOUBT");
+  });
+});
+
 describe("Đề tương tự", () => {
+  it("chỉ thay câu hỏi mà giữ bài đọc gốc: vẫn chưa giao được; câu nghe không có lời thì AI không soạn", () => {
+    const s = similarShell(exam(blankGroup("READING", { passage: [{ kind: "text", text: "Original passage" }], questions: [mcq(1, { correct: [1] })] })));
+    const gr = s.groups[0];
+    const out = applySuggestion(s, { id: "x", target: "m1", kind: "NEW", state: "PENDING", hash: newHash(gr, ["m1"]), payload: { groupId: gr.id, instructions: null, passage: null, transcript: null, questions: [{ id: "m1", prompt: "New?", options: ["a", "b", "c", "d"], correct: [2], accepted: [], explanation: "", sample: "", rubric: "", notes: [] }], similar: [] } });
+    expect(allQuestions(out)[0].notes).toEqual([SOURCE_PASSAGE_NOTE]);
+    expect(releaseBlockers(out, { title: "Đề", scale: 1 }).join()).toContain("nguyên văn đề tham khảo");
+    expect(findJobs(out, "SIMILAR", null).jobs).toHaveLength(1);
+    const l = exam(blankGroup("LISTENING", { audioId: file, questions: [mcq(1), mcq(2)] }));
+    expect(findJobs(l, "SIMILAR", { questionId: "m1" })).toEqual({ jobs: [], unable: ["m1"] });
+    expect(findJobs(l, "SIMILAR", { groupId: l.groups[0].id }).jobs).toHaveLength(1);
+  });
   const file = "11111111-1111-4111-8111-111111111111";
   const src = exam(blankGroup("LISTENING", { audioId: file, transcript: "Old script here", passage: [{ kind: "image", fileId: file }], questions: [mcq(1, { correct: [1], imageIds: [file], audioId: file })] }));
   it("bỏ hình, bài nghe; còn câu nguyên văn thì không giao được", () => {
@@ -134,10 +161,13 @@ it("cắt bản gốc không mất dòng nào", () => {
   for (const p of parts.slice(1)) expect(p).toMatch(/^\d+\. /);
 });
 it("che thông tin cá nhân, không đụng chữ khác", () => {
-  expect(redact("Họ và tên: Nguyễn Văn An\nLớp: 8A").text).toBe("Họ và tên: [đã che]\nLớp: [đã che]");
-  expect(redact("Họ và tên: ____________").text).toBe("Họ và tên: ____________");
-  expect(redact("Gọi 0912 345 678 hoặc an.nguyen@gmail.com").text).toBe("Gọi [số điện thoại đã che] hoặc [email đã che]");
+  const r = redactDeep({ a: "Họ và tên: Nguyễn Văn An\nLớp: 8A", b: ["Gọi 0912 345 678 hoặc an.nguyen@gmail.com"], c: "Học sinh: an@x.vn 8A" });
+  expect(r.value.a).toMatch(/^Họ và tên: \[\[AN\d\]\]\nLớp: \[\[AN\d\]\]$/);
+  expect(JSON.stringify(r.value)).not.toMatch(/Nguyễn|8A|0912|gmail|x\.vn/);
+  // Kết quả AI chép lại ký hiệu thì được trả về đúng chữ gốc
+  expect(r.back({ copied: r.value.b[0], all: r.value })).toEqual({ copied: "Gọi 0912 345 678 hoặc an.nguyen@gmail.com", all: { a: "Họ và tên: Nguyễn Văn An\nLớp: 8A", b: ["Gọi 0912 345 678 hoặc an.nguyen@gmail.com"], c: "Học sinh: an@x.vn 8A" } });
+  expect(redactDeep("Họ và tên: ____________").value).toBe("Họ và tên: ____________");
   const keep = "In 2015, 1,000 people moved to School Street. Full name: Peter ______";
-  expect(redact(keep)).toEqual({ text: keep, hidden: 0 });
+  expect(redactDeep(keep)).toMatchObject({ value: keep, hidden: 0 });
 });
 it("số tiền dễ đọc", () => expect([fmtUsd(0), fmtUsd(0.004), fmtUsd(1.2)]).toEqual(["0,00 đô", "dưới 0,01 đô", "1,20 đô"]));

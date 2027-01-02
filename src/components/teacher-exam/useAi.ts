@@ -1,7 +1,7 @@
 "use client";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
-import { applySuggestion, bulkSafe, contentFromStruct, isStale, verdict, type Verdict } from "@/lib/teacher-exam/ai/apply";
+import { applyBulk, applySuggestion, bulkList, contentFromStruct, isStale, verdict, type Verdict } from "@/lib/teacher-exam/ai/apply";
 import { TASK_VI, type AiOptions, type AiTask, type Scope, type Suggestion } from "@/lib/teacher-exam/ai/model";
 import { structJobs } from "@/lib/teacher-exam/ai/plan";
 import { allQuestions, type OriginalDoc } from "@/lib/teacher-exam/model";
@@ -76,7 +76,7 @@ export function useAi(examId: string, draft: ExamDraft, original: readonly Origi
       setErr(null);
       const queue = [...chunks];
       const failed: string[][] = [];
-      let done = 0, missed = 0, error: string | null = null;
+      let done = 0, missed = 0, downs = 0, error: string | null = null;
       const show = (working: boolean) => setRun({ ask: a, options, done, total: chunks.length, working, stopping: stop.current, failed: [...failed], missed, error });
       show(true);
       const worker = async () => {
@@ -92,7 +92,10 @@ export function useAi(examId: string, draft: ExamDraft, original: readonly Origi
           } catch (e) {
             failed.push(targets);
             error = errorText(e);
-            if (e instanceof ClientApiError && FATAL.test(e.code)) stop.current = true;
+            const code = e instanceof ClientApiError ? e.code : "";
+            if (code === "AI_TOO_LONG") failed.pop(); // làm lại cũng không xong, chỉ tốn thêm tiền
+            // Dịch vụ AI sập thì dừng sớm: lượt treo giữa chừng vẫn bị tính tiền
+            if (FATAL.test(code) || (code === "AI_DOWN" && ++downs >= 2)) stop.current = true;
           }
           show(true);
         }
@@ -115,9 +118,16 @@ export function useAi(examId: string, draft: ExamDraft, original: readonly Origi
     // Chưa ghi được cũng không sao: đề đã lưu riêng, lần sau gợi ý chỉ hiện lại
     void apiFetch(`${base}/suggestions`, { method: "PATCH", json: { ids, state } }).catch(() => undefined);
   };
-  const accept = (items: readonly Suggestion[]) => {
-    edit((d) => ({ ...d, content: items.reduce((c, s) => (isStale(c, s) ? c : applySuggestion(c, s)), d.content) }));
-    mark(items.map((s) => s.id), "ACCEPTED");
+  const accept = (s: Suggestion) => {
+    if (isStale(draft.draft.content, s)) return setErr("Câu này vừa được sửa nên gợi ý cũ không còn dùng được.");
+    edit((d) => ({ ...d, content: applySuggestion(d.content, s) }));
+    mark([s.id], "ACCEPTED");
+  };
+  const acceptAll = () => {
+    const { content: next, used } = applyBulk(draft.draft.content, view.safe);
+    if (!used.length) return;
+    edit((d) => ({ ...d, content: next }));
+    mark(used.map((s) => s.id), "ACCEPTED");
   };
   const reject = (s: Suggestion) => mark([s.id], "REJECTED");
 
@@ -131,7 +141,7 @@ export function useAi(examId: string, draft: ExamDraft, original: readonly Origi
     });
     items.sort((a, b) => ORDER[a.v] - ORDER[b.v] || place.get(a.s.target)! - place.get(b.s.target)!);
     const agreed = list.filter((s) => s.kind === "SOLVE" && !isStale(content, s) && verdict(content, s) === null).length;
-    return { items, agreed, stale: pending.filter((s) => place.has(s.target)).length - fresh.length, safe: items.filter((i) => bulkSafe(content, i.s)).map((i) => i.s) };
+    return { items, agreed, stale: pending.filter((s) => place.has(s.target)).length - fresh.length, safe: bulkList(content, items.map((i) => i.s)) };
   }, [list, content]);
 
   /** Cấu trúc AI nhận diện: chỉ dùng được khi đủ mọi khúc của đúng bản gốc đang có. */
@@ -151,11 +161,11 @@ export function useAi(examId: string, draft: ExamDraft, original: readonly Origi
       edit((d) => ({ ...d, content: made }));
       mark(struct.ids, "ACCEPTED");
     } catch {
-      setErr("Kết quả AI nhận diện vượt mức cho phép của một đề (300 câu). Hãy tách đề thành file nhỏ hơn.");
+      setErr("Kết quả AI nhận diện vượt mức cho phép của một đề (300 câu, 80 phần). Hãy tách đề thành file nhỏ hơn.");
     }
   };
   const rejectStruct = () => struct && mark(struct.ids, "REJECTED");
 
-  return { info, down, busy, ask, run, note, err, list, view, struct, start, confirm, cancel: () => setAsk(null), retry, halt, closeRun: () => setRun(null), accept, reject, acceptStruct, rejectStruct };
+  return { info, down, busy, ask, run, note, err, list, view, struct, start, confirm, cancel: () => setAsk(null), retry, halt, closeRun: () => setRun(null), accept, acceptAll, reject, acceptStruct, rejectStruct };
 }
 export type Ai = ReturnType<typeof useAi>;

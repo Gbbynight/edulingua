@@ -2,7 +2,7 @@ import { missingAnswer } from "../check-exam";
 import { patchQuestion } from "../edit";
 import { gradeQuestion } from "../grade-preview";
 import { allQuestions, blankGroup, blankQuestion, examContentSchema, isChoice, LETTERS, type ExamContent, type Group, type Question } from "../model";
-import { DIFFICULTY, hasText, SOURCE_NOTE, type Difficulty, type Explain, type NewPart, type Solve, type Struct, type Suggestion } from "./model";
+import { DIFFICULTY, hasText, isCopied, SOURCE_NOTE, SOURCE_PASSAGE_NOTE, type Difficulty, type Explain, type NewPart, type Solve, type Struct, type Suggestion } from "./model";
 import { hashOf, newHash } from "./plan";
 
 /** Đưa gợi ý vào đề – hàm thuần, chỉ chạy khi giáo viên bấm. Kết quả vẫn hoàn tác được như mọi lần sửa. */
@@ -46,13 +46,39 @@ export function verdict(c: ExamContent, s: Suggestion): Verdict {
   if (!at) return null;
   const { q } = at;
   if (s.kind === "OPEN") return (s.payload.sample && s.payload.sample !== q.sample) || (s.payload.rubric && s.payload.rubric !== q.rubric) || (s.payload.guide && !q.explanation) ? "OFFER" : null;
-  if (s.kind === "EXPLAIN") return disputes(q, s.payload) ? "CONFLICT" : s.payload.text !== q.explanation || missingAnswer(q) ? "OFFER" : null;
+  if (s.kind === "EXPLAIN") return disputes(q, s.payload) ? "CONFLICT" : s.payload.issue !== "NONE" ? "DOUBT" : s.payload.text !== q.explanation || missingAnswer(q) ? "OFFER" : null;
   if (differs(q, s.payload)) return "CONFLICT";
   if (s.payload.issue !== "NONE") return "DOUBT";
   return missingAnswer(q) ? (hasAnswer(q, s.payload) ? "OFFER" : "DOUBT") : null;
 }
-/** Chỉ gợi ý không mâu thuẫn với giáo viên và AI không nghi ngờ mới được nhận hàng loạt. */
-export const bulkSafe = (c: ExamContent, s: Suggestion) => (s.kind === "SOLVE" || s.kind === "EXPLAIN" || s.kind === "OPEN") && verdict(c, s) === "OFFER" && !isStale(c, s) && (s.kind !== "SOLVE" || s.payload.confident);
+/** Nhận hàng loạt: chỉ điền chỗ đang TRỐNG, AI chắc chắn và không mâu thuẫn với giáo viên. Chữ giáo viên đã viết không bị thay. */
+export function bulkSafe(c: ExamContent, s: Suggestion): boolean {
+  const q = locate(c, s.target)?.q;
+  if (!q || verdict(c, s) !== "OFFER" || isStale(c, s)) return false;
+  if (s.kind === "SOLVE") return s.payload.confident;
+  if (s.kind === "EXPLAIN") return s.payload.confident && !q.explanation.trim() && (!missingAnswer(q) || hasAnswer(q, s.payload));
+  return s.kind === "OPEN" && ![q.sample, q.rubric, q.explanation].some(hasText);
+}
+/** Các gợi ý nhận hàng loạt được. Hai gợi ý cho cùng một câu mà đáp án khác nhau thì để giáo viên tự chọn. */
+export function bulkList(c: ExamContent, list: readonly Suggestion[]): Suggestion[] {
+  const safe = list.filter((s) => bulkSafe(c, s));
+  return safe.filter((s) => {
+    if (s.kind !== "SOLVE" && s.kind !== "EXPLAIN") return true;
+    const q = locate(c, s.target)!.q;
+    return !missingAnswer(q) || !safe.some((o) => o !== s && o.target === s.target && (o.kind === "SOLVE" || o.kind === "EXPLAIN") && differs(isChoice(q.type) ? { ...q, correct: o.payload.correct } : { ...q, accepted: o.payload.accepted }, s.payload));
+  });
+}
+/** Áp lần lượt, xét lại sau mỗi bước. Lời giải đi trước, vì nó đã kèm đáp án của chính nó. */
+export function applyBulk(c: ExamContent, list: readonly Suggestion[]): { content: ExamContent; used: Suggestion[] } {
+  const used: Suggestion[] = [];
+  let content = c;
+  for (const s of [...list].sort((a, b) => Number(b.kind === "EXPLAIN") - Number(a.kind === "EXPLAIN"))) {
+    if (!bulkSafe(content, s)) continue;
+    content = applySuggestion(content, s);
+    used.push(s);
+  }
+  return { content, used };
+}
 
 const withAnswer = (q: Question, a: Ans): Question => (isChoice(q.type) ? { ...q, correct: [...a.correct] } : { ...q, accepted: [...a.accepted] });
 export function applySuggestion(c: ExamContent, s: Suggestion): ExamContent {
@@ -76,6 +102,7 @@ function applyNew(c: ExamContent, p: NewPart): ExamContent {
     ...c,
     groups: c.groups.map((g) => {
       if (!g.questions.some((q) => by.has(q.id))) return g;
+      const kept = p.passage === null && p.transcript === null && (g.passage.length > 0 || hasText(g.transcript));
       return {
         ...g,
         instructions: p.instructions ?? g.instructions,
@@ -83,7 +110,7 @@ function applyNew(c: ExamContent, p: NewPart): ExamContent {
         ...(p.transcript === null ? {} : { transcript: p.transcript, audioId: null, audioUrl: null }),
         questions: g.questions.map((q) => {
           const n = by.get(q.id);
-          return n ? { ...q, prompt: n.prompt, options: n.options, correct: n.correct, accepted: n.accepted, explanation: n.explanation, sample: n.sample, rubric: n.rubric, translation: "", imageIds: [], audioId: null, notes: n.notes, src: undefined } : q;
+          return n ? { ...q, prompt: n.prompt, options: n.options, correct: n.correct, accepted: n.accepted, explanation: n.explanation, sample: n.sample, rubric: n.rubric, translation: "", imageIds: [], audioId: null, notes: kept && isCopied(q) ? [SOURCE_PASSAGE_NOTE, ...n.notes] : n.notes, src: undefined } : q;
         }),
       };
     }),
@@ -103,7 +130,7 @@ export function contentFromStruct(parts: readonly Struct[], old: ExamContent): E
         if (g.passage.trim()) last.passage.push({ kind: "text", text: g.passage });
       } else groups.push(blankGroup(g.part, { section: g.section, title: g.title, instructions: g.instructions, passage: g.passage.trim() ? [{ kind: "text", text: g.passage }] : [], questions }));
     });
-  return examContentSchema.parse({ groups: groups.slice(0, 80), notes: ["Cấu trúc đề do AI nhận diện. Hãy đối chiếu từng câu với bản gốc trước khi dùng."] });
+  return examContentSchema.parse({ groups, notes: ["Cấu trúc đề do AI nhận diện. Hãy đối chiếu từng câu với bản gốc trước khi dùng."] });
 }
 
 /** Bản nháp để tạo đề tương tự: giữ khung (phần, số câu, dạng, điểm), bỏ hình và bài nghe, đánh dấu mọi câu là còn nguyên văn. */

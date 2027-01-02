@@ -156,14 +156,14 @@ Bấm nút AI ─> plan: đếm câu, chia lượt, ước tính tiền (không 
 Mỗi lượt chỉ vài câu và được lưu ngay khi xong. Lượt lỗi không ảnh hưởng lượt khác; bấm “Làm tiếp phần còn lại”. Chưa có khóa, hết tiền hay dịch vụ sập thì soạn, giao, chấm đề vẫn chạy như thường.
 
 ### Nội dung tải lên không điều khiển được AI
-Nội dung đề luôn nằm trong phần dữ liệu, lời dặn nói rõ không làm theo chữ trong đó. AI không có công cụ nào để tự thao tác trên web; kết quả phải đúng khung, được cắt độ dài và hiện ra dạng chữ thường. `redact.ts` che email, số điện thoại, dòng “Họ và tên:”, “Trường:”, “Lớp:” trước khi gửi, nhưng không nhận ra tên người nằm giữa câu, nên màn hình nhắc giáo viên tự xóa.
+Nội dung đề luôn nằm trong phần dữ liệu, lời dặn nói rõ không làm theo chữ trong đó. AI không có công cụ nào để tự thao tác trên web; kết quả phải đúng khung, được cắt độ dài và hiện ra dạng chữ thường. `redact.ts` che email, số điện thoại, dòng “Họ và tên:”, “Trường:”, “Lớp:” trước khi gửi rồi trả lại đúng chỗ cũ, nhưng không nhận ra tên người nằm giữa câu, nên màn hình nhắc giáo viên tự xóa.
 
 ### Đề tương tự
-Bản nháp mới mang dấu “còn nguyên văn đề tham khảo” ở mọi câu và **không giao được** khi còn dấu. Câu AI soạn được so từng cụm 5 từ với đề gốc, các đề khác của giáo viên và kho EduLingua; trùng nhiều thì báo. Cách so này chỉ tìm chữ trùng, không khẳng định được về bản quyền. Hình và bài nghe cũ không được mang theo.
+Bản nháp mới mang dấu “còn nguyên văn đề tham khảo” ở mọi câu và **không giao được** khi còn dấu. Câu AI soạn được so từng cụm 5 từ với đề gốc, các đề khác của giáo viên và kho EduLingua; bài đọc chỉ so với đề gốc. Trùng nhiều thì báo. Cách so này chỉ tìm chữ trùng, không khẳng định được về bản quyền. Hình và bài nghe cũ không được mang theo.
 
 ### Giới hạn cần biết
 - AI chưa xem được hình và chưa nghe được file tiếng. Câu có hình hoặc bài nghe chưa có lời thì hệ thống bỏ qua và báo.
-- Phần đọc, nghe trên 30 câu chưa soạn lại một lượt được.
+- Phần đọc, nghe trên 15 câu hoặc bài quá dài chưa soạn lại được: hệ thống báo trước, không gọi AI.
 - AI chưa chấm bài viết, bài nói của học sinh: việc này phải gửi bài làm của học sinh ra ngoài nên cần quyết định riêng.
 
 ### Cơ sở dữ liệu (migration `0020_teacher_exam_ai`)

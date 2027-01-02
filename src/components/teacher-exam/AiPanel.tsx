@@ -7,7 +7,7 @@ import { MarkedText } from "@/components/ui/MarkedText";
 import { newUploadId } from "@/lib/chunked-upload";
 import { apiFetch } from "@/lib/client-api";
 import { answerText, hasAnswer, locate, matrixOf, teacherAnswer } from "@/lib/teacher-exam/ai/apply";
-import { DIFFICULTY_VI, ISSUE_VI, SOURCE_NOTE, TASK_VI, type AiOptions, type AiTask, type Scope } from "@/lib/teacher-exam/ai/model";
+import { DIFFICULTY_VI, ISSUE_VI, isCopied, TASK_VI, type AiOptions, type AiTask, type Scope } from "@/lib/teacher-exam/ai/model";
 import { fmtUsd } from "@/lib/teacher-exam/ai/plan";
 import { allQuestions, isChoice, LETTERS, type ExamContent } from "@/lib/teacher-exam/model";
 import { errorText } from "@/lib/teacher-exam/upload-client";
@@ -23,7 +23,7 @@ const TOOLS: { task: AiTask; note: string }[] = [
 export function AiPanel({ ai, examId, content, canRead, onOpen }: { ai: Ai; examId: string; content: ExamContent; /** có bản gốc để AI đọc */ canRead: boolean; onOpen: (id: string) => void }) {
   const box = useRef<HTMLElement>(null);
   const qs = allQuestions(content);
-  const copied = qs.filter((q) => q.notes.includes(SOURCE_NOTE)).length;
+  const copied = qs.filter(isCopied).length;
   const working = ai.busy || Boolean(ai.run?.working);
   const watch = ai.ask || ai.note || ai.err;
   useEffect(() => {
@@ -59,7 +59,7 @@ export function AiPanel({ ai, examId, content, canRead, onOpen }: { ai: Ai; exam
       {ai.run && <Progress ai={ai} />}
       {ai.struct && (
         <div className="flex flex-col gap-3 rounded-2xl bg-info-container p-4 text-on-info-container" data-testid="ai-struct">
-          <p><strong>AI nhận diện được {ai.struct.questions} câu trong {ai.struct.groups} phần.</strong> Nếu dùng, kết quả này thay toàn bộ câu hỏi đang có. Thầy cô bấm “Hoàn tác” để quay lại.</p>
+          <p><strong>AI nhận diện được {ai.struct.questions} câu trong {ai.struct.groups} phần.</strong> Nếu dùng, kết quả này thay toàn bộ câu hỏi đang có; hình và bài nghe đã gắn cần gắn lại. Thầy cô bấm “Hoàn tác” để quay lại.</p>
           <div className="flex flex-wrap gap-2">
             <button type="button" className="btn-primary" onClick={ai.acceptStruct} data-testid="ai-struct-use">Dùng kết quả này</button>
             <button type="button" className="btn-ghost" onClick={ai.rejectStruct}>Bỏ qua</button>
@@ -127,10 +127,11 @@ function PlanBox({ ai }: { ai: Ai }) {
       <ul className="list-disc space-y-1 pl-5">
         {paid && <li data-testid="ai-cost">{task === "STRUCT" ? "AI đọc toàn bộ bản gốc" : `AI sẽ xử lý ${plan.questions} câu`}, chia {plan.chunks.length} lượt. Chi phí dự kiến khoảng <strong>{fmtUsd(plan.cost)}</strong>.</li>}
         {plan.cached.length > 0 && <li>{task === "STRUCT" ? `${plan.cached.length} đoạn` : `${plan.cached.length} câu`} đã có kết quả từ trước, mở lại không tốn tiền.</li>}
+        {scope && plan.cached.length > 0 && <li>Muốn AI làm lại thì bấm “Bỏ qua” ở gợi ý cũ rồi nhờ lại.</li>}
         {plan.unable.length > 0 && <li>AI không đọc được câu {plan.unable.slice(0, 15).join(", ")}{plan.unable.length > 15 ? "…" : ""} (có hình, bài nghe chưa có lời, câu trống hoặc phần quá dài).</li>}
         {paid && <li>Nội dung câu hỏi được gửi tới dịch vụ AI Anthropic. Tên đề, file gốc, tên và bài làm của học sinh không gửi. Nếu trong câu hỏi có tên thật hay thông tin riêng của học sinh, thầy cô hãy xóa trước.</li>}
       </ul>
-      {task === "SIMILAR" && (
+      {task === "SIMILAR" && paid && (
         <div className="grid gap-3 sm:grid-cols-2">
           <label className="flex flex-col gap-1"><span className="label">Độ khó so với đề tham khảo</span>
             <select className="field" value={level} onChange={(e) => setLevel(e.target.value as AiOptions["level"])}><option value="SAME">Giữ nguyên</option><option value="EASIER">Dễ hơn một chút</option><option value="HARDER">Khó hơn một chút</option></select>
@@ -197,7 +198,7 @@ function Results({ ai, content, onOpen }: { ai: Ai; content: ExamContent; onOpen
         <div className="flex flex-col gap-3">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <h3 className="font-headline text-lg font-bold" data-testid="ai-count">{items.length} gợi ý chờ thầy cô quyết định</h3>
-            {safe.length > 1 && <ConfirmAction question={`Dùng ${safe.length} gợi ý bổ sung phần còn thiếu? Các câu AI nghĩ khác thầy cô không nằm trong số này.`} confirmLabel="Dùng tất cả" className="btn-ghost" onConfirm={() => ai.accept(safe)} testId="ai-accept-all">Dùng {safe.length} gợi ý bổ sung</ConfirmAction>}
+            {safe.length > 1 && <ConfirmAction question={`Dùng ${safe.length} gợi ý bổ sung phần còn thiếu? Các câu AI nghĩ khác thầy cô không nằm trong số này.`} confirmLabel="Dùng tất cả" className="btn-ghost" onConfirm={() => ai.acceptAll()} testId="ai-accept-all">Dùng {safe.length} gợi ý bổ sung</ConfirmAction>}
           </div>
           <ol className="flex flex-col gap-3">{items.slice(0, max).map((i) => <SuggestionCard key={`${i.s.kind}${i.s.id}`} item={i} ai={ai} content={content} onOpen={onOpen} />)}</ol>
           {items.length > max && <button type="button" className="btn-ghost self-start" onClick={() => setMax(max + 20)}>Xem thêm {Math.min(20, items.length - max)} gợi ý</button>}
@@ -214,7 +215,7 @@ function SuggestionCard({ item: { s, v }, ai, content, onOpen }: { item: Item; a
   const wrap = `rounded-2xl border p-4 ${v === "OFFER" ? "border-slate-300 bg-white" : "border-warning bg-warning-container/40"}`;
   const buttons = (use: string | null, skip: string) => (
     <div className="mt-3 flex flex-wrap gap-2">
-      {use && <button type="button" className="btn-primary" onClick={() => ai.accept([s])} data-testid="ai-use">{use}</button>}
+      {use && <button type="button" className="btn-primary" onClick={() => ai.accept(s)} data-testid="ai-use">{use}</button>}
       <button type="button" className="btn-ghost" onClick={() => ai.reject(s)} data-testid="ai-skip">{skip}</button>
       <button type="button" className="btn-ghost" onClick={() => onOpen(q.id)} aria-label={`Mở câu ${q.number} để sửa`}>Mở câu để sửa</button>
     </div>
@@ -255,7 +256,7 @@ function SuggestionCard({ item: { s, v }, ai, content, onOpen }: { item: Item; a
             );
           })}
         </div>
-        <p className="mt-2 text-sm text-ink-muted">Việc so sánh chỉ tìm chữ trùng với đề tham khảo và các đề đang có trên web. AI không bảo đảm nội dung này không giống tài liệu khác, thầy cô hãy đọc lại trước khi dùng.{p.transcript ? " Phần nghe mới chưa có file nghe, thầy cô cần thu hoặc thêm file." : ""}</p>
+        <p className="mt-2 text-sm text-ink-muted">Hệ thống so chữ của câu hỏi với đề tham khảo, các đề của thầy cô và kho EduLingua; bài đọc, lời bài nghe chỉ so với đề tham khảo. AI không bảo đảm nội dung này không giống tài liệu khác, thầy cô hãy đọc lại trước khi dùng.{p.transcript ? " Phần nghe mới chưa có file nghe, thầy cô cần thu hoặc thêm file." : ""}</p>
         {buttons("Dùng nội dung này", "Bỏ qua")}
       </li>
     );
@@ -278,10 +279,10 @@ function SuggestionCard({ item: { s, v }, ai, content, onOpen }: { item: Item; a
         {head(`Cần kiểm tra lại câu ${no}.`)}
         <dl className="mt-2 grid grid-cols-[auto_minmax(0,1fr)] gap-x-3 gap-y-1">
           <dt>Đáp án giáo viên:</dt><dd className="break-words font-bold">{letter(own, q.correct)}</dd>
-          <dt>Đáp án AI đề xuất:</dt><dd className="break-words font-bold">{letter(his, s.payload.correct) ?? "chưa chọn được"}</dd>
+          <dt>Đáp án AI đề xuất:</dt><dd className="break-words font-bold">{letter(his, s.payload.correct) ?? "chưa chọn được"}{his && !s.payload.confident ? " (AI không chắc)" : ""}</dd>
           <dt>Lý do:</dt><dd className="break-words">{s.payload.reason || "AI không nêu lý do."}</dd>
         </dl>
-        {s.kind === "SOLVE" && s.payload.issue !== "NONE" && <p className="mt-1">{ISSUE_VI[s.payload.issue]} {s.payload.issueNote}</p>}
+        {s.payload.issue !== "NONE" && <p className="mt-1">{ISSUE_VI[s.payload.issue]} {s.payload.issueNote}</p>}
         {!isChoice(q.type) && <p className="mt-1 text-sm">Câu điền chữ có thể có nhiều cách viết đúng. Muốn nhận cả hai cách, thầy cô mở câu và thêm đáp án.</p>}
         {s.kind === "EXPLAIN" && <More label="Lời giải theo đáp án AI" text={s.payload.text} />}
         {buttons(his ? (s.kind === "EXPLAIN" ? "Đổi sang đáp án và lời giải của AI" : "Đổi sang đáp án AI") : null, "Giữ đáp án của tôi")}
@@ -299,12 +300,13 @@ function SuggestionCard({ item: { s, v }, ai, content, onOpen }: { item: Item; a
     );
   return (
     <li className={wrap} data-testid="ai-item" data-verdict={v}>
-      {head(`Câu ${no}: lời giải${own ? "" : " và đáp án"}`)}
-      {!own && his && <p className="mt-1 break-words">Đáp án AI đề xuất: <strong>{his}</strong></p>}
+      {head(v === "DOUBT" ? `Câu ${no} có thể có vấn đề.` : `Câu ${no}: lời giải${own || !his ? "" : " và đáp án"}`)}
+      {s.payload.issue !== "NONE" && <p className="mt-1">{ISSUE_VI[s.payload.issue]} {s.payload.issueNote}</p>}
+      {!own && <p className="mt-1 break-words">{his ? <>Đáp án AI đề xuất: <strong>{his}</strong>{s.payload.confident ? "" : " (AI không chắc)"}</> : "AI chưa chọn được đáp án cho câu này."}</p>}
       <More label="Lời giải" text={s.payload.text} open />
       {s.payload.translation && <p className="mt-1 text-sm"><strong>Dịch nghĩa:</strong> {s.payload.translation}</p>}
       {q.explanation && <p className="mt-2 text-sm text-on-warning-container">Câu này đã có lời giải. Nếu dùng, lời giải mới sẽ thay lời giải đang có.</p>}
-      {buttons(own ? "Dùng lời giải này" : "Dùng đáp án và lời giải", "Bỏ qua")}
+      {buttons(own || !his ? "Dùng lời giải này" : "Dùng đáp án và lời giải", "Bỏ qua")}
     </li>
   );
 }
