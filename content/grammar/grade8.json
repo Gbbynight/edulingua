@@ -788,7 +788,7 @@
      {
       "id": "g8-on-tap-3-10",
       "level": "review",
-      "prompt": "I lost my key yesterday, so I _____ call my dad. Next time I will _____ open the door myself.",
+      "prompt": "I _____ call my dad last night because I had lost my key. Next week I will _____ use my new key.",
       "options": [
        {
         "id": "A",
@@ -810,7 +810,7 @@
       "answer": "B",
       "explain": "Quá khứ của must là had to; sau will, can đổi thành be able to.",
       "why": {
-       "A": "Nói việc đã phải làm hôm qua dùng had to.",
+       "A": "Nói việc đã phải làm tối qua dùng had to.",
        "C": "Không đặt will và can cạnh nhau.",
        "D": "Quá khứ dùng had to; sau will dùng be able to."
       },
@@ -17937,7 +17937,7 @@
       },
       {
        "id": "C",
-       "text": "to"
+       "text": "than"
       },
       {
        "id": "D",
@@ -18134,23 +18134,23 @@
     {
      "id": "g8-grammar-29-q18",
      "level": "understanding",
-     "prompt": "Câu này sai: “The boy's hands feel coldly.” Chọn câu đã sửa đúng.",
+     "prompt": "Câu này sai: “The boy's hands feel very coldly.” Chọn câu đã sửa đúng.",
      "options": [
       {
        "id": "A",
-       "text": "The boy's hands feel coldly."
+       "text": "The boy's hands feel very coldly."
       },
       {
        "id": "B",
-       "text": "The boy's hands feel coldness."
+       "text": "The boy's hands feel very coldness."
       },
       {
        "id": "C",
-       "text": "The boy's hands feel coldest."
+       "text": "The boy's hands feel very coldest."
       },
       {
        "id": "D",
-       "text": "The boy's hands feel cold."
+       "text": "The boy's hands feel very cold."
       }
      ],
      "answer": "D",
@@ -27523,7 +27523,7 @@
    "formulas": [
     {
      "pattern": "will / might / should + be able to + V",
-     "use": "Sẽ, có lẽ, nên có thể làm gì.",
+     "use": "Sẽ, có lẽ, chắc là làm được việc gì.",
      "example": "The baby will be able to walk soon."
     },
     {
@@ -28493,15 +28493,15 @@
     {
      "id": "g8-grammar-30-m04",
      "level": "test",
-     "prompt": "We already have plenty of food, so you _____ bring anything.",
+     "prompt": "You can bring some food if you like, but you _____.",
      "options": [
       {
        "id": "A",
-       "text": "must"
+       "text": "must to"
       },
       {
        "id": "B",
-       "text": "have to"
+       "text": "doesn't have to"
       },
       {
        "id": "C",
@@ -28571,23 +28571,23 @@
     {
      "id": "g8-grammar-30-m07",
      "level": "test",
-     "prompt": "Câu này sai: “Last night he lost his key, so he has to climb in through the window.” Chọn câu đã sửa đúng.",
+     "prompt": "Câu này sai: “He has to climb in through the window last night because he had no key.” Chọn câu đã sửa đúng.",
      "options": [
       {
        "id": "A",
-       "text": "Last night he lost his key, so he musted climb in through the window."
+       "text": "He musted climb in through the window last night because he had no key."
       },
       {
        "id": "B",
-       "text": "Last night he lost his key, so he has to climb in through the window."
+       "text": "He has to climb in through the window last night because he had no key."
       },
       {
        "id": "C",
-       "text": "Last night he lost his key, so he had to climb in through the window."
+       "text": "He had to climb in through the window last night because he had no key."
       },
       {
        "id": "D",
-       "text": "Last night he lost his key, so he must climb in through the window."
+       "text": "He must climb in through the window last night because he had no key."
       }
      ],
      "answer": "C",

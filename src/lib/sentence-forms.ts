@@ -31,7 +31,7 @@ export const FORM_TABLES: Record<string, FormTable> = {
     note: "Em chọn ý muốn nói, rồi đổi thời điểm để xem can, must đổi thành gì.",
     pick: "Ý muốn nói", kinds: ["Hiện tại", "Quá khứ", "Tương lai"],
     views: [
-      { name: "can", forms: [["I *can* ski.", "Tôi biết trượt tuyết.", "Hiện tại: can + động từ nguyên thể."], ["I *could* ski at the age of ten.", "Tôi biết trượt tuyết hồi mười tuổi.", "Quá khứ của can là could."], ["I *will be able to* ski next winter.", "Mùa đông tới tôi sẽ biết trượt tuyết.", "Không nói will can, dùng will be able to."]] },
+      { name: "can", forms: [["We *can* see the sea from here.", "Từ đây chúng tôi nhìn thấy biển.", "Hiện tại: can + động từ nguyên thể."], ["We *could* see the sea from our old house.", "Từ nhà cũ chúng tôi nhìn thấy biển.", "Quá khứ của can là could."], ["We *will be able to* see the sea from our new house.", "Từ nhà mới chúng tôi sẽ nhìn thấy biển.", "Không nói will can, dùng will be able to."]] },
       { name: "must", forms: [["We *must* clean the yard.", "Chúng ta phải dọn sân.", "Hiện tại: must hoặc have to."], ["We *had to* clean the yard yesterday.", "Hôm qua chúng tôi phải dọn sân.", "Nói về quá khứ dùng had to."], ["We *will have to* clean the yard tomorrow.", "Ngày mai chúng tôi sẽ phải dọn sân.", "Không nói will must, dùng will have to."]] },
       { name: "don't have to", forms: [["He *doesn't have to* cook.", "Anh ấy không phải nấu ăn.", "Không bắt buộc. He đi với doesn't."], ["He *didn't have to* cook last night.", "Tối qua anh ấy không phải nấu ăn.", "Đã mượn didn't thì viết have to."], ["He *won't have to* cook tomorrow.", "Ngày mai anh ấy sẽ không phải nấu ăn.", "Won't là will not."]] },
     ],

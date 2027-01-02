@@ -77,7 +77,7 @@ export const AGREEMENT: Record<string, AgreementLab> = {
     puzzles: [
       p("Cái gối này sờ rất mềm.", "softly. / very / This pillow / soft. / feels", "This pillow / feels / very / soft.", "softly.", "Sau feel dùng tính từ soft.", "chủ ngữ, động từ nối, very, rồi tính từ"),
       p("Bạn hát như một ngôi sao.", "a star. / sing / You / as / like", "You / sing / like / a star.", "as", "Giống như, không phải ngôi sao thật, nên dùng like.", "chủ ngữ, động từ, like, rồi danh từ"),
-      p("Hòn đá kia trông giống con rùa.", "a turtle. / looks / That rock / is / like", "That rock / looks / like / a turtle.", "is", "Look đã là động từ, không thêm is.", "chủ ngữ, looks, like, rồi danh từ"),
+      p("Hòn đá kia trông giống con rùa.", "a turtle. / looks / That rock / look / like", "That rock / looks / like / a turtle.", "look", "That rock là số ít nên dùng looks.", "chủ ngữ, looks, like, rồi danh từ"),
     ],
   },
   "8/modal-equivalents": {
@@ -91,7 +91,7 @@ export const AGREEMENT: Record<string, AgreementLab> = {
       items: [
         c("One day people will ___ live on Mars.", "can / be able to", "be able to", "Không đặt will và can cạnh nhau."),
         c("We ___ walk home last night because there were no buses.", "had to / must", "had to", "Last night là quá khứ nên dùng had to."),
-        c("This is a library. You ___ shout.", "don't have to / mustn't", "mustn't", "Trong thư viện cấm hét to."),
+        c("The light is red. You ___ cross the road now.", "don't have to / mustn't", "mustn't", "Đèn đỏ thì cấm sang đường."),
         c("You had better ___ that hot pan.", "not touch / don't touch", "not touch", "Phủ định: had better not + V."),
         c("She ___ have to wear glasses.", "don't / doesn't", "doesn't", "Với she mượn doesn't."),
         c("Everyone ___ get out before the fire spread.", "was able to / could to", "was able to", "Sau could không có to."),
@@ -127,7 +127,7 @@ export const AGREEMENT: Record<string, AgreementLab> = {
     puzzles: [
       p("Trước đây chị tôi chơi vĩ cầm.", "playing / used to / the violin. / My sister / play", "My sister / used to / play / the violin.", "playing", "Used to không có be đi trước nên theo sau là play.", "chủ ngữ, used to, động từ, rồi phần còn lại"),
       p("Chúng tôi quen chờ đợi.", "wait. / are / We / waiting. / used to", "We / are / used to / waiting.", "wait.", "Are used to (quen với) đi với V-ing.", "chủ ngữ, be, used to, rồi V-ing"),
-      p("Trước đây ở đây có chợ không?", "be / Was / Did / use to / there / a market here?", "Did / there / use to / be / a market here?", "Was", "Câu hỏi với use to mượn did.", "did, there, use to, động từ, rồi phần còn lại"),
+      p("Trước đây ở đây có chợ không?", "be / Do / Did / use to / there / a market here?", "Did / there / use to / be / a market here?", "Do", "Hỏi về trước đây nên mượn did, không dùng do.", "did, there, use to, động từ, rồi phần còn lại"),
     ],
   },
   "8/negative-words": {

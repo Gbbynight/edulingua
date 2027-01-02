@@ -34,8 +34,9 @@ describe("hòa hợp chủ ngữ – động từ, danh từ ghép, nối câu",
       expect(AGREEMENT, key).toHaveProperty([key]);
       for (const v of t.views) {
         expect(v.forms, v.name).toHaveLength(t.kinds.length);
-        for (const [en, vi, why] of v.forms) {
-          expect([1, 3, 5], en).toContain(en.split("*").length);
+        for (const [i, [en, vi, why]] of v.forms.entries()) {
+          // Chỉ câu kể của bài Đảo ngữ được phép không có phần đánh dấu (chưa có trợ động từ).
+          expect(key === "9/inversion" && i === 0 ? [1, 3] : [3, 5], en).toContain(en.split("*").length);
           expect(vi && (why ?? v.why), en).toBeTruthy();
         }
       }
