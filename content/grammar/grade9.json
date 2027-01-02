@@ -6,6 +6,7 @@
    "note": "Kể việc đã xảy ra, đang diễn ra lúc đó và trải nghiệm đến nay",
    "topics": [
     "past-simple-review",
+    "used-to",
     "past-continuous",
     "past-simple-vs-continuous",
     "present-perfect",
@@ -122,12 +123,33 @@
      {
       "id": "g9-on-tap-1-5",
       "level": "review",
-      "prompt": "Điền dạng đúng của động từ: While the pupils (plant) _____ flowers, it started to snow.",
-      "accept": [
-       "were planting"
+      "prompt": "My grandparents _____ in the city, but now they are used to _____ in the countryside.",
+      "options": [
+       {
+        "id": "A",
+        "text": "are used to live / live"
+       },
+       {
+        "id": "B",
+        "text": "used to live / live"
+       },
+       {
+        "id": "C",
+        "text": "used to live / living"
+       },
+       {
+        "id": "D",
+        "text": "used to living / living"
+       }
       ],
-      "explain": "Việc dài đang diễn ra; the pupils là số nhiều.",
-      "topic": "past-simple-vs-continuous"
+      "answer": "C",
+      "explain": "Used to live: trước đây sống; are used to living: quen sống.",
+      "why": {
+       "A": "Trước đây, nay không còn: used to live, không có are.",
+       "B": "Are used to (quen với) đi với V-ing.",
+       "D": "Used to không có be đi trước thì theo sau là động từ nguyên thể."
+      },
+      "topic": "used-to"
      },
      {
       "id": "g9-on-tap-1-6",
@@ -2846,6 +2868,1357 @@
       }
      ]
     }
+   }
+  },
+  {
+   "id": "g9-grammar-30",
+   "slug": "used-to",
+   "titleVi": "Used to và be used to",
+   "titleEn": "Used to, Be used to and Get used to",
+   "core": false,
+   "units": [],
+   "goal": "Phân biệt trước đây thường làm (used to do), quen với (be used to doing) và dần quen (get used to doing).",
+   "theory": [
+    {
+     "title": "Used to + V: trước đây",
+     "items": [
+      "Nói thói quen hoặc tình trạng trong quá khứ, nay không còn: He used to play chess. There used to be a lake here.",
+      "Giống nhau với mọi chủ ngữ. Chỉ dùng cho quá khứ; thói quen hiện tại dùng hiện tại đơn với usually.",
+      "Phủ định và câu hỏi: didn't use to, Did ... use to ...? Đã mượn did thì viết use."
+     ]
+    },
+    {
+     "title": "Be used to + V-ing: quen với",
+     "items": [
+      "Nghĩa là thấy việc đó bình thường, không còn lạ: She is used to working at night.",
+      "To ở đây là giới từ nên theo sau là danh từ hoặc V-ing: I am used to the noise.",
+      "Be thay đổi theo chủ ngữ và thì: am, is, are, was used to."
+     ]
+    },
+    {
+     "title": "Get used to: dần quen",
+     "items": [
+      "Nói quá trình quen dần: You will get used to it. He is getting used to living alone."
+     ]
+    },
+    {
+     "title": "Be used to + V: được dùng để",
+     "items": [
+      "Chủ ngữ thường là đồ vật: This brush is used to clean shoes. Đây là câu bị động của use.",
+      "Nhìn chủ ngữ: người quen làm gì thì dùng V-ing; đồ vật được dùng để làm gì thì dùng V."
+     ]
+    },
+    {
+     "title": "Một câu hỏi để chọn nhanh",
+     "items": [
+      "Trước used có am, is, are, was, were, get không? Không có: used to + V.",
+      "Có, và chủ ngữ là người: V-ing hoặc danh từ.",
+      "Có, và chủ ngữ là đồ vật dùng để làm việc gì: V."
+     ]
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "S + used to + V",
+     "use": "Trước đây, nay không còn.",
+     "example": "My aunt used to sing in a band."
+    },
+    {
+     "pattern": "S + be / get + used to + V-ing / danh từ",
+     "use": "Quen, dần quen với.",
+     "example": "Farmers are used to working hard."
+    },
+    {
+     "pattern": "S + didn't use to + V; Did + S + use to + V?",
+     "use": "Phủ định, câu hỏi về quá khứ.",
+     "example": "Did she use to dance?"
+    }
+   ],
+   "examples": [
+    {
+     "en": "My mother *used to work* in a bank.",
+     "vi": "Mẹ tôi trước đây làm ở ngân hàng."
+    },
+    {
+     "en": "There *used to be* a big tree here.",
+     "vi": "Trước đây ở đây có một cái cây to."
+    },
+    {
+     "en": "I *didn't use to drink* coffee.",
+     "vi": "Trước đây tôi không uống cà phê."
+    },
+    {
+     "en": "*Did* your school *use to have* a garden?",
+     "vi": "Trường bạn trước đây có vườn không?"
+    },
+    {
+     "en": "He *is used to cooking* for himself.",
+     "vi": "Anh ấy quen tự nấu ăn."
+    },
+    {
+     "en": "They *aren't used to* the heat.",
+     "vi": "Họ không quen với cái nóng."
+    },
+    {
+     "en": "She soon *got used to driving* on the left.",
+     "vi": "Cô ấy sớm quen với việc lái xe bên trái."
+    },
+    {
+     "en": "This room *is used to store* books.",
+     "vi": "Căn phòng này được dùng để chứa sách."
+    }
+   ],
+   "words": [
+    {
+     "word": "used to",
+     "ipa": "/ˈjuːst tə/"
+    },
+    {
+     "word": "get",
+     "ipa": "/ɡet/"
+    },
+    {
+     "word": "habit",
+     "ipa": "/ˈhæbɪt/"
+    },
+    {
+     "word": "noise",
+     "ipa": "/nɔɪz/"
+    },
+    {
+     "word": "timetable",
+     "ipa": "/ˈtaɪmteɪbl/"
+    },
+    {
+     "word": "thermometer",
+     "ipa": "/θəˈmɒmɪtə(r)/"
+    }
+   ],
+   "errors": [
+    {
+     "wrong": "I used to living in Hue.",
+     "right": "I used to live in Hue.",
+     "why": "Used to không có be đi trước thì theo sau là động từ nguyên thể."
+    },
+    {
+     "wrong": "I am used to get up early.",
+     "right": "I am used to getting up early.",
+     "why": "Be used to (quen với) đi với V-ing."
+    },
+    {
+     "wrong": "She is used to be shy, but now she isn't.",
+     "right": "She used to be shy, but now she isn't.",
+     "why": "Nói chuyện trước đây thì không có is."
+    },
+    {
+     "wrong": "He didn't used to like milk.",
+     "right": "He didn't use to like milk.",
+     "why": "Trong bài thi, sau didn't viết use to."
+    },
+    {
+     "wrong": "I use to walk to school every day. (bây giờ)",
+     "right": "I usually walk to school every day.",
+     "why": "Used to chỉ dùng cho quá khứ; thói quen hiện tại dùng usually."
+    },
+    {
+     "wrong": "You will used to it.",
+     "right": "You will get used to it.",
+     "why": "Dần quen là get used to."
+    }
+   ],
+   "questions": [
+    {
+     "id": "g9-grammar-30-q01",
+     "level": "recognition",
+     "prompt": "My father used to _____ football every weekend.",
+     "options": [
+      {
+       "id": "A",
+       "text": "plays"
+      },
+      {
+       "id": "B",
+       "text": "played"
+      },
+      {
+       "id": "C",
+       "text": "playing"
+      },
+      {
+       "id": "D",
+       "text": "play"
+      }
+     ],
+     "answer": "D",
+     "explain": "Used to + động từ nguyên thể: việc hoặc tình trạng trước đây, nay không còn. Không có am, is, was đứng trước."
+    },
+    {
+     "id": "g9-grammar-30-q02",
+     "level": "recognition",
+     "prompt": "I am used to _____ up early.",
+     "options": [
+      {
+       "id": "A",
+       "text": "getting"
+      },
+      {
+       "id": "B",
+       "text": "gets"
+      },
+      {
+       "id": "C",
+       "text": "get"
+      },
+      {
+       "id": "D",
+       "text": "got"
+      }
+     ],
+     "answer": "A",
+     "explain": "Be used to (quen với) + V-ing hoặc danh từ. To ở đây là giới từ."
+    },
+    {
+     "id": "g9-grammar-30-q03",
+     "level": "recognition",
+     "prompt": "Did you _____ have a dog?",
+     "options": [
+      {
+       "id": "A",
+       "text": "using to"
+      },
+      {
+       "id": "B",
+       "text": "use to"
+      },
+      {
+       "id": "C",
+       "text": "uses to"
+      },
+      {
+       "id": "D",
+       "text": "are used to"
+      }
+     ],
+     "answer": "B",
+     "explain": "Phủ định: didn't use to + V. Câu hỏi: Did + chủ ngữ + use to + V? Đã mượn did thì động từ sau đó ở nguyên thể."
+    },
+    {
+     "id": "g9-grammar-30-q04",
+     "level": "recognition",
+     "prompt": "I _____ cry a lot when I was a baby.",
+     "options": [
+      {
+       "id": "A",
+       "text": "uses to"
+      },
+      {
+       "id": "B",
+       "text": "used to"
+      },
+      {
+       "id": "C",
+       "text": "was use to"
+      },
+      {
+       "id": "D",
+       "text": "am used to"
+      }
+     ],
+     "answer": "B",
+     "explain": "Trước đây, nay không còn: used to + V. Quen với: am, is, are used to + V-ing hoặc danh từ."
+    },
+    {
+     "id": "g9-grammar-30-q05",
+     "level": "recognition",
+     "prompt": "It was hard at first, but I soon got used to _____ alone.",
+     "options": [
+      {
+       "id": "A",
+       "text": "lives"
+      },
+      {
+       "id": "B",
+       "text": "live"
+      },
+      {
+       "id": "C",
+       "text": "living"
+      },
+      {
+       "id": "D",
+       "text": "lived"
+      }
+     ],
+     "answer": "C",
+     "explain": "Get used to + V-ing hoặc danh từ: dần quen. Đồ vật + is used to + V: được dùng để làm gì."
+    },
+    {
+     "id": "g9-grammar-30-q06",
+     "level": "recognition",
+     "prompt": "There _____ a cinema here.",
+     "options": [
+      {
+       "id": "A",
+       "text": "used to being"
+      },
+      {
+       "id": "B",
+       "text": "used to be"
+      },
+      {
+       "id": "C",
+       "text": "was used to be"
+      },
+      {
+       "id": "D",
+       "text": "uses to be"
+      }
+     ],
+     "answer": "B",
+     "explain": "Used to + động từ nguyên thể: việc hoặc tình trạng trước đây, nay không còn. Không có am, is, was đứng trước."
+    },
+    {
+     "id": "g9-grammar-30-q07",
+     "level": "recognition",
+     "prompt": "She is used to _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "ate spicy food"
+      },
+      {
+       "id": "B",
+       "text": "eats spicy food"
+      },
+      {
+       "id": "C",
+       "text": "eat spicy food"
+      },
+      {
+       "id": "D",
+       "text": "spicy food"
+      }
+     ],
+     "answer": "D",
+     "explain": "Be used to (quen với) + V-ing hoặc danh từ. To ở đây là giới từ."
+    },
+    {
+     "id": "g9-grammar-30-q08",
+     "level": "recognition",
+     "prompt": "I didn't _____ like vegetables.",
+     "options": [
+      {
+       "id": "A",
+       "text": "use to"
+      },
+      {
+       "id": "B",
+       "text": "am used to"
+      },
+      {
+       "id": "C",
+       "text": "using to"
+      },
+      {
+       "id": "D",
+       "text": "uses to"
+      }
+     ],
+     "answer": "A",
+     "explain": "Phủ định: didn't use to + V. Câu hỏi: Did + chủ ngữ + use to + V? Đã mượn did thì động từ sau đó ở nguyên thể."
+    },
+    {
+     "id": "g9-grammar-30-q09",
+     "level": "recognition",
+     "prompt": "The noise is no problem. I _____ it.",
+     "options": [
+      {
+       "id": "A",
+       "text": "used to"
+      },
+      {
+       "id": "B",
+       "text": "use to"
+      },
+      {
+       "id": "C",
+       "text": "am use to"
+      },
+      {
+       "id": "D",
+       "text": "am used to"
+      }
+     ],
+     "answer": "D",
+     "explain": "Trước đây, nay không còn: used to + V. Quen với: am, is, are used to + V-ing hoặc danh từ."
+    },
+    {
+     "id": "g9-grammar-30-q10",
+     "level": "recognition",
+     "prompt": "You will _____ the new timetable.",
+     "options": [
+      {
+       "id": "A",
+       "text": "get use to"
+      },
+      {
+       "id": "B",
+       "text": "getting used to"
+      },
+      {
+       "id": "C",
+       "text": "get used to"
+      },
+      {
+       "id": "D",
+       "text": "used to"
+      }
+     ],
+     "answer": "C",
+     "explain": "Get used to + V-ing hoặc danh từ: dần quen. Đồ vật + is used to + V: được dùng để làm gì."
+    },
+    {
+     "id": "g9-grammar-30-t1",
+     "level": "recognition",
+     "prompt": "Chia động từ: When I was six, I used to (ride) _____ a small bike.",
+     "accept": [
+      "ride"
+     ],
+     "explain": "Used to + động từ nguyên thể: việc trước đây."
+    },
+    {
+     "id": "g9-grammar-30-q11",
+     "level": "understanding",
+     "prompt": "Câu này sai: “We used to lived in the countryside.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "We used to live in the countryside."
+      },
+      {
+       "id": "B",
+       "text": "We used to lives in the countryside."
+      },
+      {
+       "id": "C",
+       "text": "We used to living in the countryside."
+      },
+      {
+       "id": "D",
+       "text": "We used to lived in the countryside."
+      }
+     ],
+     "answer": "A",
+     "explain": "Used to + động từ nguyên thể: việc hoặc tình trạng trước đây, nay không còn. Không có am, is, was đứng trước."
+    },
+    {
+     "id": "g9-grammar-30-q12",
+     "level": "understanding",
+     "prompt": "Câu này sai: “My parents are used to lives in a noisy street.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "My parents are used to living in a noisy street."
+      },
+      {
+       "id": "B",
+       "text": "My parents are used to live in a noisy street."
+      },
+      {
+       "id": "C",
+       "text": "My parents are used to lived in a noisy street."
+      },
+      {
+       "id": "D",
+       "text": "My parents are used to lives in a noisy street."
+      }
+     ],
+     "answer": "A",
+     "explain": "Be used to (quen với) + V-ing hoặc danh từ. To ở đây là giới từ."
+    },
+    {
+     "id": "g9-grammar-30-q13",
+     "level": "understanding",
+     "prompt": "Câu này sai: “She doesn't used to wear glasses.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "She not used to wear glasses."
+      },
+      {
+       "id": "B",
+       "text": "She didn't use to wear glasses."
+      },
+      {
+       "id": "C",
+       "text": "She wasn't use to wear glasses."
+      },
+      {
+       "id": "D",
+       "text": "She doesn't used to wear glasses."
+      }
+     ],
+     "answer": "B",
+     "explain": "Phủ định: didn't use to + V. Câu hỏi: Did + chủ ngữ + use to + V? Đã mượn did thì động từ sau đó ở nguyên thể."
+    },
+    {
+     "id": "g9-grammar-30-q14",
+     "level": "understanding",
+     "prompt": "Câu này sai: “She lives near the airport, so she use to the noise.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "She lives near the airport, so she is use to the noise."
+      },
+      {
+       "id": "B",
+       "text": "She lives near the airport, so she is used to the noise."
+      },
+      {
+       "id": "C",
+       "text": "She lives near the airport, so she used to the noise."
+      },
+      {
+       "id": "D",
+       "text": "She lives near the airport, so she use to the noise."
+      }
+     ],
+     "answer": "B",
+     "explain": "Trước đây, nay không còn: used to + V. Quen với: am, is, are used to + V-ing hoặc danh từ."
+    },
+    {
+     "id": "g9-grammar-30-q15",
+     "level": "understanding",
+     "prompt": "Câu này sai: “She is getting used to wears glasses.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "She is getting used to wear glasses."
+      },
+      {
+       "id": "B",
+       "text": "She is getting used to wearing glasses."
+      },
+      {
+       "id": "C",
+       "text": "She is getting used to wore glasses."
+      },
+      {
+       "id": "D",
+       "text": "She is getting used to wears glasses."
+      }
+     ],
+     "answer": "B",
+     "explain": "Get used to + V-ing hoặc danh từ: dần quen. Đồ vật + is used to + V: được dùng để làm gì."
+    },
+    {
+     "id": "g9-grammar-30-q16",
+     "level": "understanding",
+     "prompt": "Câu này sai: “She used to having long hair.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "She used to have long hair."
+      },
+      {
+       "id": "B",
+       "text": "She used to having long hair."
+      },
+      {
+       "id": "C",
+       "text": "She uses to have long hair."
+      },
+      {
+       "id": "D",
+       "text": "She is used to have long hair."
+      }
+     ],
+     "answer": "A",
+     "explain": "Used to + động từ nguyên thể: việc hoặc tình trạng trước đây, nay không còn. Không có am, is, was đứng trước."
+    },
+    {
+     "id": "g9-grammar-30-q17",
+     "level": "understanding",
+     "prompt": "Câu này sai: “He is use to driving in the city.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "He is use to driving in the city."
+      },
+      {
+       "id": "B",
+       "text": "He is used to drive in the city."
+      },
+      {
+       "id": "C",
+       "text": "He is used driving in the city."
+      },
+      {
+       "id": "D",
+       "text": "He is used to driving in the city."
+      }
+     ],
+     "answer": "D",
+     "explain": "Be used to (quen với) + V-ing hoặc danh từ. To ở đây là giới từ."
+    },
+    {
+     "id": "g9-grammar-30-q18",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Did they using to live here?” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Did they using to live here?"
+      },
+      {
+       "id": "B",
+       "text": "Did they uses to live here?"
+      },
+      {
+       "id": "C",
+       "text": "Did they use to live here?"
+      },
+      {
+       "id": "D",
+       "text": "Did they are used to live here?"
+      }
+     ],
+     "answer": "C",
+     "explain": "Phủ định: didn't use to + V. Câu hỏi: Did + chủ ngữ + use to + V? Đã mượn did thì động từ sau đó ở nguyên thể."
+    },
+    {
+     "id": "g9-grammar-30-q19",
+     "level": "understanding",
+     "prompt": "Câu này sai: “He was used to be shy, but now he is confident.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "He was used to be shy, but now he is confident."
+      },
+      {
+       "id": "B",
+       "text": "He uses to be shy, but now he is confident."
+      },
+      {
+       "id": "C",
+       "text": "He is used to be shy, but now he is confident."
+      },
+      {
+       "id": "D",
+       "text": "He used to be shy, but now he is confident."
+      }
+     ],
+     "answer": "D",
+     "explain": "Trước đây, nay không còn: used to + V. Quen với: am, is, are used to + V-ing hoặc danh từ."
+    },
+    {
+     "id": "g9-grammar-30-q20",
+     "level": "understanding",
+     "prompt": "Câu này sai: “He can't get used to eats with chopsticks.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "He can't get used to eats with chopsticks."
+      },
+      {
+       "id": "B",
+       "text": "He can't get used to eat with chopsticks."
+      },
+      {
+       "id": "C",
+       "text": "He can't get used to eating with chopsticks."
+      },
+      {
+       "id": "D",
+       "text": "He can't get used to ate with chopsticks."
+      }
+     ],
+     "answer": "C",
+     "explain": "Get used to + V-ing hoặc danh từ: dần quen. Đồ vật + is used to + V: được dùng để làm gì."
+    },
+    {
+     "id": "g9-grammar-30-t2",
+     "level": "understanding",
+     "prompt": "Chia động từ: My uncle is used to (sleep) _____ on the floor.",
+     "accept": [
+      "sleeping"
+     ],
+     "explain": "Is used to (quen với) + V-ing."
+    },
+    {
+     "id": "g9-grammar-30-q21",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Trước đây ông tôi là nông dân.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My grandfather used to be a farmer."
+      },
+      {
+       "id": "B",
+       "text": "My grandfather used to being a farmer."
+      },
+      {
+       "id": "C",
+       "text": "My grandfather used to was a farmer."
+      },
+      {
+       "id": "D",
+       "text": "My grandfather used to is a farmer."
+      }
+     ],
+     "answer": "A",
+     "explain": "Used to + động từ nguyên thể: việc hoặc tình trạng trước đây, nay không còn. Không có am, is, was đứng trước."
+    },
+    {
+     "id": "g9-grammar-30-q22",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Tôi quen đi bộ đến trường.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I am used to walking to school."
+      },
+      {
+       "id": "B",
+       "text": "I am used to walk to school."
+      },
+      {
+       "id": "C",
+       "text": "I used to walking to school."
+      },
+      {
+       "id": "D",
+       "text": "I used to walk to school."
+      }
+     ],
+     "answer": "A",
+     "explain": "Be used to (quen với) + V-ing hoặc danh từ. To ở đây là giới từ."
+    },
+    {
+     "id": "g9-grammar-30-q23",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Trước đây bạn có hay đi học bằng xe đạp không?”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Were you use to go to school by bike?"
+      },
+      {
+       "id": "B",
+       "text": "Did you use to go to school by bike?"
+      },
+      {
+       "id": "C",
+       "text": "Are you used to go to school by bike?"
+      },
+      {
+       "id": "D",
+       "text": "Do you use to go to school by bike?"
+      }
+     ],
+     "answer": "B",
+     "explain": "Phủ định: didn't use to + V. Câu hỏi: Did + chủ ngữ + use to + V? Đã mượn did thì động từ sau đó ở nguyên thể."
+    },
+    {
+     "id": "g9-grammar-30-q24",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Giờ tôi đã quen với ngôi trường mới.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I used to my new school now."
+      },
+      {
+       "id": "B",
+       "text": "I use to my new school now."
+      },
+      {
+       "id": "C",
+       "text": "I am used to my new school now."
+      },
+      {
+       "id": "D",
+       "text": "I was used my new school now."
+      }
+     ],
+     "answer": "C",
+     "explain": "Trước đây, nay không còn: used to + V. Quen với: am, is, are used to + V-ing hoặc danh từ."
+    },
+    {
+     "id": "g9-grammar-30-q25",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Bạn sẽ sớm quen với công việc.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "You will soon get use to the job."
+      },
+      {
+       "id": "B",
+       "text": "You will soon be use to the job."
+      },
+      {
+       "id": "C",
+       "text": "You will soon get used to the job."
+      },
+      {
+       "id": "D",
+       "text": "You will soon used to the job."
+      }
+     ],
+     "answer": "C",
+     "explain": "Get used to + V-ing hoặc danh từ: dần quen. Đồ vật + is used to + V: được dùng để làm gì."
+    },
+    {
+     "id": "g9-grammar-30-q26",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Hồi nhỏ tôi sợ bóng tối.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I used to am afraid of the dark."
+      },
+      {
+       "id": "B",
+       "text": "I used to be afraid of the dark."
+      },
+      {
+       "id": "C",
+       "text": "I used to being afraid of the dark."
+      },
+      {
+       "id": "D",
+       "text": "I used to was afraid of the dark."
+      }
+     ],
+     "answer": "B",
+     "explain": "Used to + động từ nguyên thể: việc hoặc tình trạng trước đây, nay không còn. Không có am, is, was đứng trước."
+    },
+    {
+     "id": "g9-grammar-30-q27",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Bà tôi không quen dùng máy tính.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My grandmother isn't used to use a computer."
+      },
+      {
+       "id": "B",
+       "text": "My grandmother isn't used to used a computer."
+      },
+      {
+       "id": "C",
+       "text": "My grandmother isn't used to uses a computer."
+      },
+      {
+       "id": "D",
+       "text": "My grandmother isn't used to using a computer."
+      }
+     ],
+     "answer": "D",
+     "explain": "Be used to (quen với) + V-ing hoặc danh từ. To ở đây là giới từ."
+    },
+    {
+     "id": "g9-grammar-30-q28",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Hồi trước em trai tôi không ăn cá.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My brother didn't use to eating fish."
+      },
+      {
+       "id": "B",
+       "text": "My brother doesn't use to eat fish."
+      },
+      {
+       "id": "C",
+       "text": "My brother isn't used to eat fish."
+      },
+      {
+       "id": "D",
+       "text": "My brother didn't use to eat fish."
+      }
+     ],
+     "answer": "D",
+     "explain": "Phủ định: didn't use to + V. Câu hỏi: Did + chủ ngữ + use to + V? Đã mượn did thì động từ sau đó ở nguyên thể."
+    },
+    {
+     "id": "g9-grammar-30-q29",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Trước đây tôi ghét môn Toán, nhưng giờ tôi thích.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I used to hate maths, but now I like it."
+      },
+      {
+       "id": "B",
+       "text": "I uses to hate maths, but now I like it."
+      },
+      {
+       "id": "C",
+       "text": "I am used to hate maths, but now I like it."
+      },
+      {
+       "id": "D",
+       "text": "I used to hating maths, but now I like it."
+      }
+     ],
+     "answer": "A",
+     "explain": "Trước đây, nay không còn: used to + V. Quen với: am, is, are used to + V-ing hoặc danh từ."
+    },
+    {
+     "id": "g9-grammar-30-q30",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Tôi đang quen dần với việc dậy sớm.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I am used to get up early."
+      },
+      {
+       "id": "B",
+       "text": "I am getting used to get up early."
+      },
+      {
+       "id": "C",
+       "text": "I am get used to getting up early."
+      },
+      {
+       "id": "D",
+       "text": "I am getting used to getting up early."
+      }
+     ],
+     "answer": "D",
+     "explain": "Get used to + V-ing hoặc danh từ: dần quen. Đồ vật + is used to + V: được dùng để làm gì."
+    },
+    {
+     "id": "g9-grammar-30-t3",
+     "level": "application",
+     "prompt": "Viết lại câu, giữ nguyên nghĩa: I lived in Hue, but I don't live there now. → I used _____ in Hue.",
+     "accept": [
+      "to live"
+     ],
+     "explain": "Used to live: trước đây sống, nay không còn."
+    },
+    {
+     "id": "g9-grammar-30-m01",
+     "level": "test",
+     "prompt": "A hundred years ago, people used to _____ by horse.",
+     "options": [
+      {
+       "id": "A",
+       "text": "travel"
+      },
+      {
+       "id": "B",
+       "text": "travelled"
+      },
+      {
+       "id": "C",
+       "text": "travels"
+      },
+      {
+       "id": "D",
+       "text": "travelling"
+      }
+     ],
+     "answer": "A",
+     "explain": "Used to + động từ nguyên thể: việc hoặc tình trạng trước đây, nay không còn. Không có am, is, was đứng trước.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-30-m02",
+     "level": "test",
+     "prompt": "The nurses are used to _____ at night.",
+     "options": [
+      {
+       "id": "A",
+       "text": "working"
+      },
+      {
+       "id": "B",
+       "text": "works"
+      },
+      {
+       "id": "C",
+       "text": "work"
+      },
+      {
+       "id": "D",
+       "text": "worked"
+      }
+     ],
+     "answer": "A",
+     "explain": "Be used to (quen với) + V-ing hoặc danh từ. To ở đây là giới từ.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-30-m03",
+     "level": "test",
+     "prompt": "What games did you _____ play?",
+     "options": [
+      {
+       "id": "A",
+       "text": "using to"
+      },
+      {
+       "id": "B",
+       "text": "uses to"
+      },
+      {
+       "id": "C",
+       "text": "are used to"
+      },
+      {
+       "id": "D",
+       "text": "use to"
+      }
+     ],
+     "answer": "D",
+     "explain": "Phủ định: didn't use to + V. Câu hỏi: Did + chủ ngữ + use to + V? Đã mượn did thì động từ sau đó ở nguyên thể.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-30-m04",
+     "level": "test",
+     "prompt": "We _____ go camping every summer, but we don't any more.",
+     "options": [
+      {
+       "id": "A",
+       "text": "used to"
+      },
+      {
+       "id": "B",
+       "text": "uses to"
+      },
+      {
+       "id": "C",
+       "text": "were use to"
+      },
+      {
+       "id": "D",
+       "text": "are used to"
+      }
+     ],
+     "answer": "A",
+     "explain": "Trước đây, nay không còn: used to + V. Quen với: am, is, are used to + V-ing hoặc danh từ.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-30-m05",
+     "level": "test",
+     "prompt": "A thermometer is used to _____ temperature.",
+     "options": [
+      {
+       "id": "A",
+       "text": "measures"
+      },
+      {
+       "id": "B",
+       "text": "measuring"
+      },
+      {
+       "id": "C",
+       "text": "measure"
+      },
+      {
+       "id": "D",
+       "text": "measured"
+      }
+     ],
+     "answer": "C",
+     "explain": "Get used to + V-ing hoặc danh từ: dần quen. Đồ vật + is used to + V: được dùng để làm gì.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-30-m06",
+     "level": "test",
+     "prompt": "Câu này sai: “He used to collecting stamps.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "He is used to collect stamps."
+      },
+      {
+       "id": "B",
+       "text": "He used to collecting stamps."
+      },
+      {
+       "id": "C",
+       "text": "He used to collect stamps."
+      },
+      {
+       "id": "D",
+       "text": "He uses to collect stamps."
+      }
+     ],
+     "answer": "C",
+     "explain": "Used to + động từ nguyên thể: việc hoặc tình trạng trước đây, nay không còn. Không có am, is, was đứng trước.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-30-m07",
+     "level": "test",
+     "prompt": "Câu này sai: “We are use to eating rice every day.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "We are used eating rice every day."
+      },
+      {
+       "id": "B",
+       "text": "We are use to eating rice every day."
+      },
+      {
+       "id": "C",
+       "text": "We are used to eat rice every day."
+      },
+      {
+       "id": "D",
+       "text": "We are used to eating rice every day."
+      }
+     ],
+     "answer": "D",
+     "explain": "Be used to (quen với) + V-ing hoặc danh từ. To ở đây là giới từ.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-30-m08",
+     "level": "test",
+     "prompt": "Câu này sai: “There wasn't use to be so many cars.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "There don't used to be so many cars."
+      },
+      {
+       "id": "B",
+       "text": "There wasn't use to be so many cars."
+      },
+      {
+       "id": "C",
+       "text": "There not used to be so many cars."
+      },
+      {
+       "id": "D",
+       "text": "There didn't use to be so many cars."
+      }
+     ],
+     "answer": "D",
+     "explain": "Phủ định: didn't use to + V. Câu hỏi: Did + chủ ngữ + use to + V? Đã mượn did thì động từ sau đó ở nguyên thể.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-30-m09",
+     "level": "test",
+     "prompt": "Câu này sai: “They have lived in Sa Pa for years, so they use to cold winters.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "They have lived in Sa Pa for years, so they are used to cold winters."
+      },
+      {
+       "id": "B",
+       "text": "They have lived in Sa Pa for years, so they used to cold winters."
+      },
+      {
+       "id": "C",
+       "text": "They have lived in Sa Pa for years, so they use to cold winters."
+      },
+      {
+       "id": "D",
+       "text": "They have lived in Sa Pa for years, so they is used to cold winters."
+      }
+     ],
+     "answer": "A",
+     "explain": "Trước đây, nay không còn: used to + V. Quen với: am, is, are used to + V-ing hoặc danh từ.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-30-m10",
+     "level": "test",
+     "prompt": "Câu này sai: “This machine is used to cutted grass.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "This machine is used to cuts grass."
+      },
+      {
+       "id": "B",
+       "text": "This machine is used to cutted grass."
+      },
+      {
+       "id": "C",
+       "text": "This machine is used to cut grass."
+      },
+      {
+       "id": "D",
+       "text": "This machine is used to cutting grass."
+      }
+     ],
+     "answer": "C",
+     "explain": "Get used to + V-ing hoặc danh từ: dần quen. Đồ vật + is used to + V: được dùng để làm gì.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-30-m11",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Trước đây con sông này rất sạch.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "This river uses to be very clean."
+      },
+      {
+       "id": "B",
+       "text": "This river used to be very clean."
+      },
+      {
+       "id": "C",
+       "text": "This river is used to be very clean."
+      },
+      {
+       "id": "D",
+       "text": "This river used to being very clean."
+      }
+     ],
+     "answer": "B",
+     "explain": "Used to + động từ nguyên thể: việc hoặc tình trạng trước đây, nay không còn. Không có am, is, was đứng trước.",
+     "of": "application"
+    },
+    {
+     "id": "g9-grammar-30-m12",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Bọn trẻ đã quen với thời tiết lạnh.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The children are used to be cold."
+      },
+      {
+       "id": "B",
+       "text": "The children are used to the cold weather."
+      },
+      {
+       "id": "C",
+       "text": "The children are used to are cold."
+      },
+      {
+       "id": "D",
+       "text": "The children are used to get cold."
+      }
+     ],
+     "answer": "B",
+     "explain": "Be used to (quen với) + V-ing hoặc danh từ. To ở đây là giới từ.",
+     "of": "application"
+    },
+    {
+     "id": "g9-grammar-30-m13",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Trước đây làng tôi không có điện.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My village didn't use to having electricity."
+      },
+      {
+       "id": "B",
+       "text": "My village doesn't use to have electricity."
+      },
+      {
+       "id": "C",
+       "text": "My village isn't used to have electricity."
+      },
+      {
+       "id": "D",
+       "text": "My village didn't use to have electricity."
+      }
+     ],
+     "answer": "D",
+     "explain": "Phủ định: didn't use to + V. Câu hỏi: Did + chủ ngữ + use to + V? Đã mượn did thì động từ sau đó ở nguyên thể.",
+     "of": "application"
+    },
+    {
+     "id": "g9-grammar-30-m14",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Cô ấy là bác sĩ nên quen làm việc muộn.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "She is a doctor, so she used to working late."
+      },
+      {
+       "id": "B",
+       "text": "She is a doctor, so she used to work late."
+      },
+      {
+       "id": "C",
+       "text": "She is a doctor, so she is used to working late."
+      },
+      {
+       "id": "D",
+       "text": "She is a doctor, so she is used to work late."
+      }
+     ],
+     "answer": "C",
+     "explain": "Trước đây, nay không còn: used to + V. Quen với: am, is, are used to + V-ing hoặc danh từ.",
+     "of": "application"
+    },
+    {
+     "id": "g9-grammar-30-m15",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Cái lọ này được dùng để đựng đường.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "This jar is used to storing sugar."
+      },
+      {
+       "id": "B",
+       "text": "This jar is used to store sugar."
+      },
+      {
+       "id": "C",
+       "text": "This jar is used to stored sugar."
+      },
+      {
+       "id": "D",
+       "text": "This jar is used to stores sugar."
+      }
+     ],
+     "answer": "B",
+     "explain": "Get used to + V-ing hoặc danh từ: dần quen. Đồ vật + is used to + V: được dùng để làm gì.",
+     "of": "application"
+    }
+   ],
+   "map": {
+    "title": "Used to hay be used to?",
+    "branches": [
+     {
+      "when": "Trước đây thường làm, nay không còn",
+      "use": "used to + V",
+      "example": "I used to live in Hue."
+     },
+     {
+      "when": "Quen với việc gì",
+      "use": "be used to + V-ing / danh từ",
+      "example": "I am used to getting up early."
+     },
+     {
+      "when": "Dần quen",
+      "use": "get used to + V-ing / danh từ",
+      "example": "I am getting used to my new school."
+     },
+     {
+      "when": "Vật được dùng để làm gì",
+      "use": "be used to + V",
+      "example": "A knife is used to cut bread."
+     }
+    ]
    }
   },
   {

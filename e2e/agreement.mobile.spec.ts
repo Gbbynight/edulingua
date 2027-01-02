@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 import { ACCOUNTS, login } from "./helpers";
 
-const LESSONS = ["8/negative-words", "9/inversion", "6/articles", "7/noun-check", "8/the-places-people", "9/verb-gerund", "7/indefinite-pronouns", "8/noun-modifiers", "8/coordinating-linkers", "9/subject-verb-agreement"];
+const LESSONS = ["8/linking-verbs", "8/modal-equivalents", "9/used-to", "8/negative-words", "9/inversion", "6/articles", "7/noun-check", "8/the-places-people", "9/verb-gerund", "7/indefinite-pronouns", "8/noun-modifiers", "8/coordinating-linkers", "9/subject-verb-agreement"];
 
 test("hòa hợp chủ ngữ – động từ: ghép từ, tìm từ quyết định, chọn nhanh, ghép câu", async ({ page }) => {
   await login(page, ACCOUNTS.student);
@@ -39,7 +39,7 @@ test("hòa hợp chủ ngữ – động từ: ghép từ, tìm từ quyết đ�
 test("đảo ngữ: đổi ba trật tự câu, luyện đảo hay không đảo", async ({ page }) => {
   await login(page, ACCOUNTS.student);
   await page.goto("/student/grammar/9/inversion");
-  const box = page.getByTestId("order-switch"), view = page.getByTestId("order-view");
+  const box = page.getByTestId("form-switch"), view = page.getByTestId("form-view");
   await expect(view).toContainText("He can cook.");
   await box.getByRole("button", { name: "Đảo ngữ", exact: true }).click();
   await expect(view).toContainText("He can't sew, nor can he cook.");
@@ -52,6 +52,24 @@ test("đảo ngữ: đổi ba trật tự câu, luyện đảo hay không đảo
   await expect(drill.getByTestId("choice-result")).toContainText("Chưa đúng.");
   await drill.getByRole("button", { name: "does it like", exact: true }).click();
   await expect(drill).toContainText("Our cat doesn't like fish, nor does it like milk.");
+});
+
+test("khung đổi dạng câu: used to, be able to, động từ nối", async ({ page }) => {
+  await login(page, ACCOUNTS.student);
+  const box = page.getByTestId("form-switch"), view = page.getByTestId("form-view");
+  const press = (name: string) => box.getByRole("button", { name, exact: true }).click();
+  await page.goto("/student/grammar/9/used-to");
+  await press("drive");
+  await press("Quen với");
+  await expect(view).toContainText("She is used to driving at night.");
+  await page.goto("/student/grammar/8/modal-equivalents");
+  await press("must");
+  await press("Quá khứ");
+  await expect(view).toContainText("We had to clean the yard yesterday.");
+  await page.goto("/student/grammar/8/linking-verbs");
+  await press("taste");
+  await press("Hành động");
+  await expect(view).toContainText("She tasted the tea slowly.");
 });
 
 test("nhìn trước, ngó sau: đổi từ đứng trước và đuôi, xem câu đúng hay sai", async ({ page }) => {
@@ -75,7 +93,7 @@ test("nhìn trước, ngó sau: đổi từ đứng trước và đuôi, xem câ
   await expect(drill).toContainText("an elephant");
 });
 
-test("hòa hợp chủ ngữ – động từ: mười bài không tràn ngang ở 360 px và 390 px", async ({ page }) => {
+test("hòa hợp chủ ngữ – động từ: mười ba bài không tràn ngang ở 360 px và 390 px", async ({ page }) => {
   await login(page, ACCOUNTS.student);
   for (const lesson of LESSONS) for (const width of [360, 390]) {
     await page.setViewportSize({ width, height: 844 });
