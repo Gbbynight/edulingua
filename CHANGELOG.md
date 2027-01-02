@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## [0.43.0] – 02/01/2027 – Ngữ pháp – used to, động từ nối, like và as, be able to, have to, had better
+- Lớp 9, chuyên đề mới: Used to và be used to. Phân biệt trước đây thường làm, quen với, dần quen và được dùng để.
+- Lớp 8, chuyên đề mới: Động từ nối, like và as. Tính từ sau look, sound, smell, taste, feel; works like và works as.
+- Lớp 8, chuyên đề mới: Be able to, have to, had better. Không nói will can; had to ở quá khứ; mustn't khác don't have to.
+- Mỗi chuyên đề có 48 câu bài tập và kiểm tra, khung đổi một câu qua ba dạng, cặp so sánh, luyện nhanh và ghép câu.
+
 ## [0.42.0] – 02/01/2027 – Bộ sưu tập huy hiệu và linh vật chú cáo
 - Sáu huy hiệu, tính từ kết quả học thật của từng em: **Thử sức** (nộp đề thi thử đầu tiên), **Đều đặn** (học 7 ngày liên tiếp), **Kiên trì** (học đủ 30 ngày), **Chính xác** (ôn đúng 30 câu từng sai), **Khám phá** (luyện đủ 6 kĩ năng), **Đỉnh Mẫu Sơn** (xong cả bốn chặng).
 - Kết quả có từ trước được tính luôn. Huy hiệu đã nhận thì không mất. Ngày học chỉ tính khi em có làm bài; mở xem hay tra từ thì không tính.
