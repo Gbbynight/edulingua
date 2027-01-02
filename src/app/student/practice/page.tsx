@@ -10,7 +10,7 @@ import { LISTENING_GRADES } from "@/server/services/listening.service";
 import { localDate } from "@/lib/learning";
 import { PRONUNCIATION_LESSON_COUNT } from "@/server/services/pronunciation-lessons.service";
 import { SOUND_COUNT } from "@/lib/ipa-sounds";
-import { BoldCard, PracticeHero, SoftCard } from "@/components/student/PracticeCards";
+import { BoldCard, HubHero, SoftCard } from "@/components/student/HubCards";
 import { ENTRANCE_GRADE } from "@/lib/exam-grade";
 
 export const metadata: Metadata = { title: "Luyện" };
@@ -23,7 +23,7 @@ export default async function PracticeHub() {
   const hasClass = d.classes.length > 0;
   return (
     <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 pb-10 pt-4 sm:gap-6 sm:px-6 sm:pt-6 xl:px-8">
-      <PracticeHero title="Luyện" intro="Chọn kiểu luyện tập em muốn làm hôm nay." />
+      <HubHero art="luyen" title="Luyện" intro="Chọn kiểu luyện tập em muốn làm hôm nay." />
       <section aria-labelledby="practice-exam-h" className="flex flex-col gap-3">
         <h2 id="practice-exam-h" className="font-headline text-xl font-semibold sm:text-2xl">Bài của thầy cô và ôn thi</h2>
         <ul className="grid gap-3 md:grid-cols-3 lg:gap-4">
