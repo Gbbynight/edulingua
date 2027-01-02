@@ -5,6 +5,7 @@ title: Trang Luyện nhiều màu, có tranh minh họa
 - Trang Luyện có tranh ba bạn học nhóm ở đầu trang; mỗi phần luyện là một thẻ màu riêng, cả thẻ là vùng bấm.
 - Chia hai nhóm cho dễ tìm: “Bài của thầy cô và ôn thi”, “Luyện từng phần”. Đủ mười mục, giữ nguyên tên, mô tả, số liệu và đường dẫn.
 - Chú cáo cầm la bàn đứng ở thẻ Kiểm tra đầu vào (màn hình từ 768 px).
+- Nút xác nhận thao tác quan trọng: khi lỗi mạng, con trỏ bàn phím luôn quay về nút để bấm lại (trước đây thỉnh thoảng mất).
 - Không có migration, không cần `db:update-content`.
 
 ## PROGRESS
