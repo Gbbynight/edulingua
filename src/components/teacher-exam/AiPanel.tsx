@@ -126,7 +126,7 @@ function PlanBox({ ai }: { ai: Ai }) {
       <h3 ref={head} tabIndex={-1} className="font-headline text-lg font-bold outline-none">{TASK_VI[task]}</h3>
       <ul className="list-disc space-y-1 pl-5">
         {paid && <li data-testid="ai-cost">{task === "STRUCT" ? "AI đọc toàn bộ bản gốc" : `AI sẽ xử lý ${plan.questions} câu`}, chia {plan.chunks.length} lượt. Chi phí dự kiến khoảng <strong>{fmtUsd(plan.cost)}</strong>.</li>}
-        {plan.cached.length > 0 && <li>{task === "STRUCT" ? `${plan.cached.length} đoạn` : `${plan.cached.length} câu`} đã có kết quả từ trước, mở lại không tốn tiền.</li>}
+        {plan.cached.length > 0 && <li>{task === "STRUCT" ? `${plan.cached.length} đoạn` : task === "SIMILAR" ? `${plan.cached.length} cụm câu` : `${plan.cached.length} câu`} đã có kết quả từ trước, mở lại không tốn tiền.</li>}
         {scope && plan.cached.length > 0 && <li>Muốn AI làm lại thì bấm “Bỏ qua” ở gợi ý cũ rồi nhờ lại.</li>}
         {plan.unable.length > 0 && <li>AI không đọc được câu {plan.unable.slice(0, 15).join(", ")}{plan.unable.length > 15 ? "…" : ""} (có hình, bài nghe chưa có lời, câu trống hoặc phần quá dài).</li>}
         {paid && <li>Nội dung câu hỏi được gửi tới dịch vụ AI Anthropic. Tên đề, file gốc, tên và bài làm của học sinh không gửi. Nếu trong câu hỏi có tên thật hay thông tin riêng của học sinh, thầy cô hãy xóa trước.</li>}
@@ -157,11 +157,12 @@ function Progress({ ai }: { ai: Ai }) {
   return (
     <div className="flex flex-col gap-2 rounded-2xl border border-slate-300 bg-nen p-4" data-testid="ai-run" data-working={r.working}>
       <p role="status" className="font-bold">
-        {r.working ? `${TASK_VI[r.ask.task]}: xong ${r.done} trên ${r.total} lượt${r.stopping ? ", đang dừng…" : "…"}` : left ? `${TASK_VI[r.ask.task]}: xong ${r.done} trên ${r.total} lượt, còn ${left} lượt chưa làm được.` : `${TASK_VI[r.ask.task]}: đã xong.`}
+        {r.working ? `${TASK_VI[r.ask.task]}: xong ${r.done} trên ${r.total} lượt${r.stopping ? ", đang dừng…" : "…"}` : left ? `${TASK_VI[r.ask.task]}: xong ${r.done} trên ${r.total} lượt, còn ${left} lượt chưa làm được.` : r.skipped ? `${TASK_VI[r.ask.task]}: xong ${r.done} trên ${r.total} lượt.` : `${TASK_VI[r.ask.task]}: đã xong.`}
       </p>
       <progress className="h-3 w-full" value={r.done} max={r.total} aria-label="Tiến độ AI" />
       {r.working && <p className="text-sm">Mỗi lượt có thể mất một đến vài phút. Thầy cô vẫn sửa đề được trong lúc chờ. Nếu đóng trang, phần đã xong vẫn được giữ.</p>}
       {r.error && <p role="alert" className="rounded-xl bg-warning-container p-3 text-on-warning-container" data-testid="ai-error">{r.error}</p>}
+      {!r.working && r.skipped > 0 && <p className="text-sm">{r.skipped} lượt quá dài nên AI không làm được{r.ask.task === "STRUCT" ? ", vì vậy chưa nhận diện được cả đề. Hãy tách đề thành file nhỏ hơn." : ". Hãy tách phần đó thành các phần ngắn hơn rồi nhờ lại."}</p>}
       {!r.working && r.missed > 0 && <p className="text-sm">AI chưa trả lời {r.missed} câu. Bấm lại nút AI để hỏi riêng các câu đó.</p>}
       <div className="flex flex-wrap gap-2">
         {r.working ? <button type="button" className="btn-ghost" disabled={r.stopping} onClick={ai.halt}>Dừng lại</button> : (
@@ -266,7 +267,7 @@ function SuggestionCard({ item: { s, v }, ai, content, onOpen }: { item: Item; a
       <li className={wrap} data-testid="ai-item" data-verdict={v}>
         {head(`Câu ${no}: gợi ý dạy và chấm`)}
         <More label="Bài mẫu" text={s.payload.sample} /><More label="Tiêu chí chấm" text={s.payload.rubric} /><More label="Gợi ý làm bài" text={s.payload.guide} />
-        {(q.sample || q.rubric) && <p className="mt-2 text-sm text-on-warning-container">Câu này đã có bài mẫu hoặc tiêu chí chấm. Nếu dùng, nội dung mới sẽ thay nội dung đang có.</p>}
+        {(q.sample || q.rubric || q.explanation) && <p className="mt-2 text-sm text-on-warning-container">Câu này đã có bài mẫu, tiêu chí chấm hoặc lời giải. Nếu dùng, nội dung mới sẽ thay nội dung đang có.</p>}
         {buttons("Dùng nội dung này", "Bỏ qua")}
       </li>
     );
@@ -285,6 +286,7 @@ function SuggestionCard({ item: { s, v }, ai, content, onOpen }: { item: Item; a
         {s.payload.issue !== "NONE" && <p className="mt-1">{ISSUE_VI[s.payload.issue]} {s.payload.issueNote}</p>}
         {!isChoice(q.type) && <p className="mt-1 text-sm">Câu điền chữ có thể có nhiều cách viết đúng. Muốn nhận cả hai cách, thầy cô mở câu và thêm đáp án.</p>}
         {s.kind === "EXPLAIN" && <More label="Lời giải theo đáp án AI" text={s.payload.text} />}
+        {s.kind === "EXPLAIN" && his && q.explanation && <p className="mt-2 text-sm text-on-warning-container">Câu này đã có lời giải. Nếu đổi, lời giải mới sẽ thay lời giải đang có.</p>}
         {buttons(his ? (s.kind === "EXPLAIN" ? "Đổi sang đáp án và lời giải của AI" : "Đổi sang đáp án AI") : null, "Giữ đáp án của tôi")}
       </li>
     );

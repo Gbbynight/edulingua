@@ -31,7 +31,10 @@ export function isStale(c: ExamContent, s: Suggestion): boolean {
   if (s.kind === "STRUCT") return false;
   const at = locate(c, s.target);
   if (!at) return true;
-  return s.kind === "NEW" ? newHash(at.g, s.payload.questions.map((q) => q.id)) !== s.hash : hashOf(s.kind, at.q, at.g) !== s.hash;
+  if (s.kind === "NEW") return newHash(at.g, s.payload.questions.map((q) => q.id)) !== s.hash;
+  if (hashOf(s.kind, at.q, at.g) === s.hash) return false;
+  // Câu lúc hỏi còn trống, nay đã điền đúng đáp án mà lời giải này nói → lời giải vẫn dùng được
+  return !(s.kind === "EXPLAIN" && !missingAnswer(at.q) && hasAnswer(at.q, s.payload) && !differs(at.q, s.payload) && hashOf(s.kind, { ...at.q, correct: [], accepted: [] }, at.g) === s.hash);
 }
 
 /**
@@ -59,13 +62,14 @@ export function bulkSafe(c: ExamContent, s: Suggestion): boolean {
   if (s.kind === "EXPLAIN") return s.payload.confident && !q.explanation.trim() && (!missingAnswer(q) || hasAnswer(q, s.payload));
   return s.kind === "OPEN" && ![q.sample, q.rubric, q.explanation].some(hasText);
 }
-/** Các gợi ý nhận hàng loạt được. Hai gợi ý cho cùng một câu mà đáp án khác nhau thì để giáo viên tự chọn. */
+/** Các gợi ý nhận hàng loạt được. Cùng một câu mà có gợi ý khác nói đáp án khác, hoặc báo câu có vấn đề, thì để giáo viên tự xem. */
 export function bulkList(c: ExamContent, list: readonly Suggestion[]): Suggestion[] {
-  const safe = list.filter((s) => bulkSafe(c, s));
-  return safe.filter((s) => {
+  const fresh = list.filter((s) => s.state === "PENDING" && !isStale(c, s));
+  return fresh.filter((s) => {
+    if (!bulkSafe(c, s)) return false;
     if (s.kind !== "SOLVE" && s.kind !== "EXPLAIN") return true;
     const q = locate(c, s.target)!.q;
-    return !missingAnswer(q) || !safe.some((o) => o !== s && o.target === s.target && (o.kind === "SOLVE" || o.kind === "EXPLAIN") && differs(isChoice(q.type) ? { ...q, correct: o.payload.correct } : { ...q, accepted: o.payload.accepted }, s.payload));
+    return !fresh.some((o) => o !== s && o.target === s.target && (o.kind === "SOLVE" || o.kind === "EXPLAIN") && (o.payload.issue !== "NONE" || (missingAnswer(q) && differs(withAnswer(q, o.payload), s.payload))));
   });
 }
 /** Áp lần lượt, xét lại sau mỗi bước. Lời giải đi trước, vì nó đã kèm đáp án của chính nó. */
@@ -92,7 +96,7 @@ export function applySuggestion(c: ExamContent, s: Suggestion): ExamContent {
 }
 function applyExplain(q: Question, p: Explain): Question {
   const key = hasAnswer(q, p) && (missingAnswer(q) || disputes(q, p)) ? withAnswer(q, p) : q;
-  return { ...key, explanation: p.text || q.explanation, translation: p.translation || q.translation };
+  return { ...key, explanation: p.text || q.explanation, translation: q.translation || p.translation };
 }
 
 /** Thay câu cũ bằng câu AI soạn; giữ mã câu, số câu, dạng câu, điểm. Hình và bài nghe cũ không dùng lại. */

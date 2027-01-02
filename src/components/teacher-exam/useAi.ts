@@ -11,7 +11,7 @@ import type { AiPlan } from "@/server/services/teacher-exam-ai.service";
 import type { ExamDraft } from "./useExamDraft";
 
 type Ask = { task: AiTask; scope: Scope; plan: AiPlan };
-type Run = { ask: Ask; options: AiOptions; done: number; total: number; working: boolean; stopping: boolean; failed: string[][]; missed: number; error: string | null };
+type Run = { ask: Ask; options: AiOptions; done: number; total: number; working: boolean; stopping: boolean; failed: string[][]; skipped: number; missed: number; error: string | null };
 export type Item = { s: Suggestion; v: Exclude<Verdict, null> };
 /** Lỗi khiến các lượt sau chắc chắn cũng hỏng: dừng luôn, không thử tiếp. */
 const FATAL = /^AI_(BUDGET|OFF|KEY|CREDIT|REJECTED|CHANGED)$/;
@@ -76,8 +76,8 @@ export function useAi(examId: string, draft: ExamDraft, original: readonly Origi
       setErr(null);
       const queue = [...chunks];
       const failed: string[][] = [];
-      let done = 0, missed = 0, downs = 0, error: string | null = null;
-      const show = (working: boolean) => setRun({ ask: a, options, done, total: chunks.length, working, stopping: stop.current, failed: [...failed], missed, error });
+      let done = 0, skipped = 0, missed = 0, downs = 0, error: string | null = null;
+      const show = (working: boolean) => setRun({ ask: a, options, done, total: chunks.length, working, stopping: stop.current, failed: [...failed], skipped, missed, error });
       show(true);
       const worker = async () => {
         for (;;) {
@@ -90,10 +90,10 @@ export function useAi(examId: string, draft: ExamDraft, original: readonly Origi
             missed += r.missed;
             done++;
           } catch (e) {
-            failed.push(targets);
             error = errorText(e);
             const code = e instanceof ClientApiError ? e.code : "";
-            if (code === "AI_TOO_LONG") failed.pop(); // làm lại cũng không xong, chỉ tốn thêm tiền
+            if (code === "AI_TOO_LONG") skipped++; // làm lại cũng không xong, chỉ tốn thêm tiền
+            else failed.push(targets);
             // Dịch vụ AI sập thì dừng sớm: lượt treo giữa chừng vẫn bị tính tiền
             if (FATAL.test(code) || (code === "AI_DOWN" && ++downs >= 2)) stop.current = true;
           }

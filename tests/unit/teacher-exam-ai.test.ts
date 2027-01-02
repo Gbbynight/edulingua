@@ -99,6 +99,17 @@ describe("Nhận hàng loạt", () => {
     expect(allQuestions(r.content)[0]).toMatchObject({ correct: [1], explanation: "Đáp án đúng: 1" });
     expect(r.used.map((s) => s.kind)).toEqual(["EXPLAIN"]);
   });
+  it("gợi ý khác nghi ngờ câu này hoặc nói đáp án khác thì không nhận hàng loạt, dù nó không chắc", () => {
+    expect(bulkList(c, [sug(c, "m1", solve()), ex("m1", [2], { confident: false })])).toEqual([]);
+    expect(bulkList(c, [sug(c, "m1", solve()), ex("m1", [1], { issue: "MANY_CORRECT" })])).toEqual([]);
+  });
+  it("điền đáp án xong, lời giải cùng đáp án vẫn dùng được; khác đáp án thì hết hiệu lực; bản dịch của giáo viên giữ nguyên", () => {
+    const after = applySuggestion(c, sug(c, "m1", solve()));
+    expect(isStale(after, ex("m1", [1]))).toBe(false);
+    expect(isStale(after, ex("m1", [2]))).toBe(true);
+    const t = exam({ ...g, questions: [{ ...g.questions[0], translation: "Cô dịch" }] });
+    expect(allQuestions(applySuggestion(t, ex("m1", [1], { translation: "AI dịch" })))[0].translation).toBe("Cô dịch");
+  });
   it("không thay chữ giáo viên đã viết; AI không chắc hoặc không có đáp án thì không nhận hàng loạt", () => {
     expect(bulkList(c, [ex("m2", [1]), ex("m3", [1], { confident: false }), ex("m1", [])])).toEqual([]);
     expect(verdict(c, ex("m3", [1], { issue: "AMBIGUOUS" }))).toBe("DOUBT");
@@ -166,6 +177,8 @@ it("che thông tin cá nhân, không đụng chữ khác", () => {
   expect(JSON.stringify(r.value)).not.toMatch(/Nguyễn|8A|0912|gmail|x\.vn/);
   // Kết quả AI chép lại ký hiệu thì được trả về đúng chữ gốc
   expect(r.back({ copied: r.value.b[0], all: r.value })).toEqual({ copied: "Gọi 0912 345 678 hoặc an.nguyen@gmail.com", all: { a: "Họ và tên: Nguyễn Văn An\nLớp: 8A", b: ["Gọi 0912 345 678 hoặc an.nguyen@gmail.com"], c: "Học sinh: an@x.vn 8A" } });
+  const same = redactDeep(["Call 0912 345 678", "A. 0912 345 678"]).value;
+  expect(same).toEqual(["Call [[AN1]]", "A. [[AN1]]"]);
   expect(redactDeep("Họ và tên: ____________").value).toBe("Họ và tên: ____________");
   const keep = "In 2015, 1,000 people moved to School Street. Full name: Peter ______";
   expect(redactDeep(keep)).toMatchObject({ value: keep, hidden: 0 });

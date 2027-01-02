@@ -9,7 +9,8 @@ const LABELLED = /^([ \t]*(?:họ\s*(?:và|,)?\s*tên(?:\s+(?:học sinh|thí si
 /** Thay mỗi chỗ bằng ký hiệu riêng [[AN1]], [[AN2]]… `back` đưa chữ thật trở lại trong kết quả của AI. */
 export function redactDeep<T>(v: T): { value: T; hidden: number; back: <R>(r: R) => R } {
   const kept: string[] = [];
-  const hide = (s: string) => `[[AN${kept.push(s)}]]`;
+  /** Chữ giống nhau dùng chung ký hiệu, để số điện thoại trong bài nghe và trong phương án vẫn khớp nhau. */
+  const hide = (s: string) => `[[AN${kept.includes(s) ? kept.indexOf(s) + 1 : kept.push(s)}]]`;
   const one = (s: string) => s.replace(EMAIL, hide).replace(PHONE, hide).replace(LABELLED, (_m, label: string, rest: string) => label + hide(restore(rest)));
   const restore = (s: string) => s.replace(/\[\[AN(\d+)\]\]/g, (m, n: string) => kept[Number(n) - 1] ?? m);
   const deep = <R>(x: R, f: (s: string) => string): R => JSON.parse(JSON.stringify(x), (_k, y) => (typeof y === "string" ? f(y) : y)) as R;
