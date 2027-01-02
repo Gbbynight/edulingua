@@ -1,6 +1,6 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **02/01/2027** • Phiên bản: **0.41.0** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
+Cập nhật: **02/01/2027** • Phiên bản: **0.42.0** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
@@ -9,6 +9,12 @@ Cập nhật: **02/01/2027** • Phiên bản: **0.41.0** • Giai đoạn hiệ
 | 3. Nền tảng | ✅ 15/12/2026 |
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
+
+## v0.42.0 – Bộ sưu tập huy hiệu và linh vật chú cáo (02/01/2027)
+- **Đã làm:** `lib/badges.ts`, `badge.service.ts`, `BadgeShelf`, `Fox` (ảnh AI do chủ dự án cung cấp, 20–59 KB); cập nhật `CLAUDE.md`, `docs/REQUIREMENTS-TRACEABILITY.md` theo phê duyệt của chủ dự án ngày 02/01/2027.
+- **Đã kiểm tra:** unit (mốc, giữ huy hiệu), integration (dữ liệu thật, không tính xem trang là ngày học), E2E số huy hiệu qua từng chặng.
+- **Rà soát độc lập:** không có lỗi bảo mật, phân quyền. Đã sửa: huy hiệu Khám phá, Đỉnh Mẫu Sơn có thể mất khi số liệu đổi; chỉ mở xem chủ đề cũng được tính ngày học; lời nhắc sai với em đã nhận huy hiệu từ lâu.
+- **Còn thiếu:** chưa hiện ngày nhận; XP và thử thách chưa làm (chờ duyệt).
 
 ## v0.41.0 – AI hỗ trợ giáo viên soạn đề (02/01/2027)
 - **Đã làm:** Giai đoạn 4 của chức năng Đăng đề: gọi AI của Anthropic từ máy chủ, sổ chi phí và trần tháng, gợi ý chờ duyệt, đề tương tự, trạng thái AI ở trang Kiểm tra cấu hình.
