@@ -45,11 +45,15 @@ test("câu sai từ bài thi vào Smart Review: số liệu Hôm nay khớp CSDL
   expect(Number(db.total)).toBeGreaterThan(5);
   await page.goto("/student");
   const card = page.getByTestId("review-today");
-  await expect(card.getByTestId("review-to-review")).toContainText(String(Number(db.fresh) + Number(db.due)));
-  await expect(card.getByTestId("review-new")).toContainText(db.fresh);
-  await expect(card.getByTestId("review-learning")).toContainText(db.learning);
-  await expect(card.getByTestId("review-mastered")).toContainText("0");
-  await expect(card.getByTestId("review-start")).toBeVisible();
+  // Hôm nay chỉ nói về một lượt ôn vừa sức; số liệu cả kho ở trang Smart Review
+  const need = Number(db.fresh) + Number(db.due);
+  await expect(card.getByTestId("review-start")).toHaveText(`Ôn ${Math.min(10, need)} câu`);
+  await page.goto("/student/review");
+  const stat = (label: string) => page.locator("dl > div").filter({ has: page.getByText(label, { exact: true }) }).locator("dd");
+  await expect(stat("Cần ôn hôm nay")).toHaveText(String(need));
+  await expect(stat("Mới làm sai")).toHaveText(db.fresh);
+  await expect(stat("Đang củng cố")).toHaveText(db.learning);
+  await expect(stat("Đã ghi nhớ")).toHaveText("0");
 
   await page.goto("/student/review?tab=all");
   await expect(page.getByTestId("review-tabs").getByRole("link", { name: /Tất cả/ })).toHaveAttribute("aria-current", "page");
