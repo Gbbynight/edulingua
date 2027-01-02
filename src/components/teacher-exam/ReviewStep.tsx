@@ -1,6 +1,6 @@
 "use client";
 import { memo, useCallback, useMemo, useRef, useState } from "react";
-import { AlertTriangle, CheckCircle2, ListFilter, Pencil, Plus, Redo2, Undo2, XCircle } from "lucide-react";
+import { AlertTriangle, CheckCircle2, ListFilter, Pencil, Sparkles, Plus, Redo2, Undo2, XCircle } from "lucide-react";
 import { MarkedText } from "@/components/ui/MarkedText";
 import { ConfirmAction } from "@/components/ui/ConfirmAction";
 import * as E from "@/lib/teacher-exam/edit";
@@ -9,10 +9,12 @@ import { rescale, spreadAll, spreadMissing } from "@/lib/teacher-exam/points";
 import { applyTemplatePoints, TEMPLATES } from "@/lib/teacher-exam/templates";
 import { fmtPoints, isChoice, LETTERS, PARTS, PART_VI, Q_TYPES, TYPE_VI, type ExamContent, type Group, type OriginalDoc, type Part, type QType, type Question } from "@/lib/teacher-exam/model";
 import type { ExamFileView } from "@/server/services/teacher-exam.service";
+import { AiPanel, type AskAi } from "./AiPanel";
 import { ExamAudio, ExamImage, groupAudio, PassageView } from "./media";
 import { GroupEditor } from "./GroupEditor";
 import { OriginalPane } from "./OriginalPane";
 import { QuestionEditor } from "./QuestionEditor";
+import { useAi } from "./useAi";
 import type { ExamDraft } from "./useExamDraft";
 
 type Props = { examId: string; draft: ExamDraft; report: ExamReport; original: OriginalDoc[]; files: ExamFileView[]; upload: (f: File) => Promise<ExamFileView | null> };
@@ -35,6 +37,8 @@ export function ReviewStep({ examId, draft, report, original, files, upload }: P
     setEditing(id);
     setSelected(id);
   }, []);
+  const ai = useAi(examId, draft, original);
+  const askAi = ai.info?.ready && !ai.busy && !ai.run?.working ? ai.start : undefined;
   const todo = report.missing + report.review;
   // Câu đang sửa vẫn hiện dù vừa hết lỗi, để không biến mất giữa lúc gõ
   const visible = (q: Question) => !onlyIssues || q.id === editing || q.id === selected || report.issues.get(q.id)!.length > 0;
@@ -129,6 +133,8 @@ export function ReviewStep({ examId, draft, report, original, files, upload }: P
         )}
       </section>
 
+      <AiPanel ai={ai} examId={examId} content={content} canRead={original.some((d) => d.role === "EXAM" && d.lines.length > 0)} onOpen={(id) => { setOnlyIssues(false); setPane("result"); open(id); show(id); }} />
+
       {hasOriginal && (
         <div role="tablist" aria-label="Đối chiếu" className="grid grid-cols-2 gap-1 rounded-2xl bg-surface-container p-1 lg:hidden">
           {(["result", "original"] as const).map((k) => (
@@ -154,7 +160,7 @@ export function ReviewStep({ examId, draft, report, original, files, upload }: P
                 {editing === g.id ? (
                   <GroupEditor g={g} examId={examId} files={files} upload={upload} patch={(f, tag) => change((c) => E.patchGroup(c, g.id, f), tag)} move={(d) => { change((c) => E.moveGroup(c, g.id, d)); show(g.id); }} remove={() => { change((c) => E.removeGroup(c, g.id)); setEditing(null); }} close={() => setEditing(null)} />
                 ) : (
-                  <GroupHead g={g} index={gi} examId={examId} onEdit={() => open(g.id)} />
+                  <GroupHead g={g} index={gi} examId={examId} onEdit={() => open(g.id)} askAi={askAi} />
                 )}
                 {list.map((q) =>
                   editing === q.id ? (
@@ -163,7 +169,7 @@ export function ReviewStep({ examId, draft, report, original, files, upload }: P
                       <QuestionEditor q={q} group={g} groups={content.groups} examId={examId} files={files} upload={upload} actions={actionsFor(q)} first={g.questions[0].id === q.id} />
                     </div>
                   ) : (
-                    <QuestionCard key={q.id} q={q} examId={examId} issues={report.issues.get(q.id)!} selected={selected === q.id} onOpen={open} onSelect={setSelected} change={change} />
+                    <QuestionCard key={q.id} q={q} examId={examId} issues={report.issues.get(q.id)!} selected={selected === q.id} onOpen={open} onSelect={setSelected} change={change} askAi={askAi} />
                   ),
                 )}
                 {!onlyIssues && (
@@ -207,7 +213,7 @@ function Stat({ ok, text }: { ok?: boolean; text: string }) {
   return <li className="flex items-center gap-1.5"><Icon className={`h-5 w-5 shrink-0 ${ok ? "text-success" : "text-warning"}`} aria-hidden /> {text}</li>;
 }
 
-function GroupHead({ g, index, examId, onEdit }: { g: Group; index: number; examId: string; onEdit: () => void }) {
+function GroupHead({ g, index, examId, onEdit, askAi }: { g: Group; index: number; examId: string; onEdit: () => void; askAi?: AskAi }) {
   const src = groupAudio(examId, g);
   return (
     <header className="rounded-2xl border border-outline-variant bg-surface-low p-4">
@@ -216,7 +222,10 @@ function GroupHead({ g, index, examId, onEdit }: { g: Group; index: number; exam
           <p className="text-sm font-bold text-ink-muted">{[g.section, PART_VI[g.part]].filter(Boolean).join(" • ")}</p>
           <h3 className="break-words font-headline text-lg font-bold">{g.title || `Phần ${index + 1}`}</h3>
         </div>
-        <button type="button" className="btn-ghost shrink-0 px-3 py-2" onClick={onEdit} data-testid="edit-group"><Pencil className="h-4 w-4" aria-hidden /> Sửa phần</button>
+        <div className="flex shrink-0 flex-col items-stretch gap-2 sm:flex-row">
+          <button type="button" className="btn-ghost px-3 py-2" onClick={onEdit} data-testid="edit-group"><Pencil className="h-4 w-4" aria-hidden /> Sửa phần</button>
+          {askAi && g.questions.length > 0 && <button type="button" className="btn-ghost px-3 py-2" onClick={() => askAi("SIMILAR", { groupId: g.id })} data-testid="ai-group"><Sparkles className="h-4 w-4" aria-hidden /> AI soạn lại phần</button>}
+        </div>
       </div>
       {g.instructions && <p className="mt-1 whitespace-pre-line break-words italic"><MarkedText text={g.instructions} /></p>}
       {src && <div className="mt-3"><ExamAudio src={src} label={`Bài nghe của ${g.title || `phần ${index + 1}`}`} /></div>}
@@ -244,7 +253,7 @@ function IssueList({ issues, onClear }: { issues: readonly Issue[]; onClear?: ()
   );
 }
 
-const QuestionCard = memo(function QuestionCard({ q, examId, issues, selected, onOpen, onSelect, change }: { q: Question; examId: string; issues: Issue[]; selected: boolean; onOpen: (id: string) => void; onSelect: (id: string) => void; change: (f: (c: ExamContent) => ExamContent) => void }) {
+const QuestionCard = memo(function QuestionCard({ q, examId, issues, selected, onOpen, onSelect, change, askAi }: { q: Question; examId: string; issues: Issue[]; selected: boolean; onOpen: (id: string) => void; onSelect: (id: string) => void; change: (f: (c: ExamContent) => ExamContent) => void; askAi?: AskAi }) {
   const choosing = isChoice(q.type) && missingAnswer(q);
   return (
     <article data-id={q.id} data-testid="question-card" aria-label={`Câu ${q.number || "chưa đánh số"}`} onClick={() => onSelect(q.id)} className={`card p-4 ${selected ? "outline outline-2 outline-ngoc" : ""}`} style={{ contentVisibility: "auto", containIntrinsicSize: "auto 180px" }}>
@@ -277,9 +286,17 @@ const QuestionCard = memo(function QuestionCard({ q, examId, issues, selected, o
           {q.type === "TEXT" && q.accepted.some(Boolean) && <p className="mt-1 break-words text-base"><span className="text-sm font-bold text-ink-muted">Đáp án: </span><span className="font-bold text-on-success-container">{q.accepted.join(" / ")}</span></p>}
           {(q.type === "ESSAY" || q.type === "SPEAKING") && <p className="mt-1 text-sm text-ink-muted">{TYPE_VI[q.type]}, thầy cô chấm.{q.minWords || q.maxWords ? ` Số từ: ${[q.minWords, q.maxWords].filter(Boolean).join(" đến ")}.` : ""}</p>}
           {q.explanation && <p className="mt-1 whitespace-pre-line break-words text-sm text-ink-muted"><strong>Giải thích:</strong> <MarkedText text={q.explanation} /></p>}
-          <div className="mt-2 flex items-center justify-between gap-2">
+          <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
             <span className="text-sm text-ink-muted">{q.points === null ? "Chưa có điểm" : `${fmtPoints(q.points)} điểm`}</span>
-            <button type="button" className="btn-ghost px-4 py-2" onClick={() => onOpen(q.id)} aria-label={`Sửa câu ${q.number}`}><Pencil className="h-4 w-4" aria-hidden /> Sửa</button>
+            <div className="flex flex-wrap justify-end gap-2">
+              {askAi && (
+                <>
+                  <button type="button" className="btn-ghost px-3 py-2" onClick={() => askAi("EXPLAIN", { questionId: q.id })} aria-label={`AI viết lời giải câu ${q.number}`} data-testid="ai-one-explain"><Sparkles className="h-4 w-4" aria-hidden /> Lời giải</button>
+                  <button type="button" className="btn-ghost px-3 py-2" onClick={() => askAi("SIMILAR", { questionId: q.id })} aria-label={`AI soạn câu khác thay câu ${q.number}`} data-testid="ai-one-new"><Sparkles className="h-4 w-4" aria-hidden /> Câu khác</button>
+                </>
+              )}
+              <button type="button" className="btn-ghost px-4 py-2" onClick={() => onOpen(q.id)} aria-label={`Sửa câu ${q.number}`}><Pencil className="h-4 w-4" aria-hidden /> Sửa</button>
+            </div>
           </div>
         </div>
       </div>

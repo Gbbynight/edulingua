@@ -5,6 +5,6 @@ import { liveCheck } from "@/server/services/system-check.service";
 
 /** Kiểm tra kết nối thật tới một dịch vụ (quản trị viên). Không trả về khóa. */
 export const POST = api({ permission: "system.monitor" }, async ({ req, db, user }) => {
-  const { target } = z.object({ target: z.enum(["storage", "speech", "translator"]) }).parse(await readJson(req));
+  const { target } = z.object({ target: z.enum(["storage", "speech", "translator", "llm"]) }).parse(await readJson(req));
   return NextResponse.json(await liveCheck(db, user, target));
 });

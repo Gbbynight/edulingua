@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation";
 import { CheckCircle2, AlertTriangle, Loader2, PlugZap } from "lucide-react";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
 
-type Item = { id: "storage" | "speech" | "translator" | "schema"; title: string; ok: boolean; detail: string; fix: string[] };
+type Item = { id: "storage" | "speech" | "translator" | "llm" | "schema"; title: string; ok: boolean; detail: string; fix: string[] };
 
 /** Thẻ trạng thái từng dịch vụ + nút kiểm tra kết nối thật (không hiển thị khóa). */
 export function SystemChecks({ items }: { items: Item[] }) {

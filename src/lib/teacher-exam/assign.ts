@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { isCopied } from "./ai/model";
 import { gradeQuestion } from "./grade-preview";
 import { checkExam } from "./check-exam";
 import { allQuestions, fmtPoints, isChoice, LETTERS, round, totalPoints, type ExamContent, type ExamMeta, type Group, type Passage, type QType, type Question } from "./model";
@@ -51,6 +52,8 @@ export function releaseBlockers(c: ExamContent, meta: Pick<ExamMeta, "title" | "
   const { issues } = checkExam(c, meta.scale);
   const bad = qs.filter((q) => issues.get(q.id)?.some((i) => i.level === "error"));
   if (bad.length) out.push(`${bad.length} câu chưa đủ nội dung hoặc đáp án: câu ${bad.slice(0, 12).map((q) => q.number || "chưa có số").join(", ")}${bad.length > 12 ? "…" : ""}.`);
+  const copied = qs.filter(isCopied).length;
+  if (copied) out.push(`${copied} câu còn nguyên văn đề tham khảo (câu hỏi hoặc bài đọc, bài nghe). Hãy thay bằng câu mới, hoặc mở câu và bấm “Đã kiểm tra” nếu thầy cô có quyền dùng.`);
   const empty = qs.filter((q) => q.points === null).length;
   if (empty) out.push(`${empty} câu chưa có điểm.`);
   else if (Math.abs(totalPoints(c) - meta.scale) > 0.02) out.push(`Tổng điểm các câu là ${fmtPoints(totalPoints(c))}, chưa bằng thang điểm ${fmtPoints(meta.scale)}.`);
