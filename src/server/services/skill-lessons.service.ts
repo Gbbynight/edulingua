@@ -41,6 +41,6 @@ export const listSkillLessons = cache(async (db: DB, userId: string): Promise<Sk
     const set = byId.get(r.examSetId)!;
     const category = classifyLesson(r);
     if (!category) return [];
-    return [{ groupId: r.groupId, setCode: set.code, setName: shortSetName(set.title), grade: set.grade, position: r.position, kind: lessonKind(r.title), category, questionCount: r.questionCount, locked: set.inProgressId !== null && !set.inProgressExpired, inReview: set.status === "IN_REVIEW" }];
+    return [{ groupId: r.groupId, setCode: set.code, setName: shortSetName(set.title), grade: set.grade, position: r.position, kind: lessonKind(r.title), category, questionCount: r.questionCount, locked: set.inProgressId !== null && !set.inProgressExpired, attemptId: set.inProgressExpired ? null : set.inProgressId, inReview: set.status === "IN_REVIEW" }];
   });
 });

@@ -4,7 +4,7 @@ import { PHONETIC_SECTION_PATTERN } from "@/lib/exam-category";
 import { classifyLesson, groupByKind, lessonKind, compareSets, nextLesson, setRef, setRefGrade, shortSetName, type SkillLesson } from "@/lib/skill-lessons";
 
 const g = (part: string, title: string, questionCount = 10, phoneticCount = 0) => ({ part, title, questionCount, phoneticCount });
-const L = (o: Partial<SkillLesson>): SkillLesson => ({ groupId: `${o.setCode}-${o.position}`, setCode: "HSG6-BD01", setName: "Bộ đề 1", grade: 6, position: 1, kind: "Viết lại câu", category: "VIET", questionCount: 10, locked: false, inReview: false, ...o });
+const L = (o: Partial<SkillLesson>): SkillLesson => ({ groupId: `${o.setCode}-${o.position}`, setCode: "HSG6-BD01", setName: "Bộ đề 1", grade: 6, position: 1, kind: "Viết lại câu", category: "VIET", questionCount: 10, locked: false, attemptId: null, inReview: false, ...o });
 
 describe("Luyện theo kĩ năng", () => {
   it("xếp bài đúng kĩ năng", () => {

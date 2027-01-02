@@ -32,13 +32,22 @@ test("mục Kĩ năng nghe song song 4 kĩ năng: dẫn tới luyện 6 bước,
   await page.getByRole("link", { name: "Kĩ năng nghe", exact: true }).click();
   await expect(page).toHaveURL(/hsg\?grade=9&type=NGHE/);
 
-  // Đang thi dở đề: cả hai bài nghe của đề đó khóa, không có liên kết
+  // Đang thi dở đề: cả hai bài nghe của đề đó khóa; bấm vào là về đúng bài thi đang dở, ở cả hai trang
   const [lock] = await q<{ id: string }>("insert into exam_attempts (user_id, exam_set_id, deadline_at) select u.id, s.id, now() + interval '1 hour' from users u, exam_sets s where u.email = $1 and s.code = $2 returning id", [ACCOUNTS.student, CODE]);
   try {
     await page.goto("/student/hsg?grade=all&type=NGHE");
     await expect(section.locator('[data-locked="true"]')).toHaveCount(2);
-    await expect(section.locator("li").getByRole("link")).toHaveCount(0);
-    await expect(section).toContainText("Em đang thi dở đề này");
+    await expect(section.locator('a[href^="/student/listening/HSG"]')).toHaveCount(0);
+    await expect(section.locator('[data-locked="true"]').first()).toContainText("Em đang thi dở đề này. Nộp bài xong sẽ luyện được.");
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(1);
+    if (process.env.LISTEN_SHOTS) await section.getByTestId("listening-kind").first().screenshot({ path: `${process.env.LISTEN_SHOTS}/lock-skill.png` });
+    await section.locator('[data-locked="true"]').first().click();
+    await expect(page).toHaveURL(new RegExp(`/exam/${lock.id}$`));
+    await page.goto("/student/listening?lop=9");
+    await expect(page.locator('[data-locked="true"]')).toHaveCount(2);
+    if (process.env.LISTEN_SHOTS) await page.getByTestId("listening-set").first().screenshot({ path: `${process.env.LISTEN_SHOTS}/lock-hub.png` });
+    await page.locator('[data-locked="true"]').first().click();
+    await expect(page).toHaveURL(new RegExp(`/exam/${lock.id}$`));
   } finally {
     await q("delete from exam_attempts where id = $1", [lock.id]);
   }
