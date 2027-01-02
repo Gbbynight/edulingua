@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { ArrowRight, BookOpen, Check, ClipboardCheck, Flame, Map as MapIcon, RotateCcw, Trophy, type LucideIcon } from "lucide-react";
-import { starPath } from "@/lib/mascot";
+import { STEADY_DAYS } from "@/lib/badges";
+import { starPath } from "@/lib/star-anise";
+import { Fox } from "@/components/brand/Fox";
 import type { weekDays } from "@/lib/learning";
 import type { Journey } from "@/lib/journey";
 
@@ -9,7 +11,7 @@ const ICONS: LucideIcon[] = [ClipboardCheck, RotateCcw, BookOpen, Trophy];
 const SHORT = ["Đầu vào", "Ôn câu sai", "Kĩ năng", "Thi thử"];
 
 /** Tuần này của em: mỗi ngày có học là một bông hoa hồi vàng (ngày có hoạt động học thật). */
-export function WeekCard({ streak, week }: { streak: number; week: ReturnType<typeof weekDays> }) {
+export function WeekCard({ streak, longest, week }: { streak: number; longest: number; week: ReturnType<typeof weekDays> }) {
   const studiedToday = week.some((d) => d.today && d.studied);
   return (
     <section className="flex flex-col gap-3 rounded-3xl bg-[#fff0c9] p-5" aria-labelledby="week-h" data-testid="week-card">
@@ -29,7 +31,7 @@ export function WeekCard({ streak, week }: { streak: number; week: ReturnType<ty
           </li>
         ))}
       </ol>
-      <p className="mt-auto text-base">{studiedToday ? "Hôm nay em đã học rồi. Giữ nhịp nhé!" : streak > 0 ? "Học một bài hôm nay để giữ chuỗi ngày." : week.some((d) => d.studied) ? "Học một bài hôm nay để bắt đầu lại chuỗi ngày." : "Học một bài để bông hoa đầu tiên sáng lên."}</p>
+      <p className="mt-auto text-base">{studiedToday ? longest < STEADY_DAYS ? `Học thêm ${STEADY_DAYS - streak} ngày liền nữa để nhận huy hiệu Đều đặn.` : "Hôm nay em đã học rồi. Giữ nhịp nhé!" : streak > 0 ? "Học một bài hôm nay để giữ chuỗi ngày." : week.some((d) => d.studied) ? "Học một bài hôm nay để bắt đầu lại chuỗi ngày." : "Học một bài để bông hoa đầu tiên sáng lên."}</p>
     </section>
   );
 }
@@ -62,6 +64,7 @@ export function JourneyStrip({ journey }: { journey: Journey }) {
         </div>
         <Link href="/student/journey" className="inline-flex min-h-11 items-center gap-1 self-start text-base font-bold text-ngoc-dam underline underline-offset-4">Mở bản đồ <ArrowRight className="h-4 w-4" aria-hidden /></Link>
       </div>
+      <Fox lazy sizes="170px" className="absolute bottom-3 right-[2.5%] hidden h-40 lg:block" />
     </section>
   );
 }

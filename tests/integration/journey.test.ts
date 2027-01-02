@@ -95,4 +95,21 @@ describe("Số liệu trang Hành trình", () => {
     await db.execute(sql`insert into mistake_entries (user_id, question_id, wrong_count, synced_wrong_count) values (${me}, ${more.id}, 1, 1)`);
     expect(await data()).toMatchObject({ unreviewed: 1, reviewCleared: true });
   });
+
+  it("huy hiệu: theo kết quả thật, lên đỉnh rồi thì giữ dù chặng 2 mở lại; xem trang không tính là ngày học", async () => {
+    const { getBadges, SUMMIT_KIND } = await import("@/server/services/badge.service");
+    const { buildJourney } = await import("@/lib/journey");
+    await db.execute(sql`delete from learning_activities where user_id = ${other}`);
+    const d = await data(other);
+    const none = buildJourney({ ...d, grade: 6 });
+    expect((await getBadges(db, other, d, none)).filter((b) => b.earned)).toEqual([]);
+
+    await db.execute(sql`insert into learning_activities (user_id, module, kind, activity_date) select ${other}, 'UTILITIES', 'x', date '2025-01-10' + g from generate_series(0, 6) g`);
+    const all = buildJourney({ ...d, placementDone: true, reviewed: 30, examsSubmitted: 1, practised: ["LISTENING", "PRONUNCIATION", "VOCABULARY", "GRAMMAR", "READING", "WRITING"], grade: 6 });
+    expect(all.doneCount).toBe(4);
+    const earned = async (j: typeof all) => (await getBadges(db, other, d, j)).filter((b) => b.earned).map((b) => b.id);
+    expect(await earned(all)).toEqual(["STEADY", "SUMMIT"]); // chuỗi 7 ngày từ hơn 400 ngày trước vẫn được giữ
+    expect(await earned(none)).toEqual(["STEADY", "SUMMIT"]);
+    expect(await rows(sql`select activity_date::text d, count(*)::int n from learning_activities where user_id = ${other} and kind = ${SUMMIT_KIND} group by 1`)).toEqual([{ d: "2025-01-16", n: 1 }]);
+  });
 });

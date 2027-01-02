@@ -67,7 +67,7 @@ test.describe("bản đồ", () => {
         const map = page.getByTestId(w < 768 ? "journey-map-phone" : "journey-map-wide");
         const boxes = await map.getByRole("link").evaluateAll((els) => els.flatMap((e) => Array.from(e.children).map((c) => { const r = c.getBoundingClientRect(); return { t: (c.textContent || "nút").slice(0, 20), l: r.left, r: r.right, top: r.top, b: r.bottom }; })));
         expect(boxes).toHaveLength(8);
-        for (const [t, el, pad] of [["việc nên làm", page.getByTestId("journey-task"), 0], ["tiêu đề", page.getByRole("heading", { level: 1 }), 0], ["linh vật", map.locator("[data-mascot]"), 5]] as const) {
+        for (const [t, el, pad] of [["việc nên làm", page.getByTestId("journey-task"), 0], ["tiêu đề", page.getByRole("heading", { level: 1 }), 0], ["số chặng", page.getByTestId("journey-count"), 0], ["linh vật", map.locator("[data-mascot]"), 5]] as const) {
           const r = (await el.boundingBox())!;
           boxes.push({ t, l: r.x + pad, r: r.x + r.width - pad, top: r.y + pad, b: r.y + r.height - pad });
         }
@@ -80,6 +80,7 @@ test.describe("bản đồ", () => {
       }
       const count = page.getByTestId("journey-stages").locator('[data-done="true"]');
       await expect(count).toHaveCount(step);
+      await expect(page.getByTestId("badge-count")).toHaveText(`Đã nhận ${[0, 0, 1, 2, 4][step]}/6`);
     }
     await expect(page.getByTestId("journey-cta")).toHaveText("Chọn đề mới");
   });

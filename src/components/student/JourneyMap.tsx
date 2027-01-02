@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, Check, ClipboardCheck, BookOpen, Flame, Play, RotateCcw, Trophy, type LucideIcon } from "lucide-react";
-import { Hoi } from "@/components/brand/Hoi";
-import { starPath } from "@/lib/mascot";
+import { Fox } from "@/components/brand/Fox";
+import { starPath } from "@/lib/star-anise";
 import type { Journey, JourneyStage } from "@/lib/journey";
 
 /**
@@ -12,21 +12,21 @@ import type { Journey, JourneyStage } from "@/lib/journey";
 const STAR = starPath(60, 62, 54, 30);
 const ICONS: LucideIcon[] = [ClipboardCheck, RotateCcw, BookOpen, Trophy];
 
-type Spot = { x: number; y: number; /** Nhãn so với tâm nút. */ dx: number; dy: number; side: "below" | "right"; /** Góc trên trái của linh vật so với tâm nút. */ hx: number; hy: number };
+type Spot = { x: number; y: number; /** Nhãn so với tâm nút. */ dx: number; dy: number; side: "below" | "right"; /** Chỗ chân chú cáo đứng so với tâm nút. */ hx: number; hy: number };
 const WIDE: Spot[] = [
-  { x: 675, y: 360, dx: 6, dy: 34, side: "below", hx: -42, hy: -114 },
-  { x: 810, y: 275, dx: 0, dy: 34, side: "below", hx: -42, hy: -114 },
-  { x: 945, y: 185, dx: 0, dy: 34, side: "below", hx: -42, hy: -114 },
-  { x: 1141, y: 141, dx: -12, dy: 34, side: "below", hx: 44, hy: -50 },
+  { x: 675, y: 360, dx: 6, dy: 34, side: "below", hx: 0, hy: -32 },
+  { x: 810, y: 275, dx: 0, dy: 34, side: "below", hx: 0, hy: -32 },
+  { x: 945, y: 185, dx: 0, dy: 34, side: "below", hx: 0, hy: -32 },
+  { x: 1141, y: 141, dx: -12, dy: 34, side: "below", hx: 98, hy: 36 },
 ];
 const PHONE: Spot[] = [
-  { x: 110, y: 322, dx: 31, dy: 0, side: "right", hx: -92, hy: -11 },
-  { x: 226, y: 258, dx: 26, dy: 0, side: "right", hx: -81, hy: -20 },
-  { x: 130, y: 209, dx: 26, dy: 0, side: "right", hx: -90, hy: -37 },
-  { x: 280, y: 118, dx: 20, dy: 27, side: "below", hx: -93, hy: -34 },
+  { x: 110, y: 322, dx: 31, dy: 0, side: "right", hx: -60, hy: 51 },
+  { x: 226, y: 258, dx: 26, dy: 0, side: "right", hx: -50, hy: 42 },
+  { x: 130, y: 209, dx: 26, dy: 0, side: "right", hx: -59, hy: 25 },
+  { x: 280, y: 118, dx: 20, dy: 27, side: "below", hx: -62, hy: 28 },
 ];
 
-function Nodes({ stages, at, spots, width, height, size, mascot }: { stages: JourneyStage[]; at: number; spots: Spot[]; width: number; height: number; size: number; mascot: number }) {
+function Nodes({ stages, at, spots, width, height, size, mascot }: { stages: JourneyStage[]; at: number; spots: Spot[]; width: number; height: number; size: number; /** Lớp chiều cao của chú cáo. */ mascot: string }) {
   const here = spots[Math.min(at, 3)];
   const pos = (s: Spot, dx = 0) => `calc(${(s.x / width) * 100}% + ${dx}px)`;
   const posY = (s: Spot, dy = 0) => `calc(${(s.y / height) * 100}% + ${dy}px)`;
@@ -53,8 +53,9 @@ function Nodes({ stages, at, spots, width, height, size, mascot }: { stages: Jou
           </Link>
         );
       })}
-      <span className="absolute" style={{ left: pos(here, here.hx), top: posY(here, here.hy) }}>
-        <Hoi state={at === 4 ? "celebrate" : "welcome"} size={mascot} />
+      <span className="absolute -translate-x-1/2 -translate-y-full" style={{ left: pos(here, here.hx), top: posY(here, here.hy) }}>
+        <span aria-hidden className="absolute -bottom-1 left-[22%] right-[8%] h-2.5 rounded-[50%] bg-[#08323c]/45" />
+        <Fox className={`relative ${mascot}`} />
       </span>
     </>
   );
@@ -103,7 +104,7 @@ export function JourneyMap({ journey, streakDays }: { journey: Journey; streakDa
             <h1 id="journey-title" className="font-headline text-[26px] font-bold leading-tight sm:text-4xl">Hành trình của em</h1>
             <p className="text-[15px] font-semibold md:text-base">Bốn chặng lên đỉnh Mẫu Sơn</p>
             <div className="mt-1 flex flex-wrap gap-2 md:max-w-[290px] xl:max-w-none">
-              <span className="hidden min-h-8 items-center gap-1.5 rounded-full bg-white px-3 text-sm font-bold md:inline-flex">
+              <span className="hidden min-h-8 items-center gap-1.5 rounded-full bg-white px-3 text-sm font-bold xl:inline-flex">
                 <Flame className="h-4 w-4 text-hoi-press" fill="currentColor" aria-hidden /> {streakDays > 0 ? `${streakDays} ngày học liên tiếp` : "Học hôm nay để bắt đầu chuỗi ngày"}
               </span>
               <StageCount done={doneCount} />
@@ -112,11 +113,11 @@ export function JourneyMap({ journey, streakDays }: { journey: Journey; streakDa
         </div>
         <nav aria-label="Bản đồ bốn chặng" className="relative mx-auto h-[430px] w-full max-w-[430px] md:hidden" data-testid="journey-map-phone">
           <Trail d={TRAIL_PHONE} w={390} h={430} />
-          <Nodes stages={stages} at={at} spots={PHONE} width={390} height={430} size={48} mascot={62} />
+          <Nodes stages={stages} at={at} spots={PHONE} width={390} height={430} size={48} mascot="h-16" />
         </nav>
         <nav aria-label="Bản đồ bốn chặng" className="absolute right-0 top-[27%] hidden aspect-[3/1] w-[max(100%,1350px)] -translate-y-[27%] md:block" data-testid="journey-map-wide">
           <Trail d={TRAIL_WIDE} w={1350} h={450} />
-          <Nodes stages={stages} at={at} spots={WIDE} width={1350} height={450} size={56} mascot={84} />
+          <Nodes stages={stages} at={at} spots={WIDE} width={1350} height={450} size={56} mascot="h-[84px] xl:h-32" />
         </nav>
       </section>
 

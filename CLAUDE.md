@@ -13,7 +13,7 @@ Tài liệu này dành cho mọi lập trình viên/AI tham gia dự án. Đọc
 - **Không tạo nút bấm không hoạt động.** Chức năng chưa làm hiển thị bằng `PhaseNotice` hoặc nhãn "GĐ4", không giả lập.
 - **Không hard-code điểm, tiến độ, XP, kết quả học tập.** Mọi số liệu trên giao diện lấy từ CSDL.
 - **AI chưa cấu hình / lỗi**: báo rõ trạng thái, lưu bài, cho thử lại; **không tạo điểm ngẫu nhiên**; không dùng Speech-to-Text để giả lập điểm phát âm IPA.
-- XP, huy hiệu, thử thách: chỉ ở mức giao diện mô phỏng cho tới khi được phê duyệt phạm vi.
+- XP, thử thách: chỉ ở mức giao diện mô phỏng cho tới khi được phê duyệt phạm vi. Huy hiệu đã được chủ dự án duyệt (02/01/2027), tính từ kết quả học thật (`src/lib/badges.ts`).
 - Dữ liệu dev/test là dữ liệu giả lập (`*@edulingua.local`), không dùng dữ liệu học sinh thật.
 
 ## 3. Bảo mật (học sinh THCS)
