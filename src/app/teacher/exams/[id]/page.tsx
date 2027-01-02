@@ -6,7 +6,7 @@ import { UNTITLED } from "@/lib/teacher-exam/model";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { ApiError } from "@/server/http";
-import { getExam } from "@/server/services/teacher-exam.service";
+import { examSharing, getExam } from "@/server/services/teacher-exam.service";
 
 export const metadata: Metadata = { title: "Soạn đề" };
 
@@ -26,5 +26,5 @@ export default async function ExamPage({ params, searchParams }: { params: Promi
       </div>
     );
   const n = Number((await searchParams).buoc);
-  return <Workspace key={id} initial={exam} userId={user.id} step={n === 2 || n === 3 ? n : 1} />;
+  return <Workspace key={id} share={await examSharing(getDb(), id)} initial={exam} userId={user.id} step={n === 2 || n === 3 ? n : 1} />;
 }

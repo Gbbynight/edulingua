@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { LayoutDashboard, Users, ScrollText, BookOpen, SpellCheck, Settings2, ClipboardCheck, Compass, Trophy } from "lucide-react";
+import { LayoutDashboard, Users, ScrollText, BookOpen, SpellCheck, Settings2, ClipboardCheck, Compass, Trophy, FileCheck2 } from "lucide-react";
 
 const ITEMS = [
   { href: "/admin", label: "Tổng quan", Icon: LayoutDashboard, exact: true },
@@ -10,6 +10,7 @@ const ITEMS = [
   { href: "/admin/vocabulary", label: "Từ vựng", Icon: SpellCheck },
   { href: "/admin/placement-bank", label: "Đề đầu vào", Icon: ClipboardCheck },
   { href: "/admin/hsg", label: "Đề HSG", Icon: Trophy },
+  { href: "/admin/teacher-exams", label: "Duyệt đề", Icon: FileCheck2 },
   { href: "/admin/discover-lang-son", label: "Xứ Lạng", Icon: Compass },
   { href: "/admin/audit", label: "Nhật ký hệ thống", Icon: ScrollText },
   { href: "/admin/system", label: "Kiểm tra cấu hình", Icon: Settings2 },

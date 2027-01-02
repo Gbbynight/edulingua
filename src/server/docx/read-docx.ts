@@ -47,7 +47,12 @@ export function readDocx(buf: Buffer): DocxResult {
   }
   const body = child(child(doc, "w:document"), "w:body");
   if (!body) throw new DocxError("BROKEN", "File Word này không có nội dung đọc được.");
-  return new Reader(zip).run(body);
+  try {
+    return new Reader(zip).run(body);
+  } catch (e) {
+    if (e instanceof DocxError) throw e;
+    throw new DocxError("BROKEN", "File Word này có cấu trúc lạ nên hệ thống không đọc được. Hãy chép nội dung sang một file Word mới, lưu lại rồi tải lên.");
+  }
 }
 
 function optionalXml(zip: Zip, name: string): XmlNode | undefined {
@@ -61,6 +66,14 @@ function optionalXml(zip: Zip, name: string): XmlNode | undefined {
 
 const on = (n: XmlNode | undefined) => n !== undefined && !/^(0|false|none|off)$/.test(n.attrs["w:val"] ?? "1");
 const WHITE = /^(auto|ffffff|none|clear)$/i;
+
+/** Tìm phần tử nhưng không vào trong hộp chữ: nội dung hộp chữ được đọc riêng, đi vào đây nữa là đọc trùng. */
+function* outermost(n: XmlNode, name: string): Generator<XmlNode> {
+  for (const c of n.children) {
+    if (c.name === name) yield c;
+    else if (c.name !== "w:txbxContent") yield* outermost(c, name);
+  }
+}
 
 class Reader {
   private rels = new Map<string, string>();
@@ -271,11 +284,11 @@ class Reader {
 
   private graphic(node: XmlNode, img: string[], extra: Block[]) {
     let found = false;
-    for (const box of descendants(node, "w:txbxContent")) {
+    for (const box of outermost(node, "w:txbxContent")) {
       found = true;
       extra.push(...this.container(box));
     }
-    for (const b of [...descendants(node, "a:blip"), ...descendants(node, "v:imagedata")]) {
+    for (const b of [...outermost(node, "a:blip"), ...outermost(node, "v:imagedata")]) {
       found = true;
       const id = this.image(b.attrs["r:embed"] ?? b.attrs["r:id"]);
       if (id) img.push(id);
@@ -339,6 +352,7 @@ function runProps(rPr: XmlNode | undefined): Props {
 }
 
 function formatNumber(n: number, fmt: string): string {
+  if (!(n >= 1 && n <= 5000)) return String(n); // số lạ trong file hỏng: không dựng chuỗi dài
   switch (fmt) {
     case "upperLetter":
     case "lowerLetter": {

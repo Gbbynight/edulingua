@@ -4,6 +4,7 @@ import { NewExam, type Way } from "@/components/teacher-exam/NewExam";
 import { UNTITLED } from "@/lib/teacher-exam/model";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
+import { listShared } from "@/server/services/teacher-exam-release.service";
 import { listExams, listLibrary } from "@/server/services/teacher-exam.service";
 
 export const metadata: Metadata = { title: "Đăng đề" };
@@ -14,9 +15,10 @@ export default async function NewExamPage({ searchParams }: { searchParams: Prom
   const way = (["word", "paste", "manual", "copy"] as const).find((w) => w === cach) ?? null;
   let sources: CopySource[] = [];
   if (way === "copy") {
-    const [mine, library] = await Promise.all([listExams(getDb(), user.id), listLibrary(getDb())]);
+    const [mine, shared, library] = await Promise.all([listExams(getDb(), user.id), listShared(getDb()), listLibrary(getDb())]);
     sources = [
       ...mine.map((e) => ({ from: "mine" as const, ref: e.id, title: e.title || UNTITLED, grade: e.grade, questionCount: e.questionCount })),
+      ...shared.map((e) => ({ from: "release" as const, ref: e.id, title: e.title, grade: e.grade, questionCount: e.questionCount, author: e.author })),
       ...library.map((e) => ({ from: "library" as const, ref: e.code, title: e.title, grade: e.grade, questionCount: e.questionCount })),
     ];
   }

@@ -19,6 +19,13 @@ const L = (n: number) => "ABCD"[n % 4];
 const range = (a: number, b: number) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
 
 describe("Đọc đề từ file Word", () => {
+  it("hộp chữ lồng nhiều lớp: đọc mỗi chữ đúng một lần, không treo", () => {
+    let inner = "<w:p><w:r><w:t>Chữ trong cùng</w:t></w:r></w:p>";
+    for (let i = 0; i < 18; i++) inner = `<w:p><w:r><w:drawing><w:txbxContent>${inner}</w:txbxContent></w:drawing></w:r></w:p>`;
+    const r = readDocx(zip({ "word/document.xml": `<w:document><w:body>${inner}</w:body></w:document>` }));
+    expect(JSON.stringify(r.blocks).match(/Chữ trong cùng/g)).toHaveLength(1);
+  });
+
   it("10 câu, đáp án chung file (danh sách một dòng)", () => {
     const { qs, report } = build([doc("EXAM", [...mcq(1, 10), "ANSWER KEY", range(1, 10).map((n) => `${n}. ${L(n)}`).join("   ")])]);
     expect(qs.map((q) => q.number)).toEqual(range(1, 10).map(String));

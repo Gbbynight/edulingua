@@ -8,11 +8,12 @@ import { createHash, randomUUID } from "node:crypto";
 import { and, asc, count, desc, eq, inArray, sql } from "drizzle-orm";
 import { z } from "zod";
 import type { DB } from "../db/client";
-import { examQuestionGroups, examQuestions, examSets, teacherExamFiles, teacherExams } from "../db/schema";
+import { examQuestionGroups, examQuestions, examSets, teacherExamFiles, teacherExamReleaseFiles, teacherExamReleases, teacherExams } from "../db/schema";
 import { DocxError, readDocx, type DocxResult } from "../docx/read-docx";
 import { ApiError } from "../http";
 import { storage } from "../storage";
 import { audit } from "./audit";
+import { dropUnusedReleases, releaseForStaff, releaseMeta } from "./teacher-exam-release.service";
 import { blocksSchema } from "@/lib/teacher-exam/blocks";
 import { buildExam, roleByContent, type SourceDoc } from "@/lib/teacher-exam/build-exam";
 import { checkExam } from "@/lib/teacher-exam/check-exam";
@@ -36,6 +37,14 @@ async function ownExam(db: DB, ownerId: string, id: string, lock = false): Promi
   return e;
 }
 
+const sharing = {
+  /** Số lớp đang được giao đề này. */
+  assigned: sql<number>`(select count(distinct a.class_id)::int from teacher_exam_assignments a join teacher_exam_releases r on r.id = a.release_id where r.exam_id = "teacher_exams"."id")`,
+  share: sql<string | null>`(select r.share_status from teacher_exam_releases r where r.exam_id = "teacher_exams"."id" and r.share_status <> 'NONE' order by r.number desc limit 1)`,
+  shareNote: sql<string | null>`(select r.share_note from teacher_exam_releases r where r.exam_id = "teacher_exams"."id" and r.share_status <> 'NONE' order by r.number desc limit 1)`,
+  /** Học sinh toàn trường đang tự luyện được đề này (một bản bất kỳ còn ở kho chung). */
+  isPublic: sql<boolean>`exists (select 1 from teacher_exam_releases r where r.exam_id = "teacher_exams"."id" and r.share_status = 'PUBLISHED')`,
+};
 export async function listExams(db: DB, ownerId: string) {
   return db
     .select({
@@ -47,11 +56,18 @@ export async function listExams(db: DB, ownerId: string) {
       questionCount: teacherExams.questionCount,
       issueCount: teacherExams.issueCount,
       updatedAt: teacherExams.updatedAt,
+      ...sharing,
     })
     .from(teacherExams)
     .where(eq(teacherExams.ownerId, ownerId))
     .orderBy(desc(teacherExams.updatedAt))
     .limit(500);
+}
+
+/** Đề đã giao mấy lớp, tình trạng ở kho chung (nơi gọi đã kiểm tra chủ đề). */
+export async function examSharing(db: DB, examId: string) {
+  const [r] = await db.select({ ...sharing }).from(teacherExams).where(eq(teacherExams.id, examId)).limit(1);
+  return { assigned: r?.assigned ?? 0, status: r?.share ?? null, note: r?.shareNote ?? null, isPublic: r?.isPublic ?? false };
 }
 
 const fileView = (f: ExamFile) => ({ id: f.id, role: f.role as FileRole, name: f.name, mime: f.mime, sizeBytes: f.sizeBytes, extracted: f.extractedFrom !== null });
@@ -159,17 +175,22 @@ export async function deleteExam(db: DB, ownerId: string, id: string) {
     const e = await ownExam(t, ownerId, id, true);
     if (e.status !== "ARCHIVED") throw new ApiError(409, "NOT_ARCHIVED", "Hãy lưu trữ đề trước khi xóa hẳn.");
     const files = await filesOf(t, id);
+    const released = await dropUnusedReleases(t, id);
     await tx.delete(teacherExams).where(eq(teacherExams.id, id));
     await audit(t, { actorId: ownerId, action: "teacher_exam.delete", subject: id, meta: { title: e.title, questions: e.questionCount } });
-    return files.map((f) => f.storageKey);
+    return [...files.map((f) => f.storageKey), ...released];
   });
   await removeUnused(db, keys);
 }
 
-/** Đề nhân bản dùng chung file trong kho với đề gốc → chỉ xóa file khi không còn đề nào dùng. */
+/** Đề nhân bản và bản đã giao dùng chung file trong kho với đề gốc → chỉ xóa file khi không còn nơi nào dùng. */
 async function removeUnused(db: DB, keys: string[]) {
   if (!keys.length) return;
-  const still = new Set((await db.select({ k: teacherExamFiles.storageKey }).from(teacherExamFiles).where(inArray(teacherExamFiles.storageKey, keys))).map((r) => r.k));
+  const [drafts, released] = await Promise.all([
+    db.select({ k: teacherExamFiles.storageKey }).from(teacherExamFiles).where(inArray(teacherExamFiles.storageKey, keys)),
+    db.select({ k: teacherExamReleaseFiles.storageKey }).from(teacherExamReleaseFiles).where(inArray(teacherExamReleaseFiles.storageKey, keys)),
+  ]);
+  const still = new Set([...drafts, ...released].map((r) => r.k));
   for (const k of new Set(keys)) if (!still.has(k)) await storage().remove(k).catch((e) => console.warn("[teacher-exam] chưa xóa được file", k, e));
 }
 
@@ -177,12 +198,15 @@ async function removeUnused(db: DB, keys: string[]) {
 
 export const copySchema = z.union([
   z.object({ clientKey: z.string().regex(UUID_RE), from: z.literal("mine"), id: z.string().regex(UUID_RE), /** Giữ phần đang soạn khi bản trên máy chủ đã mới hơn. */ content: examContentSchema.optional(), meta: metaInput.optional() }).strict(),
+  /** Một phiên bản đã giao của mình, hoặc đề giáo viên khác đã được duyệt vào kho chung. */
+  z.object({ clientKey: z.string().regex(UUID_RE), from: z.literal("release"), id: z.string().regex(UUID_RE) }).strict(),
   z.object({ clientKey: z.string().regex(UUID_RE), from: z.literal("library"), code: z.string().max(20) }).strict(),
 ]);
 
 export async function copyExam(db: DB, ownerId: string, raw: z.input<typeof copySchema>) {
   const input = copySchema.parse(raw);
   if (input.from === "library") return copyFromLibrary(db, ownerId, input.clientKey, input.code);
+  if (input.from === "release") return copyFromRelease(db, ownerId, input.clientKey, input.id);
   return db.transaction(async (tx) => {
     const t = tx as unknown as DB;
     const src = await ownExam(t, ownerId, input.id, true); // khóa: không để file bị xóa trong lúc nhân bản
@@ -201,6 +225,20 @@ export async function copyExam(db: DB, ownerId: string, raw: z.input<typeof copy
       ...countsOf(content, meta.scale),
     });
     if (made.created && files.length) await tx.insert(teacherExamFiles).values(files.map((f) => ({ ...f, id: ids.get(f.id)!, examId: made.id, extractedFrom: f.extractedFrom ? (ids.get(f.extractedFrom) ?? null) : null })));
+    return made;
+  });
+}
+
+async function copyFromRelease(db: DB, ownerId: string, clientKey: string, releaseId: string) {
+  const r = await releaseForStaff(db, { id: ownerId, role: "TEACHER" }, releaseId);
+  return db.transaction(async (tx) => {
+    const t = tx as unknown as DB;
+    const files = await tx.select().from(teacherExamReleaseFiles).where(eq(teacherExamReleaseFiles.releaseId, releaseId));
+    const ids = new Map(files.map((f) => [f.fileId, randomUUID() as string]));
+    const content = remapFiles(r.content, ids);
+    const meta = releaseMeta(r);
+    const made = await insertOnce(t, ownerId, clientKey, { ...columnsOf({ ...meta, title: `${meta.title} (bản sao)`.slice(-160) }), method: "COPY", content, ...countsOf(content, meta.scale) });
+    if (made.created && files.length) await tx.insert(teacherExamFiles).values(files.map((f) => ({ id: ids.get(f.fileId)!, examId: made.id, role: f.role, name: f.name, mime: f.mime, sizeBytes: f.sizeBytes, sha256: f.sha256, storageKey: f.storageKey })));
     return made;
   });
 }
@@ -244,6 +282,7 @@ async function copyFromLibrary(db: DB, ownerId: string, clientKey: string, code:
       correct: q.answer.correctIndex === undefined ? [] : [q.answer.correctIndex],
       accepted: (q.answer.accepted ?? []).slice(0, 40),
       explanation: [q.explanationVi, q.explanationDetail?.whyCorrect].filter((x, i, a) => x && a.indexOf(x) === i).join("\n").slice(0, 6000),
+      translation: (q.explanationDetail?.translationVi ?? "").slice(0, 3000),
       rubric: (q.rubric ?? "").slice(0, 4000),
       points: q.points,
     });
@@ -365,14 +404,18 @@ async function addFileRow(db: DB, ownerId: string, v: typeof teacherExamFiles.$i
     if (!v.extractedFrom && files.filter((f) => !f.extractedFrom).length >= LIMITS.filesPerExam) throw new ApiError(422, "LIMIT", `Mỗi đề tối đa ${LIMITS.filesPerExam} file.`);
     if (files.reduce((s, f) => s + f.sizeBytes, 0) + v.sizeBytes > LIMITS.perExam) throw new ApiError(422, "LIMIT", `Tổng dung lượng file của một đề tối đa ${fmtSize(LIMITS.perExam)}.`);
     const used = await usedBytes(t, ownerId);
-    if (used + v.sizeBytes > LIMITS.perTeacher) throw new ApiError(422, "QUOTA", `Kho file của thầy cô đã dùng ${fmtSize(used)} trên ${fmtSize(LIMITS.perTeacher)}. Hãy xóa hẳn các đề cũ trong mục “Đã lưu trữ” hoặc bỏ bớt file nghe.`);
+    if (used + v.sizeBytes > LIMITS.perTeacher) throw new ApiError(422, "QUOTA", `Kho file của thầy cô đã dùng ${fmtSize(used)} trên ${fmtSize(LIMITS.perTeacher)}. Hãy xóa hẳn các đề chưa giao trong mục “Đã lưu trữ” hoặc dùng file nghe nhẹ hơn. File của đề đã giao được giữ lại để học sinh và thầy cô xem lại bài.`);
     const [row] = await tx.insert(teacherExamFiles).values(v).returning();
     return row;
   });
 }
 
 async function usedBytes(db: DB, ownerId: string) {
-  const r = await db.execute(sql`select coalesce(sum(size_bytes), 0)::bigint as n from (select distinct on (f.storage_key) f.size_bytes from ${teacherExamFiles} f join ${teacherExams} e on e.id = f.exam_id where e.owner_id = ${ownerId}) x`);
+  const r = await db.execute(sql`select coalesce(sum(size_bytes), 0)::bigint as n from (
+    select distinct on (storage_key) size_bytes from (
+      select f.storage_key, f.size_bytes from ${teacherExamFiles} f join ${teacherExams} e on e.id = f.exam_id where e.owner_id = ${ownerId}
+      union all select rf.storage_key, rf.size_bytes from ${teacherExamReleaseFiles} rf join ${teacherExamReleases} r on r.id = rf.release_id where r.owner_id = ${ownerId}
+    ) u) x`);
   return Number((r.rows[0] as { n: string }).n);
 }
 
@@ -538,7 +581,13 @@ async function keepImages(db: DB, ownerId: string, examId: string, f: ExamFile, 
     }
     const key = `${FILE_FOLDER}/${randomUUID()}.${kind.ext}`;
     await storage().put(key, img.data, kind.mime);
-    const row = await addFileRow(db, ownerId, { examId, role: "IMAGE", name: `${f.id}-${img.id}.${kind.ext}`, mime: kind.mime, sizeBytes: img.data.length, sha256, storageKey: key, extractedFrom: f.id });
+    let row: ExamFile;
+    try {
+      row = await addFileRow(db, ownerId, { examId, role: "IMAGE", name: `${f.id}-${img.id}.${kind.ext}`, mime: kind.mime, sizeBytes: img.data.length, sha256, storageKey: key, extractedFrom: f.id });
+    } catch (e) {
+      await storage().remove(key).catch(() => undefined);
+      throw e;
+    }
     if (row.storageKey !== key) await storage().remove(key).catch(() => undefined);
     out[img.id] = row.id;
   }

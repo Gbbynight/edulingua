@@ -65,6 +65,7 @@ export function mergeWithPrevious(c: ExamContent, id: string): ExamContent {
       correct,
       accepted: [...new Set([...a.accepted, ...b.accepted])].slice(0, 40),
       explanation: text(a.explanation, b.explanation).slice(0, 6000),
+      translation: text(a.translation, b.translation).slice(0, 3000),
       points: a.points === null && b.points === null ? null : (a.points ?? 0) + (b.points ?? 0),
       imageIds: [...new Set([...a.imageIds, ...b.imageIds])].slice(0, 6),
       audioId: a.audioId ?? b.audioId,

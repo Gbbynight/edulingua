@@ -58,6 +58,8 @@ export const questionSchema = z
     /** Các cách trả lời đúng của câu điền / viết lại. */
     accepted: z.array(z.string().max(1000)).max(40).default([]),
     explanation: z.string().max(6000).default(""),
+    /** Dịch nghĩa câu hỏi (bật, tắt riêng khi trình chiếu). */
+    translation: z.string().max(3000).default(""),
     points: z.number().min(0).max(100).nullable().default(null),
     imageIds: z.array(fileId).max(6).default([]),
     audioId: fileId.nullable().default(null),

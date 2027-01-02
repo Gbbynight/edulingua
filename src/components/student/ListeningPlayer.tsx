@@ -3,7 +3,7 @@ import { useRef, useState } from "react";
 import { Headphones, Loader2, Volume2 } from "lucide-react";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
 
-type Props = { attemptId: string; groupId: string; maxPlays: number; initialPlays: number; hasAudioFile: boolean; endpoint?: string };
+type Props = { attemptId: string; groupId: string; /** `null`: nghe không giới hạn. */ maxPlays: number | null; initialPlays: number; hasAudioFile: boolean; endpoint?: string };
 
 type Unfinished = { url: string; at: number };
 /** Lượt đã dùng và chỗ đang nghe dở của từng bài, giữ khi học sinh chuyển sang bài khác rồi quay lại (số lượt vẫn do server quyết định). */
@@ -21,7 +21,7 @@ export function ListeningPlayer({ attemptId, groupId, maxPlays, initialPlays, ha
   const audioRef = useRef<HTMLAudioElement>(null);
   // Lượt nghe chưa xong (mạng lỗi, máy tự dừng): nghe tiếp mà không mất thêm lượt
   const [unfinished, setUnfinished] = useState<Unfinished | null>(() => progress.get(key)?.unfinished ?? null);
-  const left = maxPlays - plays;
+  const left = maxPlays === null ? Infinity : maxPlays - plays;
 
   function speakLines(text: string) {
     return new Promise<void>((resolve) => {
@@ -105,7 +105,7 @@ export function ListeningPlayer({ attemptId, groupId, maxPlays, initialPlays, ha
     <div className="flex flex-col gap-2 rounded-2xl border border-indigo-200 bg-indigo-50 p-4" data-testid="listening-player">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <span className="flex items-center gap-2 text-sm font-bold text-aurora-blue">
-          <Headphones className="h-5 w-5" aria-hidden /> Bài nghe • còn <span data-testid="plays-left">{left}</span>/{maxPlays} lượt
+          <Headphones className="h-5 w-5" aria-hidden /> Bài nghe • {maxPlays === null ? "nghe không giới hạn" : <>còn <span data-testid="plays-left">{left}</span>/{maxPlays} lượt</>}
         </span>
         <button type="button" onClick={play} disabled={state !== "idle" || (left <= 0 && !unfinished)} className="btn-primary px-4 py-2 text-xs">
           {state === "loading" ? <Loader2 className="h-4 w-4 animate-spin" aria-hidden /> : <Volume2 className="h-4 w-4" aria-hidden />}
