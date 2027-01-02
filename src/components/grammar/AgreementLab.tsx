@@ -2,11 +2,12 @@
 import { useRef, useState } from "react";
 import { AGREEMENT, describeWord, ENDS, finderSentence, FINDERS, STARTS, type Choice, type End, type Start } from "@/lib/agreement";
 import { checkNoun, FRONTS, NOUNS, type Front, type Noun } from "@/lib/noun-check";
+import { ORDERS, ORDER_VIEWS, type Order } from "@/lib/inversion";
 import { SpeakButton } from "@/components/student/SpeakButton";
 import { chip, Contrasts, Feedback } from "./PrepositionLab";
 import { SentencePuzzle } from "./SentencePuzzle";
 
-/** Phần đầu mục Lý thuyết: ghép everyone, nobody và kiểm tra danh từ (lớp 7), tìm từ quyết định động từ (lớp 9), cặp đối chiếu. */
+/** Phần đầu mục Lý thuyết: ghép everyone, nobody và kiểm tra danh từ (lớp 7), tìm từ quyết định động từ và đổi trật tự câu (lớp 9), cặp đối chiếu. */
 export function AgreementLab({ id }: { id: string }) {
   const lab = AGREEMENT[id];
   return (
@@ -14,6 +15,7 @@ export function AgreementLab({ id }: { id: string }) {
       {lab.maker && <WordMaker />}
       {lab.finder && <SubjectFinder />}
       {lab.checker && <NounChecker />}
+      {lab.orders && <OrderSwitch />}
       {lab.contrasts && <Contrasts items={lab.contrasts} testId="agreement-contrasts" />}
     </>
   );
@@ -96,6 +98,36 @@ function NounChecker() {
           {x.ok && <SpeakButton text={x.sentence} touch />}
         </div>
         <Feedback ok={x.ok}>{x.why}</Feedback>
+      </div>
+    </div>
+  );
+}
+
+function OrderSwitch() {
+  const [n, setN] = useState(0);
+  const [order, setOrder] = useState<Order>("statement");
+  const x = ORDER_VIEWS[n];
+  const [en, vi] = x[order];
+  const button = (on: boolean) => `min-h-12 rounded-xl px-3 py-1.5 text-center font-bold text-cham ${on ? "bg-hoi" : "bg-white"}`;
+  return (
+    <div className="flex flex-col gap-4 rounded-3xl bg-cham p-4 text-white sm:p-5" data-testid="order-switch">
+      <div>
+        <h3 className="font-headline text-lg font-bold">Đảo ngữ giống trật tự câu hỏi</h3>
+        <p>Em chọn câu, rồi đổi lần lượt ba kiểu để xem từ màu vàng đứng ở đâu. Câu kể không có từ màu vàng thì phải mượn do, does, did.</p>
+      </div>
+      <div className="flex flex-wrap gap-2" role="group" aria-label="Câu có từ nào">
+        {ORDER_VIEWS.map((v, i) => <button key={v.name} type="button" aria-pressed={i === n} onClick={() => setN(i)} className={button(i === n)}>{v.name.startsWith("mượn ") && "mượn "}<span lang="en">{v.name.replace("mượn ", "")}</span></button>)}
+      </div>
+      <div className="grid grid-cols-3 gap-2" role="group" aria-label="Kiểu câu">
+        {ORDERS.map(([id, label]) => <button key={id} type="button" aria-pressed={id === order} onClick={() => setOrder(id)} className={button(id === order)}>{label}</button>)}
+      </div>
+      <div className="flex items-center justify-between gap-3 rounded-2xl bg-cham-2 p-4" aria-live="polite" data-testid="order-view">
+        <p className="min-w-0">
+          <span lang="en" className="text-xl font-semibold">{en.split("*").map((t, i) => (i % 2 ? <b key={i} className="text-lua underline">{t}</b> : t))}</span><br />
+          <span className="text-[#D3DCEC]">{vi}</span><br />
+          <span className="font-semibold">{x.why}</span>
+        </p>
+        <SpeakButton text={en.replaceAll("*", "")} touch />
       </div>
     </div>
   );

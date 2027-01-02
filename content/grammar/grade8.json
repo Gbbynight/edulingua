@@ -533,9 +533,10 @@
   },
   {
    "title": "Các thì",
-   "note": "Nói về thói quen, lịch trình, tương lai và quá khứ",
+   "note": "Nói về thói quen, điều không còn nữa, lịch trình, tương lai và quá khứ",
    "topics": [
     "adverbs-frequency",
+    "negative-words",
     "present-simple-future-schedules",
     "future-simple",
     "past-continuous",
@@ -702,12 +703,33 @@
      {
       "id": "g8-on-tap-3-8",
       "level": "review",
-      "prompt": "Điền dạng đúng của động từ: At that time, my cat (lie) _____ on my bed.",
-      "accept": [
-       "was lying"
+      "prompt": "My grandfather is very old. He _____ drive any more, and he _____ goes out.",
+      "options": [
+       {
+        "id": "A",
+        "text": "can't / hardly never"
+       },
+       {
+        "id": "B",
+        "text": "can / hardly ever"
+       },
+       {
+        "id": "C",
+        "text": "can't / hardly ever"
+       },
+       {
+        "id": "D",
+        "text": "can / hardly never"
+       }
       ],
-      "explain": "My cat là số ít; lie đổi thành lying.",
-      "topic": "past-continuous"
+      "answer": "C",
+      "explain": "Not ... any more: không còn nữa; hardly ever: hầu như không bao giờ.",
+      "why": {
+       "A": "Sau hardly dùng ever, không dùng never.",
+       "B": "Với any more, phía trước cần not: can't.",
+       "D": "Cần can't ... any more; sau hardly dùng ever."
+      },
+      "topic": "negative-words"
      },
      {
       "id": "g8-on-tap-3-9",
@@ -21718,6 +21740,1361 @@
       }
      ]
     }
+   }
+  },
+  {
+   "id": "g8-grammar-28",
+   "slug": "negative-words",
+   "titleVi": "Không còn, hầu như không: no longer, any more, hardly",
+   "titleEn": "No longer, Any more and Hardly",
+   "core": false,
+   "units": [],
+   "goal": "Nói điều không còn đúng nữa bằng no longer, not ... any more; dùng hardly đúng chỗ và chỉ phủ định một lần.",
+   "theory": [
+    {
+     "title": "Không còn nữa: hai cách nói",
+     "items": [
+      "No longer đứng trước động từ thường, sau be, can, will: She no longer sings. She is no longer ill.",
+      "Not ... any more: not đi với trợ động từ hoặc be, any more đứng cuối câu: She doesn't sing any more.",
+      "Hai câu cùng nghĩa. No longer trang trọng hơn. Any longer dùng giống any more: She doesn't sing any longer."
+     ]
+    },
+    {
+     "title": "Hardly: hầu như không",
+     "items": [
+      "Đứng trước động từ thường, sau can, could, be: I hardly know him. I can hardly hear you.",
+      "Barely và scarcely có nghĩa gần giống. Barely thường là “chỉ vừa đủ”: He can barely read.",
+      "Hard là chăm chỉ, vất vả, khác hẳn hardly: He works hard."
+     ]
+    },
+    {
+     "title": "Hardly any, hardly ever",
+     "items": [
+      "Hardly any + danh từ: hầu như không có. There is hardly any sugar.",
+      "Hardly anyone, hardly anything: hầu như không có ai, không có gì.",
+      "Hardly ever: hầu như không bao giờ. He hardly ever cries."
+     ]
+    },
+    {
+     "title": "Một câu chỉ một từ phủ định",
+     "items": [
+      "Hardly, never, nobody, no longer đã có nghĩa phủ định nên không thêm not.",
+      "Không nói I can't hardly see, She doesn't never cry.",
+      "Khi câu đã có not thì dùng any: I don't eat meat any more, không nói no more."
+     ]
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "S + no longer + V",
+     "use": "Động từ ở dạng khẳng định. Với be, can, will: đứng sau các từ này.",
+     "example": "They no longer live here."
+    },
+    {
+     "pattern": "S + trợ động từ + not + V + any more",
+     "use": "Any more đứng cuối câu.",
+     "example": "They don't live here any more."
+    },
+    {
+     "pattern": "S + (can / could) + hardly + V",
+     "use": "Hầu như không, không thêm not.",
+     "example": "She could hardly stand."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Dad *no longer* drives that old car.",
+     "vi": "Bố không còn lái chiếc xe cũ đó nữa."
+    },
+    {
+     "en": "The river is *no longer* clean.",
+     "vi": "Con sông không còn sạch nữa."
+    },
+    {
+     "en": "I *don't* need this coat *any more*.",
+     "vi": "Tôi không cần cái áo khoác này nữa."
+    },
+    {
+     "en": "He *isn't* angry *any more*.",
+     "vi": "Anh ấy không còn giận nữa."
+    },
+    {
+     "en": "The box is so heavy that I can *hardly* lift it.",
+     "vi": "Cái hộp nặng đến mức tôi hầu như không nhấc nổi."
+    },
+    {
+     "en": "There were *hardly any* cars on the road.",
+     "vi": "Trên đường hầu như không có ô tô."
+    },
+    {
+     "en": "Mum *hardly ever* gets angry.",
+     "vi": "Mẹ hầu như không bao giờ giận."
+    },
+    {
+     "en": "*Hardly anyone* came to the meeting.",
+     "vi": "Hầu như không có ai đến cuộc họp."
+    }
+   ],
+   "words": [
+    {
+     "word": "hardly",
+     "ipa": "/ˈhɑːdli/"
+    },
+    {
+     "word": "barely",
+     "ipa": "/ˈbeəli/"
+    },
+    {
+     "word": "scarcely",
+     "ipa": "/ˈskeəsli/"
+    },
+    {
+     "word": "no longer",
+     "ipa": "/nəʊ ˈlɒŋɡə(r)/"
+    },
+    {
+     "word": "any more",
+     "ipa": "/ˌeni ˈmɔː(r)/"
+    },
+    {
+     "word": "rarely",
+     "ipa": "/ˈreəli/"
+    }
+   ],
+   "errors": [
+    {
+     "wrong": "I can't hardly hear you.",
+     "right": "I can hardly hear you.",
+     "why": "Hardly đã có nghĩa phủ định, không thêm not."
+    },
+    {
+     "wrong": "She doesn't no longer work here.",
+     "right": "She no longer works here.",
+     "why": "Đã có no longer thì không dùng doesn't."
+    },
+    {
+     "wrong": "I don't like it no more.",
+     "right": "I don't like it any more.",
+     "why": "Câu đã có don't nên dùng any more."
+    },
+    {
+     "wrong": "He works hardly every day. (chăm chỉ)",
+     "right": "He works hard every day.",
+     "why": "Chăm chỉ là hard; hardly là hầu như không."
+    },
+    {
+     "wrong": "There is hardly no food.",
+     "right": "There is hardly any food.",
+     "why": "Sau hardly dùng any, không dùng no."
+    },
+    {
+     "wrong": "We any more don't play there.",
+     "right": "We don't play there any more.",
+     "why": "Any more đứng cuối câu."
+    }
+   ],
+   "questions": [
+    {
+     "id": "g8-grammar-28-q01",
+     "level": "recognition",
+     "prompt": "My uncle no longer _____ in the city.",
+     "options": [
+      {
+       "id": "A",
+       "text": "works"
+      },
+      {
+       "id": "B",
+       "text": "doesn't work"
+      },
+      {
+       "id": "C",
+       "text": "working"
+      },
+      {
+       "id": "D",
+       "text": "work"
+      }
+     ],
+     "answer": "A",
+     "explain": "No longer (không còn nữa) đi với động từ khẳng định. Đứng trước động từ thường, sau be và can."
+    },
+    {
+     "id": "g8-grammar-28-q02",
+     "level": "recognition",
+     "prompt": "I don't live here _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "some more"
+      },
+      {
+       "id": "B",
+       "text": "no more"
+      },
+      {
+       "id": "C",
+       "text": "any more"
+      },
+      {
+       "id": "D",
+       "text": "no longer"
+      }
+     ],
+     "answer": "C",
+     "explain": "Not đi với trợ động từ hoặc be, any more đứng cuối câu. Câu đã có not thì không dùng no more, no longer."
+    },
+    {
+     "id": "g8-grammar-28-q03",
+     "level": "recognition",
+     "prompt": "It is very dark. I can _____ see the road.",
+     "options": [
+      {
+       "id": "A",
+       "text": "hard"
+      },
+      {
+       "id": "B",
+       "text": "hardly"
+      },
+      {
+       "id": "C",
+       "text": "not hardly"
+      },
+      {
+       "id": "D",
+       "text": "harder"
+      }
+     ],
+     "answer": "B",
+     "explain": "Hardly (hầu như không) đứng trước động từ thường, sau can, could và không đi cùng not. Hard (chăm chỉ) đứng sau động từ."
+    },
+    {
+     "id": "g8-grammar-28-q04",
+     "level": "recognition",
+     "prompt": "There is _____ milk left.",
+     "options": [
+      {
+       "id": "A",
+       "text": "hardly any"
+      },
+      {
+       "id": "B",
+       "text": "not hardly any"
+      },
+      {
+       "id": "C",
+       "text": "hard any"
+      },
+      {
+       "id": "D",
+       "text": "hardly no"
+      }
+     ],
+     "answer": "A",
+     "explain": "Hardly any + danh từ: hầu như không có. Hardly ever: hầu như không bao giờ. Sau hardly dùng any, ever, không dùng no, never."
+    },
+    {
+     "id": "g8-grammar-28-q05",
+     "level": "recognition",
+     "prompt": "He _____ meat.",
+     "options": [
+      {
+       "id": "A",
+       "text": "not never eats"
+      },
+      {
+       "id": "B",
+       "text": "doesn't never eat"
+      },
+      {
+       "id": "C",
+       "text": "never eat"
+      },
+      {
+       "id": "D",
+       "text": "never eats"
+      }
+     ],
+     "answer": "D",
+     "explain": "Một câu chỉ cần một từ phủ định. Đã có never, rarely, hardly, nobody thì động từ ở dạng khẳng định; đã có not thì dùng any."
+    },
+    {
+     "id": "g8-grammar-28-q06",
+     "level": "recognition",
+     "prompt": "She _____ a student.",
+     "options": [
+      {
+       "id": "A",
+       "text": "isn't no longer"
+      },
+      {
+       "id": "B",
+       "text": "is no longer"
+      },
+      {
+       "id": "C",
+       "text": "is no long"
+      },
+      {
+       "id": "D",
+       "text": "no longer isn't"
+      }
+     ],
+     "answer": "B",
+     "explain": "No longer (không còn nữa) đi với động từ khẳng định. Đứng trước động từ thường, sau be và can."
+    },
+    {
+     "id": "g8-grammar-28-q07",
+     "level": "recognition",
+     "prompt": "She _____ work here any more.",
+     "options": [
+      {
+       "id": "A",
+       "text": "not"
+      },
+      {
+       "id": "B",
+       "text": "doesn't"
+      },
+      {
+       "id": "C",
+       "text": "no"
+      },
+      {
+       "id": "D",
+       "text": "isn't"
+      }
+     ],
+     "answer": "B",
+     "explain": "Not đi với trợ động từ hoặc be, any more đứng cuối câu. Câu đã có not thì không dùng no more, no longer."
+    },
+    {
+     "id": "g8-grammar-28-q08",
+     "level": "recognition",
+     "prompt": "He was so tired that he could _____ walk.",
+     "options": [
+      {
+       "id": "A",
+       "text": "hardest"
+      },
+      {
+       "id": "B",
+       "text": "hard"
+      },
+      {
+       "id": "C",
+       "text": "hardly"
+      },
+      {
+       "id": "D",
+       "text": "not hardly"
+      }
+     ],
+     "answer": "C",
+     "explain": "Hardly (hầu như không) đứng trước động từ thường, sau can, could và không đi cùng not. Hard (chăm chỉ) đứng sau động từ."
+    },
+    {
+     "id": "g8-grammar-28-q09",
+     "level": "recognition",
+     "prompt": "My father _____ watches TV.",
+     "options": [
+      {
+       "id": "A",
+       "text": "hardly ever"
+      },
+      {
+       "id": "B",
+       "text": "hardly never"
+      },
+      {
+       "id": "C",
+       "text": "not hardly ever"
+      },
+      {
+       "id": "D",
+       "text": "hard ever"
+      }
+     ],
+     "answer": "A",
+     "explain": "Hardly any + danh từ: hầu như không có. Hardly ever: hầu như không bao giờ. Sau hardly dùng any, ever, không dùng no, never."
+    },
+    {
+     "id": "g8-grammar-28-q10",
+     "level": "recognition",
+     "prompt": "I _____ believe it!",
+     "options": [
+      {
+       "id": "A",
+       "text": "cannot hardly"
+      },
+      {
+       "id": "B",
+       "text": "hardly cannot"
+      },
+      {
+       "id": "C",
+       "text": "can't hardly"
+      },
+      {
+       "id": "D",
+       "text": "can hardly"
+      }
+     ],
+     "answer": "D",
+     "explain": "Một câu chỉ cần một từ phủ định. Đã có never, rarely, hardly, nobody thì động từ ở dạng khẳng định; đã có not thì dùng any."
+    },
+    {
+     "id": "g8-grammar-28-t1",
+     "level": "recognition",
+     "prompt": "Điền một từ có nghĩa “hầu như không”: Please speak up. I can _____ hear you.",
+     "accept": [
+      "hardly",
+      "barely",
+      "scarcely"
+     ],
+     "explain": "Can hardly hear: hầu như không nghe được."
+    },
+    {
+     "id": "g8-grammar-28-q11",
+     "level": "understanding",
+     "prompt": "Câu này sai: “We live no long in that house.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "We no longer live in that house."
+      },
+      {
+       "id": "B",
+       "text": "We no longer lives in that house."
+      },
+      {
+       "id": "C",
+       "text": "We don't no longer live in that house."
+      },
+      {
+       "id": "D",
+       "text": "We live no long in that house."
+      }
+     ],
+     "answer": "A",
+     "explain": "No longer (không còn nữa) đi với động từ khẳng định. Đứng trước động từ thường, sau be và can."
+    },
+    {
+     "id": "g8-grammar-28-q12",
+     "level": "understanding",
+     "prompt": "Câu này sai: “They don't talks to each other any more.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "They no talk to each other any more."
+      },
+      {
+       "id": "B",
+       "text": "They not talk to each other any more."
+      },
+      {
+       "id": "C",
+       "text": "They don't talks to each other any more."
+      },
+      {
+       "id": "D",
+       "text": "They don't talk to each other any more."
+      }
+     ],
+     "answer": "D",
+     "explain": "Not đi với trợ động từ hoặc be, any more đứng cuối câu. Câu đã có not thì không dùng no more, no longer."
+    },
+    {
+     "id": "g8-grammar-28-q13",
+     "level": "understanding",
+     "prompt": "Câu này sai: “We don't hardly know our new neighbours.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "We hardly knows our new neighbours."
+      },
+      {
+       "id": "B",
+       "text": "We hardly know our new neighbours."
+      },
+      {
+       "id": "C",
+       "text": "We hard know our new neighbours."
+      },
+      {
+       "id": "D",
+       "text": "We don't hardly know our new neighbours."
+      }
+     ],
+     "answer": "B",
+     "explain": "Hardly (hầu như không) đứng trước động từ thường, sau can, could và không đi cùng not. Hard (chăm chỉ) đứng sau động từ."
+    },
+    {
+     "id": "g8-grammar-28-q14",
+     "level": "understanding",
+     "prompt": "Câu này sai: “We have hardly none time.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "We have hard any time."
+      },
+      {
+       "id": "B",
+       "text": "We have hardly any time."
+      },
+      {
+       "id": "C",
+       "text": "We have hardly no time."
+      },
+      {
+       "id": "D",
+       "text": "We have hardly none time."
+      }
+     ],
+     "answer": "B",
+     "explain": "Hardly any + danh từ: hầu như không có. Hardly ever: hầu như không bao giờ. Sau hardly dùng any, ever, không dùng no, never."
+    },
+    {
+     "id": "g8-grammar-28-q15",
+     "level": "understanding",
+     "prompt": "Câu này sai: “She not rarely goes out at night.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "She doesn't rarely goes out at night."
+      },
+      {
+       "id": "B",
+       "text": "She rarely go out at night."
+      },
+      {
+       "id": "C",
+       "text": "She not rarely goes out at night."
+      },
+      {
+       "id": "D",
+       "text": "She rarely goes out at night."
+      }
+     ],
+     "answer": "D",
+     "explain": "Một câu chỉ cần một từ phủ định. Đã có never, rarely, hardly, nobody thì động từ ở dạng khẳng định; đã có not thì dùng any."
+    },
+    {
+     "id": "g8-grammar-28-q16",
+     "level": "understanding",
+     "prompt": "Câu này sai: “He can no long run fast.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "He can no longer run fast."
+      },
+      {
+       "id": "B",
+       "text": "He can no long run fast."
+      },
+      {
+       "id": "C",
+       "text": "He no longer can't run fast."
+      },
+      {
+       "id": "D",
+       "text": "He can't no longer run fast."
+      }
+     ],
+     "answer": "A",
+     "explain": "No longer (không còn nữa) đi với động từ khẳng định. Đứng trước động từ thường, sau be và can."
+    },
+    {
+     "id": "g8-grammar-28-q17",
+     "level": "understanding",
+     "prompt": "Câu này sai: “He isn't a child some more.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "He isn't a child some more."
+      },
+      {
+       "id": "B",
+       "text": "He isn't a child no more."
+      },
+      {
+       "id": "C",
+       "text": "He isn't a child any more."
+      },
+      {
+       "id": "D",
+       "text": "He isn't a child no longer."
+      }
+     ],
+     "answer": "C",
+     "explain": "Not đi với trợ động từ hoặc be, any more đứng cuối câu. Câu đã có not thì không dùng no more, no longer."
+    },
+    {
+     "id": "g8-grammar-28-q18",
+     "level": "understanding",
+     "prompt": "Câu này sai: “She spoke so quietly that I couldn't hardly hear her.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "She spoke so quietly that I could hardly hear her."
+      },
+      {
+       "id": "B",
+       "text": "She spoke so quietly that I couldn't hardly hear her."
+      },
+      {
+       "id": "C",
+       "text": "She spoke so quietly that I hardly couldn't hear her."
+      },
+      {
+       "id": "D",
+       "text": "She spoke so quietly that I could hard hear her."
+      }
+     ],
+     "answer": "A",
+     "explain": "Hardly (hầu như không) đứng trước động từ thường, sau can, could và không đi cùng not. Hard (chăm chỉ) đứng sau động từ."
+    },
+    {
+     "id": "g8-grammar-28-q19",
+     "level": "understanding",
+     "prompt": "Câu này sai: “It doesn't hardly ever snows here.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "It doesn't hardly ever snows here."
+      },
+      {
+       "id": "B",
+       "text": "It hard ever snows here."
+      },
+      {
+       "id": "C",
+       "text": "It hardly ever snows here."
+      },
+      {
+       "id": "D",
+       "text": "It hardly never snows here."
+      }
+     ],
+     "answer": "C",
+     "explain": "Hardly any + danh từ: hầu như không có. Hardly ever: hầu như không bao giờ. Sau hardly dùng any, ever, không dùng no, never."
+    },
+    {
+     "id": "g8-grammar-28-q20",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Nobody doesn't knows his real name.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Nobody doesn't knows his real name."
+      },
+      {
+       "id": "B",
+       "text": "Nobody don't know his real name."
+      },
+      {
+       "id": "C",
+       "text": "Nobody knows his real name."
+      },
+      {
+       "id": "D",
+       "text": "Nobody not knows his real name."
+      }
+     ],
+     "answer": "C",
+     "explain": "Một câu chỉ cần một từ phủ định. Đã có never, rarely, hardly, nobody thì động từ ở dạng khẳng định; đã có not thì dùng any."
+    },
+    {
+     "id": "g8-grammar-28-t2",
+     "level": "understanding",
+     "prompt": "Viết lại câu, giữ nguyên nghĩa: She no longer lives in Hue. → She doesn't live in Hue _____.",
+     "accept": [
+      "any more",
+      "anymore",
+      "any longer"
+     ],
+     "explain": "No longer bằng nghĩa với not ... any more."
+    },
+    {
+     "id": "g8-grammar-28-q21",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Cửa hàng này không còn bán sách nữa.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "This shop no longer sell books."
+      },
+      {
+       "id": "B",
+       "text": "This shop doesn't no longer sell books."
+      },
+      {
+       "id": "C",
+       "text": "This shop no longer doesn't sell books."
+      },
+      {
+       "id": "D",
+       "text": "This shop no longer sells books."
+      }
+     ],
+     "answer": "D",
+     "explain": "No longer (không còn nữa) đi với động từ khẳng định. Đứng trước động từ thường, sau be và can."
+    },
+    {
+     "id": "g8-grammar-28-q22",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Chúng tôi không dùng túi ni lông nữa.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "We don't use plastic bags no more."
+      },
+      {
+       "id": "B",
+       "text": "We don't any more use plastic bags."
+      },
+      {
+       "id": "C",
+       "text": "We don't use plastic bags any more."
+      },
+      {
+       "id": "D",
+       "text": "We use plastic bags any more."
+      }
+     ],
+     "answer": "C",
+     "explain": "Not đi với trợ động từ hoặc be, any more đứng cuối câu. Câu đã có not thì không dùng no more, no longer."
+    },
+    {
+     "id": "g8-grammar-28-q23",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Tôi hầu như không hiểu bài này.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I hardly understand this lesson."
+      },
+      {
+       "id": "B",
+       "text": "I hardly understands this lesson."
+      },
+      {
+       "id": "C",
+       "text": "I don't hardly understand this lesson."
+      },
+      {
+       "id": "D",
+       "text": "I hard understand this lesson."
+      }
+     ],
+     "answer": "A",
+     "explain": "Hardly (hầu như không) đứng trước động từ thường, sau can, could và không đi cùng not. Hard (chăm chỉ) đứng sau động từ."
+    },
+    {
+     "id": "g8-grammar-28-q24",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Lúc đó hầu như không có ai ở công viên.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "There was hardly no one in the park."
+      },
+      {
+       "id": "B",
+       "text": "There was hardly someone in the park."
+      },
+      {
+       "id": "C",
+       "text": "There was not hardly anyone in the park."
+      },
+      {
+       "id": "D",
+       "text": "There was hardly anyone in the park."
+      }
+     ],
+     "answer": "D",
+     "explain": "Hardly any + danh từ: hầu như không có. Hardly ever: hầu như không bao giờ. Sau hardly dùng any, ever, không dùng no, never."
+    },
+    {
+     "id": "g8-grammar-28-q25",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Tôi chưa bao giờ gặp cô ấy.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I have never met her."
+      },
+      {
+       "id": "B",
+       "text": "I have never not met her."
+      },
+      {
+       "id": "C",
+       "text": "I have never meet her."
+      },
+      {
+       "id": "D",
+       "text": "I have not never met her."
+      }
+     ],
+     "answer": "A",
+     "explain": "Một câu chỉ cần một từ phủ định. Đã có never, rarely, hardly, nobody thì động từ ở dạng khẳng định; đã có not thì dùng any."
+    },
+    {
+     "id": "g8-grammar-28-q26",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Họ không còn là bạn nữa.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "They no longer aren't friends."
+      },
+      {
+       "id": "B",
+       "text": "They are no longer friends."
+      },
+      {
+       "id": "C",
+       "text": "They aren't no longer friends."
+      },
+      {
+       "id": "D",
+       "text": "They are no long friends."
+      }
+     ],
+     "answer": "B",
+     "explain": "No longer (không còn nữa) đi với động từ khẳng định. Đứng trước động từ thường, sau be và can."
+    },
+    {
+     "id": "g8-grammar-28-q27",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Trời không còn mưa nữa.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "It is raining any more."
+      },
+      {
+       "id": "B",
+       "text": "It isn't raining no more."
+      },
+      {
+       "id": "C",
+       "text": "It doesn't raining any more."
+      },
+      {
+       "id": "D",
+       "text": "It isn't raining any more."
+      }
+     ],
+     "answer": "D",
+     "explain": "Not đi với trợ động từ hoặc be, any more đứng cuối câu. Câu đã có not thì không dùng no more, no longer."
+    },
+    {
+     "id": "g8-grammar-28-q28",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Anh ấy học rất chăm.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "He studies very harder."
+      },
+      {
+       "id": "B",
+       "text": "He studies very hard."
+      },
+      {
+       "id": "C",
+       "text": "He studies very hardness."
+      },
+      {
+       "id": "D",
+       "text": "He studies very hardly."
+      }
+     ],
+     "answer": "B",
+     "explain": "Hardly (hầu như không) đứng trước động từ thường, sau can, could và không đi cùng not. Hard (chăm chỉ) đứng sau động từ."
+    },
+    {
+     "id": "g8-grammar-28-q29",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Bà tôi hầu như không bao giờ ốm.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My grandmother is ever hardly ill."
+      },
+      {
+       "id": "B",
+       "text": "My grandmother is hardly never ill."
+      },
+      {
+       "id": "C",
+       "text": "My grandmother is hardly ever ill."
+      },
+      {
+       "id": "D",
+       "text": "My grandmother is not hardly ever ill."
+      }
+     ],
+     "answer": "C",
+     "explain": "Hardly any + danh từ: hầu như không có. Hardly ever: hầu như không bao giờ. Sau hardly dùng any, ever, không dùng no, never."
+    },
+    {
+     "id": "g8-grammar-28-q30",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Không còn ai sống ở làng này nữa.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Nobody lives in this village no more."
+      },
+      {
+       "id": "B",
+       "text": "Nobody lives in this village no longer."
+      },
+      {
+       "id": "C",
+       "text": "Nobody lives in this village any more."
+      },
+      {
+       "id": "D",
+       "text": "Nobody lives in this village some more."
+      }
+     ],
+     "answer": "C",
+     "explain": "Một câu chỉ cần một từ phủ định. Đã có never, rarely, hardly, nobody thì động từ ở dạng khẳng định; đã có not thì dùng any."
+    },
+    {
+     "id": "g8-grammar-28-t3",
+     "level": "application",
+     "prompt": "Viết lại câu, giữ nguyên nghĩa: They don't sell bread here any more. → They no longer _____ here.",
+     "accept": [
+      "sell bread"
+     ],
+     "explain": "Sau no longer, động từ ở dạng khẳng định."
+    },
+    {
+     "id": "g8-grammar-28-m01",
+     "level": "test",
+     "prompt": "The old bridge _____ safe.",
+     "options": [
+      {
+       "id": "A",
+       "text": "no longer are"
+      },
+      {
+       "id": "B",
+       "text": "is no long"
+      },
+      {
+       "id": "C",
+       "text": "is no longer"
+      },
+      {
+       "id": "D",
+       "text": "isn't no longer"
+      }
+     ],
+     "answer": "C",
+     "explain": "No longer (không còn nữa) đi với động từ khẳng định. Đứng trước động từ thường, sau be và can.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-28-m02",
+     "level": "test",
+     "prompt": "My grandfather can't drive _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "some more"
+      },
+      {
+       "id": "B",
+       "text": "any more"
+      },
+      {
+       "id": "C",
+       "text": "no more"
+      },
+      {
+       "id": "D",
+       "text": "no longer"
+      }
+     ],
+     "answer": "B",
+     "explain": "Not đi với trợ động từ hoặc be, any more đứng cuối câu. Câu đã có not thì không dùng no more, no longer.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-28-m03",
+     "level": "test",
+     "prompt": "The music was so loud that we could _____ talk.",
+     "options": [
+      {
+       "id": "A",
+       "text": "hardly"
+      },
+      {
+       "id": "B",
+       "text": "hard"
+      },
+      {
+       "id": "C",
+       "text": "not hardly"
+      },
+      {
+       "id": "D",
+       "text": "harder"
+      }
+     ],
+     "answer": "A",
+     "explain": "Hardly (hầu như không) đứng trước động từ thường, sau can, could và không đi cùng not. Hard (chăm chỉ) đứng sau động từ.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-28-m04",
+     "level": "test",
+     "prompt": "I was ill, so I ate _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "hardly something"
+      },
+      {
+       "id": "B",
+       "text": "hard anything"
+      },
+      {
+       "id": "C",
+       "text": "hardly anything"
+      },
+      {
+       "id": "D",
+       "text": "hardly nothing"
+      }
+     ],
+     "answer": "C",
+     "explain": "Hardly any + danh từ: hầu như không có. Hardly ever: hầu như không bao giờ. Sau hardly dùng any, ever, không dùng no, never.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-28-m05",
+     "level": "test",
+     "prompt": "We _____ them now.",
+     "options": [
+      {
+       "id": "A",
+       "text": "hardly never see"
+      },
+      {
+       "id": "B",
+       "text": "hardly ever see"
+      },
+      {
+       "id": "C",
+       "text": "don't hardly ever see"
+      },
+      {
+       "id": "D",
+       "text": "hardly ever sees"
+      }
+     ],
+     "answer": "B",
+     "explain": "Một câu chỉ cần một từ phủ định. Đã có never, rarely, hardly, nobody thì động từ ở dạng khẳng định; đã có not thì dùng any.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-28-m06",
+     "level": "test",
+     "prompt": "Câu này sai: “My sister doesn't no longer play the piano.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "My sister no longer play the piano."
+      },
+      {
+       "id": "B",
+       "text": "My sister doesn't no longer play the piano."
+      },
+      {
+       "id": "C",
+       "text": "My sister plays no long the piano."
+      },
+      {
+       "id": "D",
+       "text": "My sister no longer plays the piano."
+      }
+     ],
+     "answer": "D",
+     "explain": "No longer (không còn nữa) đi với động từ khẳng định. Đứng trước động từ thường, sau be và can.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-28-m07",
+     "level": "test",
+     "prompt": "Câu này sai: “Nam no plays chess any more.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Nam doesn't plays chess any more."
+      },
+      {
+       "id": "B",
+       "text": "Nam no plays chess any more."
+      },
+      {
+       "id": "C",
+       "text": "Nam not plays chess any more."
+      },
+      {
+       "id": "D",
+       "text": "Nam doesn't play chess any more."
+      }
+     ],
+     "answer": "D",
+     "explain": "Not đi với trợ động từ hoặc be, any more đứng cuối câu. Câu đã có not thì không dùng no more, no longer.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-28-m08",
+     "level": "test",
+     "prompt": "Câu này sai: “The baby can't hardly walk.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The baby can hard walk."
+      },
+      {
+       "id": "B",
+       "text": "The baby can't hardly walk."
+      },
+      {
+       "id": "C",
+       "text": "The baby hardly can't walk."
+      },
+      {
+       "id": "D",
+       "text": "The baby can hardly walk."
+      }
+     ],
+     "answer": "D",
+     "explain": "Hardly (hầu như không) đứng trước động từ thường, sau can, could và không đi cùng not. Hard (chăm chỉ) đứng sau động từ.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-28-m09",
+     "level": "test",
+     "prompt": "Câu này sai: “There are hardly none trees in this street.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "There are hardly no trees in this street."
+      },
+      {
+       "id": "B",
+       "text": "There are hardly none trees in this street."
+      },
+      {
+       "id": "C",
+       "text": "There are hardly any trees in this street."
+      },
+      {
+       "id": "D",
+       "text": "There are hard any trees in this street."
+      }
+     ],
+     "answer": "C",
+     "explain": "Hardly any + danh từ: hầu như không có. Hardly ever: hầu như không bao giờ. Sau hardly dùng any, ever, không dùng no, never.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-28-m10",
+     "level": "test",
+     "prompt": "Câu này sai: “I have no money, so I can't buy nothings.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "I have no money, so I can't buy anything."
+      },
+      {
+       "id": "B",
+       "text": "I have no money, so I can't buy no thing."
+      },
+      {
+       "id": "C",
+       "text": "I have no money, so I can't buy nothings."
+      },
+      {
+       "id": "D",
+       "text": "I have no money, so I can't buy nothing."
+      }
+     ],
+     "answer": "A",
+     "explain": "Một câu chỉ cần một từ phủ định. Đã có never, rarely, hardly, nobody thì động từ ở dạng khẳng định; đã có not thì dùng any.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-28-m11",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Tôi không còn sợ bóng tối nữa.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I no longer am not afraid of the dark."
+      },
+      {
+       "id": "B",
+       "text": "I am no longer afraid of the dark."
+      },
+      {
+       "id": "C",
+       "text": "I am not no longer afraid of the dark."
+      },
+      {
+       "id": "D",
+       "text": "I am no long afraid of the dark."
+      }
+     ],
+     "answer": "B",
+     "explain": "No longer (không còn nữa) đi với động từ khẳng định. Đứng trước động từ thường, sau be và can.",
+     "of": "application"
+    },
+    {
+     "id": "g8-grammar-28-m12",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Tôi không thích trò chơi này nữa.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I like this game any more."
+      },
+      {
+       "id": "B",
+       "text": "I don't like this game no more."
+      },
+      {
+       "id": "C",
+       "text": "I don't like this game any more."
+      },
+      {
+       "id": "D",
+       "text": "I don't like any more this game."
+      }
+     ],
+     "answer": "C",
+     "explain": "Not đi với trợ động từ hoặc be, any more đứng cuối câu. Câu đã có not thì không dùng no more, no longer.",
+     "of": "application"
+    },
+    {
+     "id": "g8-grammar-28-m13",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Sáng nay cô ấy hầu như không ăn gì.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "She hard ate anything this morning."
+      },
+      {
+       "id": "B",
+       "text": "She hardly didn't eat anything this morning."
+      },
+      {
+       "id": "C",
+       "text": "She didn't hardly eat anything this morning."
+      },
+      {
+       "id": "D",
+       "text": "She hardly ate anything this morning."
+      }
+     ],
+     "answer": "D",
+     "explain": "Hardly (hầu như không) đứng trước động từ thường, sau can, could và không đi cùng not. Hard (chăm chỉ) đứng sau động từ.",
+     "of": "application"
+    },
+    {
+     "id": "g8-grammar-28-m14",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Họ hầu như không bao giờ cãi nhau.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "They hardly ever argue."
+      },
+      {
+       "id": "B",
+       "text": "They hardly ever argues."
+      },
+      {
+       "id": "C",
+       "text": "They hardly never argue."
+      },
+      {
+       "id": "D",
+       "text": "They don't hardly ever argue."
+      }
+     ],
+     "answer": "A",
+     "explain": "Hardly any + danh từ: hầu như không có. Hardly ever: hầu như không bao giờ. Sau hardly dùng any, ever, không dùng no, never.",
+     "of": "application"
+    },
+    {
+     "id": "g8-grammar-28-m15",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Cậu ấy không bao giờ nói dối.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "He never tells lies."
+      },
+      {
+       "id": "B",
+       "text": "He doesn't never tell lies."
+      },
+      {
+       "id": "C",
+       "text": "He never doesn't tell lies."
+      },
+      {
+       "id": "D",
+       "text": "He never tell lies."
+      }
+     ],
+     "answer": "A",
+     "explain": "Một câu chỉ cần một từ phủ định. Đã có never, rarely, hardly, nobody thì động từ ở dạng khẳng định; đã có not thì dùng any.",
+     "of": "application"
+    }
+   ],
+   "map": {
+    "title": "Muốn nói “không”, em chọn từ nào?",
+    "branches": [
+     {
+      "when": "Trước đây có, nay không còn",
+      "use": "no longer + động từ khẳng định",
+      "example": "I no longer play here."
+     },
+     {
+      "when": "Cũng nghĩa đó, nói thường ngày",
+      "use": "not ... any more",
+      "example": "I don't play here any more."
+     },
+     {
+      "when": "Hầu như không",
+      "use": "hardly + động từ khẳng định",
+      "example": "I can hardly see."
+     },
+     {
+      "when": "Hầu như không có",
+      "use": "hardly any + danh từ",
+      "example": "hardly any water"
+     },
+     {
+      "when": "Hầu như không bao giờ",
+      "use": "hardly ever",
+      "example": "It hardly ever rains."
+     }
+    ]
    }
   },
   {

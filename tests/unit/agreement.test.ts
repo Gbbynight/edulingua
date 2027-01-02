@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { AGREEMENT, describeWord, ENDS, finderSentence, FINDERS, STARTS } from "@/lib/agreement";
 import { checkPuzzle } from "@/lib/comparison";
+import { ORDER_VIEWS, ORDERS } from "@/lib/inversion";
 import { checkNoun, FRONTS, NOUNS, type Noun } from "@/lib/noun-check";
 import { isChoice, normalizeAnswer, type GrammarBook } from "@/lib/grammar";
 import grade6 from "../../content/grammar/grade6.json";
@@ -28,6 +29,16 @@ describe("hòa hợp chủ ngữ – động từ, danh từ ghép, nối câu",
     const ok = FRONTS.flatMap((f) => (Object.keys(NOUNS) as Noun[]).flatMap((n) => [false, true].map((s) => checkNoun(f, n, s)))).filter((x) => x.ok).map((x) => x.sentence);
     expect(ok.sort()).toEqual(["I need a book.", "I need books.", "I need money.", "I need my book.", "I need my books.", "I need my money.", "I need the book.", "I need the books.", "I need the money.", "I need these books.", "I need this book.", "I need this money."].sort());
   });
+  it("ba trật tự câu: câu hỏi và đảo ngữ cùng một trợ động từ, đứng ngay trước chủ ngữ", () => {
+    for (const x of ORDER_VIEWS) {
+      for (const [k] of ORDERS) expect([1, 3], x[k][0]).toContain(x[k][0].split("*").length);
+      const aux = (s: string) => s.split("*")[1].toLowerCase();
+      expect(aux(x.question[0])).toBe(aux(x.inversion[0]));
+      expect(x.question[0]).toMatch(/^\*.+\?$/);
+      expect(x.inversion[0]).toMatch(/\b(nor|Never|Rarely|Not only) \*/);
+      expect(x.inversion[0]).toMatch(/\.$/);
+    }
+  });
   it("tìm từ quyết định: chỉ neither ... nor chia theo phần sau", () => {
     for (const x of FINDERS) {
       expect(x.parts).toHaveLength(2);
@@ -44,7 +55,7 @@ describe("hòa hợp chủ ngữ – động từ, danh từ ghép, nối câu",
     });
     expect(at.filter((i) => i === 0).length).toBeGreaterThanOrEqual(2);
     expect(at.filter((i) => i === 1).length).toBeGreaterThanOrEqual(2);
-    for (const s of (lab.contrasts ?? []).flatMap((c) => [c.a.en, c.b.en])) expect(s.split("*"), s).toHaveLength(3);
+    for (const s of (lab.contrasts ?? []).flatMap((c) => [c.a.en, c.b.en])) expect([3, 5], s).toContain(s.split("*").length);
   });
   it.each(labs.flatMap(([key, l]) => l.puzzles.map((p) => [`${key}: ${p.vi}`, p] as const)))("%s: mảnh ghép = đáp án + một từ bẫy", (_, p) => {
     expect([...p.tiles].sort()).toEqual([...p.answer, p.trap].sort());
