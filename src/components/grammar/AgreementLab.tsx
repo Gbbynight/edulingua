@@ -1,17 +1,19 @@
 "use client";
 import { useRef, useState } from "react";
 import { AGREEMENT, describeWord, ENDS, finderSentence, FINDERS, STARTS, type Choice, type End, type Start } from "@/lib/agreement";
+import { checkNoun, FRONTS, NOUNS, type Front, type Noun } from "@/lib/noun-check";
 import { SpeakButton } from "@/components/student/SpeakButton";
 import { chip, Contrasts, Feedback } from "./PrepositionLab";
 import { SentencePuzzle } from "./SentencePuzzle";
 
-/** Phần đầu mục Lý thuyết: ghép everyone, nobody (lớp 7), tìm từ quyết định động từ (lớp 9), cặp đối chiếu. */
+/** Phần đầu mục Lý thuyết: ghép everyone, nobody và kiểm tra danh từ (lớp 7), tìm từ quyết định động từ (lớp 9), cặp đối chiếu. */
 export function AgreementLab({ id }: { id: string }) {
   const lab = AGREEMENT[id];
   return (
     <>
       {lab.maker && <WordMaker />}
       {lab.finder && <SubjectFinder />}
+      {lab.checker && <NounChecker />}
       {lab.contrasts && <Contrasts items={lab.contrasts} testId="agreement-contrasts" />}
     </>
   );
@@ -54,6 +56,47 @@ function WordMaker() {
         <SpeakButton text={x.sentence} touch />
       </div>
       <p className="font-semibold text-lua">Cả 12 từ đều đi với động từ số ít: is, was, has, likes.</p>
+    </div>
+  );
+}
+
+function NounChecker() {
+  const [front, setFront] = useState<Front>("");
+  const [noun, setNoun] = useState<Noun>("book");
+  const [plural, setPlural] = useState(false);
+  const x = checkNoun(front, noun, plural);
+  const button = (on: boolean) => `min-h-12 rounded-xl px-2 py-1.5 text-center text-lg font-bold text-cham ${on ? "bg-hoi" : "bg-white"}`;
+  return (
+    <div className="flex flex-col gap-4 rounded-3xl bg-cham p-4 text-white sm:p-5" data-testid="noun-checker">
+      <div>
+        <h3 className="font-headline text-lg font-bold">Nhìn trước, ngó sau</h3>
+        <p>Em chọn từ đứng trước, danh từ và đuôi, rồi xem câu đã đúng chưa.</p>
+      </div>
+      <div className="flex flex-col gap-2">
+        <p className="font-semibold" id="nc-noun">Danh từ</p>
+        <div className="grid grid-cols-2 gap-2" role="group" aria-labelledby="nc-noun">
+          {(Object.keys(NOUNS) as Noun[]).map((n) => <button key={n} type="button" aria-pressed={n === noun} onClick={() => setNoun(n)} className={button(n === noun)}><span lang="en">{n}</span><span className="block text-sm font-semibold">{NOUNS[n].vi}</span></button>)}
+        </div>
+      </div>
+      <div className="flex flex-col gap-2">
+        <p className="font-semibold" id="nc-front">Nhìn trước</p>
+        <div className="grid grid-cols-3 gap-2 sm:grid-cols-6" role="group" aria-labelledby="nc-front">
+          {FRONTS.map((f) => <button key={f} type="button" lang={f ? "en" : "vi"} aria-pressed={f === front} onClick={() => setFront(f)} className={button(f === front)}>{f || "trống"}</button>)}
+        </div>
+      </div>
+      <div className="flex flex-col gap-2">
+        <p className="font-semibold" id="nc-end">Ngó sau</p>
+        <div className="grid grid-cols-2 gap-2" role="group" aria-labelledby="nc-end">
+          {[false, true].map((v) => <button key={String(v)} type="button" aria-pressed={v === plural} onClick={() => setPlural(v)} className={button(v === plural)}>{v ? "có -s" : "không có -s"}</button>)}
+        </div>
+      </div>
+      <div aria-live="polite" data-testid="noun-verdict" className="flex flex-col gap-3">
+        <div className="flex min-h-12 items-center justify-between gap-3">
+          <p lang="en" className="font-headline text-2xl font-bold text-lua">{x.sentence}</p>
+          {x.ok && <SpeakButton text={x.sentence} touch />}
+        </div>
+        <Feedback ok={x.ok}>{x.why}</Feedback>
+      </div>
     </div>
   );
 }
