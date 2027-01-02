@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## [0.37.1] – 02/01/2027 – Hộp hỏi nộp bài luôn hiện trước mắt học sinh
+- Bài thầy cô giao: bấm **Nộp bài** khi đang ở cuối trang thì hộp hỏi nộp bài hiện ngay dưới thanh đầu trang. Trước đây hộp nằm khuất trên đầu trang nên em tưởng nút không chạy.
+
 ## [0.37.0] – 02/01/2027 – Giao đề giáo viên soạn, chấm điểm, trình chiếu, kho đề chung; Đăng đề dành cho giáo viên
 ### Giao đề giáo viên soạn, chấm điểm, trình chiếu, kho đề chung
 - Giáo viên giao đề mình soạn cho một hoặc nhiều lớp, kiểu Tự luyện hoặc Kiểm tra: đặt thời gian, số lượt, giờ mở, hạn nộp, đảo câu, đảo phương án và lúc công bố đáp án. Đổi hạn, thu bài, mở lại bài khi cần.
