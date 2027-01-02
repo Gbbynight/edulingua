@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## [0.41.0] – 02/01/2027 – AI hỗ trợ giáo viên soạn đề
+- Trang soạn đề có phần “AI hỗ trợ soạn đề”: soát toàn bộ đề, bổ sung đáp án, viết lời giải chi tiết, gợi ý bài mẫu và tiêu chí chấm, nhận diện lại cấu trúc đề.
+- AI khác đáp án của giáo viên thì hiện cả hai kèm lý do để giáo viên chọn. AI không tự sửa đề.
+- “AI tạo đề tương tự”: lập bản nháp mới cùng khung, AI soạn nội dung mới cho cả đề, một phần hoặc một câu; báo chỗ trùng chữ với đề gốc và các đề đang có. Còn câu nguyên văn thì chưa giao được.
+- Hiện số câu và chi phí dự kiến trước khi chạy, có tiến trình, làm tiếp được khi lỗi. Chặn chi phí ở mức 20 đô mỗi tháng cho cả trường.
+- Có migration `0020_teacher_exam_ai` (thêm 2 bảng): chạy `docs/sql/nang-cap-0020.sql` trước khi đưa lên web. Không cần `db:update-content`. Cần khóa AI trong biến môi trường; chưa có khóa thì phần AI báo chưa bật, các chức năng khác như cũ.
+
 ## [0.40.0] – 02/01/2027 – Ngữ pháp – đảo ngữ lớp 9 và no longer, any more, hardly lớp 8
 - Lớp 9, chuyên đề mới: Đảo ngữ với nor, never, not only, hardly. Có khung đổi một câu qua ba kiểu (câu kể, câu hỏi, đảo ngữ) để thấy trợ động từ đứng ở đâu.
 - Lớp 8, chuyên đề mới: Không còn, hầu như không. Phân biệt no longer và not ... any more, hard và hardly, hardly any và hardly ever; chỉ phủ định một lần.

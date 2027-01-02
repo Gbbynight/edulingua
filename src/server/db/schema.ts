@@ -16,6 +16,7 @@ import {
   real,
 } from "drizzle-orm/pg-core";
 import { sql } from "drizzle-orm";
+import type { Payload as AiPayload } from "@/lib/teacher-exam/ai/model";
 import type { PronunciationResult } from "@/lib/pronunciation";
 import type { RetellRubric, StoryExerciseResult, StoryExercises } from "@/lib/story-exercises";
 import type { Answers, ItemResult, LessonContent } from "@/lib/lessons";
@@ -846,7 +847,7 @@ export const teacherExams = pgTable(
     durationMinutes: smallint("duration_minutes"),
     scale: real("scale").notNull().default(10),
     schoolYear: varchar("school_year", { length: 9 }),
-    /** WORD | PASTE | MANUAL | COPY */
+    /** WORD | PASTE | MANUAL | COPY | AI */
     method: varchar("method", { length: 10 }).notNull(),
     status: contentStatusEnum("status").notNull().default("DRAFT"),
     content: jsonb("content").$type<ExamContent>().notNull().default({ groups: [], notes: [] }),
@@ -1020,4 +1021,55 @@ export const teacherExamRecordings = pgTable(
     createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
   },
   (t) => [uniqueIndex("teacher_exam_recordings_uq").on(t.submissionId, t.questionId)],
+);
+
+// ---------- AI hỗ trợ giáo viên soạn đề (Giai đoạn 4) ----------
+
+/**
+ * Nhật ký từng lần gọi AI, cũng là sổ giữ chỗ ngân sách: dòng RESERVED giữ số tiền tối đa của lượt gọi,
+ * gọi xong đổi thành DONE/FAILED với số tiền thật. Tổng tháng không bao giờ vượt trần.
+ */
+export const aiUsage = pgTable(
+  "ai_usage",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    userId: uuid("user_id").references(() => users.id, { onDelete: "set null" }),
+    examId: uuid("exam_id").references(() => teacherExams.id, { onDelete: "set null" }),
+    task: varchar("task", { length: 12 }).notNull(),
+    model: varchar("model", { length: 60 }).notNull(),
+    /** Cùng một việc đang chạy thì không gọi thêm lần nữa. */
+    requestKey: varchar("request_key", { length: 64 }).notNull(),
+    /** RESERVED | DONE | FAILED */
+    state: varchar("state", { length: 10 }).notNull().default("RESERVED"),
+    items: smallint("items").notNull().default(0),
+    /** Phần triệu đô la: tiền đang giữ (RESERVED) hoặc tiền đã tiêu. */
+    costMicros: integer("cost_micros").notNull(),
+    inputTokens: integer("input_tokens").notNull().default(0),
+    outputTokens: integer("output_tokens").notNull().default(0),
+    error: varchar("error", { length: 40 }),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+    finishedAt: timestamp("finished_at", { withTimezone: true }),
+  },
+  (t) => [index("ai_usage_created_idx").on(t.createdAt), index("ai_usage_user_idx").on(t.userId, t.createdAt)],
+);
+
+/** Gợi ý của AI chờ giáo viên duyệt. Không bao giờ tự vào đề; học sinh không có đường nào đọc bảng này. */
+export const teacherExamSuggestions = pgTable(
+  "teacher_exam_suggestions",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    examId: uuid("exam_id").notNull().references(() => teacherExams.id, { onDelete: "cascade" }),
+    /** Mã câu (hoặc câu đầu của cụm viết lại, hoặc khúc bản gốc c0, c1…). */
+    target: varchar("target", { length: 40 }).notNull(),
+    /** SOLVE | EXPLAIN | OPEN | NEW | STRUCT */
+    kind: varchar("kind", { length: 10 }).notNull(),
+    /** Dấu vân tay nội dung lúc hỏi AI: chưa đổi thì dùng lại, không trả tiền lần hai. */
+    hash: varchar("hash", { length: 64 }).notNull(),
+    /** PENDING | ACCEPTED | REJECTED */
+    state: varchar("state", { length: 10 }).notNull().default("PENDING"),
+    payload: jsonb("payload").$type<AiPayload[keyof AiPayload]>().notNull(),
+    model: varchar("model", { length: 60 }).notNull(),
+    ...timestamps,
+  },
+  (t) => [uniqueIndex("teacher_exam_suggestions_uq").on(t.examId, t.target, t.kind)],
 );

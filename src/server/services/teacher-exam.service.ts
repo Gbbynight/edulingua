@@ -88,7 +88,7 @@ export async function getExam(db: DB, ownerId: string, id: string): Promise<Exam
 
 // ---------- Tạo, lưu ----------
 
-export const METHODS = ["WORD", "PASTE", "MANUAL", "COPY"] as const;
+export const METHODS = ["WORD", "PASTE", "MANUAL", "COPY", "AI"] as const;
 export type ExamMethod = (typeof METHODS)[number];
 const metaInput = examMetaSchema.extend({ title: z.string().trim().max(160, "Tên đề tối đa 160 ký tự") });
 
@@ -115,6 +115,9 @@ export async function createExam(db: DB, ownerId: string, raw: z.input<typeof cr
   const content = template ? contentFromTemplate(template) : { groups: [], notes: [] };
   return insertOnce(db, ownerId, input.clientKey, { ...columnsOf(meta), method: input.method, content, ...countsOf(content, meta.scale) });
 }
+
+/** Bản nháp mới dựng sẵn nội dung (đề tương tự do AI hỗ trợ). */
+export const insertDraft = (db: DB, ownerId: string, clientKey: string, method: ExamMethod, meta: ExamMeta, content: ExamContent) => insertOnce(db, ownerId, clientKey, { ...columnsOf(meta), method, content, ...countsOf(content, meta.scale) });
 
 /** Chèn đề, chống tạo trùng bằng ràng buộc duy nhất (người soạn, clientKey) trong CSDL. */
 async function insertOnce(db: DB, ownerId: string, clientKey: string, values: Omit<typeof teacherExams.$inferInsert, "ownerId" | "clientKey">) {

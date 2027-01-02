@@ -9,6 +9,9 @@ import { parseStory } from "@/lib/story-text";
 import { storage, storageStatus } from "../storage";
 import { getSpeechTimingProvider } from "../ai/speech-timing";
 import { getTranslator } from "../ai/translator";
+import { getLlm, LlmError, llmStatus } from "../ai/llm";
+import { budgetView } from "./ai-budget.service";
+import { fmtUsd } from "@/lib/teacher-exam/ai/plan";
 import { getStoryTimings, getTranslations } from "./story-sync.service";
 import { getSetting } from "./settings.service";
 import journal from "../../../drizzle/meta/_journal.json";
@@ -18,7 +21,7 @@ import journal from "../../../drizzle/meta/_journal.json";
  * TUYỆT ĐỐI không trả về khóa API, mật khẩu hay chuỗi kết nối – chỉ trạng thái, tên biến cần đặt và hướng dẫn khắc phục.
  */
 type Actor = { id: string; role: Role };
-export type CheckItem = { id: "storage" | "speech" | "translator" | "schema"; title: string; ok: boolean; detail: string; fix: string[] };
+export type CheckItem = { id: "storage" | "speech" | "translator" | "llm" | "schema"; title: string; ok: boolean; detail: string; fix: string[] };
 
 const env = (k: string) => Boolean(process.env[k] && process.env[k]!.trim());
 
@@ -37,6 +40,8 @@ export async function systemOverview(db: DB, actor: Actor) {
     .then((r) => (r.rows[0] as { n: number }).n)
     .catch(() => null);
   const expected = journal.entries.length;
+  const llm = llmStatus();
+  const spend = await budgetView(db, null).catch(() => null); // chưa chạy migration 0020 thì chưa có sổ chi phí
   const schemaOk = Boolean(tables.a && tables.b && tables.c) && applied !== null && applied >= expected;
 
   const items: CheckItem[] = [
@@ -88,6 +93,20 @@ export async function systemOverview(db: DB, actor: Actor) {
           ],
     },
     {
+      id: "llm",
+      title: "AI hỗ trợ giáo viên soạn đề (Anthropic)",
+      ok: llm.ok && spend !== null,
+      detail: `${llm.message} ${spend ? `Tháng này đã dùng ${fmtUsd(spend.used)} trên mức tối đa ${fmtUsd(spend.limit)} (${spend.calls} lượt gọi).` : "Chưa có bảng ghi chi phí (migration 0020)."}`,
+      fix: llm.ok
+        ? ["Chạy file docs/sql/nang-cap-0020.sql trên CSDL."]
+        : [
+            "Tạo khóa API ở console.anthropic.com và đặt mức chi tối đa mỗi tháng ngay tại đó.",
+            "Đặt AI_LLM_PROVIDER=anthropic, AI_LLM_API_KEY=<khóa> trong Vercel → Settings → Environment Variables (chỉ phía máy chủ), rồi Redeploy.",
+            "Mức chi tối đa mỗi tháng của web: AI_LLM_MONTHLY_BUDGET_USD (mặc định 20), mỗi giáo viên: AI_LLM_TEACHER_MONTHLY_USD (mặc định 10).",
+            "Không bắt buộc: thiếu dịch vụ này giáo viên vẫn đăng, soạn, giao đề đầy đủ.",
+          ],
+    },
+    {
       id: "schema",
       title: "Cơ sở dữ liệu đã cập nhật (migration)",
       ok: schemaOk,
@@ -125,7 +144,7 @@ export async function systemOverview(db: DB, actor: Actor) {
 }
 
 /** Kiểm tra kết nối THẬT tới dịch vụ (không trả về khóa; thông báo lỗi đã được rút gọn). */
-export async function liveCheck(db: DB, actor: Actor, target: "storage" | "speech" | "translator"): Promise<{ ok: boolean; message: string }> {
+export async function liveCheck(db: DB, actor: Actor, target: "storage" | "speech" | "translator" | "llm"): Promise<{ ok: boolean; message: string }> {
   assertAdmin(actor);
   let r: { ok: boolean; message: string };
   try {
@@ -147,6 +166,14 @@ export async function liveCheck(db: DB, actor: Actor, target: "storage" | "speec
         });
         r = res.ok ? { ok: true, message: "Khóa và vùng Azure Speech hợp lệ." } : { ok: false, message: res.status === 401 || res.status === 403 ? "Khóa hoặc vùng Azure Speech không hợp lệ." : `Azure Speech trả lỗi ${res.status}.` };
       }
+    } else if (target === "llm") {
+      const llm = getLlm();
+      if (!llm) r = { ok: false, message: llmStatus().message };
+      else
+        r = await llm.check().then(
+          () => ({ ok: true, message: `Khóa hợp lệ, dùng được mô hình ${llm.model}. Lần kiểm tra này không tốn tiền.` }),
+          (e: unknown) => ({ ok: false, message: e instanceof LlmError ? e.message : "Chưa kết nối được dịch vụ AI." }),
+        );
     } else {
       const t = getTranslator();
       if (!t) r = { ok: false, message: "Chưa cấu hình Azure Translator." };
@@ -158,7 +185,7 @@ export async function liveCheck(db: DB, actor: Actor, target: "storage" | "speec
   } catch (e) {
     const msg = e instanceof ApiError ? e.message : e instanceof Error ? e.message : String(e);
     // Phòng xa: không bao giờ để lộ khóa trong thông báo
-    const secrets = [process.env.AI_SPEECH_API_KEY, process.env.AI_TRANSLATOR_API_KEY, process.env.S3_SECRET_ACCESS_KEY, process.env.S3_ACCESS_KEY_ID].filter((x): x is string => Boolean(x));
+    const secrets = [process.env.AI_SPEECH_API_KEY, process.env.AI_TRANSLATOR_API_KEY, process.env.AI_LLM_API_KEY, process.env.S3_SECRET_ACCESS_KEY, process.env.S3_ACCESS_KEY_ID].filter((x): x is string => Boolean(x));
     r = { ok: false, message: secrets.reduce((m, k) => m.split(k).join("***"), msg).slice(0, 300) };
   }
   await audit(db, { actorId: actor.id, action: "system.check", subject: target, meta: { ok: r.ok } });

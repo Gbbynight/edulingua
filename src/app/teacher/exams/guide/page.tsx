@@ -17,6 +17,7 @@ const AFTER = [
   ["Thu bài, đổi hạn", "Mở “Bài đã giao”, chọn bài. Ở đó có nút đổi thời hạn, thu bài sớm và công bố đáp án."],
   ["Chấm bài", "Máy chấm câu trắc nghiệm và điền từ. Câu tự luận, câu nói nằm ở mục “Chấm bài”. Thầy cô sửa được điểm của mọi câu."],
   ["Chữa bài trên TV", "Bấm “Trình chiếu chữa bài”. Mũi tên trái, phải để chuyển câu, phím D hiện đáp án, phím F mở toàn màn hình. Màn này không hiện tên học sinh."],
+  ["Nhờ AI soạn đề", "Phần này chỉ dùng được khi quản trị đã bật AI. Ở bước Kiểm tra câu hỏi, AI soát đáp án, viết lời giải, soạn đề tương tự. AI chỉ gợi ý và có thể sai; đề chỉ đổi khi thầy cô bấm dùng. Hãy xóa tên thật của học sinh trong câu hỏi trước khi nhờ AI."],
 ];
 const TIPS = [
   "Mỗi câu bắt đầu bằng số thứ tự: “1.” hoặc “Câu 1:”. Số do Word tự đánh cũng được.",
