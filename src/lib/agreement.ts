@@ -2,13 +2,13 @@ import type { Puzzle } from "./comparison";
 import type { Contrast } from "./prepositions";
 
 /**
- * Hòa hợp chủ ngữ – động từ, danh từ đứng trước danh từ, ba cách nối câu (lớp 7–9).
+ * Hòa hợp chủ ngữ – động từ, danh từ đứng trước danh từ, ba cách nối câu, mạo từ, kiểm tra danh từ, hai chữ to (lớp 6–9).
  * Khóa là "lớp/slug". Mọi phần ở đây để luyện, không ghi điểm.
  */
 export type Choice = { /** Chỗ trống viết là ___ */ en: string; vi?: string; options: string[]; answer: string; why: string };
 /** Chủ ngữ cắt thành từng cụm; `main` là cụm quyết định động từ. */
 export type Finder = { parts: string[]; main: number; verbs: [right: string, wrong: string]; rest: string; why: string };
-export type AgreementLab = { contrasts?: Contrast[]; drill: { title: string; note: string; items: Choice[] }; puzzles: Puzzle[]; maker?: boolean; finder?: boolean };
+export type AgreementLab = { contrasts?: Contrast[]; drill: { title: string; note: string; items: Choice[] }; puzzles: Puzzle[]; maker?: boolean; finder?: boolean; checker?: boolean };
 
 export const STARTS = [["some", "nào đó"], ["any", "bất kì"], ["no", "không"], ["every", "mọi"]] as const;
 export const ENDS = [["body", "người"], ["one", "người"], ["thing", "vật, việc"]] as const;
@@ -55,6 +55,109 @@ const nouns = "chủ ngữ, động từ, từ nói rõ loại nào, rồi danh 
 const join = "câu thứ nhất, từ nối, rồi câu thứ hai";
 
 export const AGREEMENT: Record<string, AgreementLab> = {
+  "6/articles": {
+    contrasts: [
+      { a: { en: "*an* onion", vi: "một củ hành" }, b: { en: "*a* red onion", vi: "một củ hành tím" }, tip: "Xét từ đứng ngay sau. Red bắt đầu bằng âm phụ âm nên dùng a." },
+      { a: { en: "*a* horse", vi: "một con ngựa" }, b: { en: "*an* hour", vi: "một giờ" }, tip: "Cùng chữ h, nhưng h trong hour không đọc nên âm đầu là nguyên âm." },
+      { a: { en: "*an* uncle", vi: "một người chú" }, b: { en: "*a* uniform", vi: "một bộ đồng phục" }, tip: "Cùng chữ u, nhưng uniform đọc như bắt đầu bằng chữ y trong yes." },
+    ],
+    drill: {
+      title: "Luyện trộn: nghe âm đầu, chọn a hay an", note: "Đọc thầm từ đứng ngay sau chỗ trống.",
+      items: [
+        c("___ elephant", "a / an", "an", "Elephant bắt đầu bằng âm nguyên âm."),
+        c("___ old bridge", "a / an", "an", "Từ ngay sau là old, bắt đầu bằng âm nguyên âm."),
+        c("___ useful book", "a / an", "a", "Useful đọc như bắt đầu bằng chữ y trong yes, là phụ âm."),
+        c("___ honest answer", "a / an", "an", "H trong honest không đọc, âm đầu là nguyên âm."),
+        c("___ yellow umbrella", "a / an", "a", "Từ ngay sau là yellow, bắt đầu bằng âm phụ âm."),
+        c("___ hot drink", "a / an", "a", "H trong hot có đọc nên là phụ âm."),
+        c("___ ice cream", "a / an", "an", "Ice bắt đầu bằng âm nguyên âm."),
+        c("___ one-way street", "a / an", "a", "One đọc là /wʌn/, bắt đầu bằng âm /w/, là phụ âm."),
+      ],
+    },
+    puzzles: [
+      p("Tôi ăn một quả trứng vào bữa sáng.", "egg / a / I / for breakfast. / an / eat", "I / eat / an / egg / for breakfast.", "a", "Egg bắt đầu bằng âm nguyên âm nên dùng an.", basic),
+      p("Chị ấy có một chiếc ô tô cũ.", "a / She / old / car. / an / has", "She / has / an / old / car.", "a", "Từ ngay sau là old nên dùng an.", "chủ ngữ, động từ, mạo từ, tính từ, rồi danh từ"),
+      p("Mặt trời rất nóng.", "is / The / sun / very hot. / A", "The / sun / is / very hot.", "A", "Mặt trời chỉ có một nên dùng the.", "mạo từ, danh từ, động từ, rồi phần còn lại"),
+    ],
+  },
+  "7/noun-check": {
+    checker: true,
+    contrasts: [
+      { a: { en: "I like *chicken*.", vi: "Tôi thích thịt gà." }, b: { en: "I like *chickens*.", vi: "Tôi thích những con gà." }, tip: "Chicken không đếm được là thịt gà. Thêm -s thì là những con gà." },
+      { a: { en: "*this* ticket", vi: "tấm vé này" }, b: { en: "*these* tickets", vi: "những tấm vé này" }, tip: "Một vật dùng this. Nhiều vật dùng these và danh từ có -s." },
+      { a: { en: "*a* friend", vi: "một người bạn" }, b: { en: "*my* friend", vi: "bạn của tôi" }, tip: "Đã có my thì không cần a: không nói a my friend." },
+    ],
+    drill: {
+      title: "Luyện trộn: danh từ này đủ chưa?", note: "Nhìn trước, rồi ngó sau.",
+      items: [
+        c("I want ___.", "a kite / kite", "a kite", "Kite đếm được, số ít nên phía trước cần a."),
+        c("___ grow in my garden.", "Rose / Roses", "Roses", "Phía trước trống nên phải có -s."),
+        c("___ keys are on the table.", "This / These", "These", "Keys là số nhiều nên dùng these."),
+        c("We drink ___ every morning.", "milk / a milk", "milk", "Milk không đếm được nên không dùng a."),
+        c("The ___ are in the yard.", "women / womans", "women", "Số nhiều của woman là women."),
+        c("___ cat sleeps all day.", "The my / My", "My", "Phía trước chỉ cần một từ: my."),
+        c("Look at ___ star up there!", "that / those", "that", "Star là số ít và ở xa nên dùng that."),
+        c("She gave me some ___.", "advices / advice", "advice", "Advice không đếm được nên không thêm -s."),
+      ],
+    },
+    puzzles: [
+      p("Tôi có một con mèo và hai con chó.", "two dogs. / cat / I have / and / a cat", "I have / a cat / and / two dogs.", "cat", "Cat là số ít nên phải có a phía trước.", "chủ ngữ và động từ, vật thứ nhất, and, rồi vật thứ hai"),
+      p("Những chiếc bánh này rất ngon.", "These / delicious. / are / cakes / This", "These / cakes / are / delicious.", "This", "Cakes là số nhiều nên dùng these.", "these, danh từ, động từ, rồi tính từ"),
+      p("Em trai tôi cần đôi tất mới.", "needs / My / new socks. / brother / The", "My / brother / needs / new socks.", "The", "Nói em trai tôi thì dùng my, không dùng the.", basic),
+      p("Cô ấy uống nước sau bữa trưa.", "a water / after lunch. / She / water / drinks", "She / drinks / water / after lunch.", "a water", "Water không đếm được nên không dùng a.", basic),
+    ],
+  },
+  "8/the-places-people": {
+    contrasts: [
+      { a: { en: "Nam *goes to school* at seven.", vi: "Nam đi học lúc bảy giờ." }, b: { en: "Nam's father *goes to the school* at ten.", vi: "Bố Nam đến trường lúc mười giờ (có việc)." }, tip: "Nam đến để học. Bố Nam đến vì việc khác nên dùng the school." },
+      { a: { en: "She is *in bed*.", vi: "Cô ấy đang nằm nghỉ, ngủ." }, b: { en: "The toys are *on the bed*.", vi: "Đồ chơi ở trên giường." }, tip: "In bed nói việc ngủ, nghỉ. The bed là chính cái giường." },
+      { a: { en: "He goes to *school*.", vi: "Cậu ấy đi học." }, b: { en: "He goes to *the school* on Hoa Binh Street.", vi: "Cậu ấy học ở ngôi trường trên phố Hoà Bình." }, tip: "Cả hai đều là đi học. Câu sau nói rõ trường nào nên có the." },
+      { a: { en: "*a blind man*", vi: "một người đàn ông mù" }, b: { en: "*the blind*", vi: "những người mù nói chung" }, tip: "Một người thì cần danh từ man. The blind là cả một nhóm người." },
+    ],
+    drill: {
+      title: "Luyện trộn: có the hay không?", note: "Hỏi: đến để làm gì, và có nói rõ nơi nào không?",
+      items: [
+        c("It's eleven o'clock. Go to ___!", "bed / the bed", "bed", "Đi ngủ là go to bed."),
+        c("The plumber is at ___ to mend a pipe.", "school / the school", "the school", "Thợ sửa ống nước đến để sửa ống, không phải để học."),
+        c("I left my bag at ___ near the lake.", "school / the school", "the school", "Near the lake nói rõ trường nào."),
+        c("Mum goes to ___ by motorbike.", "work / the work", "work", "Go to work là cụm không có the."),
+        c("There is a good film at ___ tonight.", "cinema / the cinema", "the cinema", "Rạp chiếu phim đi với the trong cụm này."),
+        c("The homeless ___ a warm place to sleep.", "needs / need", "need", "The homeless là cả nhóm người, số nhiều."),
+        c("Hurry up! We are late for ___.", "school / the school", "school", "Late for school là muộn giờ học, việc chính là học nên không có the."),
+        c("Young people should respect ___.", "the olds / the old", "the old", "Tính từ sau the không thêm -s."),
+      ],
+    },
+    puzzles: [
+      p("Bà tôi đi ngủ sớm.", "goes to / early. / bed / the bed / My grandmother", "My grandmother / goes to / bed / early.", "the bed", "Đi ngủ là go to bed, không có the.", basic),
+      p("Người thợ đến trường để sửa cửa sổ.", "to fix a window. / The worker / school / went to / the school", "The worker / went to / the school / to fix a window.", "school", "Người thợ đến để sửa cửa sổ, không phải để học, nên dùng the school.", basic),
+      p("Người giàu có những ngôi nhà lớn.", "has / The / big houses. / rich / have", "The / rich / have / big houses.", "has", "The rich là cả nhóm người nên dùng have.", "the, tính từ, động từ, rồi phần còn lại"),
+    ],
+  },
+  "9/verb-gerund": {
+    contrasts: [
+      { a: { en: "I *want to meet* her.", vi: "Tôi muốn gặp cô ấy." }, b: { en: "I *look forward to meeting* her.", vi: "Tôi mong được gặp cô ấy." }, tip: "Want to + V. Trong look forward to, to là giới từ nên theo sau là V-ing." },
+      { a: { en: "He *used to live* in a village.", vi: "Trước đây anh ấy sống ở làng quê." }, b: { en: "He *is used to living* in a village.", vi: "Anh ấy quen sống ở làng quê." }, tip: "Used to + V: thói quen trong quá khứ, nay không còn. Be used to + V-ing: quen với việc gì." },
+      { a: { en: "We *decided to walk*.", vi: "Chúng tôi quyết định đi bộ." }, b: { en: "We *listen to the radio*.", vi: "Chúng tôi nghe đài." }, tip: "To walk: to đi với động từ. To the radio: to đi với danh từ." },
+    ],
+    drill: {
+      title: "Luyện trộn: to + V hay to + V-ing?", note: "Thử đặt một danh từ ngay sau to xem có được không.",
+      items: [
+        c("I look forward to ___ your new house.", "see / seeing", "seeing", "To trong look forward to là giới từ."),
+        c("She hopes to ___ a pilot.", "become / becoming", "become", "Hope to + V."),
+        c("My grandparents are used to ___ up early.", "get / getting", "getting", "Be used to + V-ing: quen với việc gì."),
+        c("We plan to ___ a tree this weekend.", "plant / planting", "plant", "Plan to + V."),
+        c("The villagers object to ___ the old trees.", "cut / cutting", "cutting", "Object to + V-ing: phản đối việc gì."),
+        c("He promised to ___ me.", "help / helping", "help", "Promise to + V."),
+        c("There used to ___ a pond here.", "be / being", "be", "Used to + V: trước đây có, nay không còn."),
+        c("Are you looking forward to ___ camping?", "go / going", "going", "Look forward to + V-ing."),
+      ],
+    },
+    puzzles: [
+      p("Tôi mong được nghe tin từ bạn.", "hearing / I / hear / look forward to / from you.", "I / look forward to / hearing / from you.", "hear", "To trong look forward to là giới từ nên theo sau là hearing.", basic),
+      p("Cô ấy muốn học nấu ăn.", "learn / She / to / wants / learning / cooking.", "She / wants / to / learn / cooking.", "learning", "Want to đi với động từ nguyên thể learn.", basic),
+      p("Chúng tôi quen đi bộ đến trường.", "to school. / walk / We / are used to / walking", "We / are used to / walking / to school.", "walk", "Be used to đi với V-ing.", basic),
+    ],
+  },
   "7/indefinite-pronouns": {
     maker: true,
     contrasts: [

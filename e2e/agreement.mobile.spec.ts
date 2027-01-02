@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 import { ACCOUNTS, login } from "./helpers";
 
-const LESSONS = ["7/indefinite-pronouns", "8/noun-modifiers", "8/coordinating-linkers", "9/subject-verb-agreement"];
+const LESSONS = ["6/articles", "7/noun-check", "8/the-places-people", "9/verb-gerund", "7/indefinite-pronouns", "8/noun-modifiers", "8/coordinating-linkers", "9/subject-verb-agreement"];
 
 test("hòa hợp chủ ngữ – động từ: ghép từ, tìm từ quyết định, chọn nhanh, ghép câu", async ({ page }) => {
   await login(page, ACCOUNTS.student);
@@ -36,7 +36,28 @@ test("hòa hợp chủ ngữ – động từ: ghép từ, tìm từ quyết đ�
   await expect(puzzle.getByTestId("puzzle-result")).toContainText("It was hot, so I opened the window.");
 });
 
-test("hòa hợp chủ ngữ – động từ: bốn bài không tràn ngang ở 360 px và 390 px", async ({ page }) => {
+test("nhìn trước, ngó sau: đổi từ đứng trước và đuôi, xem câu đúng hay sai", async ({ page }) => {
+  await login(page, ACCOUNTS.student);
+  await page.goto("/student/grammar/7/noun-check");
+  const box = page.getByTestId("noun-checker"), verdict = page.getByTestId("noun-verdict");
+  await expect(verdict).toContainText("I need book.");
+  await expect(verdict).toContainText("Chưa đúng.");
+  await box.getByRole("button", { name: "these", exact: true }).click();
+  await box.getByRole("button", { name: "có -s", exact: true }).click();
+  await expect(verdict).toContainText("I need these books.");
+  await expect(verdict).toContainText("Đúng rồi!");
+  await box.getByRole("button", { name: /^money/ }).click();
+  await expect(verdict).toContainText("không thêm -s");
+
+  await page.goto("/student/grammar/6/articles");
+  const drill = page.getByTestId("choice-drill");
+  await drill.getByRole("button", { name: "a", exact: true }).click();
+  await expect(drill.getByTestId("choice-result")).toContainText("Chưa đúng.");
+  await drill.getByRole("button", { name: "an", exact: true }).click();
+  await expect(drill).toContainText("an elephant");
+});
+
+test("hòa hợp chủ ngữ – động từ: tám bài không tràn ngang ở 360 px và 390 px", async ({ page }) => {
   await login(page, ACCOUNTS.student);
   for (const lesson of LESSONS) for (const width of [360, 390]) {
     await page.setViewportSize({ width, height: 844 });

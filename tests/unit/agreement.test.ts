@@ -1,12 +1,14 @@
 import { describe, expect, it } from "vitest";
 import { AGREEMENT, describeWord, ENDS, finderSentence, FINDERS, STARTS } from "@/lib/agreement";
 import { checkPuzzle } from "@/lib/comparison";
+import { checkNoun, FRONTS, NOUNS, type Noun } from "@/lib/noun-check";
 import { isChoice, normalizeAnswer, type GrammarBook } from "@/lib/grammar";
+import grade6 from "../../content/grammar/grade6.json";
 import grade7 from "../../content/grammar/grade7.json";
 import grade8 from "../../content/grammar/grade8.json";
 import grade9 from "../../content/grammar/grade9.json";
 
-const BOOKS = [grade7, grade8, grade9] as unknown as GrammarBook[];
+const BOOKS = [grade6, grade7, grade8, grade9] as unknown as GrammarBook[];
 const labs = Object.entries(AGREEMENT);
 
 describe("hòa hợp chủ ngữ – động từ, danh từ ghép, nối câu", () => {
@@ -21,6 +23,10 @@ describe("hòa hợp chủ ngữ – động từ, danh từ ghép, nối câu",
     for (const w of words) expect(w.sentence).toMatch(/\b[Ii]s\b/);
     expect(describeWord("any", "one").sentence).toBe("Is anyone at the gate?");
     expect(describeWord("no", "one").sentence).toBe("No one is at the gate.");
+  });
+  it("nhìn trước, ngó sau: đúng đúng những câu được phép", () => {
+    const ok = FRONTS.flatMap((f) => (Object.keys(NOUNS) as Noun[]).flatMap((n) => [false, true].map((s) => checkNoun(f, n, s)))).filter((x) => x.ok).map((x) => x.sentence);
+    expect(ok.sort()).toEqual(["I need a book.", "I need books.", "I need money.", "I need my book.", "I need my books.", "I need my money.", "I need the book.", "I need the books.", "I need the money.", "I need these books.", "I need this book.", "I need this money."].sort());
   });
   it("tìm từ quyết định: chỉ neither ... nor chia theo phần sau", () => {
     for (const x of FINDERS) {
