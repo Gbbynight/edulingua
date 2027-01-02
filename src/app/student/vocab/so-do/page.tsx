@@ -56,9 +56,9 @@ export default async function VocabMapsPage({ searchParams }: { searchParams: Pr
           <Link key={k} href={mapListHref(k, level)} aria-current={k === kind ? "page" : undefined} className={`flex min-h-12 items-center justify-center rounded-2xl border-2 px-1 text-center text-sm font-bold sm:text-base ${k === kind ? "border-cham bg-cham text-white" : "border-slate-300 bg-white hover:border-ngoc"}`}>{MAP_KINDS[k].title} ({mapsOf(k).length})</Link>
         ))}
       </nav>
-      <nav aria-label="Lọc theo mức khó" className="-mt-3 flex flex-wrap gap-1.5" data-testid="map-levels">
+      <nav aria-label="Lọc theo mức khó" className="-mt-3 grid grid-cols-4 gap-1.5 sm:max-w-xl" data-testid="map-levels">
         {[undefined, ...(Object.keys(MAP_LEVELS) as MapLevel[])].map((l) => (
-          <Link key={l ?? "all"} href={mapListHref(kind, l)} aria-current={l === level ? "page" : undefined} className={`inline-flex min-h-11 items-center rounded-full border-2 px-4 text-sm font-semibold ${l === level ? "border-ngoc-dam bg-ngoc-dam text-white" : "border-slate-300 bg-white hover:border-ngoc"}`}>{l ? MAP_LEVELS[l].title : "Tất cả"} ({l ? all.filter((m) => mapLevel(m) === l).length : all.length})</Link>
+          <Link key={l ?? "all"} href={mapListHref(kind, l)} aria-current={l === level ? "page" : undefined} className={`flex min-h-11 items-center justify-center rounded-full border-2 px-1 text-center text-sm font-semibold ${l === level ? "border-ngoc-dam bg-ngoc-dam text-white" : "border-slate-300 bg-white hover:border-ngoc"}`}>{l ? `${MAP_LEVELS[l].title} (${all.filter((m) => mapLevel(m) === l).length})` : "Tất cả"}</Link>
         ))}
       </nav>
       {sections(level ? all.filter((m) => mapLevel(m) === level) : all).map(({ title, maps }, n) => {
@@ -70,7 +70,7 @@ export default async function VocabMapsPage({ searchParams }: { searchParams: Pr
                 const s = progress[m.slug];
                 return (
                   <li key={m.slug}>
-                    <Link href={`/student/vocab/so-do/${m.slug}`} prefetch={false} className="flex h-full min-h-20 flex-col rounded-2xl border border-ke bg-white p-3 hover:border-ngoc" data-testid="map-link">
+                    <Link href={`/student/vocab/so-do/${m.slug}${level ? `?muc=${MAP_LEVELS[level].query}` : ""}`} prefetch={false} className="flex h-full min-h-20 flex-col rounded-2xl border border-ke bg-white p-3 hover:border-ngoc" data-testid="map-link">
                       <span className="flex items-center justify-between gap-1"><span lang="en" className="font-headline text-lg font-semibold">{m.hub.word}</span>{s && <Check className="h-5 w-5 shrink-0 text-success" aria-label="Đã học" />}</span>
                       <span className={`text-sm text-ink-muted ${m.sound ? "ipa" : ""}`}>{m.sound ?? m.hub.meaning}</span>
                       <span className="mt-auto pt-1 text-sm font-semibold text-ngoc-dam">{s ? dueText(s, today) : `${m.words.length} ${MAP_KINDS[kind].around}`}</span>

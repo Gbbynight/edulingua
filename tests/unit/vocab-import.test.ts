@@ -19,6 +19,7 @@ describe("chuẩn hóa dòng từ vựng", () => {
     expect(row("n.", null, "B1", "Lỗi dữ liệu, cần kiểm tra lại", null)).toEqual({ ok: false, reason: "thiếu từ vựng" });
     expect(row("adv.", "-", "-", "B1", "trạng từ")).toEqual({ ok: false, reason: "thiếu từ vựng" });
     expect(row("cat", "/kæt/", "n.", "X9", "con mèo")).toEqual({ ok: false, reason: "sai trình độ CEFR" });
+    expect(row("landfill", "/ˈlændfɪl/", "n.", "", "bãi rác")).toMatchObject({ ok: true, row: { cefr: null } });
   });
   it("nhãn loại từ tiếng Việt", () => {
     expect(posLabel("n., v.")).toBe("danh từ, động từ");

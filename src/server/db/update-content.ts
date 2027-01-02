@@ -365,7 +365,7 @@ async function run(db: DB, report: ContentReport, afterRead: NonNullable<UpdateC
   // Bộ Oxford 3000 – trình nhập vốn chỉ thêm mục thiếu & điền ô trống (không ghi đè)
   const ox = await importVocabulary(db, OXFORD_3000 as VocabRow[], "oxford3000", { skipStaffEdited: true });
   // Từ của mind map nằm ngoài bộ Oxford (content/vocab/maps/src/build.py sinh ra)
-  const mm = await importVocabulary(db, MIND_MAP_WORDS as VocabRow[], "mind-map", { skipStaffEdited: true });
+  const mm = await importVocabulary(db, MIND_MAP_WORDS as VocabRow[], "mind-map", { skipStaffEdited: true, skipCovered: true });
   report.vocabulary = { inserted: ox.inserted + mm.inserted, filled: ox.filled + mm.filled, enriched: ox.enriched + mm.enriched, unchanged: ox.unchanged + mm.unchanged };
 }
 

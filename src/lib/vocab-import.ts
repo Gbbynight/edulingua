@@ -9,7 +9,7 @@ export type VocabRow = {
   headword: string;
   ipa: string;
   pos: string;
-  /** null: từ ngoài danh sách Oxford, chưa có mức (không tự đoán). */
+  /** null: từ ngoài danh sách Oxford, chưa có mức (không tự đoán); ô trống khi nhập Excel cũng vậy. */
   cefr: Cefr | null;
   meaningVi: string;
   ipaUs?: string | null;
@@ -36,7 +36,7 @@ export function splitPos(raw: string): { pos: string; levels: Cefr[] } {
   return { pos, levels };
 }
 
-export function minLevel(levels: Cefr[]): Cefr {
+export function minLevel(levels: Cefr[]): Cefr | undefined {
   return [...levels].sort((a, b) => CEFR_LEVELS.indexOf(a) - CEFR_LEVELS.indexOf(b))[0];
 }
 
@@ -49,10 +49,10 @@ export function normalizeRow(r: RawRow): { ok: true; row: VocabRow } | { ok: fal
   if (!headword || /^(n|v|adj|adv)\.$/i.test(headword)) return { ok: false, reason: "thiếu từ vựng" };
   if (!ipa.startsWith("/")) return { ok: false, reason: "thiếu hoặc sai phiên âm" };
   if (!pos) return { ok: false, reason: "thiếu loại từ" };
-  if (!(CEFR_LEVELS as readonly string[]).includes(level)) return { ok: false, reason: "sai trình độ CEFR" };
+  if (level && !(CEFR_LEVELS as readonly string[]).includes(level)) return { ok: false, reason: "sai trình độ CEFR" };
   if (!meaningVi) return { ok: false, reason: "thiếu nghĩa tiếng Việt" };
   if (headword.length > 80 || ipa.length > 120 || pos.length > 40) return { ok: false, reason: "dữ liệu quá dài" };
-  const row: VocabRow = { headword, ipa, pos, cefr: minLevel([...levels, level as Cefr]), meaningVi };
+  const row: VocabRow = { headword, ipa, pos, cefr: minLevel(level ? [...levels, level as Cefr] : levels) ?? null, meaningVi };
   const opt = { ipaUs: str(r.ipaUs), definitionEn: str(r.definitionEn), example: str(r.example), exampleVi: str(r.exampleVi) };
   if (opt.ipaUs && !opt.ipaUs.startsWith("/")) return { ok: false, reason: "sai phiên âm Anh-Mỹ" };
   for (const [k, v] of Object.entries(opt)) if (v) (row as Record<string, unknown>)[k] = v.slice(0, 1000);

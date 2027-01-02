@@ -6,6 +6,7 @@ import timings8 from "../../content/listening/timings-8.json";
 import senses9 from "../../content/listening/senses.json";
 import senses6 from "../../content/listening/senses-6.json";
 import senses8 from "../../content/listening/senses-8.json";
+import sensesMindMap from "../../content/listening/senses-mind-map.json";
 import glossary9 from "../../content/listening/glossary.json";
 import glossary6 from "../../content/listening/glossary-6.json";
 import glossary8 from "../../content/listening/glossary-8.json";
@@ -13,10 +14,12 @@ import { buildClips, clipKey, lookupWord, nameKind, type ClipRow, type NameKind 
 import { lookupCandidates } from "@/lib/story-text";
 import { alsoNote, irregularForm, numberMeaning } from "@/lib/word-forms";
 import { resolveWord } from "@/lib/word-lookup";
+import MIND_MAP_WORDS from "@/server/db/seed-data/mind-map-words.json";
 
-const senses = { ...senses9, ...senses6, ...senses8 }, glossary = { ...glossary9, ...glossary6, ...glossary8 };
+const senses = { ...sensesMindMap, ...senses9, ...senses6, ...senses8 }, glossary = { ...glossary9, ...glossary6, ...glossary8 };
 const HEADWORDS = new Set((JSON.parse(readFileSync("src/server/db/seed-data/oxford3000.json", "utf8")) as { headword: string }[]).map((e) => e.headword.toLowerCase()));
-const search = async (q: string) => (HEADWORDS.has(q.toLowerCase()) ? q : null);
+const MIND_MAP = new Set(MIND_MAP_WORDS.map((w) => w.headword.toLowerCase()));
+const search = async (q: string) => (HEADWORDS.has(q.toLowerCase()) || MIND_MAP.has(q.toLowerCase()) ? q : null);
 const look = (w: string, name?: NameKind) => resolveWord(w, name, search);
 
 describe("tra từ trong bài nghe", () => {
@@ -54,14 +57,20 @@ describe("tra từ trong bài nghe", () => {
   });
   it("chọn đúng từ gốc khi bỏ đuôi ra được hai từ", async () => {
     const first = async (w: string) => (await look(w)).entry;
-    expect(await Promise.all(["notes", "hated", "uses", "bees", "rides", "bites", "ones", "caring", "hoping", "buses", "goes", "planted"].map(first))).toEqual(["note", "hate", "use", "bee", "ride", "bite", "one", "care", "hope", "bus", "go", "plant"]);
+    expect(await Promise.all(["notes", "hated", "uses", "bees", "rides", "bites", "ones", "caring", "hoping", "buses", "goes", "planted"].map(first))).toEqual(["note", "hate", "use", "bee", "ride", "bite", "one", "caring", "hope", "bus", "go", "plant"]);
   });
   it("từ nhiều nghĩa hiện nghĩa dùng trong bài, không chỉ nghĩa ít gặp", async () => {
     const meaning = async (w: string) => (await look(w)).sense?.meaning;
-    for (const [w, want] of [["rang", "gọi điện"], ["torn", "xé"], ["closes", "đóng"], ["rocks", "đá"], ["liked", "thích"], ["books", "sách"], ["lights", "đèn"], ["trainers", "giày"], ["shorts", "quần"], ["arms", "cánh tay"], ["means", "có nghĩa"], ["sticks", "dán"], ["don't", undefined], ["children's", undefined]] as const)
+    for (const [w, want] of [["rang", "gọi điện"], ["torn", "xé"], ["closes", "đóng"], ["rocks", "đá"], ["liked", "thích"], ["books", "sách"], ["lights", "đèn"], ["trainers", "giày"], ["shorts", "quần"], ["arms", "cánh tay"], ["means", "có nghĩa"], ["sticks", "dán"], ["crane", "sếu"], ["moving", "di chuyển"], ["harvest", "vụ"], ["hugged", "ôm"], ["don't", undefined], ["children's", undefined]] as const)
       if (want) expect(await meaning(w), w).toContain(want);
       else expect((await look(w)).entry, w).toBeTruthy();
     for (const w of Object.keys(senses)) expect((await look(w)).sense, w).toBeTruthy();
+  });
+  it("từ vào Từ điển theo mind map không làm mất nghĩa đã ghi cho bài nghe", () => {
+    // So phần nghĩa đầu tiên; từ nào khác hẳn mà không có ở senses thì phải xem lại
+    const words = (s: string) => new Set(s.toLowerCase().split(/[^\p{L}]+/u));
+    const off = MIND_MAP_WORDS.filter((w) => Object.hasOwn(glossary, w.headword) && !Object.hasOwn(senses, w.headword)).filter((w) => ![...words(w.meaningVi)].some((x) => words((glossary as unknown as Record<string, string[]>)[w.headword][2]).has(x)));
+    expect(off.map((w) => w.headword)).toEqual([]);
   });
   it("số, chữ cái, tên riêng", async () => {
     expect(["twenty-two", "Ninety-five", "ninth", "thirtieth", "twenty-first", "forty-first", "fortieth", "table"].map(numberMeaning)).toEqual(["số 22", "số 95", "số thứ tự 9; ngày 9 trong tháng", "số thứ tự 30; ngày 30 trong tháng", "số thứ tự 21; ngày 21 trong tháng", "số thứ tự 41", "số thứ tự 40", null]);

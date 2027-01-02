@@ -527,7 +527,9 @@
    "example": "They live in a small *apartment*.",
    "exampleVi": "Họ sống trong một căn hộ nhỏ.",
    "cefr": "A1",
-   "image": "office-building"
+   "accept": [
+    "flat"
+   ]
   }
  },
  {
@@ -5835,7 +5837,10 @@
     "example": "She has a long hot *bath* after work.",
     "exampleVi": "Cô ấy ngâm bồn nước nóng thật lâu sau giờ làm.",
     "cefr": "A1",
-    "image": "bathtub"
+    "image": "bathtub",
+    "accept": [
+     "bathtub"
+    ]
    },
    {
     "word": "soap",
@@ -5870,7 +5875,7 @@
     "word": "tube",
     "pos": "n",
     "ipa": "/tjuːb/",
-    "meaning": "ống, tuýp",
+    "meaning": "tuýp (kem đánh răng, thuốc mỡ)",
     "example": "I squeezed the last bit of toothpaste out of the *tube*.",
     "exampleVi": "Tớ bóp nốt chút kem đánh răng cuối cùng ra khỏi tuýp.",
     "cefr": "B1"
@@ -5916,7 +5921,7 @@
  {
   "slug": "bep-nuc",
   "kind": "topic",
-  "tip": "**Put the pan on the shelf and the cup in the box.** (Cất chảo lên giá và cho cốc vào hộp.)",
+  "tip": "**Put the pan on the shelf and the cup in the box.** (Cất chảo lên giá và cho tách vào hộp.)",
   "theme": "Nhà cửa và sinh hoạt",
   "words": [
    {
@@ -5936,8 +5941,7 @@
     "meaning": "chai",
     "example": "He drank a whole *bottle* of water.",
     "exampleVi": "Cậu ấy uống hết cả một chai nước.",
-    "cefr": "A1",
-    "image": "baby-bottle"
+    "cefr": "A1"
    },
    {
     "word": "glass",
@@ -6103,7 +6107,9 @@
    "example": "They live in a *flat* on the third floor.",
    "exampleVi": "Họ sống trong một căn hộ ở tầng ba.",
    "cefr": "A1",
-   "image": "office-building"
+   "accept": [
+    "apartment"
+   ]
   }
  },
  {
@@ -6203,7 +6209,7 @@
  {
   "slug": "mot-ngay",
   "kind": "topic",
-  "tip": "**I hurry to eat breakfast early.** (Tớ vội ăn sáng từ sớm.)",
+  "tip": "**I get up early and hurry to finish breakfast.** (Tớ dậy sớm và vội ăn cho xong bữa sáng.)",
   "theme": "Nhà cửa và sinh hoạt",
   "words": [
    {
@@ -6290,8 +6296,8 @@
    "pos": "n",
    "ipa": "/deɪ/",
    "meaning": "ngày",
-   "example": "I go to school five days a week and rest for one *day*.",
-   "exampleVi": "Tớ đi học năm ngày một tuần và nghỉ một ngày.",
+   "example": "Sunday is my favourite *day* of the week.",
+   "exampleVi": "Chủ nhật là ngày tớ thích nhất trong tuần.",
    "cefr": "A1",
    "image": "sun"
   }
@@ -6573,7 +6579,10 @@
     "example": "The meal was so *delicious* that we ate everything.",
     "exampleVi": "Bữa ăn ngon đến mức chúng tớ ăn hết sạch.",
     "cefr": "A1",
-    "image": "face-savoring-food"
+    "image": "face-savoring-food",
+    "accept": [
+     "tasty"
+    ]
    }
   ],
   "hub": {
@@ -6715,7 +6724,7 @@
     "word": "powder",
     "pos": "n",
     "ipa": "/ˈpaʊdə(r)/",
-    "meaning": "bột",
+    "meaning": "dạng bột, bột mịn (không phải bột mì)",
     "example": "The coffee beans are ground into a fine *powder*.",
     "exampleVi": "Hạt cà phê được xay thành bột mịn.",
     "cefr": "B1"
@@ -6865,8 +6874,7 @@
     "meaning": "cánh tay",
     "example": "She carried the baby in one *arm*.",
     "exampleVi": "Cô ấy bế em bé bằng một tay.",
-    "cefr": "A1",
-    "image": "flexed-biceps"
+    "cefr": "A1"
    },
    {
     "word": "leg",
@@ -6949,7 +6957,7 @@
  {
   "slug": "mai-toc",
   "kind": "topic",
-  "tip": "**Her style is smooth, dark hair.** (Kiểu tóc của cô ấy là tóc đen mượt.)",
+  "tip": "**She cut her smooth, dark hair in a new style.** (Cô ấy cắt mái tóc đen mượt theo kiểu mới.)",
   "theme": "Con người",
   "words": [
    {
@@ -7223,8 +7231,7 @@
     "meaning": "vi-rút",
     "example": "Flu is caused by a *virus*.",
     "exampleVi": "Bệnh cúm do vi-rút gây ra.",
-    "cefr": "A2",
-    "image": "microbe"
+    "cefr": "A2"
    },
    {
     "word": "bacteria",
@@ -7299,8 +7306,7 @@
    "meaning": "bệnh tật",
    "example": "Malaria is a *disease* carried by mosquitoes.",
    "exampleVi": "Sốt rét là một bệnh do muỗi truyền.",
-   "cefr": "A2",
-   "image": "microbe"
+   "cefr": "A2"
   }
  },
  {
@@ -7356,7 +7362,10 @@
     "meaning": "làm hại, làm hỏng",
     "example": "Loud music can *damage* your hearing.",
     "exampleVi": "Nhạc to có thể làm hại thính giác của bạn.",
-    "cefr": "B1"
+    "cefr": "B1",
+    "accept": [
+     "harm"
+    ]
    },
    {
     "word": "ban",
@@ -7366,7 +7375,11 @@
     "example": "Many countries *ban* smoking in public places.",
     "exampleVi": "Nhiều nước cấm hút thuốc nơi công cộng.",
     "cefr": "B1",
-    "image": "prohibited"
+    "image": "prohibited",
+    "accept": [
+     "prohibit",
+     "forbid"
+    ]
    },
    {
     "word": "warn",
@@ -7411,7 +7424,10 @@
     "meaning": "xảy ra",
     "example": "How did the crash *happen*?",
     "exampleVi": "Vụ va chạm đã xảy ra thế nào?",
-    "cefr": "A1"
+    "cefr": "A1",
+    "accept": [
+     "occur"
+    ]
    },
    {
     "word": "cause",
@@ -7523,7 +7539,10 @@
     "example": "She is a *cheerful* girl who is always singing.",
     "exampleVi": "Cô ấy là cô gái vui vẻ, lúc nào cũng hát.",
     "cefr": "B1",
-    "image": "smiling-face-with-smiling-eyes"
+    "image": "smiling-face-with-smiling-eyes",
+    "accept": [
+     "happy"
+    ]
    },
    {
     "word": "enthusiasm",
@@ -7553,7 +7572,12 @@
     "example": "We had a *wonderful* time in Da Lat.",
     "exampleVi": "Chúng tớ đã có khoảng thời gian tuyệt vời ở Đà Lạt.",
     "cefr": "A1",
-    "image": "glowing-star"
+    "image": "glowing-star",
+    "accept": [
+     "great",
+     "fantastic",
+     "amazing"
+    ]
    }
   ],
   "hub": {
@@ -7581,7 +7605,11 @@
     "example": "Many children are *afraid* of the dark.",
     "exampleVi": "Nhiều trẻ con sợ bóng tối.",
     "cefr": "A1",
-    "image": "fearful-face"
+    "image": "fearful-face",
+    "accept": [
+     "scared",
+     "frightened"
+    ]
    },
    {
     "word": "nightmare",
@@ -7628,7 +7656,10 @@
     "example": "I heard someone *scream* for help.",
     "exampleVi": "Tớ nghe ai đó hét lên kêu cứu.",
     "cefr": "B2",
-    "image": "face-screaming-in-fear"
+    "image": "face-screaming-in-fear",
+    "accept": [
+     "shout"
+    ]
    },
    {
     "word": "monster",
@@ -7647,7 +7678,10 @@
     "example": "The house was completely *silent*.",
     "exampleVi": "Ngôi nhà hoàn toàn im lặng.",
     "cefr": "B1",
-    "image": "zipper-mouth-face"
+    "image": "zipper-mouth-face",
+    "accept": [
+     "quiet"
+    ]
    }
   ],
   "hub": {
@@ -7725,7 +7759,11 @@
     "example": "She is *worried* about the exam tomorrow.",
     "exampleVi": "Cô ấy lo về kỳ thi ngày mai.",
     "cefr": "A2",
-    "image": "anxious-face-with-sweat"
+    "image": "anxious-face-with-sweat",
+    "accept": [
+     "anxious",
+     "nervous"
+    ]
    },
    {
     "word": "depressed",
@@ -7770,7 +7808,11 @@
     "example": "What a *clever* idea! That will solve everything.",
     "exampleVi": "Ý tưởng thông minh quá! Thế là giải quyết được hết.",
     "cefr": "A2",
-    "image": "brain"
+    "image": "brain",
+    "accept": [
+     "smart",
+     "intelligent"
+    ]
    },
    {
     "word": "shy",
@@ -7835,7 +7877,10 @@
    "meaning": "tính cách, nhân vật",
    "example": "The two sisters are very different in *character*.",
    "exampleVi": "Hai chị em tính cách rất khác nhau.",
-   "cefr": "A2"
+   "cefr": "A2",
+   "accept": [
+    "personality"
+   ]
   }
  },
  {
@@ -7955,7 +8000,10 @@
     "example": "The two old friends like to *chat* over a cup of tea.",
     "exampleVi": "Hai người bạn già thích trò chuyện bên tách trà.",
     "cefr": "A2",
-    "image": "speech-balloon"
+    "image": "speech-balloon",
+    "accept": [
+     "talk"
+    ]
    },
    {
     "word": "quiet",
@@ -7974,7 +8022,10 @@
     "meaning": "làm phiền",
     "example": "Don't *bother* your sister while she is studying.",
     "exampleVi": "Đừng làm phiền chị khi chị đang học.",
-    "cefr": "B1"
+    "cefr": "B1",
+    "accept": [
+     "disturb"
+    ]
    },
    {
     "word": "gentleman",
@@ -7993,7 +8044,10 @@
     "meaning": "người phụ nữ, quý bà",
     "example": "An old *lady* in a purple dress lives next door to us.",
     "exampleVi": "Một bà cụ mặc váy tím sống cạnh nhà tớ.",
-    "cefr": "A2"
+    "cefr": "A2",
+    "accept": [
+     "woman"
+    ]
    },
    {
     "word": "fence",
@@ -8080,7 +8134,11 @@
     "example": "My *grandfather* was a soldier when he was young, and he still has his medals.",
     "exampleVi": "Hồi trẻ ông tớ là bộ đội, và ông vẫn giữ các huy chương.",
     "cefr": "A1",
-    "image": "older-person"
+    "image": "older-person",
+    "accept": [
+     "grandpa",
+     "granddad"
+    ]
    },
    {
     "word": "grandmother",
@@ -8090,7 +8148,11 @@
     "example": "My father's mother is my *grandmother*.",
     "exampleVi": "Mẹ của bố là bà nội của tớ.",
     "cefr": "A1",
-    "image": "old-woman"
+    "image": "old-woman",
+    "accept": [
+     "grandma",
+     "granny"
+    ]
    },
    {
     "word": "twin",
@@ -8135,7 +8197,10 @@
     "meaning": "thiếu niên",
     "example": "You are a *teenager* from thirteen to nineteen.",
     "exampleVi": "Từ mười ba đến mười chín tuổi, bạn là thiếu niên.",
-    "cefr": "A1"
+    "cefr": "A1",
+    "accept": [
+     "teen"
+    ]
    },
    {
     "word": "young",
@@ -8154,7 +8219,10 @@
     "example": "Give your seat to *elderly* people on the bus.",
     "exampleVi": "Hãy nhường ghế cho người cao tuổi trên xe buýt.",
     "cefr": "B2",
-    "image": "older-person"
+    "image": "older-person",
+    "accept": [
+     "old"
+    ]
    },
    {
     "word": "retired",
@@ -8182,7 +8250,10 @@
     "example": "When I was a *kid*, I believed in magic.",
     "exampleVi": "Hồi còn là đứa trẻ, tớ tin vào phép màu.",
     "cefr": "A2",
-    "image": "child"
+    "image": "child",
+    "accept": [
+     "child"
+    ]
    }
   ],
   "hub": {
@@ -8220,7 +8291,7 @@
     "example": "I sent her an *invitation*, but she couldn't come.",
     "exampleVi": "Tớ gửi cho bạn ấy thiệp mời nhưng bạn ấy không đến được.",
     "cefr": "A2",
-    "image": "love-letter"
+    "image": "envelope"
    },
    {
     "word": "celebrate",
@@ -8269,7 +8340,12 @@
     "example": "The food, the music and the games were all *fantastic*!",
     "exampleVi": "Đồ ăn, âm nhạc và trò chơi đều tuyệt vời!",
     "cefr": "A1",
-    "image": "star-struck"
+    "image": "star-struck",
+    "accept": [
+     "wonderful",
+     "great",
+     "amazing"
+    ]
    }
   ],
   "hub": {
@@ -8297,7 +8373,10 @@
     "example": "I ride my *bike* to school because it is cheap and green.",
     "exampleVi": "Tớ đạp xe đến trường vì vừa rẻ vừa thân thiện môi trường.",
     "cefr": "A1",
-    "image": "bicycle"
+    "image": "bicycle",
+    "accept": [
+     "bicycle"
+    ]
    },
    {
     "word": "bus",
@@ -8317,7 +8396,10 @@
     "example": "We were late, so we called a *taxi* and paid the fare.",
     "exampleVi": "Chúng tớ bị muộn nên gọi taxi và trả tiền xe.",
     "cefr": "A1",
-    "image": "taxi"
+    "image": "taxi",
+    "accept": [
+     "cab"
+    ]
    },
    {
     "word": "van",
@@ -8374,7 +8456,7 @@
    "pos": "n",
    "ipa": "/ˈviːəkl/",
    "meaning": "xe cộ, phương tiện",
-   "example": "No *vehicle* may enter this walking street.",
+   "example": "No *vehicle* may enter this pedestrian street.",
    "exampleVi": "Không xe nào được vào phố đi bộ này.",
    "cefr": "A2",
    "image": "automobile"
@@ -8411,8 +8493,8 @@
     "pos": "n",
     "ipa": "/saʊθ/",
     "meaning": "phía nam",
-    "example": "Birds fly *south* for the winter.",
-    "exampleVi": "Chim bay về phương nam tránh rét.",
+    "example": "Ca Mau is in the far *south* of Vietnam.",
+    "exampleVi": "Cà Mau ở cực nam Việt Nam.",
     "cefr": "A1",
     "image": "down-arrow"
    },
@@ -8505,8 +8587,7 @@
     "meaning": "hành khách",
     "example": "Every *passenger* must show a ticket to the guard.",
     "exampleVi": "Mỗi hành khách phải xuất trình vé cho người soát vé.",
-    "cefr": "A2",
-    "image": "seat"
+    "cefr": "A2"
    },
    {
     "word": "ticket",
@@ -8564,7 +8645,10 @@
    "example": "This *railway* joins Hanoi and Lang Son.",
    "exampleVi": "Tuyến đường sắt này nối Hà Nội với Lạng Sơn.",
    "cefr": "A2",
-   "image": "railway-track"
+   "image": "railway-track",
+   "accept": [
+    "railroad"
+   ]
   }
  },
  {
@@ -8769,8 +8853,7 @@
     "meaning": "công viên",
     "example": "Children play football in the *park* under the trees.",
     "exampleVi": "Trẻ con đá bóng trong công viên dưới bóng cây.",
-    "cefr": "A1",
-    "image": "national-park"
+    "cefr": "A1"
    },
    {
     "word": "cafe",
@@ -8782,7 +8865,8 @@
     "cefr": "A1",
     "image": "hot-beverage",
     "accept": [
-     "café"
+     "café",
+     "coffee shop"
     ]
    },
    {
@@ -8830,7 +8914,12 @@
     "example": "The *mall* has over a hundred shops under one roof.",
     "exampleVi": "Trung tâm thương mại có hơn một trăm cửa hàng dưới một mái nhà.",
     "cefr": "B1",
-    "image": "department-store"
+    "image": "department-store",
+    "accept": [
+     "shopping mall",
+     "shopping centre",
+     "shopping center"
+    ]
    }
   ],
   "hub": {
@@ -8960,7 +9049,10 @@
     "meaning": "hướng dẫn viên",
     "example": "Our *guide* told us the history of the temple.",
     "exampleVi": "Hướng dẫn viên kể cho chúng tớ lịch sử ngôi đền.",
-    "cefr": "A2"
+    "cefr": "A2",
+    "accept": [
+     "tour guide"
+    ]
    },
    {
     "word": "local",
@@ -8979,7 +9071,10 @@
     "example": "The mountain *landscape* of Ha Giang is breathtaking.",
     "exampleVi": "Phong cảnh núi non Hà Giang đẹp ngỡ ngàng.",
     "cefr": "B2",
-    "image": "national-park"
+    "image": "national-park",
+    "accept": [
+     "scenery"
+    ]
    },
    {
     "word": "castle",
@@ -9177,9 +9272,12 @@
     "pos": "adj",
     "ipa": "/vɑːst/",
     "meaning": "rộng lớn, mênh mông",
-    "example": "The Sahara is a *vast* area of sand.",
-    "exampleVi": "Sahara là một vùng cát mênh mông.",
-    "cefr": "B2"
+    "example": "The Sahara is a *vast* desert in Africa.",
+    "exampleVi": "Sahara là một sa mạc mênh mông ở châu Phi.",
+    "cefr": "B2",
+    "accept": [
+     "huge"
+    ]
    },
    {
     "word": "dolphin",
@@ -9280,7 +9378,11 @@
     "example": "We must *preserve* the rainforest for our children.",
     "exampleVi": "Chúng ta phải gìn giữ rừng nhiệt đới cho con cháu.",
     "cefr": "B2",
-    "image": "shield"
+    "image": "shield",
+    "accept": [
+     "protect",
+     "conserve"
+    ]
    }
   ],
   "hub": {
@@ -9290,8 +9392,7 @@
    "meaning": "khu rừng",
    "example": "It is easy to get lost in a thick *forest*.",
    "exampleVi": "Rất dễ lạc trong một khu rừng rậm.",
-   "cefr": "A2",
-   "image": "evergreen-tree"
+   "cefr": "A2"
   }
  },
  {
@@ -9345,7 +9446,12 @@
     "example": "Throw the empty bag in the *bin*.",
     "exampleVi": "Vứt cái túi rỗng vào thùng rác đi.",
     "cefr": "A2",
-    "image": "litter-in-bin-sign"
+    "image": "litter-in-bin-sign",
+    "accept": [
+     "rubbish bin",
+     "dustbin",
+     "trash can"
+    ]
    },
    {
     "word": "collect",
@@ -9387,7 +9493,8 @@
    "image": "wastebasket",
    "accept": [
     "garbage",
-    "trash"
+    "trash",
+    "litter"
    ]
   }
  },
@@ -9432,8 +9539,8 @@
     "pos": "n",
     "ipa": "/ɡæs/",
     "meaning": "khí đốt, ga",
-    "example": "We cook on a *gas* stove, so check for leaks.",
-    "exampleVi": "Nhà tớ nấu bằng bếp ga nên nhớ kiểm tra rò rỉ.",
+    "example": "We cook on a *gas* stove, so we always check for leaks.",
+    "exampleVi": "Nhà tớ nấu bằng bếp ga nên luôn kiểm tra rò rỉ.",
     "cefr": "A2"
    },
    {
@@ -9452,8 +9559,7 @@
     "ipa": "/rɪˈnjuːəbl/",
     "meaning": "tái tạo được",
     "example": "Wind is *renewable* because it never runs out.",
-    "exampleVi": "Gió tái tạo được vì không bao giờ cạn.",
-    "image": "recycling-symbol"
+    "exampleVi": "Gió tái tạo được vì không bao giờ cạn."
    },
    {
     "word": "source",
@@ -9558,7 +9664,10 @@
     "example": "Scientists can *predict* the path of a typhoon.",
     "exampleVi": "Các nhà khoa học có thể dự đoán đường đi của cơn bão lớn.",
     "cefr": "A2",
-    "image": "crystal-ball"
+    "image": "crystal-ball",
+    "accept": [
+     "forecast"
+    ]
    }
   ],
   "hub": {
@@ -9569,7 +9678,7 @@
    "example": "The tsunami was the worst *disaster* in the country's history.",
    "exampleVi": "Trận sóng thần là thảm họa tồi tệ nhất lịch sử đất nước.",
    "cefr": "A2",
-   "image": "collision"
+   "image": "tornado"
   }
  },
  {
@@ -9650,7 +9759,11 @@
     "meaning": "đáng yêu",
     "example": "What a *lovely* kitten! Can I hold her?",
     "exampleVi": "Mèo con đáng yêu quá! Cho tớ bế nó được không?",
-    "cefr": "A2"
+    "cefr": "A2",
+    "accept": [
+     "cute",
+     "adorable"
+    ]
    }
   ],
   "hub": {
@@ -9779,8 +9892,8 @@
     "pos": "n",
     "ipa": "/ˈætməsfɪə(r)/",
     "meaning": "khí quyển",
-    "example": "The Earth's *atmosphere* protects us from the sun's rays.",
-    "exampleVi": "Khí quyển Trái Đất bảo vệ chúng ta khỏi tia nắng mặt trời.",
+    "example": "The Earth's *atmosphere* protects us from the sun's harmful rays.",
+    "exampleVi": "Khí quyển Trái Đất bảo vệ chúng ta khỏi các tia có hại của mặt trời.",
     "cefr": "B1",
     "image": "globe-showing-asia-australia"
    },
@@ -9820,7 +9933,10 @@
     "meaning": "độc hại",
     "example": "The factory was fined for pouring *toxic* waste into the river.",
     "exampleVi": "Nhà máy bị phạt vì đổ chất thải độc hại xuống sông.",
-    "image": "skull-and-crossbones"
+    "image": "skull-and-crossbones",
+    "accept": [
+     "poisonous"
+    ]
    }
   ],
   "hub": {
@@ -9998,7 +10114,7 @@
     "pos": "n",
     "ipa": "/ˈprɪvəsi/",
     "meaning": "sự riêng tư",
-    "example": "Reading my diary is an attack on my *privacy*.",
+    "example": "Reading my diary is an invasion of my *privacy*.",
     "exampleVi": "Đọc trộm nhật ký là xâm phạm sự riêng tư của tớ.",
     "cefr": "B2",
     "image": "locked"
@@ -10077,7 +10193,10 @@
     "example": "I'll *text* you the address in a minute.",
     "exampleVi": "Lát nữa tớ nhắn địa chỉ cho bạn.",
     "cefr": "A1",
-    "image": "speech-balloon"
+    "image": "speech-balloon",
+    "accept": [
+     "message"
+    ]
    },
    {
     "word": "number",
@@ -10095,7 +10214,7 @@
     "ipa": "/ˈselfi/",
     "meaning": "ảnh tự chụp",
     "example": "She held up her phone and took a *selfie*.",
-    "exampleVi": "Cô ấy giơ điện thoại lên và chụp một tấm ảnh tự sướng.",
+    "exampleVi": "Cô ấy giơ điện thoại lên và tự chụp một tấm ảnh.",
     "image": "selfie"
    },
    {
@@ -10150,9 +10269,12 @@
     "pos": "n",
     "ipa": "/ˈhjuːmən/",
     "meaning": "con người",
-    "example": "A machine beat a *human* at chess in 1997.",
-    "exampleVi": "Năm 1997, một cỗ máy thắng con người trong môn cờ vua.",
-    "cefr": "A2"
+    "example": "This robot can walk and talk like a *human*.",
+    "exampleVi": "Con rô-bốt này biết đi và nói như con người.",
+    "cefr": "A2",
+    "accept": [
+     "person"
+    ]
    },
    {
     "word": "replace",
@@ -10190,7 +10312,7 @@
     "ipa": "/kəʊd/",
     "meaning": "mã, mã lệnh",
     "example": "The spies wrote their letters in a secret *code*.",
-    "exampleVi": "Các điệp viên viết thư bằng mật mã bí mật.",
+    "exampleVi": "Các điệp viên viết thư bằng mật mã.",
     "cefr": "A2",
     "image": "laptop"
    },
@@ -10391,7 +10513,10 @@
     "meaning": "tổng",
     "example": "The *sum* of 7 and 8 is 15.",
     "exampleVi": "Tổng của 7 và 8 là 15.",
-    "cefr": "B2"
+    "cefr": "B2",
+    "accept": [
+     "total"
+    ]
    }
   ],
   "hub": {
@@ -10402,7 +10527,11 @@
    "example": "She is studying *mathematics* at university.",
    "exampleVi": "Chị ấy đang học toán ở đại học.",
    "cefr": "A2",
-   "image": "abacus"
+   "image": "abacus",
+   "accept": [
+    "maths",
+    "math"
+   ]
   }
  },
  {
@@ -10459,8 +10588,7 @@
     "meaning": "thang đo, tỉ lệ",
     "example": "On a *scale* of one to ten, how much do you like it?",
     "exampleVi": "Trên thang điểm từ một đến mười, bạn thích nó bao nhiêu?",
-    "cefr": "B2",
-    "image": "balance-scale"
+    "cefr": "B2"
    },
    {
     "word": "volume",
@@ -10497,7 +10625,7 @@
  {
   "slug": "nghien-cuu",
   "kind": "topic",
-  "tip": "**Do an experiment, analyse the sample and report the finding.** (Làm thí nghiệm, phân tích mẫu và báo cáo phát hiện.)",
+  "tip": "**Do an experiment, analyse the sample and report the findings.** (Làm thí nghiệm, phân tích mẫu và báo cáo các phát hiện.)",
   "theme": "Khoa học và công nghệ",
   "words": [
    {
@@ -10570,7 +10698,11 @@
     "example": "The results *indicate* that girls read more than boys.",
     "exampleVi": "Kết quả cho thấy bạn nữ đọc nhiều hơn bạn nam.",
     "cefr": "B1",
-    "image": "backhand-index-pointing-right"
+    "image": "backhand-index-pointing-right",
+    "accept": [
+     "show",
+     "suggest"
+    ]
    },
    {
     "word": "element",
@@ -10618,7 +10750,10 @@
     "example": "Every *student* in my class passed the exam.",
     "exampleVi": "Mọi học sinh trong lớp tớ đều thi đỗ.",
     "cefr": "A1",
-    "image": "student"
+    "image": "student",
+    "accept": [
+     "pupil"
+    ]
    },
    {
     "word": "library",
@@ -10637,8 +10772,7 @@
     "meaning": "đồng phục",
     "example": "Our school *uniform* is a white shirt and blue trousers.",
     "exampleVi": "Đồng phục trường tớ là áo sơ mi trắng và quần xanh.",
-    "cefr": "A2",
-    "image": "necktie"
+    "cefr": "A2"
    },
    {
     "word": "gym",
@@ -10705,7 +10839,8 @@
     "cefr": "A2",
     "image": "abacus",
     "accept": [
-     "math"
+     "math",
+     "mathematics"
     ]
    },
    {
@@ -10793,7 +10928,7 @@
  {
   "slug": "cach-hoc",
   "kind": "topic",
-  "tip": "**Highlight the key words, then write a summary.** (Tô đậm từ khóa rồi viết tóm tắt.)",
+  "tip": "**Highlight the key words, then write a summary.** (Tô nổi bật từ khóa rồi viết tóm tắt.)",
   "theme": "Học tập",
   "words": [
    {
@@ -10817,7 +10952,10 @@
     "example": "I can't *concentrate* on my homework with the TV on.",
     "exampleVi": "Bật ti vi thì tớ không tập trung làm bài được.",
     "cefr": "B1",
-    "image": "bullseye"
+    "image": "bullseye",
+    "accept": [
+     "focus"
+    ]
    },
    {
     "word": "highlight",
@@ -10846,7 +10984,10 @@
     "meaning": "ôn lại, xem lại",
     "example": "*Review* your notes the night before the test.",
     "exampleVi": "Xem lại vở ghi vào tối trước ngày kiểm tra.",
-    "cefr": "A2"
+    "cefr": "A2",
+    "accept": [
+     "revise"
+    ]
    },
    {
     "word": "distract",
@@ -11023,7 +11164,8 @@
     "cefr": "A1",
     "image": "speech-balloon",
     "accept": [
-     "dialog"
+     "dialog",
+     "conversation"
     ]
    },
    {
@@ -11039,8 +11181,8 @@
     "pos": "n",
     "ipa": "/vəˈkæbjələri/",
     "meaning": "vốn từ, từ vựng",
-    "example": "Reading stories helps you build a large *vocabulary* of new words.",
-    "exampleVi": "Đọc truyện giúp bạn có vốn từ mới phong phú.",
+    "example": "Reading stories helps you build a large *vocabulary*.",
+    "exampleVi": "Đọc truyện giúp bạn có vốn từ phong phú.",
     "image": "input-latin-letters"
    }
   ],
@@ -11172,7 +11314,10 @@
     "example": "This shirt is too small. Can I *exchange* it for a bigger one?",
     "exampleVi": "Cái áo này nhỏ quá. Cho tôi đổi cái to hơn được không?",
     "cefr": "B1",
-    "image": "counterclockwise-arrows-button"
+    "image": "counterclockwise-arrows-button",
+    "accept": [
+     "change"
+    ]
    },
    {
     "word": "closed",
@@ -11182,7 +11327,10 @@
     "example": "The shop is *closed* on Sundays, so come back on Monday.",
     "exampleVi": "Cửa hàng đóng cửa Chủ nhật, bạn quay lại vào thứ Hai nhé.",
     "cefr": "A2",
-    "image": "locked"
+    "image": "locked",
+    "accept": [
+     "shut"
+    ]
    },
    {
     "word": "cashier",
@@ -11283,8 +11431,8 @@
     "pos": "num",
     "ipa": "/ˈmɪljən/",
     "meaning": "triệu",
-    "example": "One *million* is a thousand thousands.",
-    "exampleVi": "Một triệu là một nghìn nghìn.",
+    "example": "The number one *million* has six zeros.",
+    "exampleVi": "Số một triệu có sáu chữ số không.",
     "cefr": "A1"
    },
    {
@@ -11418,7 +11566,11 @@
     "meaning": "chủ tọa, chủ tịch",
     "example": "The *chairman* opened the meeting and welcomed everyone.",
     "exampleVi": "Chủ tọa khai mạc cuộc họp và chào mừng mọi người.",
-    "cefr": "B2"
+    "cefr": "B2",
+    "accept": [
+     "chair",
+     "chairperson"
+    ]
    },
    {
     "word": "presentation",
@@ -11548,10 +11700,13 @@
     "pos": "v",
     "ipa": "/reɪz/",
     "meaning": "nâng lên, tăng",
-    "example": "*Raise* your hand if you know the answer.",
-    "exampleVi": "Giơ tay lên nếu em biết câu trả lời.",
+    "example": "The boss agreed to *raise* her pay after a year.",
+    "exampleVi": "Sau một năm, sếp đồng ý tăng lương cho cô ấy.",
     "cefr": "A2",
-    "image": "up-arrow"
+    "image": "up-arrow",
+    "accept": [
+     "increase"
+    ]
    },
    {
     "word": "part-time",
@@ -11570,7 +11725,11 @@
    "example": "His monthly *salary* is ten million dong.",
    "exampleVi": "Lương tháng của anh ấy là mười triệu đồng.",
    "cefr": "A2",
-   "image": "money-bag"
+   "image": "money-bag",
+   "accept": [
+    "pay",
+    "wage"
+   ]
   }
  },
  {
@@ -11747,7 +11906,7 @@
  {
   "slug": "cuoc-thi",
   "kind": "topic",
-  "tip": "**The champion beat her opponent with the final score of 3–1.** (Nhà vô địch thắng đối thủ với tỉ số chung cuộc 3–1.)",
+  "tip": "**The champion beat her opponent 3–1 in the final.** (Nhà vô địch thắng đối thủ 3–1 trong trận chung kết.)",
   "theme": "Giải trí và truyền thông",
   "words": [
    {
@@ -11804,7 +11963,10 @@
     "example": "Each *supporter* in the stadium wore a red shirt with a yellow star.",
     "exampleVi": "Mỗi cổ động viên trên sân mặc áo đỏ sao vàng.",
     "cefr": "B1",
-    "image": "megaphone"
+    "image": "megaphone",
+    "accept": [
+     "fan"
+    ]
    },
    {
     "word": "attempt",
@@ -11813,7 +11975,10 @@
     "meaning": "sự cố gắng, lần thử",
     "example": "She jumped over the bar on her third *attempt*.",
     "exampleVi": "Cô ấy nhảy qua xà ở lần thử thứ ba.",
-    "cefr": "B2"
+    "cefr": "B2",
+    "accept": [
+     "try"
+    ]
    },
    {
     "word": "medal",
@@ -11833,7 +11998,10 @@
    "example": "She won the school singing *contest*.",
    "exampleVi": "Bạn ấy thắng cuộc thi hát của trường.",
    "cefr": "B2",
-   "image": "trophy"
+   "image": "trophy",
+   "accept": [
+    "competition"
+   ]
   }
  },
  {
@@ -11954,8 +12122,8 @@
     "pos": "n",
     "ipa": "/ˈsɪəriːz/",
     "meaning": "loạt phim, loạt bài",
-    "example": "Harry Potter is a *series* of seven books.",
-    "exampleVi": "Harry Potter là một bộ gồm bảy cuốn sách.",
+    "example": "I watched all ten episodes of the *series* in one week.",
+    "exampleVi": "Tớ xem hết mười tập của loạt phim trong một tuần.",
     "cefr": "A2"
    },
    {
@@ -11967,7 +12135,8 @@
     "exampleVi": "Tối nay trên ti vi có chương trình hay về động vật.",
     "cefr": "A1",
     "accept": [
-     "program"
+     "program",
+     "show"
     ]
    },
    {
@@ -11975,7 +12144,7 @@
     "pos": "n",
     "ipa": "/ˌdɒkjuˈmentri/",
     "meaning": "phim tài liệu",
-    "example": "This *documentary* uses real films from the war.",
+    "example": "This *documentary* uses real film from the war.",
     "exampleVi": "Phim tài liệu này dùng những thước phim thật thời chiến tranh.",
     "cefr": "B1",
     "image": "film-projector"
@@ -11988,7 +12157,10 @@
     "example": "The *host* of the quiz asks the questions.",
     "exampleVi": "Người dẫn trò chơi đố vui đặt câu hỏi.",
     "cefr": "B1",
-    "image": "microphone"
+    "image": "microphone",
+    "accept": [
+     "presenter"
+    ]
    },
    {
     "word": "comedy",
@@ -12039,7 +12211,10 @@
     "example": "The class acted in a short *drama* about friendship.",
     "exampleVi": "Cả lớp diễn một vở kịch ngắn về tình bạn.",
     "cefr": "A2",
-    "image": "performing-arts"
+    "image": "performing-arts",
+    "accept": [
+     "play"
+    ]
    },
    {
     "word": "dancer",
@@ -12085,7 +12260,10 @@
     "meaning": "vỗ tay khen",
     "example": "Everyone stood up to *applaud* at the end.",
     "exampleVi": "Cuối buổi mọi người đứng dậy vỗ tay.",
-    "image": "clapping-hands"
+    "image": "clapping-hands",
+    "accept": [
+     "clap"
+    ]
    },
    {
     "word": "dramatic",
@@ -12224,8 +12402,8 @@
     "pos": "n",
     "ipa": "/ˈstætʃuː/",
     "meaning": "bức tượng",
-    "example": "A stone *statue* of Ly Thai To stands near the lake.",
-    "exampleVi": "Tượng đá Lý Thái Tổ đứng gần hồ.",
+    "example": "A bronze *statue* of Ly Thai To stands near Hoan Kiem Lake.",
+    "exampleVi": "Tượng đồng Lý Thái Tổ đứng gần hồ Hoàn Kiếm.",
     "cefr": "B1",
     "image": "moai"
    },
@@ -12246,7 +12424,11 @@
     "meaning": "trưng bày",
     "example": "They *display* the jewels in a glass case.",
     "exampleVi": "Người ta trưng bày đồ trang sức trong tủ kính.",
-    "cefr": "B2"
+    "cefr": "B2",
+    "accept": [
+     "exhibit",
+     "show"
+    ]
    },
    {
     "word": "treasure",
@@ -12301,7 +12483,10 @@
     "meaning": "tuân theo, vâng lời",
     "example": "Soldiers must *obey* orders.",
     "exampleVi": "Binh lính phải tuân lệnh.",
-    "cefr": "B2"
+    "cefr": "B2",
+    "accept": [
+     "follow"
+    ]
    },
    {
     "word": "justice",
@@ -12410,8 +12595,8 @@
     "pos": "v",
     "ipa": "/ɪˈlekt/",
     "meaning": "bầu chọn",
-    "example": "Americans *elect* a new leader every four years.",
-    "exampleVi": "Người Mỹ bầu lãnh đạo mới bốn năm một lần.",
+    "example": "Americans *elect* a president every four years.",
+    "exampleVi": "Người Mỹ bầu tổng thống bốn năm một lần.",
     "cefr": "B2",
     "image": "ballot-box-with-ballot"
    },
@@ -12478,7 +12663,10 @@
     "meaning": "niềm tin, đức tin",
     "example": "I have complete *faith* in you. I know you can do it.",
     "exampleVi": "Tớ hoàn toàn tin tưởng cậu. Tớ biết cậu làm được.",
-    "cefr": "B2"
+    "cefr": "B2",
+    "accept": [
+     "trust"
+    ]
    },
    {
     "word": "priest",
@@ -12504,8 +12692,7 @@
     "ipa": "/pəˈɡəʊdə/",
     "meaning": "ngôi chùa",
     "example": "We visited the One Pillar *Pagoda* in Hanoi.",
-    "exampleVi": "Chúng tớ thăm chùa Một Cột ở Hà Nội.",
-    "image": "hindu-temple"
+    "exampleVi": "Chúng tớ thăm chùa Một Cột ở Hà Nội."
    },
    {
     "word": "spiritual",
@@ -12559,7 +12746,7 @@
     "pos": "v",
     "ipa": "/ˈdekəreɪt/",
     "meaning": "trang trí",
-    "example": "We *decorate* the house with peach flowers.",
+    "example": "We *decorate* the house with peach blossoms.",
     "exampleVi": "Chúng tớ trang trí nhà bằng hoa đào.",
     "cefr": "B1",
     "image": "christmas-tree"
@@ -12598,7 +12785,10 @@
     "example": "The *annual* flower show takes place every March.",
     "exampleVi": "Hội hoa hằng năm diễn ra vào tháng Ba.",
     "cefr": "B2",
-    "image": "calendar"
+    "image": "calendar",
+    "accept": [
+     "yearly"
+    ]
    },
    {
     "word": "folk",
@@ -12635,7 +12825,9 @@
     "example": "We *donate* old clothes and books to poor children.",
     "exampleVi": "Chúng tớ quyên góp quần áo, sách cũ cho trẻ em nghèo.",
     "cefr": "B1",
-    "image": "drop-of-blood"
+    "accept": [
+     "give"
+    ]
    },
    {
     "word": "volunteer",
@@ -12726,8 +12918,8 @@
     "pos": "adj",
     "ipa": "/ˈfiːmeɪl/",
     "meaning": "nữ, cái",
-    "example": "Only the *female* mosquito bites people; the other sex does not.",
-    "exampleVi": "Chỉ muỗi cái đốt người; giống còn lại thì không.",
+    "example": "Only the *female* mosquito bites people; the male does not.",
+    "exampleVi": "Chỉ muỗi cái đốt người; muỗi đực thì không.",
     "cefr": "A2",
     "image": "female-sign"
    },
@@ -12748,7 +12940,10 @@
     "meaning": "cơ hội",
     "example": "Studying abroad gave her the *opportunity* to meet new people.",
     "exampleVi": "Du học cho cô ấy cơ hội gặp những người mới.",
-    "cefr": "A2"
+    "cefr": "A2",
+    "accept": [
+     "chance"
+    ]
    },
    {
     "word": "minority",
@@ -12836,8 +13031,8 @@
     "pos": "n",
     "ipa": "/ˈænsestə(r)/",
     "meaning": "tổ tiên",
-    "example": "My *ancestor* came to this valley three hundred years ago.",
-    "exampleVi": "Tổ tiên tớ đến thung lũng này ba trăm năm trước."
+    "example": "An *ancestor* of mine came to this valley three hundred years ago.",
+    "exampleVi": "Một vị tổ tiên của tớ đến thung lũng này ba trăm năm trước."
    },
    {
     "word": "ethnic",
@@ -12862,7 +13057,10 @@
     "meaning": "đương đại, hiện đại",
     "example": "The gallery shows *contemporary* art made in the last ten years.",
     "exampleVi": "Phòng tranh trưng bày nghệ thuật đương đại của mười năm gần đây.",
-    "cefr": "B2"
+    "cefr": "B2",
+    "accept": [
+     "modern"
+    ]
    }
   ],
   "hub": {
@@ -12905,9 +13103,12 @@
     "pos": "v",
     "ipa": "/əˈdæpt/",
     "meaning": "thích nghi",
-    "example": "Polar bears can *adapt* to very cold places.",
-    "exampleVi": "Gấu Bắc Cực có thể thích nghi với nơi rất lạnh.",
-    "cefr": "B2"
+    "example": "It took her a year to *adapt* to life in a new country.",
+    "exampleVi": "Cô ấy mất một năm để thích nghi với cuộc sống ở đất nước mới.",
+    "cefr": "B2",
+    "accept": [
+     "adjust"
+    ]
    },
    {
     "word": "abandon",
@@ -12917,7 +13118,10 @@
     "example": "The sailors had to *abandon* the sinking ship.",
     "exampleVi": "Các thủy thủ phải bỏ con tàu đang chìm.",
     "cefr": "B2",
-    "image": "derelict-house"
+    "image": "derelict-house",
+    "accept": [
+     "leave"
+    ]
    },
    {
     "word": "seek",
@@ -12927,7 +13131,10 @@
     "example": "Many young people move to the city to *seek* work.",
     "exampleVi": "Nhiều người trẻ lên thành phố tìm việc.",
     "cefr": "B2",
-    "image": "magnifying-glass-tilted-right"
+    "image": "magnifying-glass-tilted-right",
+    "accept": [
+     "find"
+    ]
    },
    {
     "word": "refugee",
@@ -12990,7 +13197,10 @@
     "meaning": "bưu kiện, gói hàng",
     "example": "A big *parcel* of books came in the post.",
     "exampleVi": "Một bưu kiện sách to được gửi đến.",
-    "image": "package"
+    "image": "package",
+    "accept": [
+     "package"
+    ]
    },
    {
     "word": "deliver",
@@ -13010,7 +13220,10 @@
     "example": "Did you *receive* the message I sent you yesterday?",
     "exampleVi": "Hôm qua tớ gửi tin nhắn, bạn nhận được chưa?",
     "cefr": "A2",
-    "image": "inbox-tray"
+    "image": "inbox-tray",
+    "accept": [
+     "get"
+    ]
    },
    {
     "word": "postman",
@@ -13039,7 +13252,7 @@
    "example": "I wrote a long *letter* to my grandparents.",
    "exampleVi": "Tớ viết một lá thư dài cho ông bà.",
    "cefr": "A1",
-   "image": "envelope"
+   "image": "page-facing-up"
   }
  },
  {
@@ -13094,7 +13307,11 @@
     "example": "Try to see the problem from her *perspective*.",
     "exampleVi": "Hãy thử nhìn vấn đề từ góc nhìn của cô ấy.",
     "cefr": "B2",
-    "image": "eyes"
+    "image": "eyes",
+    "accept": [
+     "viewpoint",
+     "point of view"
+    ]
    },
    {
     "word": "insist",
@@ -13198,7 +13415,10 @@
     "example": "The rules are so *complicated* that nobody understands them.",
     "exampleVi": "Luật chơi phức tạp đến mức không ai hiểu.",
     "cefr": "B2",
-    "image": "knot"
+    "image": "knot",
+    "accept": [
+     "complex"
+    ]
    },
    {
     "word": "practical",
@@ -13236,7 +13456,12 @@
     "example": "The number of tigers will *decrease* if people keep hunting them.",
     "exampleVi": "Số lượng hổ sẽ giảm nếu con người cứ săn bắt.",
     "cefr": "B2",
-    "image": "chart-decreasing"
+    "image": "chart-decreasing",
+    "accept": [
+     "fall",
+     "drop",
+     "decline"
+    ]
    },
    {
     "word": "remain",
@@ -13245,7 +13470,10 @@
     "meaning": "vẫn, còn lại",
     "example": "Please *remain* in your seats until the bus stops.",
     "exampleVi": "Xin ngồi yên tại chỗ cho đến khi xe buýt dừng.",
-    "cefr": "B1"
+    "cefr": "B1",
+    "accept": [
+     "stay"
+    ]
    },
    {
     "word": "transform",
@@ -13253,7 +13481,7 @@
     "ipa": "/trænsˈfɔːm/",
     "meaning": "biến đổi hoàn toàn",
     "example": "A new coat of paint can *transform* an old room.",
-    "exampleVi": "Một lớp sơn mới có thể làm căn phòng cũ khác hẳn.",
+    "exampleVi": "Một lớp sơn mới có thể biến đổi hoàn toàn một căn phòng cũ.",
     "cefr": "B2",
     "image": "butterfly"
    },
@@ -13265,7 +13493,11 @@
     "example": "China has seen *rapid* growth in just thirty years.",
     "exampleVi": "Trung Quốc tăng trưởng nhanh chóng chỉ trong ba mươi năm.",
     "cefr": "B2",
-    "image": "rocket"
+    "image": "rocket",
+    "accept": [
+     "fast",
+     "quick"
+    ]
    },
    {
     "word": "stable",
@@ -13350,7 +13582,10 @@
     "example": "This film is not *suitable* for young children.",
     "exampleVi": "Phim này không phù hợp với trẻ nhỏ.",
     "cefr": "B1",
-    "image": "check-mark-button"
+    "image": "check-mark-button",
+    "accept": [
+     "appropriate"
+    ]
    },
    {
     "word": "regret",
@@ -13395,7 +13630,7 @@
  {
   "slug": "ki-uc",
   "kind": "topic",
-  "tip": "**I remember that moment in my diary.** (Tớ nhớ khoảnh khắc đó trong nhật ký của mình.)",
+  "tip": "**I wrote in my diary to remember that moment forever.** (Tớ viết nhật ký để nhớ mãi khoảnh khắc đó.)",
   "theme": "Suy nghĩ và giao tiếp",
   "words": [
    {
@@ -13435,7 +13670,11 @@
     "example": "Wait a *moment*. I'll be right back.",
     "exampleVi": "Đợi một lát. Tớ quay lại ngay.",
     "cefr": "A1",
-    "image": "mantelpiece-clock"
+    "image": "mantelpiece-clock",
+    "accept": [
+     "minute",
+     "second"
+    ]
    },
    {
     "word": "anniversary",
@@ -13463,7 +13702,10 @@
     "meaning": "sống động, rõ nét",
     "example": "He still has a *vivid* picture of that day in his mind.",
     "exampleVi": "Ông ấy vẫn nhớ rõ nét hình ảnh ngày hôm đó.",
-    "image": "rainbow"
+    "image": "rainbow",
+    "accept": [
+     "clear"
+    ]
    }
   ],
   "hub": {
@@ -13518,7 +13760,10 @@
     "example": "She played the *role* of the queen in the film.",
     "exampleVi": "Cô ấy đóng vai nữ hoàng trong phim.",
     "cefr": "A2",
-    "image": "performing-arts"
+    "image": "performing-arts",
+    "accept": [
+     "part"
+    ]
    },
    {
     "word": "interview",
@@ -13595,7 +13840,10 @@
     "example": "The singer travelled to ten cities to *promote* her new album.",
     "exampleVi": "Ca sĩ đi mười thành phố để quảng bá tập nhạc mới.",
     "cefr": "B1",
-    "image": "megaphone"
+    "image": "megaphone",
+    "accept": [
+     "advertise"
+    ]
    },
    {
     "word": "claim",
@@ -13643,7 +13891,11 @@
    "example": "I saw an *advertisement* for a new phone on the bus.",
    "exampleVi": "Tớ thấy quảng cáo điện thoại mới trên xe buýt.",
    "cefr": "A2",
-   "image": "megaphone"
+   "image": "megaphone",
+   "accept": [
+    "advert",
+    "ad"
+   ]
   }
  },
  {
@@ -13660,7 +13912,10 @@
     "example": "Put on a *jacket* over your shirt. It's cold outside.",
     "exampleVi": "Mặc áo khoác ra ngoài áo sơ mi đi. Ngoài trời lạnh đấy.",
     "cefr": "A1",
-    "image": "coat"
+    "image": "coat",
+    "accept": [
+     "coat"
+    ]
    },
    {
     "word": "jeans",
@@ -13680,7 +13935,10 @@
     "example": "Wear a *hat* to keep the sun off your head.",
     "exampleVi": "Đội mũ để che nắng cho đầu.",
     "cefr": "A1",
-    "image": "womans-hat"
+    "image": "womans-hat",
+    "accept": [
+     "cap"
+    ]
    },
    {
     "word": "tie",
@@ -13697,10 +13955,13 @@
     "pos": "n",
     "ipa": "/pænts/",
     "meaning": "quần dài (Anh-Mỹ)",
-    "example": "In American English, trousers are called *pants*.",
-    "exampleVi": "Trong tiếng Anh-Mỹ, \"trousers\" được gọi là \"pants\".",
+    "example": "He put on a white shirt and black *pants*.",
+    "exampleVi": "Anh ấy mặc áo sơ mi trắng và quần dài đen.",
     "cefr": "A2",
-    "image": "jeans"
+    "image": "jeans",
+    "accept": [
+     "trousers"
+    ]
    },
    {
     "word": "fashionable",

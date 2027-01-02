@@ -34,6 +34,8 @@ const stillEmpty = (f: keyof typeof dictionaryEntries.$inferSelect) => {
 export type ImportOptions = {
   /** Cập nhật học liệu tự động: bỏ qua mục giáo viên/quản trị đã sửa tay (edited_at) hoặc đã duyệt (reviewed). */
   skipStaffEdited?: boolean;
+  /** Bỏ qua từ loại đã có ở bất kỳ mục nào của từ đó, kể cả mục giáo viên tự thêm hoặc đã sửa từ loại. */
+  skipCovered?: boolean;
 };
 
 export async function importVocabulary(db: DB, rows: VocabRow[], source: string, opts: ImportOptions = {}): Promise<ImportReport> {
@@ -85,7 +87,7 @@ export async function importVocabulary(db: DB, rows: VocabRow[], source: string,
         } else report.unchanged++;
         continue;
       }
-      const curated = same.filter((e) => e.source === null);
+      const curated = same.filter((e) => opts.skipCovered || e.source === null);
       if (curated.length) {
         const covered = new Set(curated.flatMap((e) => [...posParts(e.partOfSpeech)]));
         const missing = [...posParts(r.pos)].filter((p) => !covered.has(p));
