@@ -11,7 +11,8 @@
     "singular-plural-nouns",
     "countable-uncountable",
     "articles",
-    "quantifiers"
+    "quantifiers",
+    "there-is-there-are"
    ],
    "review": {
     "slug": "on-tap-1",
@@ -256,12 +257,33 @@
      {
       "id": "g6-on-tap-1-10",
       "level": "review",
-      "prompt": "Điền much hoặc many: How _____ homework do you have today?",
-      "accept": [
-       "much"
+      "prompt": "Which sentence is correct?",
+      "options": [
+       {
+        "id": "A",
+        "text": "My street has there two shops."
+       },
+       {
+        "id": "B",
+        "text": "There is two shops on my street."
+       },
+       {
+        "id": "C",
+        "text": "There are two shops on my street."
+       },
+       {
+        "id": "D",
+        "text": "There have two shops on my street."
+       }
       ],
-      "explain": "Homework không đếm được nên dùng much.",
-      "topic": "quantifiers"
+      "answer": "C",
+      "explain": "Hai cửa hàng: there are two shops.",
+      "why": {
+       "A": "Không dùng has cùng với there.",
+       "B": "Two shops là số nhiều nên dùng are.",
+       "D": "There không đi với have."
+      },
+      "topic": "there-is-there-are"
      }
     ]
    }
@@ -4866,6 +4888,680 @@
       "when": "Cả hai loại, câu phủ định, câu hỏi",
       "use": "any",
       "example": "any eggs, any milk"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g6-grammar-26",
+   "slug": "there-is-there-are",
+   "titleVi": "There is, there are: có gì ở đâu",
+   "titleEn": "There is and There are",
+   "core": false,
+   "units": [],
+   "goal": "Nói và hỏi ở đâu có gì bằng there is, there are; phân biệt với have (ai có gì).",
+   "theory": [
+    {
+     "title": "Hai cách nói “có”",
+     "items": [
+      "Có gì ở đâu: There is a bike in the yard (Trong sân có một chiếc xe đạp).",
+      "Ai có gì: I have a bike (Tôi có một chiếc xe đạp).",
+      "Không nói In my town has a library. Nói There is a library in my town, hoặc My town has a library (my town là chủ ngữ)."
+     ]
+    },
+    {
+     "title": "Chọn is hay are",
+     "items": [
+      "Nhìn danh từ đứng ngay sau be. Một người, một vật: is. Từ hai trở lên: are. Không đếm được (milk, rice, water): is.",
+      "Kể nhiều thứ thì thường nhìn thứ đầu tiên: There is a pen and two rulers in my bag."
+     ]
+    },
+    {
+     "title": "There ở đây không có nghĩa là “ở đó”",
+     "items": [
+      "Trong There is a shop near here, there chỉ dùng để mở đầu câu.",
+      "Muốn nói “ở đó” thì thêm there ở cuối: There is a shop there."
+     ]
+    },
+    {
+     "title": "Phủ định và câu hỏi",
+     "items": [
+      "Phủ định: thêm not sau be. There isn't a lift. There aren't any buses. There isn't any milk.",
+      "Câu hỏi: đưa is, are lên trước there. Is there a lift? Are there any buses?",
+      "Trả lời ngắn: Yes, there is. No, there aren't."
+     ]
+    },
+    {
+     "title": "Hỏi có bao nhiêu",
+     "items": [
+      "How many + danh từ số nhiều + are there ...? How many floors are there in this building?",
+      "Trả lời: There are six. Nếu chỉ có một: There is only one."
+     ]
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "There is + a / an + danh từ số ít",
+     "use": "Có một người, một vật ở đâu đó.",
+     "example": "There is a bridge near my house."
+    },
+    {
+     "pattern": "There are + danh từ số nhiều",
+     "use": "Có từ hai người, hai vật trở lên.",
+     "example": "There are four seasons in a year."
+    },
+    {
+     "pattern": "There isn't / aren't + any + danh từ",
+     "use": "Không có gì. Với danh từ số ít dùng a, an: There isn't a lift.",
+     "example": "There isn't any sugar in the jar."
+    },
+    {
+     "pattern": "Is / Are there + danh từ + ...?",
+     "use": "Hỏi có hay không.",
+     "example": "Are there any museums in your town?"
+    }
+   ],
+   "examples": [
+    {
+     "en": "*There is* a map on the wall.",
+     "vi": "Trên tường có một tấm bản đồ."
+    },
+    {
+     "en": "*There is* an owl in that tree.",
+     "vi": "Trên cái cây kia có một con cú."
+    },
+    {
+     "en": "*There are* twelve months in a year.",
+     "vi": "Một năm có mười hai tháng."
+    },
+    {
+     "en": "*There is* some soup in the pot.",
+     "vi": "Trong nồi có một ít súp."
+    },
+    {
+     "en": "*There isn't* a cinema in my village.",
+     "vi": "Làng tôi không có rạp chiếu phim."
+    },
+    {
+     "en": "*There aren't any* apples in the basket.",
+     "vi": "Trong giỏ không có quả táo nào."
+    },
+    {
+     "en": "*Is there* a bus stop near here?",
+     "vi": "Gần đây có điểm dừng xe buýt không?"
+    },
+    {
+     "en": "*Are there any* books under the bed?",
+     "vi": "Dưới gầm giường có quyển sách nào không?"
+    }
+   ],
+   "words": [
+    {
+     "word": "there",
+     "ipa": "/ðeə/"
+    },
+    {
+     "word": "bridge",
+     "ipa": "/brɪdʒ/"
+    },
+    {
+     "word": "museum",
+     "ipa": "/mjuˈziːəm/"
+    },
+    {
+     "word": "cupboard",
+     "ipa": "/ˈkʌbəd/"
+    },
+    {
+     "word": "building",
+     "ipa": "/ˈbɪldɪŋ/"
+    },
+    {
+     "word": "village",
+     "ipa": "/ˈvɪlɪdʒ/"
+    }
+   ],
+   "errors": [
+    {
+     "wrong": "In my town has a library.",
+     "right": "There is a library in my town.",
+     "why": "In my town không làm chủ ngữ được. Nói ở đâu có gì thì dùng there is."
+    },
+    {
+     "wrong": "There is many trees in the park.",
+     "right": "There are many trees in the park.",
+     "why": "Many trees là số nhiều nên dùng are."
+    },
+    {
+     "wrong": "There are some bread on the plate.",
+     "right": "There is some bread on the plate.",
+     "why": "Bread không đếm được nên dùng is."
+    },
+    {
+     "wrong": "Have a cat on the roof.",
+     "right": "There is a cat on the roof.",
+     "why": "Câu tiếng Anh cần chủ ngữ; nói có gì ở đâu dùng there is."
+    },
+    {
+     "wrong": "How many desks there are in the room?",
+     "right": "How many desks are there in the room?",
+     "why": "Trong câu hỏi, are đứng trước there."
+    },
+    {
+     "wrong": "Is there a pool? – Yes, it is.",
+     "right": "Is there a pool? – Yes, there is.",
+     "why": "Hỏi bằng is there thì trả lời bằng there is."
+    }
+   ],
+   "questions": [
+    {
+     "id": "g6-grammar-26-c1",
+     "level": "recognition",
+     "prompt": "There _____ a big tree in our schoolyard.",
+     "options": [
+      {
+       "id": "A",
+       "text": "are"
+      },
+      {
+       "id": "B",
+       "text": "is"
+      },
+      {
+       "id": "C",
+       "text": "have"
+      },
+      {
+       "id": "D",
+       "text": "has"
+      }
+     ],
+     "answer": "B",
+     "explain": "Một cái cây: there is.",
+     "why": {
+      "A": "A big tree là số ít nên không dùng are.",
+      "C": "There không đi với have.",
+      "D": "There không đi với has."
+     }
+    },
+    {
+     "id": "g6-grammar-26-c2",
+     "level": "recognition",
+     "prompt": "There _____ three bridges in my town.",
+     "options": [
+      {
+       "id": "A",
+       "text": "is"
+      },
+      {
+       "id": "B",
+       "text": "has"
+      },
+      {
+       "id": "C",
+       "text": "are"
+      },
+      {
+       "id": "D",
+       "text": "be"
+      }
+     ],
+     "answer": "C",
+     "explain": "Ba cây cầu: there are.",
+     "why": {
+      "A": "Three bridges là số nhiều.",
+      "B": "There không đi với has.",
+      "D": "Cần chia be theo danh từ phía sau."
+     }
+    },
+    {
+     "id": "g6-grammar-26-c3",
+     "level": "recognition",
+     "prompt": "There _____ some orange juice in the bottle.",
+     "options": [
+      {
+       "id": "A",
+       "text": "is"
+      },
+      {
+       "id": "B",
+       "text": "are"
+      },
+      {
+       "id": "C",
+       "text": "have"
+      },
+      {
+       "id": "D",
+       "text": "am"
+      }
+     ],
+     "answer": "A",
+     "explain": "Danh từ không đếm được đi với there is.",
+     "why": {
+      "B": "Juice không đếm được nên không dùng are.",
+      "C": "There không đi với have.",
+      "D": "Am chỉ đi với I."
+     }
+    },
+    {
+     "id": "g6-grammar-26-c4",
+     "level": "recognition",
+     "prompt": "_____ there a hospital near here?",
+     "options": [
+      {
+       "id": "A",
+       "text": "Does"
+      },
+      {
+       "id": "B",
+       "text": "Are"
+      },
+      {
+       "id": "C",
+       "text": "Has"
+      },
+      {
+       "id": "D",
+       "text": "Is"
+      }
+     ],
+     "answer": "D",
+     "explain": "Câu hỏi: Is there + a + danh từ số ít?",
+     "why": {
+      "A": "There is đã có be, không mượn does.",
+      "B": "A hospital là số ít.",
+      "C": "Hỏi có gì ở đâu không dùng has."
+     }
+    },
+    {
+     "id": "g6-grammar-26-c5",
+     "level": "recognition",
+     "prompt": "There aren't _____ buses at night.",
+     "options": [
+      {
+       "id": "A",
+       "text": "no"
+      },
+      {
+       "id": "B",
+       "text": "any"
+      },
+      {
+       "id": "C",
+       "text": "a"
+      },
+      {
+       "id": "D",
+       "text": "much"
+      }
+     ],
+     "answer": "B",
+     "explain": "There aren't any + danh từ số nhiều.",
+     "why": {
+      "A": "Aren't đã là phủ định, không thêm no.",
+      "C": "Buses là số nhiều nên không đi với a.",
+      "D": "Much đi với danh từ không đếm được."
+     }
+    },
+    {
+     "id": "g6-grammar-26-c6",
+     "level": "recognition",
+     "prompt": "Điền is hoặc are: How many pupils _____ there in your class?",
+     "accept": [
+      "are"
+     ],
+     "explain": "Pupils là số nhiều nên dùng are."
+    },
+    {
+     "id": "g6-grammar-26-c7",
+     "level": "understanding",
+     "prompt": "Câu này sai: “In my room has a desk.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "There has a desk in my room."
+      },
+      {
+       "id": "B",
+       "text": "My room there is a desk."
+      },
+      {
+       "id": "C",
+       "text": "In my room have a desk."
+      },
+      {
+       "id": "D",
+       "text": "There is a desk in my room."
+      }
+     ],
+     "answer": "D",
+     "explain": "Có gì ở đâu: there is + vật + nơi chốn.",
+     "why": {
+      "A": "There không đi với has.",
+      "B": "Thiếu in trước my room.",
+      "C": "In my room không làm chủ ngữ được."
+     }
+    },
+    {
+     "id": "g6-grammar-26-c8",
+     "level": "understanding",
+     "prompt": "Câu này sai: “There is two dogs in the garden.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "There are two dog in the garden."
+      },
+      {
+       "id": "B",
+       "text": "There are two dogs in the garden."
+      },
+      {
+       "id": "C",
+       "text": "There have two dogs in the garden."
+      },
+      {
+       "id": "D",
+       "text": "Two dogs is in the garden."
+      }
+     ],
+     "answer": "B",
+     "explain": "Hai con chó: there are two dogs.",
+     "why": {
+      "A": "Sau two cần danh từ số nhiều dogs.",
+      "C": "There không đi với have.",
+      "D": "Two dogs là số nhiều, không đi với is."
+     }
+    },
+    {
+     "id": "g6-grammar-26-c9",
+     "level": "understanding",
+     "prompt": "Câu nào nói “Tôi có một con mèo”?",
+     "options": [
+      {
+       "id": "A",
+       "text": "There is a cat."
+      },
+      {
+       "id": "B",
+       "text": "I am a cat."
+      },
+      {
+       "id": "C",
+       "text": "I have a cat."
+      },
+      {
+       "id": "D",
+       "text": "I there is a cat."
+      }
+     ],
+     "answer": "C",
+     "explain": "Nói ai có gì thì dùng have, has.",
+     "why": {
+      "A": "Câu này nói có một con mèo, không nói là của ai.",
+      "B": "Câu này nghĩa là “Tôi là một con mèo”.",
+      "D": "Không dùng I trước there is."
+     }
+    },
+    {
+     "id": "g6-grammar-26-c10",
+     "level": "understanding",
+     "prompt": "Are there any eggs in the fridge? – Yes, _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "there are"
+      },
+      {
+       "id": "B",
+       "text": "they are"
+      },
+      {
+       "id": "C",
+       "text": "there is"
+      },
+      {
+       "id": "D",
+       "text": "are there"
+      }
+     ],
+     "answer": "A",
+     "explain": "Trả lời ngắn: Yes, there are.",
+     "why": {
+      "B": "Hỏi bằng are there thì trả lời bằng there are.",
+      "C": "Câu hỏi dùng are nên trả lời cũng dùng are.",
+      "D": "Câu trả lời ngắn không đảo are lên trước."
+     }
+    },
+    {
+     "id": "g6-grammar-26-c11",
+     "level": "understanding",
+     "prompt": "Câu này sai: “There isn't any chairs.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "There not any chairs."
+      },
+      {
+       "id": "B",
+       "text": "There don't any chairs."
+      },
+      {
+       "id": "C",
+       "text": "There aren't any chairs."
+      },
+      {
+       "id": "D",
+       "text": "There aren't any chair."
+      }
+     ],
+     "answer": "C",
+     "explain": "Chairs là số nhiều: there aren't any chairs.",
+     "why": {
+      "A": "Thiếu be trước not.",
+      "B": "Không mượn don't khi đã dùng be.",
+      "D": "Sau aren't any cần danh từ số nhiều chairs."
+     }
+    },
+    {
+     "id": "g6-grammar-26-c12",
+     "level": "understanding",
+     "prompt": "Sửa từ are cho đúng: There are some water on the floor. → There _____ some water on the floor.",
+     "accept": [
+      "is"
+     ],
+     "explain": "Water không đếm được nên dùng is."
+    },
+    {
+     "id": "g6-grammar-26-c13",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Gần nhà tôi có một siêu thị.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "There has a supermarket near my house."
+      },
+      {
+       "id": "B",
+       "text": "There is a supermarket near my house."
+      },
+      {
+       "id": "C",
+       "text": "Near my house has a supermarket."
+      },
+      {
+       "id": "D",
+       "text": "There are a supermarket near my house."
+      }
+     ],
+     "answer": "B",
+     "explain": "There is + a + danh từ số ít + nơi chốn.",
+     "why": {
+      "A": "There không đi với has.",
+      "C": "Near my house không làm chủ ngữ được.",
+      "D": "A supermarket là số ít nên dùng is."
+     }
+    },
+    {
+     "id": "g6-grammar-26-c14",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Trong tủ lạnh không có quả trứng nào.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "There isn't any eggs in the fridge."
+      },
+      {
+       "id": "B",
+       "text": "There haven't any eggs in the fridge."
+      },
+      {
+       "id": "C",
+       "text": "There aren't any egg in the fridge."
+      },
+      {
+       "id": "D",
+       "text": "There aren't any eggs in the fridge."
+      }
+     ],
+     "answer": "D",
+     "explain": "There aren't any + danh từ số nhiều.",
+     "why": {
+      "A": "Eggs là số nhiều nên dùng aren't.",
+      "B": "There không đi với have.",
+      "C": "Cần danh từ số nhiều eggs."
+     }
+    },
+    {
+     "id": "g6-grammar-26-c15",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Bảo tàng có bao nhiêu phòng?”",
+     "options": [
+      {
+       "id": "A",
+       "text": "How many rooms are there in the museum?"
+      },
+      {
+       "id": "B",
+       "text": "How many rooms there are in the museum?"
+      },
+      {
+       "id": "C",
+       "text": "How many rooms have in the museum?"
+      },
+      {
+       "id": "D",
+       "text": "How many room is there in the museum?"
+      }
+     ],
+     "answer": "A",
+     "explain": "How many + danh từ số nhiều + are there ...?",
+     "why": {
+      "B": "Trong câu hỏi, are đứng trước there.",
+      "C": "Hỏi có gì ở đâu không dùng have.",
+      "D": "Sau how many cần danh từ số nhiều rooms."
+     }
+    },
+    {
+     "id": "g6-grammar-26-c16",
+     "level": "application",
+     "prompt": "Sắp xếp thành câu đúng: a post office / is / there / on this street / ?",
+     "options": [
+      {
+       "id": "A",
+       "text": "There a post office is on this street?"
+      },
+      {
+       "id": "B",
+       "text": "Is on this street there a post office?"
+      },
+      {
+       "id": "C",
+       "text": "Is there a post office on this street?"
+      },
+      {
+       "id": "D",
+       "text": "A post office there is on this street?"
+      }
+     ],
+     "answer": "C",
+     "explain": "Is there + vật + nơi chốn?",
+     "why": {
+      "A": "Câu hỏi phải bắt đầu bằng is.",
+      "B": "Nơi chốn đứng cuối câu.",
+      "D": "Câu hỏi phải bắt đầu bằng is there."
+     }
+    },
+    {
+     "id": "g6-grammar-26-c17",
+     "level": "application",
+     "prompt": "Lan: Is there any bread? – Hoa: _____ There is only some rice.",
+     "options": [
+      {
+       "id": "A",
+       "text": "No, it isn't."
+      },
+      {
+       "id": "B",
+       "text": "No, there isn't."
+      },
+      {
+       "id": "C",
+       "text": "No, there aren't."
+      },
+      {
+       "id": "D",
+       "text": "No, isn't there."
+      }
+     ],
+     "answer": "B",
+     "explain": "Trả lời ngắn: No, there isn't.",
+     "why": {
+      "A": "Hỏi bằng is there thì trả lời bằng there isn't.",
+      "C": "Câu hỏi dùng is nên trả lời cũng dùng isn't.",
+      "D": "Câu trả lời ngắn không đảo isn't lên trước."
+     }
+    },
+    {
+     "id": "g6-grammar-26-c18",
+     "level": "application",
+     "prompt": "Viết lại câu, bắt đầu bằng There (viết cả câu): My village has two schools. → _____",
+     "accept": [
+      "There are two schools in my village.",
+      "There're two schools in my village.",
+      "There are 2 schools in my village.",
+      "There are two schools in the village."
+     ],
+     "explain": "Hai trường học: there are two schools; nơi chốn in my village đứng cuối."
+    }
+   ],
+   "map": {
+    "title": "There is hay there are?",
+    "branches": [
+     {
+      "when": "Có một người, một vật",
+      "use": "there is + a / an",
+      "example": "There is a clock in my room."
+     },
+     {
+      "when": "Có từ hai trở lên",
+      "use": "there are + danh từ số nhiều",
+      "example": "There are two lamps in my room."
+     },
+     {
+      "when": "Có thứ không đếm được",
+      "use": "there is + some",
+      "example": "There is some juice in the glass."
+     },
+     {
+      "when": "Không có",
+      "use": "there isn't / there aren't",
+      "example": "There aren't any chairs here."
+     },
+     {
+      "when": "Hỏi có hay không",
+      "use": "Is there ...? / Are there ...?",
+      "example": "Is there a park near your house?"
      }
     ]
    }
