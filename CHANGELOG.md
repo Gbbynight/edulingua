@@ -1,5 +1,15 @@
 # CHANGELOG
 
+## [0.44.1] – 02/01/2027 – Con trỏ quay về nút xác nhận sau khi lỗi mạng; Trang Thư viện nhiều màu, có tranh minh họa
+### Con trỏ quay về nút xác nhận sau khi lỗi mạng
+- Nút xác nhận thao tác quan trọng (lưu trữ, xóa, khóa): khi lỗi mạng, con trỏ bàn phím luôn quay về nút để bấm lại; trước đây thỉnh thoảng bị mất.
+- Không có migration, không cần `db:update-content`.
+
+### Trang Thư viện nhiều màu, có tranh minh họa
+- Trang Thư viện có tranh hai bạn đọc sách ở đầu trang; năm mục là năm thẻ màu có hình nổi lớn (sách truyện, từ điển, sổ tay, máy tính bảng, chú cáo), cả thẻ là vùng bấm.
+- Chưa có chặng Xứ Lạng nào được đăng thì không hiện “0/0 chặng”. Tên, mô tả, số liệu, thứ tự và đường dẫn khác giữ nguyên.
+- Không có migration, không cần `db:update-content`.
+
 ## [0.44.0] – 02/01/2027 – Ngữ pháp – there is, make/keep/find, where/when/why và luyện mệnh đề quan hệ
 - Lớp 6, chuyên đề mới: There is, there are. Phân biệt “ở đâu có gì” với “ai có gì”, chọn is hay are, câu hỏi và phủ định.
 - Lớp 8, chuyên đề mới: Make, keep, find + tân ngữ + tính từ; make + tân ngữ + động từ.
