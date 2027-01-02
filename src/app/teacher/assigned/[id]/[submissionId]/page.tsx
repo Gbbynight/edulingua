@@ -3,6 +3,8 @@ import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { orNotFound } from "@/server/page-guard";
 import Link from "next/link";
+import { redirect } from "next/navigation";
+import { ApiError } from "@/server/http";
 import { ArrowLeft } from "lucide-react";
 import { GradeForm } from "@/components/teacher-exam/GradeForm";
 import { viTime } from "@/lib/teacher-exam/time";
@@ -14,7 +16,11 @@ export default async function GradePage({ params }: { params: Promise<{ id: stri
   const { id, submissionId } = await params;
   const user = await requireRole(["TEACHER"], `/teacher/assigned/${id}/${submissionId}`);
   const db = getDb();
-  const { submission: s, student, assignment, release, recordings } = await orNotFound(submissionForTeacher(db, user.id, submissionId));
+  const { submission: s, student, assignment, release, recordings } = await orNotFound(submissionForTeacher(db, user.id, submissionId)).catch((e) => {
+    // Em này chưa nộp: về trang kết quả lớp, ở đó ghi "Đang làm", thay vì hiện trang lỗi
+    if (e instanceof ApiError && e.code === "IN_PROGRESS") redirect(`/teacher/assigned/${id}`);
+    throw e;
+  });
   const next = (await listToGrade(db, user.id)).find((x) => x.assignmentId === assignment.id && x.id !== s.id);
   return (
     <div className="flex flex-col gap-4">
