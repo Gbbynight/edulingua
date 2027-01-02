@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## [0.43.1] – 02/01/2027 – Trang Luyện nhiều màu, có tranh minh họa
+- Trang Luyện có tranh ba bạn học nhóm ở đầu trang; mỗi phần luyện là một thẻ màu riêng, cả thẻ là vùng bấm.
+- Chia hai nhóm cho dễ tìm: “Bài của thầy cô và ôn thi”, “Luyện từng phần”. Đủ mười mục, giữ nguyên tên, mô tả, số liệu và đường dẫn.
+- Chú cáo cầm la bàn đứng ở thẻ Kiểm tra đầu vào (màn hình từ 768 px).
+- Không có migration, không cần `db:update-content`.
+
 ## [0.43.0] – 02/01/2027 – Ngữ pháp – used to, động từ nối, like và as, be able to, have to, had better
 - Lớp 9, chuyên đề mới: Used to và be used to. Phân biệt trước đây thường làm, quen với, dần quen và được dùng để.
 - Lớp 8, chuyên đề mới: Động từ nối, like và as. Tính từ sau look, sound, smell, taste, feel; works like và works as.
