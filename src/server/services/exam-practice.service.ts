@@ -1,10 +1,24 @@
 import { and, asc, eq, gt, inArray, sql } from "drizzle-orm";
 import type { DB } from "../db/client";
-import { examAttempts, examQuestions, examSets, mistakeEntries, type ExplanationDetail, type QuestionAnswer } from "../db/schema";
+import { examAttempts, examQuestions, examSets, learningActivities, mistakeEntries, type ExplanationDetail, type QuestionAnswer } from "../db/schema";
 import { ApiError } from "../http";
 import { isCorrect, SUBMIT_GRACE_MS } from "@/lib/grading";
 import { ASSIST_WINDOW_MS } from "@/lib/smart-review";
+import { localDate } from "@/lib/learning";
+import { recordActivity } from "./activity.service";
 import { isPracticable, isTakeable, loadGroups } from "./exam.service";
+
+export const PRACTICE_KIND = "practice.answer";
+
+/** Ghi nhật ký học tập: em đã tự trả lời câu này (mỗi câu một lần mỗi ngày). Bấm xem đáp án mà không trả lời thì không ghi. */
+async function recordPractice(db: DB, userId: string, questionId: string) {
+  const [seen] = await db
+    .select({ id: learningActivities.id })
+    .from(learningActivities)
+    .where(and(eq(learningActivities.userId, userId), eq(learningActivities.activityDate, localDate()), eq(learningActivities.kind, PRACTICE_KIND), eq(learningActivities.resourceRef, questionId)))
+    .limit(1);
+  if (!seen) await recordActivity(db, userId, "HSG", PRACTICE_KIND, { resourceRef: questionId });
+}
 
 /**
  * Luyện từng câu (v0.13.1): học sinh kiểm tra đáp án ngay sau mỗi câu, không giới hạn giờ.
@@ -76,6 +90,7 @@ export async function checkPracticeAnswer(db: DB, userId: string, code: string, 
   const q = questions.find((x) => x.id === questionId && x.type !== "ESSAY");
   if (!q) throw new ApiError(404, "NOT_FOUND", "Không tìm thấy câu hỏi.");
   await markAssisted(db, userId, [q.id]);
+  if (given !== null && String(given).trim() !== "") await recordPractice(db, userId, q.id);
   const { groupNotes: _notes, ...detail } = q.explanationDetail!;
   void _notes;
   return { questionId: q.id, correct: isCorrect(q, given), answer: q.answer, explanationVi: q.explanationVi, detail };
