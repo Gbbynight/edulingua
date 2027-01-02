@@ -1,12 +1,12 @@
 import { BLANK, fold, MARK, Rich, tidy, type Block } from "./blocks";
 import { answersFromCopy, inlineMarks, type CopyAnswer } from "./answers-copy";
-import { acceptedFrom, choiceOf, parseAnswers, type AnswerEntry } from "./parse-answers";
-import { parseExam, type RawExam, type RawGroup, type RawQuestion } from "./parse-exam";
+import { acceptedFrom, choiceOf, examCode, inlineAnswer, key, parseAnswers, pickCode, type AnswerEntry } from "./parse-answers";
+import { ERROR_RE, parseExam, type RawExam, type RawGroup, type RawQuestion } from "./parse-exam";
 import { examContentSchema, MAX_QUESTIONS, round, type ExamContent, type ExamMeta, type FileRole, type Group, type OriginalDoc, type Passage, type Question } from "./model";
 import { roleByName } from "./uploads";
 
 /** Ghép mọi nguồn (đề, đáp án, lời bài nghe, file nghe, hình) thành nội dung đề hoàn chỉnh. */
-export type SourceDoc = { name: string; role: FileRole; blocks: Block[]; warnings?: string[]; /** mã hình trong file → mã file đã lưu */ images?: Record<string, string> };
+export type SourceDoc = { name: string; role: FileRole; blocks: Block[]; warnings?: string[]; /** nội dung dán, không có file để đọc lại */ pasted?: boolean; /** mã hình trong file → mã file đã lưu */ images?: Record<string, string> };
 export type AudioRef = { id: string; name: string };
 export type BuildResult = { content: ExamContent; meta: Partial<ExamMeta>; original: OriginalDoc[]; tests: string[] };
 
@@ -26,11 +26,11 @@ export function buildExam(docs: readonly SourceDoc[], audios: readonly AudioRef[
     header.push(...raw.header);
     if (raw.tests.length) {
       tests = raw.tests;
-      notes.push(`File “${d.name}” chứa ${raw.tests.length} đề. Hệ thống đang đọc “${raw.tests[Math.min(opts.test ?? 0, raw.tests.length - 1)]}”; mỗi lần đăng một đề.`);
+      notes.push(d.pasted ? `Phần đã dán chứa ${raw.tests.length} đề. Hệ thống chỉ đọc “${raw.tests[0]}”. Muốn đăng đề khác, hãy dán riêng đề đó.` : `File “${d.name}” chứa ${raw.tests.length} đề. Hệ thống đang đọc “${raw.tests[Math.min(opts.test ?? 0, raw.tests.length - 1)]}”; mỗi lần đăng một đề.`);
     }
     notes.push(...raw.notes, ...(d.warnings ?? []));
     scripts.push(...raw.scriptBlocks);
-    const resolved = resolveAnswers(raw, raw.answerBlocks, keyDocs, notes, opts);
+    const resolved = resolveAnswers(raw, raw.answerBlocks, keyDocs, notes, codeOf(raw, d.name, opts.test ?? 0));
     for (const g of raw.groups) groups.push(toGroup(g, resolved, d.images ?? {}, base));
     base += d.blocks.length;
   }
@@ -38,7 +38,7 @@ export function buildExam(docs: readonly SourceDoc[], audios: readonly AudioRef[
 
   markNumbering(groups, notes);
   attachAudio(groups, audios, notes);
-  attachScript(groups, scripts);
+  attachScript(groups, scripts, notes);
   const n = groups.reduce((s, g) => s + g.questions.length, 0);
   if (n > MAX_QUESTIONS) {
     notes.unshift(`File có ${n} câu, vượt mức ${MAX_QUESTIONS} câu của một đề. Chỉ giữ ${MAX_QUESTIONS} câu đầu; hãy chia phần còn lại thành đề khác.`);
@@ -48,11 +48,28 @@ export function buildExam(docs: readonly SourceDoc[], audios: readonly AudioRef[
       left -= g.questions.length;
     }
   }
+  if (groups.length > MAX_GROUPS) {
+    const rest = groups.slice(MAX_GROUPS).reduce((s, g) => s + g.questions.length, 0);
+    notes.unshift(`File có ${groups.length} phần, vượt mức ${MAX_GROUPS} phần của một đề. ${rest} câu ở các phần cuối chưa được đưa vào; hãy chia thành nhiều đề.`);
+  }
   const meta = detectMeta(header, examDocs[0]?.name ?? "");
   meta.scale ??= guessScale(groups) ?? (meta.kind === "HSG" ? 20 : undefined);
   if (meta.scale === undefined) delete meta.scale;
-  const content = examContentSchema.parse({ groups: groups.slice(0, 80), notes: [...new Set(notes)].slice(0, 40).map((x) => x.slice(0, 600)) });
+  const content = examContentSchema.parse({ groups: groups.slice(0, MAX_GROUPS), notes: [...new Set(notes)].slice(0, 40).map((x) => x.slice(0, 600)) });
   return { content, meta, original: docs.map((d) => ({ ...toOriginal(d), ...(tests.length && d.role === "EXAM" ? { tests: tests.slice(0, 200).map((t) => t.slice(0, 120)), test: Math.min(opts.test ?? 0, tests.length - 1) } : {}) })), tests };
+}
+
+const MAX_GROUPS = 80;
+
+/** Đề đang đăng là đề số mấy / mã đề nào (để lấy đúng cột đáp án). */
+function codeOf(raw: RawExam, fileName: string, test: number): string | null {
+  if (raw.tests.length) return examCode(raw.tests[Math.min(test, raw.tests.length - 1)]);
+  const ma = raw.header.find((h) => /\bma\s*de\b/.test(fold(h)) && examCode(h));
+  for (const h of [...(ma ? [ma] : []), ...raw.header, fileName.replace(/\.\w+$/, "").replace(/[_-]+/g, " ")]) {
+    const c = examCode(h);
+    if (c) return c;
+  }
+  return null;
 }
 
 /** Đề không ghi thang điểm nhưng cộng điểm các câu ra 10, 20 hay 100. */
@@ -67,8 +84,10 @@ function guessScale(groups: Group[]): number | undefined {
 
 type Resolved = Map<string, { correct?: number[]; accepted?: string[]; explanation?: string; notes: string[] }>;
 
-function resolveAnswers(exam: RawExam, own: Block[], keyDocs: readonly SourceDoc[], notes: string[], opts: { test?: number }): Resolved {
+function resolveAnswers(exam: RawExam, own: Block[], keyDocs: readonly SourceDoc[], notes: string[], code: string | null): Resolved {
   const out: Resolved = new Map();
+  // Chỉ bài sửa lỗi sai mới hiểu "sai - đúng"; ở bài khác "well - known" là một từ
+  const fixing = new Set(exam.groups.filter((g) => ERROR_RE.test([g.title, ...g.instructions].join(" "))).flatMap((g) => g.questions.map((q) => q.id)));
   const get = (id: string) => out.get(id) ?? out.set(id, { notes: [] }).get(id)!;
 
   // a) Đánh dấu ngay trong đề
@@ -84,28 +103,32 @@ function resolveAnswers(exam: RawExam, own: Block[], keyDocs: readonly SourceDoc
       }
   }
   // b) "Đáp án: B" ngay dưới câu
-  for (const q of exam.groups.flatMap((g) => g.questions)) if (q.inlineAnswer) apply(q, { value: q.inlineAnswer, explanation: "" }, get(q.id));
+  for (const q of exam.groups.flatMap((g) => g.questions)) if (q.inlineAnswer) apply(q, { value: q.inlineAnswer, explanation: "" }, get(q.id), fixing.has(q.id));
 
   // c) Bản chép của đề đã đánh dấu đáp án, hoặc d) danh sách / bảng đáp án
-  const lists: Block[][] = own.length ? [own] : [];
+  const lists: Block[][] = own.length ? [pickCode(own, code, notes).blocks] : [];
   let copies = 0;
   for (const d of keyDocs) {
-    const copy = parseExam(d.blocks, opts);
+    const mine = pickCode(d.blocks, code, notes).blocks;
+    const copy = parseExam(mine);
     const found = answersFromCopy(exam, copy);
     if (found) {
       copies++;
       for (const q of exam.groups.flatMap((g) => g.questions)) {
         const a = found.get(q.id);
-        if (a) applyCopy(q, a, get(q.id));
+        if (a) applyCopy(q, a, get(q.id), fixing.has(q.id));
       }
       if (copy.answerBlocks.length) lists.push(copy.answerBlocks);
-    } else lists.push(d.blocks);
+    } else lists.push(mine);
   }
+  let found = 0;
+  const before = notes.length;
   for (const blocks of lists) {
-    const entries = parseAnswers(blocks);
-    if (entries.length) matchEntries(exam, entries, get, notes);
+    const entries = parseAnswers(blocks, code, notes);
+    found += entries.length;
+    if (entries.length) matchEntries(exam, entries, (q, e) => apply(q, e, get(q.id), fixing.has(q.id)), (q, n) => get(q.id).notes.push(n), notes);
   }
-  if (keyDocs.length && !copies && !lists.some((b) => parseAnswers(b).length)) notes.push("Chưa tìm thấy đáp án nào trong file đáp án. Hãy kiểm tra file, hoặc chọn đáp án trực tiếp ở từng câu.");
+  if (keyDocs.length && !copies && !found && notes.length === before && lists.every((b) => b.length)) notes.push("Chưa tìm thấy đáp án nào trong file đáp án. Hãy kiểm tra file, hoặc chọn đáp án trực tiếp ở từng câu.");
   return out;
 }
 
@@ -121,30 +144,50 @@ function blankOutHighlights(l: Rich): Rich {
   return Rich.join([...parts, l.slice(at)], "").normalizeBlanks();
 }
 
-function applyCopy(q: RawQuestion, a: CopyAnswer, to: { correct?: number[]; accepted?: string[]; explanation?: string }) {
-  if (a.correct) to.correct = a.correct;
-  if (a.accepted) to.accepted = [...new Set(a.accepted.flatMap(corrections))];
+type Found = { correct?: number[]; accepted?: string[]; explanation?: string; notes: string[] };
+
+/** Hai nguồn đáp án nói khác nhau thì luôn báo, không lặng lẽ lấy nguồn sau. */
+function setCorrect(to: Found, c: number[]) {
+  if (to.correct && to.correct.join() !== c.join()) to.notes.push(`Đáp án ghi ở hai chỗ khác nhau: (${name(to.correct)}) và (${name(c)}). Hệ thống đang lấy (${name(c)}), hãy kiểm tra.`);
+  to.correct = c;
+}
+function setAccepted(to: Found, list: string[]) {
+  const old = to.accepted;
+  if (old?.length && !list.some((x) => old.some((y) => key(x) === key(y)))) to.notes.push(`Đáp án ghi ở hai chỗ khác nhau: “${old[0].slice(0, 60)}” và “${(list[0] ?? "").slice(0, 60)}”. Hệ thống đang lấy “${(list[0] ?? "").slice(0, 60)}”, hãy kiểm tra.`);
+  to.accepted = [...new Set(list)];
+}
+
+function applyCopy(q: RawQuestion, a: CopyAnswer, to: Found, fixing: boolean) {
+  if (a.value) return apply(q, { value: a.value, explanation: a.explanation ?? "" }, to, fixing);
+  if (a.correct) setCorrect(to, a.correct);
+  if (a.accepted) setAccepted(to, fixing ? a.accepted.flatMap(corrections) : a.accepted);
   if (a.explanation) to.explanation = tidy(`${to.explanation ?? ""}\n${a.explanation}`);
 }
 
-/** "surprising - surprised": nhận cả từ đã sửa lẫn cách viết "sai → đúng". */
+/** Bài sửa lỗi: "surprising - surprised": nhận cả từ đã sửa lẫn cách viết "sai → đúng". */
 function corrections(v: string): string[] {
   const m = /^(.{1,60}?)\s+(?:[-–—]+>?|→|⇒|=>)\s+(.{1,60})$/.exec(tidy(v));
-  return m ? [tidy(m[2]), `${tidy(m[1])} → ${tidy(m[2])}`] : [v];
+  return m ? [tidy(m[2]), `${tidy(m[1])} → ${tidy(m[2])}`, tidy(v)] : [v];
 }
 
-function apply(q: RawQuestion, e: { value: string; explanation: string }, to: { correct?: number[]; accepted?: string[]; explanation?: string; notes: string[] }) {
+function apply(q: RawQuestion, e: { value: string; explanation: string }, to: Found, fixing: boolean) {
   if (e.explanation) to.explanation = tidy(`${to.explanation ?? ""}\n${e.explanation}`);
   const value = e.value.trim();
   if (!value) return;
+  const stem = key(q.lines.map((l) => l.plain()).join(" "));
+  if (value.includes(BLANK) || (stem.length >= 12 && q.type !== "ESSAY" && q.type !== "SPEAKING" && key(value) === stem)) return void to.notes.push("File đáp án chép lại câu hỏi nhưng không thấy đáp án của câu này. Hãy chọn đáp án.");
   if (q.type === "MCQ" || q.type === "MULTI") {
     const opts = q.options.map((o) => o.text.plain());
+    const either = /^\(?([A-H])\)?\s*(?:or|hoặc|hay|\/)\s*\(?([A-H])\)?(?![\p{L}])/iu.exec(value);
+    if (either && q.type === "MCQ") return void to.notes.push(`File đáp án ghi “${value.slice(0, 40)}” (hai phương án). Hãy chọn đáp án đúng cho câu này.`);
     const c = choiceOf(value, opts);
     if (!c) return void to.notes.push(`Đáp án trong file ghi “${value.slice(0, 80)}”, không khớp phương án nào.`);
     if (c.correct.some((i) => i >= opts.length)) return void to.notes.push(`Đáp án trong file ghi “${value.slice(0, 40)}” nhưng câu này chỉ có ${opts.length} phương án.`);
-    if (to.correct && to.correct.join() !== c.correct.join()) to.notes.push(`Phương án được đánh dấu trong đề (${name(to.correct)}) khác với đáp án trong phần đáp án (${name(c.correct)}).`);
-    to.correct = c.correct;
-    if (c.correct.length > 1 && q.type === "MCQ") q.type = "MULTI";
+    setCorrect(to, c.correct);
+    if (c.correct.length > 1 && q.type === "MCQ") {
+      q.type = "MULTI";
+      to.notes.push(`File đáp án ghi nhiều phương án đúng (${name(c.correct)}) nên câu này được đổi thành “Chọn nhiều đáp án”. Hãy kiểm tra.`);
+    }
     if (c.rest && c.rest.length > 1) to.explanation = tidy(`${to.explanation ?? ""}\n${c.rest}`);
     return;
   }
@@ -153,7 +196,8 @@ function apply(q: RawQuestion, e: { value: string; explanation: string }, to: { 
     return;
   }
   if (/^[A-H]\.?$/.test(value) && !/^[AI]$/.test(value)) to.notes.push(`Đáp án trong file là chữ “${value}” nhưng câu này không có phương án. Có thể các phương án chưa được nhận diện.`);
-  to.accepted = [...new Set(acceptedFrom(value).flatMap(corrections))];
+  const list = acceptedFrom(value);
+  setAccepted(to, fixing ? list.flatMap(corrections) : list);
 }
 const name = (c: number[]) => c.map((i) => String.fromCharCode(65 + i)).join(", ");
 
@@ -182,9 +226,10 @@ function entryRuns(entries: readonly AnswerEntry[], byHeading: boolean): Run<Ans
   return runs;
 }
 const ROMAN: Record<string, string> = { i: "1", ii: "2", iii: "3", iv: "4", v: "5", vi: "6", vii: "7", viii: "8", ix: "9", x: "10" };
-const labelKey = (h: string) => (fold(h).match(/(?:section|phan|part|bai|exercise|task)\s*\.?\s*([ivx]+|\d+|[a-h])\b|^\s*([ivx]+)\s*[.:)/-]/g) ?? []).map((x) => x.replace(/[^a-z\d]+/g, " ").trim().split(" ").pop()!).map((x) => ROMAN[x] ?? x).join(".");
+const labelKey = (h: string) => (fold(h).match(/(?:section|phan|part|bai|exercise|task)\s*\.?\s*([ivx]+|\d+|[a-h])\b|^\s*([ivx]+)\s*[.:)/-]/g) ?? []).map((x) => x.replace(/[^a-z\d]+/g, " ").trim().split(" ").pop()!).map((x) => ROMAN[x] ?? (/^[a-h]$/.test(x) ? String(x.charCodeAt(0) - 96) : x)).join(".");
+const sameLabel = (exam: string, answer: string) => exam === answer || exam.endsWith(`.${answer}`);
 
-function matchEntries(exam: RawExam, entries: AnswerEntry[], get: (id: string) => { correct?: number[]; accepted?: string[]; explanation?: string; notes: string[] }, notes: string[]) {
+function matchEntries(exam: RawExam, entries: AnswerEntry[], give: (q: RawQuestion, e: AnswerEntry) => void, tell: (q: RawQuestion, note: string) => void, notes: string[]) {
   const eRuns = examRuns(exam);
   const pairs: [Run<RawQuestion>, AnswerEntry[]][] = [];
   if (eRuns.length === 1) pairs.push([eRuns[0], entries]);
@@ -192,19 +237,24 @@ function matchEntries(exam: RawExam, entries: AnswerEntry[], get: (id: string) =
     const byReset = entryRuns(entries, false);
     const byHead = entryRuns(entries, true);
     const aRuns = byReset.length === eRuns.length ? byReset : byHead.length === eRuns.length ? byHead : null;
-    if (aRuns) eRuns.forEach((r, i) => pairs.push([r, aRuns[i].items]));
+    // Cùng số phần vẫn phải xem tên phần: đáp án có thể ghi Part B trước Part A, hoặc thiếu hẳn một phần
+    const agree = aRuns?.every((a, i) => {
+      const x = labelKey(eRuns[i].heading), y = labelKey(a.heading);
+      return !x || !y || sameLabel(x, y);
+    });
+    if (aRuns && agree) eRuns.forEach((r, i) => pairs.push([r, aRuns[i].items]));
     else {
       // Số phần không bằng nhau: chỉ ghép phần có tên trùng nhau, không đoán theo thứ tự
       const free = new Set(byHead);
       for (const r of eRuns) {
         const k = labelKey(r.heading);
-        const hit = k ? [...free].filter((a) => labelKey(a.heading) === k || (labelKey(a.heading) && k.endsWith(`.${labelKey(a.heading)}`))) : [];
+        const hit = k ? [...free].filter((a) => labelKey(a.heading) && sameLabel(k, labelKey(a.heading))) : [];
         if (hit.length === 1) {
           free.delete(hit[0]);
           pairs.push([r, hit[0].items]);
         }
       }
-      if (pairs.length < eRuns.length) notes.push(`Đề đánh số lại từ đầu ở mỗi phần (${eRuns.length} phần) nhưng phần đáp án chia khác (${byReset.length} phần). Hệ thống chỉ ghép những phần chắc chắn; các câu còn lại để trống đáp án cho thầy cô chọn.`);
+      if (pairs.length < eRuns.length) notes.push(`Đề đánh số lại từ đầu ở mỗi phần (${eRuns.length} phần) nhưng tên hoặc số phần trong đáp án không khớp. Hệ thống chỉ ghép những phần chắc chắn; các câu còn lại để trống đáp án cho thầy cô chọn.`);
     }
   }
   const unused: number[] = [];
@@ -218,12 +268,12 @@ function matchEntries(exam: RawExam, entries: AnswerEntry[], get: (id: string) =
         continue;
       }
       if (qs.length === 1) {
-        apply(qs[0], es[0], get(qs[0].id));
+        give(qs[0], es[0]);
         const other = es.find((e) => e.value && e.value !== es[0].value);
-        if (other) get(qs[0].id).notes.push(`File đáp án ghi câu ${n} hai lần với đáp án khác nhau: “${es[0].value.slice(0, 40)}” và “${other.value.slice(0, 40)}”.`);
-      } else if (es.length === qs.length) qs.forEach((q, i) => apply(q, es[i], get(q.id)));
+        if (other) tell(qs[0], `File đáp án ghi câu ${n} hai lần với đáp án khác nhau: “${es[0].value.slice(0, 40)}” và “${other.value.slice(0, 40)}”.`);
+      } else if (es.length === qs.length) qs.forEach((q, i) => give(q, es[i]));
       // Đề có hai câu cùng số mà chỉ có một đáp án: không đoán đáp án thuộc câu nào
-      else qs.forEach((q) => get(q.id).notes.push(`Có ${qs.length} câu cùng số ${n} nhưng chỉ có ${es.length} đáp án (“${es[0].value.slice(0, 40)}”). Hãy chọn đáp án cho từng câu.`));
+      else qs.forEach((q) => tell(q, `Có ${qs.length} câu cùng số ${n} nhưng chỉ có ${es.length} đáp án (“${es[0].value.slice(0, 40)}”). Hãy chọn đáp án cho từng câu.`));
     }
   }
   if (unused.length) notes.push(`Đáp án có câu ${[...new Set(unused)].slice(0, 15).join(", ")}${unused.length > 15 ? "…" : ""} nhưng không thấy các câu này trong đề.`);
@@ -238,9 +288,14 @@ function toGroup(g: RawGroup, answers: Resolved, images: Record<string, string>,
       const text = b.rich.toMarked();
       if (!text) continue;
       const last = passage[passage.length - 1];
-      if (last?.kind === "text") last.text += `\n${text}`;
-      else passage.push({ kind: "text", text });
-    } else if (b.kind === "table") passage.push({ kind: "table", rows: b.rows.map((r) => r.slice(0, 20).map((c) => c.toMarked())).slice(0, 100) });
+      if (last?.kind === "text" && last.text.length + text.length < 29_000) last.text += `\n${text}`;
+      else passage.push(...pieces(text));
+    } else if (b.kind === "table") {
+      const rows = b.rows.map((r) => r.map((c) => c.toMarked()));
+      // Bảng chỉ để dàn trang (ô chứa cả bài đọc) hoặc quá lớn: chuyển thành chữ, không cắt bỏ
+      if (rows.length > 100 || rows.some((r) => r.length > 20 || r.some((c) => c.length > 4000))) passage.push(...pieces(rows.map((r) => r.filter(Boolean).join("\n")).filter(Boolean).join("\n\n")));
+      else passage.push({ kind: "table", rows });
+    }
     else if (images[b.id]) passage.push({ kind: "image", fileId: images[b.id] });
   }
   const at = (s: [number, number]): [number, number] => [s[0] + base, s[1] + base];
@@ -253,7 +308,7 @@ function toGroup(g: RawGroup, answers: Resolved, images: Record<string, string>,
     section: g.section.slice(0, 200),
     title: g.title.slice(0, 200),
     instructions: tidy(howAll).slice(0, 4000),
-    passage,
+    passage: passage.slice(0, 60),
     audioId: null,
     audioUrl: null,
     maxPlays: 2,
@@ -289,6 +344,20 @@ function toGroup(g: RawGroup, answers: Resolved, images: Record<string, string>,
   };
 }
 
+/** Chia chữ quá dài thành nhiều khối, cắt ở chỗ xuống dòng hoặc khoảng trắng. */
+function pieces(text: string, max = 29_000): Passage[] {
+  const out: Passage[] = [];
+  let rest = text;
+  while (rest.length > max) {
+    const at = Math.max(rest.lastIndexOf("\n", max), rest.lastIndexOf(" ", max));
+    const cut = at > max / 2 ? at : max;
+    out.push({ kind: "text", text: rest.slice(0, cut).trim() });
+    rest = rest.slice(cut).trim();
+  }
+  if (rest) out.push({ kind: "text", text: rest });
+  return out;
+}
+
 /** Báo số câu bị thiếu trong dãy số (ví dụ có 11, 13 mà không có 12). */
 function markNumbering(groups: Group[], notes: string[]) {
   let prev = 0;
@@ -320,9 +389,10 @@ function attachAudio(groups: Group[], audios: readonly AudioRef[], notes: string
 }
 
 /** Lời bài nghe: tách theo "Part 1, Part 2" nếu có, không thì gắn vào phần nghe đầu tiên. */
-function attachScript(groups: Group[], blocks: readonly Block[]) {
+function attachScript(groups: Group[], blocks: readonly Block[], notes: string[]) {
   const listening = groups.filter((g) => g.part === "LISTENING");
-  if (!listening.length || !blocks.length) return;
+  if (!blocks.length) return;
+  if (!listening.length) return void notes.push("Có lời bài nghe nhưng không thấy phần nào là bài nghe nên chưa gắn vào đề. Hãy chép lời bài nghe vào đúng phần.");
   let lines = blocks.flatMap((b) => (b.k === "p" ? Rich.fromRuns(b.runs).text.split("\n") : b.rows.map((r) => r.map((c) => c.map((p) => Rich.fromRuns(p.runs).text).join(" ")).join(" | ")))).map(tidy);
   const from = lines.findIndex((l) => /^\W*(?:audio\s*scrip|tape\s*scrip|transcrip|listening\s*scrip|lời\s*(?:bài\s*)?nghe)/i.test(l) && l.length < 60);
   if (from >= 0) lines = lines.slice(from + 1);
@@ -334,8 +404,15 @@ function attachScript(groups: Group[], blocks: readonly Block[]) {
     else (parts[parts.length - 1]?.lines ?? head).push(l);
   }
   const join = (ls: string[]) => tidy(ls.join("\n")).slice(0, 30_000);
-  if (parts.length >= 2 || (parts.length === 1 && listening.length === 1)) listening.forEach((g, i) => (g.transcript = join(parts.filter((p) => p.n === i + 1).flatMap((p) => p.lines))));
-  else listening[0].transcript = join([...head, ...parts.flatMap((p) => p.lines)]);
+  const intro = head.filter(Boolean);
+  const byNumber = parts.length >= 2 && parts.every((p) => p.n >= 1 && p.n <= listening.length);
+  if (byNumber || (parts.length >= 2 && parts.length === listening.length)) {
+    listening.forEach((g, i) => (g.transcript = join([...(i ? [] : intro), ...parts.filter((p, k) => (byNumber ? p.n === i + 1 : k === i)).flatMap((p) => p.lines)])));
+    if (!byNumber) notes.push("Số phần trong lời bài nghe không trùng với đề nên được gắn theo thứ tự. Hãy kiểm tra lại.");
+  } else if (parts.length >= 2) {
+    listening[0].transcript = join([...intro, ...parts.flatMap((p) => [`Part ${p.n}`, ...p.lines])]);
+    notes.push(`Lời bài nghe có ${parts.length} phần nhưng đề có ${listening.length} phần nghe. Toàn bộ lời đang đặt ở phần nghe đầu tiên, hãy chuyển về đúng phần.`);
+  } else listening[0].transcript = join([...head, ...parts.flatMap((p) => p.lines)]);
 }
 
 // ---------- Thông tin chung ----------
@@ -374,8 +451,8 @@ export function toOriginal(d: SourceDoc): OriginalDoc {
     lines: d.blocks.map((b) => {
       if (b.k === "t") return { rows: b.rows.map((r) => r.map((c) => c.map((p) => Rich.fromRuns(p.runs).toMarked()).join("\n"))) };
       const t = Rich.fromRuns(b.runs).toMarked();
-      const img = (b.img ?? []).map((i) => d.images?.[i]).find(Boolean);
-      return !t && img ? { img } : { t };
+      const img = (b.img ?? []).flatMap((i) => d.images?.[i] ?? []);
+      return img.length ? { t, imgs: img } : { t };
     }),
   };
 }
@@ -393,7 +470,7 @@ export function roleByContent(fileName: string, blocks: readonly Block[]): FileR
   if (qs.some((q) => q.options.length >= 2)) return "EXAM";
   const entries = parseAnswers(blocks);
   const letters = entries.filter((e) => /^[A-H]\b/.test(e.value)).length;
-  if (/^\W*(?:đáp án|answer key|key)\b/i.test(text) || (letters >= 3 && letters >= entries.length * 0.4)) return /hướng dẫn chấm/i.test(text) ? "GUIDE" : "ANSWER";
+  if (/^\W*(?:đáp án|answer key|key)\b/i.test(text) || (letters >= 3 && letters >= entries.length * 0.4) || blocks.filter((b) => b.k === "p" && inlineAnswer(Rich.fromRuns(b.runs).text)).length >= Math.max(3, entries.length * 0.6)) return /hướng dẫn chấm/i.test(text) ? "GUIDE" : "ANSWER";
   if (/^\W*(?:audio\s*scrip|tape\s*scrip|transcrip)/i.test(text)) return "SCRIPT";
   return "EXAM";
 }

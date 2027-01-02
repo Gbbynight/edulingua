@@ -185,7 +185,7 @@ export async function copyExam(db: DB, ownerId: string, raw: z.input<typeof copy
   if (input.from === "library") return copyFromLibrary(db, ownerId, input.clientKey, input.code);
   return db.transaction(async (tx) => {
     const t = tx as unknown as DB;
-    const src = await ownExam(t, ownerId, input.id);
+    const src = await ownExam(t, ownerId, input.id, true); // khóa: không để file bị xóa trong lúc nhân bản
     const files = await filesOf(t, src.id);
     const ids = new Map(files.map((f) => [f.id, randomUUID() as string]));
     const source = input.content ?? examContentSchema.parse(src.content);
@@ -197,7 +197,7 @@ export async function copyExam(db: DB, ownerId: string, raw: z.input<typeof copy
       ...columnsOf({ ...meta, title }),
       method: "COPY",
       content,
-      original: JSON.parse(JSON.stringify(src.original), (k, v) => (k === "img" && typeof v === "string" ? (ids.get(v) ?? v) : v)),
+      original: JSON.parse(JSON.stringify(src.original), (_k, v) => (typeof v === "string" ? (ids.get(v) ?? v) : v)),
       ...countsOf(content, meta.scale),
     });
     if (made.created && files.length) await tx.insert(teacherExamFiles).values(files.map((f) => ({ ...f, id: ids.get(f.id)!, examId: made.id, extractedFrom: f.extractedFrom ? (ids.get(f.extractedFrom) ?? null) : null })));
@@ -285,7 +285,7 @@ export async function putFilePart(db: DB, ownerId: string, examId: string, p: { 
   if (!Number.isInteger(p.total) || p.total < 1 || p.total > MAX_PARTS || !Number.isInteger(p.index) || p.index < 0 || p.index >= p.total) throw new ApiError(422, "VALIDATION", "Lượt tải file không hợp lệ.");
   if (!p.data.length || p.data.length > PART_BYTES) throw new ApiError(413, "TOO_LARGE", "Phần file gửi lên quá lớn.");
   // Phần gửi dở không được vượt mức của hai file nghe lớn nhất
-  if (p.index === 0 && (await storage().list(`${PART_FOLDER}/${ownerId}.`)).length > MAX_PARTS * 2) {
+  if ((await storage().list(`${PART_FOLDER}/${ownerId}.`)).length > MAX_PARTS * 2) {
     await purgeStaleExamParts(Date.now() + DAY - 600_000, ownerId); // phần dở quá 10 phút của chính người này
     if ((await storage().list(`${PART_FOLDER}/${ownerId}.`)).length > MAX_PARTS * 2) throw new ApiError(429, "TOO_MANY", "Đang có nhiều file tải dở. Hãy đợi vài phút rồi thử lại.");
   }
@@ -422,12 +422,20 @@ export async function setFileRole(db: DB, ownerId: string, examId: string, fileI
 }
 
 export async function removeFile(db: DB, ownerId: string, examId: string, fileId: string) {
-  const f = await ownFile(db, ownerId, examId, fileId);
-  const e = await ownExam(db, ownerId, examId);
-  const text = JSON.stringify(e.content);
-  if (text.includes(f.id)) throw new ApiError(409, "IN_USE", f.role === "AUDIO" ? "File nghe này đang được dùng trong đề. Hãy bỏ chọn file nghe ở phần đó trước, đợi đề lưu xong rồi xóa." : "Hình này đang được dùng trong đề. Hãy bỏ hình ra khỏi câu hỏi trước, đợi đề lưu xong rồi xóa.");
-  await db.delete(teacherExamFiles).where(eq(teacherExamFiles.id, f.id));
-  await removeUnused(db, [f.storageKey]);
+  const keys = await db.transaction(async (tx) => {
+    const t = tx as unknown as DB;
+    const e = await ownExam(t, ownerId, examId, true); // khóa đề: không ai lưu đề dùng file này trong lúc đang xóa
+    const f = await ownFile(t, ownerId, examId, fileId);
+    const text = JSON.stringify(e.content);
+    if (text.includes(f.id)) throw new ApiError(409, "IN_USE", f.role === "AUDIO" ? "File nghe này đang được dùng trong đề. Hãy bỏ chọn file nghe ở phần đó trước, đợi đề lưu xong rồi xóa." : "Hình này đang được dùng trong đề. Hãy bỏ hình ra khỏi câu hỏi trước, đợi đề lưu xong rồi xóa.");
+    // Hình lấy từ file Word này: hình đề còn dùng thì giữ và cho hiện trong danh sách file, hình không dùng thì xóa theo
+    const taken = (await filesOf(t, examId)).filter((x) => x.extractedFrom === f.id);
+    const gone = [f, ...taken.filter((x) => !text.includes(x.id))];
+    for (const [i, x] of taken.filter((y) => text.includes(y.id)).entries()) await tx.update(teacherExamFiles).set({ extractedFrom: null, name: `Hình ${i + 1} trong ${f.name}`.slice(0, 250) }).where(eq(teacherExamFiles.id, x.id));
+    await tx.delete(teacherExamFiles).where(inArray(teacherExamFiles.id, gone.map((x) => x.id)));
+    return gone.map((x) => x.storageKey);
+  });
+  await removeUnused(db, keys);
 }
 
 /** Dọn các phần tải dở quá 24 giờ (chạy cùng lịch hằng ngày). */
@@ -465,7 +473,7 @@ export async function analyzeExam(db: DB, ownerId: string, id: string, raw: z.in
   const files = await filesOf(db, id);
   const docs: SourceDoc[] = [];
   if (input.paste) {
-    docs.push({ name: "Nội dung đã dán", role: "EXAM", blocks: input.paste.exam });
+    docs.push({ name: "Nội dung đã dán", role: "EXAM", pasted: true, blocks: input.paste.exam });
     if (input.paste.answers.length) docs.push({ name: "Đáp án đã dán", role: "ANSWER", blocks: input.paste.answers });
   } else {
     for (const f of files) {

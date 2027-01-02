@@ -158,6 +158,30 @@ describe("Đọc đề", () => {
     expect(await status(svc.analyzeExam(db, T(), id, { version }))).toBe("409 VERSION_CONFLICT");
   });
 
+  it("xóa file Word: hình lấy ra từ đó được xóa theo, hình đề còn dùng thì giữ; bản sao lưu có đủ file", async () => {
+    const { id, version } = await create();
+    const up = await upload(T(), id, "de.docx", makeDocx([{ runs: ["Xem hình"], image: 1 }, ...EXAM], { images: [PNG] }));
+    const r = await svc.analyzeExam(db, T(), id, { version });
+    const img = r.exam.files.find((f) => f.extracted)!;
+    expect(JSON.stringify(r.exam.content)).toContain(img.id);
+    const { referencedKeys } = await import("@/server/storage-backup");
+    const keyOf = async (f: string) => (await svc.fileForReading(db, T(), id, f)).storageKey;
+    const [wordKey, imgKey] = [await keyOf(up.file.id), await keyOf(img.id)];
+    expect((await referencedKeys(db)).filter((k) => k.key === wordKey || k.key === imgKey)).toHaveLength(2);
+    await svc.removeFile(db, T(), id, up.file.id);
+    expect((await svc.getExam(db, T(), id)).files).toMatchObject([{ id: img.id, extracted: false, name: "Hình 1 trong de.docx" }]);
+
+    const again = await upload(T(), id, "de 2.docx", makeDocx([{ runs: ["Xem hình"], image: 1 }, ...EXAM], { images: [PNG] }));
+    const r2 = await svc.analyzeExam(db, T(), id, { version: r.exam.version });
+    const saved = await svc.saveExam(db, T(), id, { version: r2.exam.version, meta: r2.exam.meta, content: { groups: [], notes: [] } });
+    expect(saved.version).toBeGreaterThan(r2.exam.version);
+    const extracted = r2.exam.files.find((f) => f.extracted)!;
+    const gone = (await svc.fileForReading(db, T(), id, extracted.id)).storageKey;
+    await svc.removeFile(db, T(), id, again.file.id);
+    expect((await svc.getExam(db, T(), id)).files.map((f) => f.id)).toEqual([img.id]);
+    await expect(store.storage().get(gone)).rejects.toThrow();
+  });
+
   it("phần dán; chưa có file đề thì báo", async () => {
     const { id, version } = await create();
     expect(await status(svc.analyzeExam(db, T(), id, { version }))).toBe("422 NO_EXAM");

@@ -16,11 +16,33 @@ function decode(s: string) {
 }
 
 const MAX_DEPTH = 400;
+/** Đề 105 câu có khoảng 50.000 thẻ; quá mức này là file bất thường, đọc tiếp sẽ hết bộ nhớ. */
+const MAX_NODES = 1_000_000;
+const MAX_TAG = 64 * 1024;
+
+/** Đọc thuộc tính từ trái sang phải, mỗi ký tự một lần. */
+function attributes(body: string, from: number): Record<string, string> {
+  const attrs: Record<string, string> = {};
+  let i = from;
+  for (;;) {
+    const eq = body.indexOf("=", i);
+    if (eq < 0) return attrs;
+    const name = body.slice(i, eq).trim();
+    let q = eq + 1;
+    while (/\s/.test(body[q] ?? "")) q++;
+    const quote = body[q];
+    const end = quote === '"' || quote === "'" ? body.indexOf(quote, q + 1) : -1;
+    if (end < 0 || !name || /\s/.test(name)) throw new Error("malformed xml");
+    attrs[name] = decode(body.slice(q + 1, end));
+    i = end + 1;
+  }
+}
 
 export function parseXml(src: string): XmlNode {
   const root: XmlNode = { name: "#root", attrs: {}, children: [], text: "" };
   const stack = [root];
   let i = 0;
+  let nodes = 0;
   while (i < src.length) {
     const lt = src.indexOf("<", i);
     const top = stack[stack.length - 1];
@@ -45,9 +67,8 @@ export function parseXml(src: string): XmlNode {
         const body = src.slice(lt + 1, self ? gt - 1 : gt);
         const name = /^[^\s/>]+/.exec(body)?.[0];
         if (!name) throw new Error("malformed xml");
-        const attrs: Record<string, string> = {};
-        for (const m of body.slice(name.length).matchAll(/([^\s=]+)\s*=\s*(?:"([^"]*)"|'([^']*)')/g)) attrs[m[1]] = decode(m[2] ?? m[3] ?? "");
-        const node: XmlNode = { name, attrs, children: [], text: "" };
+        if (body.length > MAX_TAG || ++nodes > MAX_NODES) throw new Error("xml too large");
+        const node: XmlNode = { name, attrs: attributes(body, name.length), children: [], text: "" };
         top.children.push(node);
         if (!self) {
           stack.push(node);

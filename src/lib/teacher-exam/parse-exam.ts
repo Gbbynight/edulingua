@@ -1,6 +1,6 @@
 import { BLANK, fold, MARK, Rich, tidy, type Block } from "./blocks";
 import { answerSlots, findOptions, QUESTION_RE, toLines, type Line } from "./lines";
-import { EXPLAIN_RE, isAnswerHeading, isBlankOnly } from "./parse-answers";
+import { EXPLAIN_RE, inlineAnswer, isAnswerHeading, isBlankOnly, pickCode } from "./parse-answers";
 import { newId, type Part, type QType } from "./model";
 
 /**
@@ -62,10 +62,9 @@ const INSTRUCTION_RE = new RegExp(`^(?:[•*\\-–➢✓]\\s*)?(?:(?:${VERB_EN})
 const SCRIPT_RE = /^\W*(?:audio\s*scrip\w*|tape\s*scrip\w*|transcrip\w*|listening\s*scrip\w*|lời\s*(?:bài\s*)?nghe|kịch\s*bản\s*nghe)\b/i;
 const END_RE = /^[\s\-–—_=*.]*(?:the\s+end|hết|end of (?:the )?test|good luck)[\s\-–—_=*.!]*$/i;
 const PROCTOR_RE = /^(?:\W*)(?:cán bộ coi thi|giám thị|thí sinh không được|họ (?:và|,) tên (?:thí sinh|học sinh)|số báo danh|ghi chú:|your answers?\b|answers?\s*:?\s*$|trang\s*\d+)/i;
-const INLINE_ANSWER_RE = /^(?:=>|⇒|→)?\s*(?:đáp\s*án(?:\s*đúng)?|đ\/?a|answer|key|correct answer)\s*(?:(?:là|is)?\s*[:：.\-–]\s*|(?:là\s+)?(?=[A-H]\b))(.+)$/i;
 const TF_RE = /\btrue\b.{0,40}\bfalse\b|\bT\s*\/\s*F\b|\(T\).{0,30}\(F\)|đúng\s*(?:\(Đ\))?\s*(?:hay|hoặc|và|\/|,|-)\s*(?:là\s*)?(?:sai|\(?S\b)|\byes\b.{0,20}\bno\b.{0,20}not given/i;
 const NG_RE = /not given|\bNG\b|not mentioned|doesn[’']t say|không (?:có|được) (?:thông tin|nhắc)/i;
-const ERROR_RE = /mistake|error|incorrect|not correct|needs? (?:to be )?correct|lỗi sai|sửa lỗi|tìm lỗi|phần sai/i;
+export const ERROR_RE = /mistake|error|incorrect|not correct|needs? (?:to be )?correct|lỗi sai|sửa lỗi|tìm lỗi|phần sai/i;
 const ESSAY_RE = /\b(?:essay|paragraphs?|composition|letter|e-?mail|article|story|short passage)\b|đoạn văn|bài văn|bài luận|bức thư|lá thư/i;
 const NOT_ESSAY_RE = /rewrite|sentence|blank|gap|choose|read the|missing|complete the (?:following )?(?:passage|paragraph|letter|email|story)|fill|put the|viết lại|hoàn thành|điền|đọc đoạn|\bfind\b|mistake|\btìm\b|lỗi/i;
 const MULTI_RE = /(?:choose|select|tick|pick)\s+(?:the\s+)?(?:two|three|2|3)\b|(?:two|three|2|3) (?:correct |right )?(?:answers|options|letters)|chọn (?:hai|ba|2|3|nhiều) (?:đáp án|phương án)|nhiều đáp án/i;
@@ -136,6 +135,13 @@ export function parseExam(blocks: readonly Block[], opts: { test?: number } = {}
   if (distinct.length >= 2 && distinct.every((s, k) => hasQuestions(s.i, distinct[k + 1]?.i ?? lines.length))) {
     exam.tests = distinct.map((s) => s.name);
     const at = Math.min(Math.max(0, opts.test ?? 0), distinct.length - 1);
+    // Đáp án của mọi đề đặt chung ở cuối file: giữ lại cho đề đang đọc (phần của đề nào do pickCode chọn)
+    let asked = 0;
+    const end = lines.findIndex((l, i) => i > distinct[distinct.length - 1].i && l.kind === "text" && (QUESTION_RE.test(l.rich.text.trim()) ? (asked++, false) : asked >= 3 && isAnswerHeading(l.rich.text)));
+    if (end >= 0 && at < distinct.length - 1) {
+      const tail = blocks.slice(lines[end].src);
+      if (pickCode(tail, null).codes.length >= 2) exam.answerBlocks.push(...tail);
+    }
     lines = lines.slice(distinct[at].i, distinct[at + 1]?.i ?? lines.length);
   }
 
@@ -155,6 +161,8 @@ class Parser {
   private slots: number[] = [];
   private seenQuestion = false;
   private explaining = false;
+  /** Phương án C đứng cùng hàng với A (xếp theo cột), chờ B ở hàng sau. */
+  private waiting: { q: RawQuestion; option: RawOption } | null = null;
   private mode: "exam" | "script" = "exam";
 
   constructor(
@@ -183,6 +191,16 @@ class Parser {
       this.exam.answerBlocks.push(...this.blocks.slice(l.src));
       return true;
     }
+    if (this.q && this.mode === "exam") {
+      const direct = inlineAnswer(t);
+      if (direct) {
+        if (this.q.inlineAnswer && this.q.inlineAnswer !== direct) this.q.notes.push(`Dưới câu này ghi hai đáp án khác nhau: “${this.q.inlineAnswer.slice(0, 40)}” và “${direct.slice(0, 40)}”.`);
+        this.q.inlineAnswer = direct;
+        this.q.src[1] = l.src;
+        this.explaining = false;
+        return false;
+      }
+    }
     if (SCRIPT_RE.test(t) && t.length <= 60) {
       this.mode = "script";
       this.q = null;
@@ -204,7 +222,8 @@ class Parser {
     }
 
     // Đang đọc dở các phương án: "D. discuss…" là phương án D, không phải mục D
-    const h = headingOf(t, rich);
+    let h = headingOf(t, rich);
+    if (h?.level === "section" && this.q && this.isOption(t, rich, this.q, next)) h = null;
     if (this.q && this.q.options.length < 8 && h?.level !== "section" && /^\*?[A-H]/i.test(t) && this.optionsOn(rich, this.q, l.src)) return false;
     if (h?.level === "section") {
       this.close(l.src);
@@ -252,6 +271,19 @@ class Parser {
     }
     this.continuation(rich, t, l, next);
     return false;
+  }
+
+  /** "A. reading", "D. Speaking" là phương án của câu đang đọc hay tên một mục lớn? */
+  private isOption(t: string, rich: Rich, q: RawQuestion, next?: Line): boolean {
+    const m = /^\*?\(?([A-Ha-h])\s?[.)]\s*(.*)$/.exec(t);
+    const k = q.options.length;
+    if (!m || m[1].toUpperCase().charCodeAt(0) - 65 !== k) return false;
+    if (!k) return next?.kind === "text" && /^\*?\(?B\s?[.)]/i.test(next.rich.text.trim());
+    const look = (r: Rich) => `${r.text === r.text.toUpperCase() && /\p{L}{3}/u.test(r.text)}${r.share(MARK.bold) >= 0.8}`;
+    if (q.options.every((o) => look(o.text) !== look(rich.slice(rich.text.indexOf(m[2])))) && /[A-Z]{3}/.test(m[2])) return false;
+    // Các câu trước trong nhóm đều có đúng chừng này phương án: câu này đã đủ
+    const before = this.g!.questions.filter((x) => x !== q && x.options.length);
+    return !(before.length && before.every((x) => x.options.length === k));
   }
 
   private pushScript(src: number) {
@@ -302,6 +334,7 @@ class Parser {
     this.g!.questions.push(q);
     this.q = q;
     const rest = rich.slice(m[0].length).trim();
+    if (this.byColumn(rest, q)) return true;
     let opts = rest.text ? findOptions(rest.text, 0) : [];
     if (opts.length < 2) {
       // "58. systems  B. sounds  C. languages": người soạn gõ sót chữ A hoặc dấu chấm sau A
@@ -326,7 +359,39 @@ class Parser {
     });
   }
 
+  /** Phương án xếp theo cột: hàng trên "A. … C. …", hàng dưới "B. … D. …". */
+  private byColumn(rich: Rich, q: RawQuestion): boolean {
+    const hold = this.waiting?.q === q ? this.waiting : null;
+    const [x, y] = hold ? ["B", "D"] : ["A", "C"];
+    if (!hold && q.options.length) return false;
+    const m = new RegExp(`^\\*?\\(?${x}\\s?[.)]\\s*(?=\\S)`, "i").exec(rich.text);
+    const second = m && new RegExp(`\\s\\*?\\(?${y}\\s?[.)]\\s*(?=\\S)`, "i").exec(rich.text.slice(m[0].length));
+    const option = (from: number, mid: number, to: number): RawOption => ({ label: rich.slice(from, mid).trim(), text: rich.slice(mid, to).trim(), starred: rich.text[from] === "*" });
+    if (!hold) {
+      const between = m && second ? rich.text.slice(m[0].length, m[0].length + second.index) : "";
+      if (!m || !second || /\s\*?\(?B\s?[.)]/i.test(between)) return false;
+      const at = m[0].length + second.index;
+      q.options.push(option(0, m[0].length, at));
+      this.waiting = { q, option: option(at + 1, at + second[0].length, rich.length) };
+      return true;
+    }
+    this.waiting = null;
+    if (!m) {
+      q.options.push(hold.option);
+      q.notes.push("Các phương án trong file xếp không theo thứ tự A, B, C, D. Hãy xem lại bản gốc.");
+      return false;
+    }
+    const at = second ? m[0].length + second.index : rich.length;
+    q.options.push(option(0, m[0].length, at), hold.option);
+    if (second) q.options.push(option(at + 1, at + second[0].length, rich.length));
+    return true;
+  }
+
   private optionsOn(rich: Rich, q: RawQuestion, src: number): boolean {
+    if (this.byColumn(rich, q)) {
+      q.src[1] = src;
+      return true;
+    }
     const opts = findOptions(rich.text, q.options.length);
     if (!opts.length || opts[0].from !== 0 || opts[0].letter !== q.options.length) return false;
     // Dòng "A  B  C  D" dưới câu tìm lỗi sai: nhãn của các phần gạch chân
@@ -353,12 +418,6 @@ class Parser {
         return;
       }
       g.body.push({ kind: "text", rich, boxed: Boolean(l.boxed) });
-      return;
-    }
-    const ans = INLINE_ANSWER_RE.exec(t);
-    if (ans) {
-      q.inlineAnswer = ans[1];
-      q.src[1] = l.src;
       return;
     }
     if (EXPLAIN_RE.test(t) || this.explaining) {
@@ -445,6 +504,11 @@ class Parser {
   }
 
   private close(src: number) {
+    if (this.waiting) {
+      this.waiting.q.options.push(this.waiting.option);
+      this.waiting.q.notes.push("Các phương án trong file xếp không theo thứ tự A, B, C, D. Hãy xem lại bản gốc.");
+      this.waiting = null;
+    }
     const g = this.g;
     if (!g) return;
     this.g = null;
@@ -583,6 +647,7 @@ function resolveGroup(g: RawGroup, slots: number[]) {
     else if (q.options.length >= 2) q.type = MULTI_RE.test(how) ? "MULTI" : "MCQ";
     else if (essay) q.type = "ESSAY";
     else q.type = "TEXT";
+    if (q.options.some((o) => /(?:^|\s)\(?[A-H]\s?[.)]\s*\p{L}/u.test(o.text.text) && !/\b[A-Z]\.\s?[A-Z]\./.test(o.text.text))) q.notes.push("Có phương án bị dính vào nhau hoặc gõ sai chữ cái A, B, C, D. Hãy xem lại bản gốc.");
     // Chỉ một phương án: có lẽ là chữ thường bắt đầu bằng "A."
     if (q.options.length === 1) {
       q.lines.push(Rich.join([q.options[0].label, q.options[0].text], " "));

@@ -42,7 +42,7 @@ export function readDocx(buf: Buffer): DocxResult {
     doc = parseXml(raw.toString("utf8"));
   } catch (e) {
     if (e instanceof DocxError) throw e;
-    if (e instanceof ZipError && /too/.test(e.message)) throw new DocxError("TOO_LARGE", "File Word quá lớn sau khi mở ra. Hãy bớt hình ảnh hoặc chia đề thành nhiều file.");
+    if (e instanceof Error && /too (?:large|many)/.test(e.message)) throw new DocxError("TOO_LARGE", "File Word quá lớn sau khi mở ra. Hãy bớt hình ảnh hoặc chia đề thành nhiều file.");
     throw new DocxError("BROKEN", "Không mở được file Word này, có thể file đã hỏng hoặc không đúng định dạng .docx. Hãy mở thử bằng Word, lưu lại rồi tải lên.");
   }
   const body = child(child(doc, "w:document"), "w:body");
@@ -132,7 +132,7 @@ class Reader {
       if (c.name === "w:p") out.push(...this.paragraph(c));
       else if (c.name === "w:tbl") out.push(this.table(c));
       else if (c.name === "w:sdt") out.push(...this.container(child(c, "w:sdtContent") ?? { ...c, children: [] }));
-      else if (c.name === "w:customXml" || c.name === "w:ins" || c.name === "w:smartTag") out.push(...this.container(c));
+      else if (c.name === "w:customXml" || c.name === "w:ins" || c.name === "w:moveTo" || c.name === "w:smartTag") out.push(...this.container(c));
     }
     return out;
   }
@@ -215,6 +215,7 @@ class Reader {
         }
         case "w:hyperlink":
         case "w:ins":
+        case "w:moveTo":
         case "w:smartTag":
         case "w:fldSimple":
         case "w:customXml":
@@ -281,7 +282,11 @@ class Reader {
       else this.bad.images++;
     }
     // Đường kẻ trang trí không tính là nội dung bị mất
-    const decorative = [...descendants(node, "v:line"), ...descendants(node, "v:rect"), ...descendants(node, "v:shape"), ...descendants(node, "wps:wsp"), ...descendants(node, "v:group"), ...descendants(node, "wpg:wgp")].length > 0;
+    const shapes = [...descendants(node, "wps:wsp")].map((s) => [...descendants(s, "a:prstGeom")][0]?.attrs.prst ?? "custom");
+    const old = [...descendants(node, "v:shape")].map((s) => (/_t(?:20|32|34|38|202)$/.test(s.attrs.type ?? "") ? "line" : "custom"));
+    const plain = [...descendants(node, "v:line"), ...descendants(node, "v:rect"), ...descendants(node, "v:roundrect")].length;
+    const all = [...shapes, ...old];
+    const decorative = all.length + plain > 0 && all.every((s) => /^(?:line|straightConnector1|rect|roundRect|bentConnector\d|textBox)$/.test(s));
     if (!found && !decorative) this.bad.objects++;
   }
 
@@ -295,7 +300,14 @@ class Reader {
     const known = this.images.get(path);
     if (known) return known.id;
     if (this.images.size >= MAX_IMAGES) return null;
-    const data = this.zip.read(path);
+    let data: Buffer | null;
+    try {
+      data = this.zip.read(path);
+    } catch (e) {
+      // Hình hỏng hoặc quá lớn: báo thiếu hình, vẫn đọc phần chữ
+      if (e instanceof ZipError) return null;
+      throw e;
+    }
     if (!data) return null;
     const id = `img${this.images.size + 1}`;
     this.images.set(path, { id, mime, ext: ext === "jpeg" ? "jpg" : ext, data });

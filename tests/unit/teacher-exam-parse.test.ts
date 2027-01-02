@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import { makeDocx, zip, type WBlock, type WNumbering } from "../../scripts/lib/docx-writer";
 import { DocxError, readDocx } from "@/server/docx/read-docx";
 import { buildExam, detectMeta, roleByContent, roleByName, type SourceDoc } from "@/lib/teacher-exam/build-exam";
+import { filledIn } from "@/lib/teacher-exam/answers-copy";
 import { checkExam } from "@/lib/teacher-exam/check-exam";
 import { allQuestions, totalPoints, type FileRole } from "@/lib/teacher-exam/model";
 
@@ -169,6 +170,99 @@ describe("Đọc đề từ file Word", () => {
   });
 });
 
+describe("Không ghép sai đáp án trong im lặng", () => {
+  const letters = (qs: { correct: number[] }[]) => qs.map((q) => q.correct.map((i) => "ABCDEFGH"[i]).join("")).join(" ");
+
+  it("bảng nhiều mã đề: lấy đúng mã, không biết mã thì để trống và báo", () => {
+    const wide: WBlock = { table: [["Mã đề", "1", "2", "3", "4"], ["101", "A", "B", "C", "D"], ["102", "D", "C", "B", "A"]] };
+    const tall: WBlock = { table: [["Câu", "101", "102"], ["1", "A", "D"], ["2", "B", "C"], ["3", "C", "B"], ["4", "D", "A"]] };
+    const named: WBlock = { table: [["Câu", "Đề 101", "Đề 102"], ["1", "A", "D"], ["2", "B", "C"], ["3", "C", "B"], ["4", "D", "A"]] };
+    for (const t of [wide, tall, named]) {
+      expect(letters(build([doc("EXAM", ["ĐỀ KIỂM TRA - MÃ ĐỀ 102", ...mcq(1, 4)]), doc("ANSWER", ["ĐÁP ÁN", t])]).qs)).toBe("D C B A");
+      const none = build([doc("EXAM", mcq(1, 4)), doc("ANSWER", ["ĐÁP ÁN", t])]);
+      expect(none.report.missing).toBe(4);
+      expect(none.content.notes.join()).toMatch(/2 mã đề/);
+    }
+  });
+
+  it("file nhiều đề: đáp án lấy theo đúng đề, kể cả khi để chung ở cuối file", () => {
+    const key: WBlock[] = ["ĐỀ 1", "1. A 2. B 3. C", "ĐỀ 2", "1. D 2. B 3. A"];
+    const exam: WBlock[] = ["ĐỀ 1", ...mcq(1, 3), "ĐỀ 2", ...mcq(1, 3, "other")];
+    for (const docs of [[doc("EXAM", exam), doc("ANSWER", key)], [doc("EXAM", [...exam, "ĐÁP ÁN", ...key])]])
+      expect([0, 1].map((test) => letters(allQuestions(buildExam(docs, [], { test }).content)))).toEqual(["A B C", "D B A"]);
+  });
+
+  it("đáp án ghi ngay dưới từng câu, nhiều cách viết", () => {
+    for (const line of ["Đáp án: B", "Key: B", "Answer: B", "=> Chọn B", "Chọn đáp án B", "Đáp án B"]) {
+      const { qs, report } = build([doc("EXAM", ["Part 1. Choose the best answer.", ...range(1, 4).flatMap((n) => [...mcq(n, n), line, "Giải thích: vì vậy."])])]);
+      expect([letters(qs), report.ok], line).toEqual(["B B B B", 4]);
+    }
+  });
+
+  it("file giải chi tiết chép lại câu hỏi: không lấy câu hỏi làm đáp án", () => {
+    const exam = doc("EXAM", ["Part 1. Choose the best answer.", "1. A lot of people ______ here.", "A. is\tB. are\tC. be\tD. was", "2. A dog ______ at me.", "A. bark\tB. barks\tC. barked\tD. barking", "Part 2. Give the correct form.", "3. They (be) ______ here."]);
+    expect(letters(build([exam, doc("ANSWER", ["1. A lot of people ______ here.", "Đáp án: B", "2. A dog ______ at me.", "Đáp án: C", "3. They (be) ______ here.", "Đáp án: are"])]).qs)).toBe("B C ");
+    const bare = build([exam, doc("ANSWER", ["1. A lot of people ______ here.", "2. A dog ______ at me.", "3. They (be) ______ here."])]);
+    expect(bare.report.missing).toBe(3);
+  });
+
+  it("phương án là tên kĩ năng không bị coi là mục mới", () => {
+    const { qs, content } = build([doc("EXAM", ["Part 1. Choose the best answer.", "1. My sister is keen on ______ novels.", "A. reading", "B. read", "C. to read", "D. reads", "2. Which skill is the hardest?", "A. Listening", "B. Speaking", "C. Reading", "D. Writing", ...mcq(3, 3)]), doc("ANSWER", ["1. A 2. D 3. C"])]);
+    expect(content.groups).toHaveLength(1);
+    expect([qs.map((q) => q.options.length), letters(qs)]).toEqual([[4, 4, 4], "A D C"]);
+  });
+
+  it("đáp án ghi phần B trước phần A, hoặc thiếu một phần", () => {
+    const exam = doc("EXAM", ["PART A. VOCABULARY", ...mcq(1, 3), "PART B. GRAMMAR", ...mcq(1, 3, "other")]);
+    expect(letters(build([exam, doc("ANSWER", ["PART B. GRAMMAR", "1. D 2. D 3. D", "PART A. VOCABULARY", "1. A 2. A 3. A"])]).qs)).toBe("A A A D D D");
+    const three = doc("EXAM", range(1, 3).flatMap((p) => [`Part ${p}. Choose the best answer.`, ...mcq(1, 3, `w${p}`)]));
+    const r = build([three, doc("ANSWER", ["Part 1", "1. A 2. A 3. A", "Part 3", "1. C 2. C", "1. D"])]);
+    expect(letters(r.qs)).toBe("A A A      ");
+    expect(r.content.notes.join()).toMatch(/không khớp/);
+  });
+
+  it("từ có gạch nối, giờ giấc trong đáp án giữ nguyên; chỉ bài sửa lỗi mới hiểu “sai - đúng”", () => {
+    const { qs } = build([doc("EXAM", ["Part 1. Listen and fill in each blank.", "5. He is a ______ singer.", "6. It opens ______.", "7. It closes ______.", "Part 2. Find and correct the mistake.", "8. She go to school."]), doc("ANSWER", ["5. well - known", "6. at 6 a.m.", "7. at 9 p.m.", "8. go - goes"])]);
+    expect(qs.map((q) => q.accepted)).toEqual([["well - known"], ["at 6 a.m."], ["at 9 p.m."], ["goes", "go → goes", "go - goes"]]);
+  });
+
+  it("phương án xếp theo cột, phương án gõ sai chữ cái", () => {
+    const { qs } = build([doc("EXAM", ["Part 1. Choose the best answer.", "1. She ______ home.", "A. go\tC. goes", "B. went\tD. gone", "2. He ______ tea.", "A. drink\tB. drank\tB. drinks\tD. drunk"]), doc("ANSWER", ["1. C 2. A"])]);
+    expect(qs[0]).toMatchObject({ options: ["go", "went", "goes", "gone"], correct: [2], notes: [] });
+    expect(qs[1].notes.join()).toMatch(/dính/);
+  });
+
+  it("chữ Key, Keys trong đề không bị coi là phần đáp án", () => {
+    const { qs, content } = build([doc("EXAM", ["Part 1. Choose the best answer.", ...mcq(1, 1), "2. Keys ______ on the table.", "A. is\tB. are\tC. be\tD. was", "Part 2. Read the passage and choose the correct answer.", "Keys to Success", "Many people want to be successful.", ...mcq(3, 4)]), doc("ANSWER", ["1. A 2. B 3. C 4. D"])]);
+    expect(letters(qs)).toBe("A B C D");
+    expect(JSON.stringify(content.groups[1].passage)).toContain("Keys to Success");
+  });
+
+  it("hai nguồn đáp án khác nhau, đáp án ghi hai phương án: luôn báo", () => {
+    const a = build([doc("EXAM", ["Part 1. Fill in each blank.", "1. I go ______ school.", "2. I am good ______ maths.", "ĐÁP ÁN", "1. to", "2. at"]), doc("ANSWER", ["1. into", "2. at"])]);
+    expect(a.qs.map((q) => q.notes.length)).toEqual([1, 0]);
+    const b = build([doc("EXAM", mcq(1, 3)), doc("ANSWER", ["1. A or B", "2. B hoặc C", "3. C"])]);
+    expect([letters(b.qs), b.qs.map((q) => q.notes.length)]).toEqual(["  C", [1, 1, 0]]);
+  });
+
+  it("nhiều khoảng trên một dòng; khoảng thiếu đáp án thì để trống và báo", () => {
+    expect(letters(build([doc("EXAM", mcq(1, 10)), doc("ANSWER", ["1-5: ABCDA  6-10: BCDAB"])]).qs)).toBe("A B C D A B C D A B");
+    const r = build([doc("EXAM", mcq(1, 10)), doc("ANSWER", ["1-5: ABCDA", "6-10: BCDA"])]);
+    expect([r.report.ok, r.report.missing, r.qs[4].explanation]).toEqual([5, 5, ""]);
+    expect(r.content.notes.join()).toMatch(/câu 6 đến 10/);
+  });
+
+  it("bảng hai cột, mỗi ô một câu; bài đọc rất dài; quá nhiều phần", () => {
+    const cell = (n: number) => `${n}. She ______ it ${n}.\nA. go\nB. goes\nC. going\nD. gone`;
+    expect(build([doc("EXAM", ["Part 1. Choose the best answer.", { table: [[cell(1), cell(3)], [cell(2), cell(4)]] }])]).qs.map((q) => [q.number, q.options.length])).toEqual([["1", 4], ["2", 4], ["3", 4], ["4", 4]]);
+    const long = build([doc("EXAM", ["Part 1. Read the passage and choose the correct answer.", { table: [["start " + "word ".repeat(9000) + "finish", "Notes"], ["x", "y"]] }, ...mcq(1, 3)])]);
+    expect(long.qs).toHaveLength(3);
+    expect(JSON.stringify(long.content.groups[0].passage)).toMatch(/start .*finish/);
+    const many = build([doc("EXAM", range(1, 90).flatMap((n) => [`Part ${n}. Choose the best answer.`, ...mcq(n, n)]))]);
+    expect(many.content.notes.join()).toMatch(/90 phần/);
+  });
+});
+
 describe("File hỏng, file nguy hiểm", () => {
   const codeOf = (b: Buffer) => {
     try {
@@ -188,6 +282,19 @@ describe("File hỏng, file nguy hiểm", () => {
   });
   it("file nén nổ dung lượng bị chặn", () => {
     expect(["TOO_LARGE", "BROKEN"]).toContain(codeOf(makeDocx(["1. a"], { extra: { "word/document.xml": " ".repeat(80 * 1024 * 1024) } })));
+  });
+  it("thẻ dài bất thường, hàng triệu đoạn rỗng: dừng nhanh, báo file quá lớn", () => {
+    const xml = (b: string) => zip({ "word/document.xml": `<w:document><w:body>${b}</w:body></w:document>` });
+    const t = performance.now();
+    expect(codeOf(xml(`<w:p ${"a".repeat(2_000_000)}></w:p>`))).toBe("TOO_LARGE");
+    expect(codeOf(xml("<w:p/>".repeat(1_200_000)))).toBe("TOO_LARGE");
+    expect(filledIn(`${"______ a ".repeat(40)}b`, "a ".repeat(3000))).toBeNull();
+    expect(performance.now() - t).toBeLessThan(5000);
+  });
+  it("hình quá lớn hoặc hỏng không làm hỏng cả file", () => {
+    const r = readDocx(makeDocx(["1. a", { runs: [""], image: 1 }], { images: [Buffer.alloc(31 * 1024 * 1024)] }));
+    expect([r.images.length, r.blocks.length]).toEqual([0, 2]);
+    expect(r.warnings.join()).toMatch(/1 hình/);
   });
   it("dòng lặp bất thường không làm treo máy chủ", () => {
     for (const p of ["_", "_ ", "…", ". ", "A. ", "1. ", "1. A. x B. ", "(1) ", "( ", "/ ", "- ", "\t", "Part 1 "]) {

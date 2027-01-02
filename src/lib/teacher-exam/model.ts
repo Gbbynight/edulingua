@@ -144,7 +144,7 @@ export const originalSchema = z.array(
     /** File gom nhiều đề: tên các đề và đề đang đọc. */
     tests: z.array(z.string()).optional(),
     test: z.number().int().optional(),
-    lines: z.array(z.union([z.object({ t: z.string() }), z.object({ rows: z.array(z.array(z.string())) }), z.object({ img: z.string() })])),
+    lines: z.array(z.union([z.object({ t: z.string(), /** hình nằm trong đoạn này */ imgs: z.array(z.string()).optional() }), z.object({ rows: z.array(z.array(z.string())) }), z.object({ img: z.string() })])),
   }),
 );
 export type OriginalDoc = z.infer<typeof originalSchema>[number];

@@ -144,7 +144,7 @@ export function Workspace({ initial, userId, step: first }: { initial: ExamView;
             <h2 id="src-h" className="font-headline text-xl font-bold">File của đề</h2>
             <SourceFiles disabled={Boolean(busy)} items={shown.map((f) => ({ key: f.id, name: f.name, size: f.sizeBytes, role: f.role }))}
               onRole={(id, role: FileRole) => fail(async () => { const r = await apiFetch<{ file: ExamFileView }>(`${base}/files/${id}`, { method: "PATCH", json: { role } }); setFiles((l) => l.map((x) => (x.id === id ? r.file : x))); })}
-              onRemove={(id) => fail(async () => { await draft.save(); await apiFetch(`${base}/files/${id}`, { method: "DELETE" }); setFiles((l) => l.filter((x) => x.id !== id)); })} />
+              onRemove={(id) => fail(async () => { if (!(await draft.save())) return setErr("Đề chưa lưu được nên chưa xóa file. Hãy đợi lưu xong rồi thử lại."); await apiFetch(`${base}/files/${id}`, { method: "DELETE" }); setFiles((await apiFetch<ExamView>(base)).files); })} />
             {sending.length > 0 && <ul className="flex flex-col gap-1">{sending.map((s) => <li key={s.key} className="text-sm">{s.name}: đang tải {Math.round((s.progress ?? 0) * 100)}% <progress className="h-2 w-full" value={s.progress ?? 0} max={1} aria-label={`Đang tải ${s.name}`} /></li>)}</ul>}
             <FileDrop compact disabled={Boolean(busy)} onFiles={async (fs) => { for (const f of fs) await upload(f); }} />
             {hasExamFile && (report.total ? (
@@ -225,7 +225,7 @@ function SaveStatus({ state, onRetry }: { state: { kind: string; text?: string }
     <div role="status" aria-live="polite" data-testid="save-state" data-state={state.kind} className="min-w-0 max-w-full">
       {state.kind === "saved" && <span className={`${wrap} text-success`}><Check className="h-4 w-4" aria-hidden /> Đã lưu</span>}
       {(state.kind === "saving" || state.kind === "dirty") && <span className={`${wrap} text-ink-muted`}><Loader2 className="h-4 w-4 motion-safe:animate-spin" aria-hidden /> Đang lưu…</span>}
-      {state.kind === "offline" && <span className={`${wrap} text-on-warning-container`}><CloudOff className="h-4 w-4 shrink-0" aria-hidden /> Mất mạng. Phần vừa sửa đang giữ trên máy này, có mạng sẽ tự lưu.</span>}
+      {state.kind === "offline" && <span className={`${wrap} text-on-warning-container`}><CloudOff className="h-4 w-4 shrink-0" aria-hidden /> {state.text ?? "Mất mạng. Phần vừa sửa đang giữ trên máy này, có mạng sẽ tự lưu."}</span>}
       {state.kind === "conflict" && <span className={`${wrap} text-error`}><TriangleAlert className="h-4 w-4" aria-hidden /> Chưa lưu</span>}
       {state.kind === "error" && <span className={`${wrap} flex-wrap text-error`}>{state.text} <button type="button" className="min-h-11 underline underline-offset-4" onClick={onRetry}>Lưu lại</button></span>}
     </div>

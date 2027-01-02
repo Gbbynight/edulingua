@@ -27,7 +27,7 @@ export function OriginalPane({ docs, examId, focus }: { docs: readonly OriginalD
             const on = focus && n >= focus[0] && n <= focus[1];
             return (
               <div key={i} data-line={n} className={on ? "-mx-2 bg-amber-100 px-2" : ""}>
-                {"rows" in l ? <TableView rows={l.rows} /> : "img" in l ? <ExamImage examId={examId} id={l.img} /> : l.t ? <p className="whitespace-pre-line break-words"><MarkedText text={l.t} /></p> : <p aria-hidden>&nbsp;</p>}
+                {"rows" in l ? <TableView rows={l.rows} /> : "img" in l ? <ExamImage examId={examId} id={l.img} /> : l.t || l.imgs ? <>{l.t && <p className="whitespace-pre-line break-words"><MarkedText text={l.t} /></p>}{l.imgs?.map((x) => <ExamImage key={x} examId={examId} id={x} />)}</> : <p aria-hidden>&nbsp;</p>}
               </div>
             );
           })}

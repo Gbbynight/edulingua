@@ -51,6 +51,17 @@ function tableLines(cells: Rich[][][], src: number): Line[] {
   }
   // Ô chứa nhiều câu hỏi trọn vẹn (chia hai cột cho gọn) → đọc lần lượt từng ô
   if (cells.some((r) => r.some((c) => paras(c).filter((p) => starts(p.trim())).length >= 2))) return cells.flat().flatMap((c) => paras(c).map((r) => text(r)));
+  // Mỗi ô một câu hỏi trọn vẹn, xếp hai cột: đọc từng ô; số tăng theo cột thì đọc hết cột trái rồi tới cột phải
+  const own = (c: Rich) => /^(?:(?:question|câu)\s*)?\d{1,3}\s*[.:)/]/i.test(c.text.trim()) && starts(c) && !/^\D*\d{1,3}\s*[.:)/]?\s*(?:_{3,}|$)/.test(c.text.trim());
+  if (flat.some((r) => r.filter(own).length >= 2) && flat.every((r) => r.every((c) => !c.text.trim() || own(c)))) {
+    const nums = (cs: Rich[]) => cs.filter((c) => c.text.trim()).map((c) => Number(/\d{1,3}/.exec(c.text)![0]));
+    const rising = (ns: number[]) => ns.every((n, i) => !i || n > ns[i - 1]);
+    const width = Math.max(...cells.map((r) => r.length));
+    const pick = (src: Rich[][]) => Array.from({ length: width }, (_, k) => src.map((r) => r[k]).filter(Boolean)).flat();
+    const byCol = !rising(nums(flat.flat())) && rising(nums(pick(flat)));
+    const order = byCol ? Array.from({ length: width }, (_, k) => cells.map((r) => r[k]).filter(Boolean)).flat() : cells.flat();
+    return order.flatMap((c) => paras(c).map((r) => text(r)));
+  }
   const questionRows = flat.filter((r) => r.some((c) => c.text.trim()) && (starts(r[0]) || /^\d{1,3}$/.test(r[0].text.trim()) || OPTION_START.test(r.find((c) => c.text.trim())!.text.trim())));
   if (questionRows.length >= Math.max(1, flat.filter((r) => r.some((c) => c.text.trim())).length * 0.6)) {
     return flat

@@ -2,7 +2,9 @@
  * Xuất các migration CHƯA chạy thành MỘT file SQL để dán vào SQL Editor của Supabase
  * (dùng khi không kết nối được bằng PowerShell). Không kết nối CSDL, chỉ đọc thư mục drizzle/.
  *
- *   npx tsx scripts/migration-sql.ts 0011_lessons [vai_trò_ứng_dụng] [--placement-bank] > nang-cap.sql
+ *   npx tsx scripts/migration-sql.ts 0011_lessons [vai_trò_ứng_dụng] [--to=0012_…] [--placement-bank] > nang-cap.sql
+ *
+ * --to=<tag>: dừng ở migration đó (mặc định: tới migration mới nhất).
  *
  * --discover (v0.11.0): thêm 5 bài Khám phá Xứ Lạng (chờ duyệt) cùng giao dịch.
  * --placement-bank (v0.10.1): thêm 72 câu + 8 bài đọc/nghe của ngân hàng câu đầu vào (CHỜ DUYỆT,
@@ -46,7 +48,13 @@ if (start <= 0) {
   process.exit(1);
 }
 const prev = journal.entries[start - 1];
-const pending = journal.entries.slice(start);
+const to = process.argv.find((a) => a.startsWith("--to="))?.slice(5);
+const stop = to ? journal.entries.findIndex((e) => e.tag === to) : journal.entries.length - 1;
+if (stop < start) {
+  console.error(`Không tìm thấy migration "${to}" ở sau "${from}".`);
+  process.exit(1);
+}
+const pending = journal.entries.slice(start, stop + 1);
 
 const out: string[] = [];
 out.push(`-- EduLingua: nâng cấp CSDL ${pending.map((e) => e.tag).join(", ")}`);

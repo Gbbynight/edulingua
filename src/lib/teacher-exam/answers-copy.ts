@@ -6,7 +6,7 @@ import { choiceOf, isBlankOnly } from "./parse-answers";
  * File đáp án kiểu "bản chép của đề": phương án đúng được tô màu / in đậm / gạch chân,
  * câu điền từ đã được điền sẵn. So với đề gốc để rút ra đáp án.
  */
-export type CopyAnswer = { correct?: number[]; accepted?: string[]; explanation?: string };
+export type CopyAnswer = { correct?: number[]; accepted?: string[]; explanation?: string; /** "Đáp án: B" ghi dưới câu trong bản chép */ value?: string };
 
 const LABEL_MARKS = ["highlight", "color", "underline", "bold"] as const;
 type MarkName = (typeof LABEL_MARKS)[number];
@@ -44,15 +44,38 @@ const loose = (s: string) => escape(s.replace(/[‘’ʼ`]/g, "'").replace(/[“
 const clean = (s: string) => tidy(s.replace(/[‘’ʼ`]/g, "'").replace(/[“”]/g, '"'));
 const unbullet = (s: string) => s.replace(/^[•→➢*+\-–]\s*/, "");
 
+/** Bỏ khoảng trắng, đổi chữ thường, nhớ vị trí gốc của từng ký tự. */
+function pack(s: string) {
+  let text = "";
+  const at: number[] = [];
+  for (let i = 0; i < s.length; i++) {
+    const ch = s[i].toLowerCase();
+    if (/\s/.test(ch) || ch.length !== 1) continue;
+    text += ch;
+    at.push(i);
+  }
+  return { text, at };
+}
+
 /** Chữ được điền vào chỗ trống: khớp câu trong đề với câu đã điền. */
 export function filledIn(examLine: string, copyLine: string): string | null {
   const e = clean(unbullet(examLine)), c = clean(unbullet(copyLine));
   if (!e.includes(BLANK)) return null;
-  const parts = e.split(BLANK).map((p) => p.trim());
-  const re = new RegExp(`^\\s*${parts.map(loose).join("\\s*(.+?)\\s*")}\\s*[.?!]?\\s*$`, "i");
-  const m = re.exec(c);
-  if (!m) return null;
-  const got = m.slice(1).map((x) => x.trim()).filter((x) => x && !x.includes(BLANK));
+  const parts = e.split(BLANK).map((p, i, all) => pack(i === all.length - 1 ? p.replace(/[.?!\s]+$/, "") : p).text);
+  const end = c.replace(/[.?!\s]+$/, "");
+  const { text, at } = pack(end);
+  // Dò lần lượt từng phần bằng indexOf: thời gian luôn tuyến tính, file cố ý làm khó cũng không treo máy chủ
+  if (!text.startsWith(parts[0])) return null;
+  let pos = parts[0].length;
+  const holes: string[] = [];
+  for (let i = 1; i < parts.length; i++) {
+    const last = i === parts.length - 1;
+    const next = !parts[i] ? (last ? text.length : pos + 1) : last ? (text.endsWith(parts[i]) ? text.length - parts[i].length : -1) : text.indexOf(parts[i], pos + 1);
+    if (next <= pos || next > text.length) return null;
+    holes.push(end.slice(at[pos], at[next - 1] + 1));
+    pos = next + parts[i].length;
+  }
+  const got = holes.map((x) => x.trim()).filter((x) => x && !x.includes(BLANK));
   return got.length ? got.join(" … ") : null;
 }
 
@@ -129,6 +152,10 @@ export function answersFromCopy(exam: RawExam, copy: RawExam): Map<string, CopyA
     const cands = cq.filter((x) => x.q.number === q.number && !used.has(x.q));
     const hit = unique && cands.length === 1 ? cands[0] : cands.find((x) => overlap(q, x.q)) ?? (exam.groups.length === copy.groups.length ? cands.find((x) => copy.groups.indexOf(x.g) === groupAt(g)) : undefined);
     if (hit) used.add(hit.q);
+    if (hit?.q.inlineAnswer) {
+      out.set(q.id, { value: hit.q.inlineAnswer, explanation: hit.q.explanation });
+      continue;
+    }
     if (q.options.length >= 2) {
       const m = hit && marks.get(hit.q.id);
       if (m && hit.q.options.length === q.options.length) out.set(q.id, { correct: m, explanation: hit.q.explanation });

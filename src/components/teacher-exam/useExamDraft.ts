@@ -75,7 +75,7 @@ export function useExamDraft(initial: ExamView, userId: string) {
         }
         const offline = e instanceof ClientApiError && (e.status === 0 || e.status >= 500);
         const text = e instanceof ClientApiError && e.status === 401 ? "Phiên đăng nhập đã hết. Hãy mở trang đăng nhập ở cửa sổ khác, đăng nhập lại rồi bấm “Lưu lại”." : errorText(e);
-        setState(offline ? { kind: "offline" } : { kind: "error", text });
+        setState(offline ? { kind: "offline", ...(e.status >= 500 ? { text: "Máy chủ đang bận. Phần vừa sửa đang giữ trên máy này, sẽ tự lưu lại." } : {}) } : { kind: "error", text });
         return false;
       }
     }
