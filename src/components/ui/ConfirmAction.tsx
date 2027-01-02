@@ -43,6 +43,11 @@ export function ConfirmAction({
     else if (wasAsking.current) triggerRef.current?.focus();
     wasAsking.current = asking;
   }, [asking]);
+  // Nút bị khóa lúc chờ làm mất con trỏ → đặt lại vào nút xác nhận để bấm lại / Esc vẫn dùng được.
+  // Chạy trong effect để chắc chắn nút đã mở khóa (requestAnimationFrame có lúc chạy trước khi React vẽ lại).
+  useEffect(() => {
+    if (failed && !pending) confirmRef.current?.focus();
+  }, [failed, pending]);
 
   async function confirm() {
     if (running.current) return;
@@ -56,8 +61,6 @@ export function ConfirmAction({
       setFailed(true);
       running.current = false;
       setPending(false);
-      // nút bị khóa lúc chờ làm mất con trỏ → đặt lại vào nút xác nhận để bấm lại / Esc vẫn dùng được
-      requestAnimationFrame(() => confirmRef.current?.focus());
       return;
     }
     running.current = false;
