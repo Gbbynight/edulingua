@@ -22,7 +22,7 @@ const newId = () => (typeof crypto !== "undefined" && "randomUUID" in crypto ? c
  * sau khi gửi câu trả lời. Mỗi lần "Kiểm tra" có một mã yêu cầu; bấm lại sau khi mất mạng dùng lại đúng mã đó,
  * nên không bao giờ bị ghi hai lượt. Không lưu gì trên máy (đổi tài khoản không lẫn tiến độ).
  */
-export function ReviewSession({ initial, backHref }: { initial: QuestionPayload[]; backHref: string }) {
+export function ReviewSession({ initial, backHref, fromJourney = false }: { initial: QuestionPayload[]; backHref: string; fromJourney?: boolean }) {
   const [items, setItems] = useState<Item[]>(() => initial.map((q) => ({ q, mode: "REVIEW" as const })));
   const [idx, setIdx] = useState(0);
   const [choice, setChoice] = useState<number | null>(null);
@@ -71,8 +71,8 @@ export function ReviewSession({ initial, backHref }: { initial: QuestionPayload[
         ) : null}
         <p className="text-sm text-ink-muted">Câu làm đúng đúng hạn sẽ quay lại theo lịch 1–3–7–14–30 ngày; câu còn sai được ôn lại sớm. Câu luyện thêm không tính vào điểm thi.</p>
         <div className="flex flex-wrap gap-2">
-          {initial.length > 0 && <a href="/student/review/session?n=10" className="btn-primary" data-testid="review-continue">Ôn tiếp</a>}
-          <Link href="/student" className={initial.length > 0 ? "btn-ghost" : "btn-primary"} data-testid="review-home">Về Hôm nay</Link>
+          {initial.length > 0 && <a href={`/student/review/session?n=10${fromJourney ? "&tu=hanh-trinh" : ""}`} className="btn-primary" data-testid="review-continue">Ôn tiếp</a>}
+          <Link href={fromJourney ? "/student/journey" : "/student"} className={initial.length > 0 ? "btn-ghost" : "btn-primary"} data-testid="review-home">{fromJourney ? "Về Hành trình" : "Về Hôm nay"}</Link>
           <Link href={backHref} className="btn-ghost" data-testid="review-back">Về Smart Review</Link>
         </div>
       </section>

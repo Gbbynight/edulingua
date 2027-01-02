@@ -58,7 +58,7 @@ export function GradeLevelResult({ profile }: { profile: PlacementProfile }) {
         </p>
         <div className="flex flex-wrap gap-2">
           <Link href={`/student/hsg?grade=${next}`} className="btn-primary" data-testid="level-next">Luyện tập lớp {next}</Link>
-          <Link href="/student/journey" className="btn-ghost">Xem lộ trình của em</Link>
+          <Link href="/student/journey" className="btn-ghost">Xem hành trình của em</Link>
         </div>
       </div>
     </section>
