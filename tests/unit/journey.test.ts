@@ -8,7 +8,7 @@ describe("Hành trình bốn chặng", () => {
   it("em mới: 0/4, bắt đầu từ bài đầu vào; chưa có câu sai không tự tính là xong chặng 2", () => {
     const j = at({});
     expect(j).toMatchObject({ at: 0, doneCount: 0, task: { href: "/student/placement", cta: "Bắt đầu chặng 1" } });
-    expect(j.stages.map((s) => s.state)).toEqual(["Khoảng 20 phút", "Chưa có câu sai nào", "0/6 kĩ năng", "Chưa nộp đề nào"]);
+    expect(j.stages.map((s) => s.state)).toEqual(["Khoảng 20 phút", "Chưa có câu sai", "0/6 kĩ năng", "Chưa nộp đề"]);
   });
 
   it("chặng 2: đủ 30 câu ôn đúng; có ít hơn 30 câu sai thì ôn hết là xong", () => {

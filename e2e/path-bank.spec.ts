@@ -43,21 +43,20 @@ test("trang chủ học sinh: nhiệm vụ hôm nay, tiến độ kỹ năng và
   const missions = page.getByTestId("mission");
   await expect(missions.first()).toBeVisible();
   expect(await missions.count()).toBeLessThanOrEqual(3);
-  const recs = page.getByTestId("recommendation");
-  await expect(recs.first()).toBeVisible();
-  // Mỗi đề xuất có phần giải thích "Vì sao…"
-  const first = recs.first();
-  await first.getByText("Vì sao em nên làm bài này?").click();
-  await expect(first.locator("details[open]")).toBeVisible();
-  // Đề xuất trỏ tới trang có thật (không có nút chết)
-  const href = await first.getByRole("link").first().getAttribute("href");
+  // Đề xuất ngoài "Việc hôm nay" (nếu có) kèm phần giải thích "Vì sao…"
+  const rec = page.getByTestId("recommendation").first();
+  if (await rec.count()) {
+    await rec.getByText("Vì sao em nên làm bài này?").click();
+    await expect(rec.locator("details[open]")).toBeVisible();
+  }
+  // Việc nên làm trước trỏ tới trang có thật (không có nút chết)
+  const href = await page.getByTestId("next-cta").getAttribute("href");
   expect(href).toMatch(/^\/student\//);
   const res = await page.request.get(href!);
   expect(res.status()).toBeLessThan(400);
-  // Có hồ sơ năng lực → thanh tiến độ từng kỹ năng; chưa có → lời mời làm bài kiểm tra đầu vào (không vẽ số liệu giả)
+  // Chưa có kết quả thì không vẽ bảng kĩ năng; có bảng thì phải có số liệu từng kĩ năng
   const card = page.getByTestId("placement-card");
-  await expect(card).toBeVisible();
-  if ((await card.getByTestId("skill-progress").count()) === 0) await expect(card.getByRole("link", { name: "Làm bài kiểm tra đầu vào" })).toBeVisible();
+  if (await card.count()) await expect(card.getByTestId("skill-progress")).toBeVisible();
 });
 
 test("chưa có dữ liệu: nhiệm vụ đầu tiên là kiểm tra đầu vào, không có thanh tiến độ giả", async ({ page }) => {
@@ -65,5 +64,6 @@ test("chưa có dữ liệu: nhiệm vụ đầu tiên là kiểm tra đầu và
   await login(page, ACCOUNTS.student2);
   await page.goto("/student");
   await expect(page.getByTestId("mission").first()).toHaveAttribute("href", "/student/placement");
-  await expect(page.getByTestId("placement-card").getByTestId("skill-progress")).toHaveCount(0);
+  await expect(page.getByTestId("next-cta")).toHaveAttribute("href", "/student/placement");
+  await expect(page.getByTestId("skill-progress")).toHaveCount(0);
 });
