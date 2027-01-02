@@ -2,13 +2,13 @@ import type { Puzzle } from "./comparison";
 import type { Contrast } from "./prepositions";
 
 /**
- * Hòa hợp chủ ngữ – động từ, danh từ đứng trước danh từ, ba cách nối câu, mạo từ, kiểm tra danh từ, hai chữ to, từ phủ định, đảo ngữ, động từ nối, used to (lớp 6–9). Khung đổi dạng câu: `sentence-forms.ts`.
+ * Hòa hợp chủ ngữ – động từ, danh từ đứng trước danh từ, ba cách nối câu, mạo từ, kiểm tra danh từ, hai chữ to, từ phủ định, đảo ngữ, động từ nối, used to, there is, mệnh đề quan hệ (lớp 6–9). Khung đổi dạng câu: `sentence-forms.ts`.
  * Khóa là "lớp/slug". Mọi phần ở đây để luyện, không ghi điểm.
  */
 export type Choice = { /** Chỗ trống viết là ___ */ en: string; vi?: string; options: string[]; answer: string; why: string };
 /** Chủ ngữ cắt thành từng cụm; `main` là cụm quyết định động từ. */
 export type Finder = { parts: string[]; main: number; verbs: [right: string, wrong: string]; rest: string; why: string };
-export type AgreementLab = { contrasts?: Contrast[]; drill: { title: string; note: string; items: Choice[] }; puzzles: Puzzle[]; maker?: boolean; finder?: boolean; checker?: boolean };
+export type AgreementLab = { contrasts?: Contrast[]; drill: { title: string; note: string; items: Choice[] }; puzzles: Puzzle[]; maker?: boolean; finder?: boolean; checker?: boolean; /** Hai câu hỏi chọn đại từ quan hệ: `relative-steps.ts` */ steps?: boolean };
 
 export const STARTS = [["some", "nào đó"], ["any", "bất kì"], ["no", "không"], ["every", "mọi"]] as const;
 export const ENDS = [["body", "người"], ["one", "người"], ["thing", "vật, việc"]] as const;
@@ -50,11 +50,162 @@ export const finderSentence = (x: Finder) => say(x, x.verbs[0]);
 
 const p = (vi: string, tiles: string, answer: string, trap: string, why: string, order: string): Puzzle => ({ vi, tiles: tiles.split(" / "), answer: answer.split(" / "), trap, why, order });
 const c = (en: string, options: string, answer: string, why: string, vi?: string): Choice => ({ en, vi, options: options.split(" / "), answer, why });
+/** Nối hai câu thành một. */
+const join2 = (from: string, tiles: string, answer: string, trap: string, why: string, order: string): Puzzle => ({ ...p("Nối thành một câu:", tiles, answer, trap, why, order), from });
 const basic = "chủ ngữ, động từ, rồi phần còn lại";
 const nouns = "chủ ngữ, động từ, từ nói rõ loại nào, rồi danh từ chính";
 const join = "câu thứ nhất, từ nối, rồi câu thứ hai";
 
 export const AGREEMENT: Record<string, AgreementLab> = {
+  "6/there-is-there-are": {
+    contrasts: [
+      { a: { en: "*There is* a kite in the tree.", vi: "Trên cây có một con diều." }, b: { en: "I *have* a kite.", vi: "Tôi có một con diều." }, tip: "Nói ở đâu có gì: there is. Nói ai có gì: have, has." },
+      { a: { en: "*There is* a bank on this street.", vi: "Trên phố này có một ngân hàng." }, b: { en: "*It is* a bank.", vi: "Đó là một ngân hàng." }, tip: "There is: có cái gì ở đâu. It is: vật đó là gì." },
+      { a: { en: "*There is* a book and two pens.", vi: "Có một quyển sách và hai cái bút." }, b: { en: "*There are* two pens and a book.", vi: "Có hai cái bút và một quyển sách." }, tip: "Nhìn thứ được kể đầu tiên: a book đi với is, two pens đi với are." },
+    ],
+    drill: {
+      title: "Luyện trộn: có gì ở đâu?", note: "Nhìn danh từ đứng ngay sau be.",
+      items: [
+        c("___ a spider on the wall!", "There is / There has", "There is", "There không đi với has."),
+        c("There ___ lots of stars tonight.", "is / are", "are", "Stars là số nhiều."),
+        c("There ___ a lot of snow in January.", "is / are", "is", "Snow không đếm được nên dùng is."),
+        c("My aunt ___ two cafés.", "there are / has", "has", "Nói ai có gì thì dùng have, has."),
+        c("There aren't ___ clouds today.", "any / no", "any", "Aren't đã là phủ định, không thêm no."),
+        c("How many windows ___?", "there are / are there", "are there", "Trong câu hỏi, are đứng trước there."),
+        c("Is there a zoo in your city? – Yes, ___.", "it is / there is", "there is", "Hỏi bằng is there thì trả lời bằng there is."),
+        c("There ___ a banana in my bag.", "is / are", "is", "Một quả chuối nên dùng is."),
+      ],
+    },
+    puzzles: [
+      p("Gần trường có một cây cầu.", "a bridge / There / has / near the school. / is", "There / is / a bridge / near the school.", "has", "There đi với is, không đi với has.", "there, be, có cái gì, rồi ở đâu"),
+      p("Trong vườn không có con ong nào.", "any / There / isn't / bees / aren't / in the garden.", "There / aren't / any / bees / in the garden.", "isn't", "Bees là số nhiều nên dùng aren't.", "there, aren't, any, danh từ, rồi ở đâu"),
+      p("Thành phố này có sân bay không?", "there / Does / an airport / Is / in this city?", "Is / there / an airport / in this city?", "Does", "Câu có be thì đưa is lên đầu, không mượn does.", "is, there, có cái gì, rồi ở đâu"),
+    ],
+  },
+  "8/object-adjective": {
+    contrasts: [
+      { a: { en: "We found the cave *easily*.", vi: "Chúng tôi tìm ra cái hang một cách dễ dàng." }, b: { en: "We found the cave *scary*.", vi: "Chúng tôi thấy cái hang đáng sợ." }, tip: "Easily tả việc tìm: trạng từ. Scary tả cái hang: tính từ." },
+      { a: { en: "The joke made me *smile*.", vi: "Câu đùa làm tôi mỉm cười." }, b: { en: "The joke made me *cheerful*.", vi: "Câu đùa làm tôi vui vẻ." }, tip: "Sau make + tân ngữ có thể là động từ không có to, hoặc tính từ." },
+      { a: { en: "*Keep* the baby *warm*.", vi: "Hãy giữ ấm cho em bé." }, b: { en: "*Keep walking*.", vi: "Cứ đi tiếp đi." }, tip: "Keep + tân ngữ + tính từ: giữ cho. Keep + V-ing: tiếp tục." },
+    ],
+    drill: {
+      title: "Luyện trộn: tính từ, trạng từ hay động từ?", note: "Hỏi: từ cần điền tả tân ngữ hay tả cách làm?",
+      items: [
+        c("The new paint makes the house ___.", "beautifully / beautiful", "beautiful", "Tả ngôi nhà nên dùng tính từ."),
+        c("Ice keeps the fish ___.", "fresh / freshly", "fresh", "Tả con cá nên dùng tính từ."),
+        c("My dad finds golf ___.", "bored / boring", "boring", "Môn gôn gây chán: boring. Người thấy chán mới là bored."),
+        c("The story made the boy ___ of ghosts.", "dream / to dream", "dream", "Make + tân ngữ + động từ không có to."),
+        c("She answered the letter ___.", "politely / polite", "politely", "Tả cách trả lời nên dùng trạng từ."),
+        c("I find ___ hard to remember names.", "that / it", "it", "Trước tính từ + to V cần it."),
+        c("The cold wind made our hands ___.", "numb / numbly", "numb", "Tả đôi tay nên dùng tính từ numb (tê)."),
+        c("The coach makes the team ___ every morning.", "to run / run", "run", "Make + tân ngữ + động từ không có to."),
+      ],
+    },
+    puzzles: [
+      p("Tấm chăn giữ ấm cho em bé.", "the baby / keeps / warmly. / The blanket / warm.", "The blanket / keeps / the baby / warm.", "warmly.", "Warm tả em bé nên dùng tính từ.", "chủ ngữ, động từ, tân ngữ, rồi tính từ"),
+      p("Tin đó làm cô ấy bật khóc.", "her / The news / to cry. / cry. / made", "The news / made / her / cry.", "to cry.", "Sau make + tân ngữ, động từ không có to.", "chủ ngữ, made, tân ngữ, rồi động từ"),
+      p("Tôi thấy khó ngủ ở đây.", "hard / find / to sleep here. / it / I / hardly", "I / find / it / hard / to sleep here.", "hardly", "Cần tính từ hard; hardly nghĩa là hầu như không.", "chủ ngữ, find, it, tính từ, rồi to V"),
+    ],
+  },
+  "9/relative-pronouns": {
+    steps: true,
+    contrasts: [
+      { a: { en: "The girl *who called me* is Vy.", vi: "Cô gái gọi cho tôi là Vy." }, b: { en: "The girl *who I called* is Vy.", vi: "Cô gái tôi gọi là Vy." }, tip: "Câu đầu: who làm chủ ngữ của called. Câu sau: I đã là chủ ngữ, who làm tân ngữ, có thể dùng whom." },
+      { a: { en: "The man *to whom* I wrote never replied.", vi: "Người đàn ông tôi viết thư cho không hồi âm." }, b: { en: "The man *who* I wrote *to* never replied.", vi: "Người đàn ông tôi viết thư cho không hồi âm." }, tip: "Giới từ đứng trước thì phải dùng whom. Để giới từ ở cuối thì dùng who, that hoặc bỏ từ nối." },
+      { a: { en: "I know a boy *who's* very funny.", vi: "Tôi biết một cậu bé rất hài hước." }, b: { en: "I know a boy *whose* dog is very funny.", vi: "Tôi biết một cậu bé có con chó rất buồn cười." }, tip: "Who's là who is. Whose đứng trước danh từ, chỉ sở hữu." },
+    ],
+    drill: {
+      title: "Luyện trộn: chọn từ nối", note: "Người hay vật? Mệnh đề thiếu gì?",
+      items: [
+        c("The pilot ___ flew the plane was calm.", "which / who", "who", "Người, thiếu chủ ngữ của flew."),
+        c("The chair ___ leg is broken belongs to Dad.", "whose / which", "whose", "Chân của cái ghế. Whose dùng được cho cả vật."),
+        c("The friend with ___ I share a room is Ben.", "who / whom", "whom", "Ngay sau giới từ with dùng whom."),
+        c("The shoes ___ you want are too small.", "that / whose", "that", "Vật, thiếu tân ngữ của want."),
+        c("The bag ___ hangs on the door is Mum's.", "who / which", "which", "Vật, thiếu chủ ngữ của hangs."),
+        c("The neighbours ___ we invited brought fruit.", "that / which", "that", "Người thì không dùng which; that dùng được cho cả người và vật."),
+        c("The chef to ___ she spoke was from Italy.", "that / whom", "whom", "Ngay sau giới từ không dùng that."),
+        c("The singer ___ voice I love is only sixteen.", "whose / who", "whose", "Giọng hát của ca sĩ: whose + danh từ."),
+      ],
+    },
+    puzzles: [
+      join2("The boy won the race. He is my cousin.", "he / is my cousin. / who / won the race / The boy", "The boy / who / won the race / is my cousin.", "he", "Who đã thay he nên bỏ he.", "danh từ, who, phần còn lại của câu thứ nhất, rồi câu thứ hai"),
+      join2("I have a friend. Her mother is a vet.", "whose / is a vet. / her / I have / mother / a friend", "I have / a friend / whose / mother / is a vet.", "her", "Whose đã thay her nên bỏ her.", "câu thứ nhất, whose, danh từ, rồi phần còn lại"),
+      join2("The box was heavy. We carried it.", "was heavy. / it / we carried / The box / that", "The box / that / we carried / was heavy.", "it", "That đã thay it nên bỏ it.", "danh từ, that, mệnh đề tả danh từ đó, rồi phần còn lại"),
+    ],
+  },
+  "9/defining-relative-clauses": {
+    contrasts: [
+      { a: { en: "The dog *that bit me* was small.", vi: "Con chó cắn tôi thì nhỏ." }, b: { en: "The dog *I fed* was small.", vi: "Con chó tôi cho ăn thì nhỏ." }, tip: "Câu đầu: that là chủ ngữ của bit nên phải giữ. Câu sau: I đã là chủ ngữ nên bỏ được that." },
+      { a: { en: "The players *who trained hard* won.", vi: "Những cầu thủ tập chăm đã thắng." }, b: { en: "The players *whose coach was strict* won.", vi: "Những cầu thủ có huấn luyện viên nghiêm khắc đã thắng." }, tip: "Who thay các cầu thủ. Whose coach: huấn luyện viên của các cầu thủ." },
+    ],
+    drill: {
+      title: "Luyện trộn: giữ hay bỏ?", note: "Tìm chủ ngữ của động từ trong mệnh đề.",
+      items: [
+        c("The key that ___ this door is lost.", "it opens / opens", "opens", "That đã là chủ ngữ nên không thêm it."),
+        c("The letter I ___ was from Lan.", "received / received it", "received", "Mệnh đề đã tả the letter nên không lặp lại it."),
+        c("The farmers ___ rice here work very hard.", "who grow / grow", "who grow", "Who làm chủ ngữ của grow nên không bỏ được."),
+        c("The song ___ on the radio is new.", "is playing / that is playing", "that is playing", "That làm chủ ngữ nên không bỏ được."),
+        c("The girls ___ next to us were singing.", "sat / who sat", "who sat", "Who làm chủ ngữ của sat nên không bỏ được."),
+        c("The boots ___ are very comfortable.", "you gave me / you gave me them", "you gave me", "Mệnh đề đã tả the boots nên không lặp lại them."),
+        c("The man ___ umbrella I took was angry.", "whose / who", "whose", "Cái ô của người đàn ông: whose + danh từ."),
+        c("Students who ___ late must sign this book.", "arriving / arrive", "arrive", "Sau who cần động từ đã chia."),
+      ],
+    },
+    puzzles: [
+      join2("The hat was cheap. I bought it.", "I bought / was cheap. / it / The hat", "The hat / I bought / was cheap.", "it", "Mệnh đề đã tả the hat nên bỏ it.", "danh từ, mệnh đề tả danh từ đó, rồi phần còn lại"),
+      join2("The women are nurses. They live here.", "they / are nurses. / who / The women / live here", "The women / who / live here / are nurses.", "they", "Who đã thay they nên bỏ they.", "danh từ, who, mệnh đề, rồi phần còn lại"),
+      join2("This is the bird. It sings at night.", "it / at night. / sings / This is / that / the bird", "This is / the bird / that / sings / at night.", "it", "That đã thay it nên bỏ it.", "câu thứ nhất, that, rồi phần còn lại của câu thứ hai"),
+    ],
+  },
+  "9/non-defining-relative-clauses": {
+    contrasts: [
+      { a: { en: "Da Lat, *which* is cool, attracts many visitors.", vi: "Đà Lạt, nơi có khí hậu mát mẻ, thu hút nhiều du khách." }, b: { en: "The city *that* she likes is cool.", vi: "Thành phố cô ấy thích thì mát mẻ." }, tip: "Sau dấu phẩy không dùng that. Không có dấu phẩy thì dùng được." },
+      { a: { en: "Uncle Tu, *who* is a driver, knows every road.", vi: "Chú Tú, một tài xế, biết mọi con đường." }, b: { en: "Uncle Tu, *whose* taxi is green, knows every road.", vi: "Chú Tú, người có chiếc taxi màu xanh, biết mọi con đường." }, tip: "Who thay chú Tú. Whose taxi: taxi của chú Tú." },
+    ],
+    drill: {
+      title: "Luyện trộn: thêm thông tin", note: "Người hay vật? Sau dấu phẩy không dùng that.",
+      items: [
+        c("Fansipan, ___ is 3,147 metres high, is in the north.", "that / which", "which", "Sau dấu phẩy không dùng that."),
+        c("My grandfather, ___ is eighty, still rides a bike.", "who / that", "who", "Người, sau dấu phẩy dùng who."),
+        c("Ms Ngoc, ___ son is in my class, is a dentist.", "who / whose", "whose", "Con trai của cô Ngọc: whose + danh từ."),
+        c("This laptop, ___ I use every day, is very old.", "which / that", "which", "Vật, sau dấu phẩy dùng which."),
+        c("Peter, ___ we met in Hoi An, sent us a card.", "which / whom", "whom", "Peter là người, làm tân ngữ của met."),
+        c("The Mekong, ___ through Vietnam, is very long.", "which flows / which it flows", "which flows", "Which đã là chủ ngữ nên không thêm it."),
+        c("Quang, ___, won the game.", "plays chess well / who plays chess well", "who plays chess well", "Không bỏ được who sau dấu phẩy."),
+        c("My phone, ___ screen is broken, still works.", "whose / which", "whose", "Màn hình của điện thoại: whose + danh từ."),
+      ],
+    },
+    puzzles: [
+      join2("Mr Long is a farmer. He keeps bees.", "he / is a farmer. / Mr Long, / keeps bees, / who", "Mr Long, / who / keeps bees, / is a farmer.", "he", "Who đã thay he nên bỏ he.", "tên người, who, thông tin thêm, rồi phần còn lại"),
+      join2("Ba Be Lake is in the north. It is very deep.", "that / is in the north. / which / Ba Be Lake, / is very deep,", "Ba Be Lake, / which / is very deep, / is in the north.", "that", "Sau dấu phẩy không dùng that.", "tên hồ, which, thông tin thêm, rồi phần còn lại"),
+      join2("Nga speaks good English. Her father is a guide.", "speaks good English. / her / father / whose / is a guide, / Nga,", "Nga, / whose / father / is a guide, / speaks good English.", "her", "Whose đã thay her nên bỏ her.", "tên người, whose, danh từ, thông tin thêm, rồi phần còn lại"),
+    ],
+  },
+  "9/relative-adverbs": {
+    contrasts: [
+      { a: { en: "The house *where* he lives is small.", vi: "Ngôi nhà anh ấy sống thì nhỏ." }, b: { en: "The house *which* he built is small.", vi: "Ngôi nhà anh ấy xây thì nhỏ." }, tip: "He lives đã đủ ý: where. He built cái gì? Còn thiếu tân ngữ: which." },
+      { a: { en: "Nam drew a map, *which* was very clear.", vi: "Nam vẽ một tấm bản đồ, nó rất rõ." }, b: { en: "Nam drew a map, *which* was very kind of him.", vi: "Nam vẽ một tấm bản đồ, bạn ấy thật tốt bụng." }, tip: "Câu đầu: which là tấm bản đồ. Câu sau: which là cả việc Nam vẽ bản đồ." },
+      { a: { en: "*Those who* practise every day improve.", vi: "Những người luyện tập hằng ngày sẽ tiến bộ." }, b: { en: "*Anyone who* practises every day improves.", vi: "Ai luyện tập hằng ngày cũng tiến bộ." }, tip: "Those who đi với động từ số nhiều. Anyone who đi với động từ số ít." },
+    ],
+    drill: {
+      title: "Luyện trộn: mệnh đề đã đủ ý chưa?", note: "Đủ ý: where, when, why. Còn thiếu: which, that.",
+      items: [
+        c("The bakery ___ she works opens at six.", "which / where", "where", "She works đã đủ ý."),
+        c("The bakery ___ she owns opens at six.", "which / where", "which", "She owns cái gì? Còn thiếu tân ngữ."),
+        c("Friday is the day ___ the market is busy.", "when / which", "when", "The market is busy đã đủ ý."),
+        c("He ate my cake, ___ was rude.", "that / which", "which", "Nói thêm về cả việc ăn bánh: dấu phẩy + which."),
+        c("The garden ___ we planted is full of bees.", "that / where", "that", "We planted cái gì? Còn thiếu tân ngữ."),
+        c("The room where we ___ is upstairs.", "study in / study", "study", "Where đã có nghĩa “ở trong đó”."),
+        c("Those who ___ early can choose a seat.", "come / comes", "come", "Those là số nhiều."),
+        c("The reason ___ I called is simple.", "which / why", "why", "I called đã đủ ý, nói lí do dùng why."),
+      ],
+    },
+    puzzles: [
+      join2("This is the field. We fly kites there.", "there. / where / This is / we fly kites. / the field", "This is / the field / where / we fly kites.", "there.", "Where đã thay there nên bỏ there.", "câu thứ nhất, where, rồi câu thứ hai"),
+      join2("She lost the key. That was a problem.", "was a problem. / that / She / lost the key, / which", "She / lost the key, / which / was a problem.", "that", "Sau dấu phẩy dùng which, không dùng that.", "câu thứ nhất, which, rồi phần còn lại"),
+      p("Những ai thích hát thì đứng ở đây.", "which / stand here. / Those / like singing / who", "Those / who / like singing / stand here.", "which", "Nói về người nên dùng who.", "those, who, mệnh đề, rồi động từ chính"),
+    ],
+  },
   "8/linking-verbs": {
     contrasts: [
       { a: { en: "He works *like* a horse.", vi: "Anh ấy làm việc quần quật (như ngựa)." }, b: { en: "He works *as* a farmer.", vi: "Anh ấy làm nông dân." }, tip: "Like: giống như, không phải thật. As: nghề thật." },

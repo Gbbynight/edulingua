@@ -109,7 +109,7 @@ export const BUILDERS: Record<string, { set: keyof typeof SETS; start: Relation 
   "comparative-adverbs-long-irregular": [{ set: "longAdverbs", start: "higher" }],
 };
 
-export type Puzzle = { vi: string; /** Các mảnh theo thứ tự hiện trên màn hình, gồm một mảnh bẫy. */ tiles: string[]; answer: string[]; trap: string; why: string; /** Lời nhắc khi sai thứ tự, nếu khác câu so sánh. */ order?: string };
+export type Puzzle = { vi: string; /** Hai câu tiếng Anh cần nối thành một. */ from?: string; /** Các mảnh theo thứ tự hiện trên màn hình, gồm một mảnh bẫy. */ tiles: string[]; answer: string[]; trap: string; why: string; /** Lời nhắc khi sai thứ tự, nếu khác câu so sánh. */ order?: string };
 export const PUZZLES: Record<string, Puzzle[]> = {
   comparatives: [
     { vi: "Voi to hơn ngựa.", tiles: ["than", "are", "more", "horses.", "Elephants", "bigger"], answer: ["Elephants", "are", "bigger", "than", "horses."], trap: "more", why: "Bigger đã có đuôi -er nghĩa là hơn, không thêm more." },

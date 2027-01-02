@@ -27,7 +27,7 @@ export function SentencePuzzle({ puzzles, title = "Ghép câu so sánh" }: { puz
         <h3 className="font-headline text-lg font-bold">{title}</h3>
         <p className="text-sm text-ink-muted">Câu {n + 1}/{puzzles.length}. Chạm vào từ để ghép, chạm lại để bỏ ra. Có một từ thừa. Phần này để luyện, không tính điểm.</p>
       </div>
-      <p ref={prompt} tabIndex={-1} className="text-lg font-semibold outline-none">{p.vi}</p>
+      <p ref={prompt} tabIndex={-1} className="text-lg font-semibold outline-none">{p.vi}{p.from && <> <span lang="en">{p.from}</span></>}</p>
       <div role="group" aria-label="Câu em đang ghép" data-testid="puzzle-line" className="flex min-h-16 flex-wrap items-center gap-2 border-y-2 border-ke py-2">
         {picked.length === 0 && <span className="text-ink-muted">Câu của em sẽ hiện ở đây.</span>}
         {picked.map((i) => <button key={i} type="button" lang="en" disabled={result?.ok} aria-label={`Bỏ ${p.tiles[i]}`} onClick={() => { change(picked.filter((x) => x !== i)); prompt.current?.focus(); }} className={tile}>{p.tiles[i]}</button>)}

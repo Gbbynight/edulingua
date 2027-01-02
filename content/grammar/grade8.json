@@ -297,6 +297,7 @@
     "liking-gerunds",
     "liking-infinitives",
     "linking-verbs",
+    "object-adjective",
     "comparative-adverbs-short",
     "comparative-adverbs-long-irregular"
    ],
@@ -399,12 +400,33 @@
      {
       "id": "g8-on-tap-2-4",
       "level": "review",
-      "prompt": "Đặt câu hỏi cho phần trong ngoặc: They went to Sa Pa (by bus). → How _____?",
-      "accept": [
-       "did they go to Sa Pa"
+      "prompt": "The heater keeps the room _____, but its noise makes the baby _____.",
+      "options": [
+       {
+        "id": "A",
+        "text": "warmly / cry"
+       },
+       {
+        "id": "B",
+        "text": "warm / cry"
+       },
+       {
+        "id": "C",
+        "text": "warm / to cry"
+       },
+       {
+        "id": "D",
+        "text": "warmly / to cry"
+       }
       ],
-      "explain": "Went ở quá khứ nên mượn did, động từ về nguyên thể go.",
-      "topic": "wh-questions"
+      "answer": "B",
+      "explain": "Keep + tân ngữ + tính từ; make + tân ngữ + động từ nguyên thể.",
+      "why": {
+       "A": "Tả the room nên dùng tính từ warm.",
+       "C": "Sau make + tân ngữ, động từ không có to.",
+       "D": "Cần tính từ warm và động từ không có to."
+      },
+      "topic": "object-adjective"
      },
      {
       "id": "g8-on-tap-2-5",
@@ -18892,6 +18914,1360 @@
       "when": "Làm nghề gì, với vai trò gì",
       "use": "as + danh từ",
       "example": "She works as a nurse."
+     }
+    ]
+   }
+  },
+  {
+   "id": "g8-grammar-31",
+   "slug": "object-adjective",
+   "titleVi": "Make, keep, find + tân ngữ + tính từ",
+   "titleEn": "Make, Keep, Find + Object + Adjective",
+   "core": false,
+   "units": [],
+   "goal": "Nói làm cho, giữ cho, thấy ai hoặc cái gì như thế nào; khiến ai làm gì với make.",
+   "theory": [
+    {
+     "title": "Tính từ này tả ai?",
+     "items": [
+      "The film made me sad: người buồn là me, không phải the film. Tính từ đứng sau tân ngữ và tả tân ngữ.",
+      "Cách thử: lấy tân ngữ + be + tính từ. I was sad. Câu hợp nghĩa thì dùng tính từ."
+     ]
+    },
+    {
+     "title": "Tính từ hay trạng từ?",
+     "items": [
+      "She keeps her desk tidy: cái bàn gọn gàng, tidy tả desk nên là tính từ.",
+      "She cleaned her desk quickly: cô ấy lau nhanh, quickly tả cleaned nên là trạng từ."
+     ]
+    },
+    {
+     "title": "Find có hai nghĩa",
+     "items": [
+      "Tìm ra: I found the house easily (tìm ra một cách dễ dàng).",
+      "Thấy, nhận thấy: I found the test easy (bài kiểm tra dễ).",
+      "Với to V: find it + tính từ + to V. I find it hard to get up early. Không bỏ it."
+     ]
+    },
+    {
+     "title": "Make + tân ngữ + động từ",
+     "items": [
+      "Động từ sau tân ngữ giữ nguyên thể, không có to, không thêm -s, -ed: The onion makes her cry. Dad made me wait."
+     ]
+    },
+    {
+     "title": "Keep còn nghĩa khác",
+     "items": [
+      "Keep + V-ing: làm gì mãi, tiếp tục làm gì. Keep walking!",
+      "Keep + tân ngữ + tính từ: Keep the door open. Ở đây open là tính từ: đang mở."
+     ]
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "S + make / keep + tân ngữ + tính từ",
+     "use": "Làm cho, giữ cho ai, cái gì như thế nào.",
+     "example": "The heater keeps us warm."
+    },
+    {
+     "pattern": "S + find + tân ngữ + tính từ; S + find it + tính từ + to V",
+     "use": "Thấy ai, cái gì, việc gì như thế nào.",
+     "example": "We found it easy to follow the map."
+    },
+    {
+     "pattern": "S + make + tân ngữ + V",
+     "use": "Khiến ai, cái gì làm gì.",
+     "example": "The dust made me sneeze."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The news *made* everyone *excited*.",
+     "vi": "Tin đó làm mọi người háo hức."
+    },
+    {
+     "en": "Long meetings *make* my father *tired*.",
+     "vi": "Những cuộc họp dài làm bố tôi mệt."
+    },
+    {
+     "en": "This box *keeps* the bread *fresh*.",
+     "vi": "Chiếc hộp này giữ cho bánh mì tươi."
+    },
+    {
+     "en": "Please *keep* your dog *quiet*.",
+     "vi": "Làm ơn giữ cho con chó của bạn im lặng."
+    },
+    {
+     "en": "I *find* his stories *funny*.",
+     "vi": "Tôi thấy những câu chuyện của anh ấy buồn cười."
+    },
+    {
+     "en": "She *found it strange* to live alone.",
+     "vi": "Cô ấy thấy sống một mình thật lạ."
+    },
+    {
+     "en": "The thunder *made* the children *jump*.",
+     "vi": "Tiếng sấm làm bọn trẻ giật mình."
+    },
+    {
+     "en": "He *closed* the door *quietly*.",
+     "vi": "Anh ấy khép cửa nhẹ nhàng."
+    }
+   ],
+   "words": [
+    {
+     "word": "tidy",
+     "ipa": "/ˈtaɪdi/"
+    },
+    {
+     "word": "awake",
+     "ipa": "/əˈweɪk/"
+    },
+    {
+     "word": "boring",
+     "ipa": "/ˈbɔːrɪŋ/"
+    },
+    {
+     "word": "proud",
+     "ipa": "/praʊd/"
+    },
+    {
+     "word": "quiet",
+     "ipa": "/ˈkwaɪət/"
+    },
+    {
+     "word": "thunder",
+     "ipa": "/ˈθʌndə(r)/"
+    }
+   ],
+   "errors": [
+    {
+     "wrong": "The story made me sadly.",
+     "right": "The story made me sad.",
+     "why": "Sad tả me (tôi buồn) nên dùng tính từ."
+    },
+    {
+     "wrong": "Keep your room cleanly.",
+     "right": "Keep your room clean.",
+     "why": "Clean tả căn phòng nên dùng tính từ."
+    },
+    {
+     "wrong": "Her joke made us to laugh.",
+     "right": "Her joke made us laugh.",
+     "why": "Sau make + tân ngữ, động từ không có to."
+    },
+    {
+     "wrong": "I find hard to learn new words.",
+     "right": "I find it hard to learn new words.",
+     "why": "Find + it + tính từ + to V, không bỏ it."
+    },
+    {
+     "wrong": "The sun makes warm the water.",
+     "right": "The sun makes the water warm.",
+     "why": "Tân ngữ đứng trước, tính từ đứng sau."
+    },
+    {
+     "wrong": "We found the film bored.",
+     "right": "We found the film boring.",
+     "why": "Bộ phim gây chán: boring. Người thấy chán: bored."
+    }
+   ],
+   "questions": [
+    {
+     "id": "g8-grammar-31-q01",
+     "level": "recognition",
+     "prompt": "The news made my parents _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "happiness"
+      },
+      {
+       "id": "B",
+       "text": "to happy"
+      },
+      {
+       "id": "C",
+       "text": "happy"
+      },
+      {
+       "id": "D",
+       "text": "happily"
+      }
+     ],
+     "answer": "C",
+     "explain": "Make + tân ngữ + tính từ: tính từ tả tân ngữ, đứng sau tân ngữ, không có to."
+    },
+    {
+     "id": "g8-grammar-31-q02",
+     "level": "recognition",
+     "prompt": "A thick coat keeps you _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "to warm"
+      },
+      {
+       "id": "B",
+       "text": "warmly"
+      },
+      {
+       "id": "C",
+       "text": "warm"
+      },
+      {
+       "id": "D",
+       "text": "warmth"
+      }
+     ],
+     "answer": "C",
+     "explain": "Keep + tân ngữ + tính từ: giữ cho ai, cái gì ở trạng thái nào. Không dùng trạng từ hay danh từ ở chỗ này."
+    },
+    {
+     "id": "g8-grammar-31-q03",
+     "level": "recognition",
+     "prompt": "I find this lesson _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "usefully"
+      },
+      {
+       "id": "B",
+       "text": "use"
+      },
+      {
+       "id": "C",
+       "text": "usefulness"
+      },
+      {
+       "id": "D",
+       "text": "useful"
+      }
+     ],
+     "answer": "D",
+     "explain": "Find + tân ngữ + tính từ: thấy ai, cái gì như thế nào. Trước to V phải có it: find it + tính từ + to V."
+    },
+    {
+     "id": "g8-grammar-31-q04",
+     "level": "recognition",
+     "prompt": "The onion made me _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "cry"
+      },
+      {
+       "id": "B",
+       "text": "crying"
+      },
+      {
+       "id": "C",
+       "text": "cried"
+      },
+      {
+       "id": "D",
+       "text": "to cry"
+      }
+     ],
+     "answer": "A",
+     "explain": "Make + tân ngữ + động từ nguyên thể không to: khiến ai làm gì. Không thêm -ing, -s, -ed."
+    },
+    {
+     "id": "g8-grammar-31-q05",
+     "level": "recognition",
+     "prompt": "She painted the door very _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "carefulness"
+      },
+      {
+       "id": "B",
+       "text": "careful"
+      },
+      {
+       "id": "C",
+       "text": "carefully"
+      },
+      {
+       "id": "D",
+       "text": "care"
+      }
+     ],
+     "answer": "C",
+     "explain": "Từ cần điền tả tân ngữ thì dùng tính từ. Từ cần điền tả cách làm việc đó thì dùng trạng từ."
+    },
+    {
+     "id": "g8-grammar-31-q06",
+     "level": "recognition",
+     "prompt": "Too much salt makes the soup _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "badly"
+      },
+      {
+       "id": "B",
+       "text": "badness"
+      },
+      {
+       "id": "C",
+       "text": "to bad"
+      },
+      {
+       "id": "D",
+       "text": "bad"
+      }
+     ],
+     "answer": "D",
+     "explain": "Make + tân ngữ + tính từ: tính từ tả tân ngữ, đứng sau tân ngữ, không có to."
+    },
+    {
+     "id": "g8-grammar-31-q07",
+     "level": "recognition",
+     "prompt": "Please keep the gate _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "open"
+      },
+      {
+       "id": "B",
+       "text": "openness"
+      },
+      {
+       "id": "C",
+       "text": "to open"
+      },
+      {
+       "id": "D",
+       "text": "openly"
+      }
+     ],
+     "answer": "A",
+     "explain": "Keep + tân ngữ + tính từ: giữ cho ai, cái gì ở trạng thái nào. Không dùng trạng từ hay danh từ ở chỗ này."
+    },
+    {
+     "id": "g8-grammar-31-q08",
+     "level": "recognition",
+     "prompt": "She found the exam _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "to difficult"
+      },
+      {
+       "id": "B",
+       "text": "difficult"
+      },
+      {
+       "id": "C",
+       "text": "difficulty"
+      },
+      {
+       "id": "D",
+       "text": "difficulties"
+      }
+     ],
+     "answer": "B",
+     "explain": "Find + tân ngữ + tính từ: thấy ai, cái gì như thế nào. Trước to V phải có it: find it + tính từ + to V."
+    },
+    {
+     "id": "g8-grammar-31-q09",
+     "level": "recognition",
+     "prompt": "His jokes always make us _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "to laugh"
+      },
+      {
+       "id": "B",
+       "text": "laughing"
+      },
+      {
+       "id": "C",
+       "text": "laughed"
+      },
+      {
+       "id": "D",
+       "text": "laugh"
+      }
+     ],
+     "answer": "D",
+     "explain": "Make + tân ngữ + động từ nguyên thể không to: khiến ai làm gì. Không thêm -ing, -s, -ed."
+    },
+    {
+     "id": "g8-grammar-31-q10",
+     "level": "recognition",
+     "prompt": "The heavy bag made her _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "slowness"
+      },
+      {
+       "id": "B",
+       "text": "slow"
+      },
+      {
+       "id": "C",
+       "text": "to slow"
+      },
+      {
+       "id": "D",
+       "text": "slowly"
+      }
+     ],
+     "answer": "B",
+     "explain": "Từ cần điền tả tân ngữ thì dùng tính từ. Từ cần điền tả cách làm việc đó thì dùng trạng từ."
+    },
+    {
+     "id": "g8-grammar-31-t1",
+     "level": "recognition",
+     "prompt": "Điền dạng đúng của từ: The bad weather made us (sadly) _____.",
+     "accept": [
+      "sad"
+     ],
+     "explain": "Tả us nên dùng tính từ sad."
+    },
+    {
+     "id": "g8-grammar-31-q11",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Her kind words made me calmly.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Her kind words made me to calm."
+      },
+      {
+       "id": "B",
+       "text": "Her kind words made me calm."
+      },
+      {
+       "id": "C",
+       "text": "Her kind words made calm me."
+      },
+      {
+       "id": "D",
+       "text": "Her kind words made me calmly."
+      }
+     ],
+     "answer": "B",
+     "explain": "Make + tân ngữ + tính từ: tính từ tả tân ngữ, đứng sau tân ngữ, không có to."
+    },
+    {
+     "id": "g8-grammar-31-q12",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Milk goes bad quickly, so keep it coldness.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Milk goes bad quickly, so keep cold it."
+      },
+      {
+       "id": "B",
+       "text": "Milk goes bad quickly, so keep it cold."
+      },
+      {
+       "id": "C",
+       "text": "Milk goes bad quickly, so keep it coldly."
+      },
+      {
+       "id": "D",
+       "text": "Milk goes bad quickly, so keep it coldness."
+      }
+     ],
+     "answer": "B",
+     "explain": "Keep + tân ngữ + tính từ: giữ cho ai, cái gì ở trạng thái nào. Không dùng trạng từ hay danh từ ở chỗ này."
+    },
+    {
+     "id": "g8-grammar-31-q13",
+     "level": "understanding",
+     "prompt": "Câu này sai: “We find him very friend.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "We find him very friendship."
+      },
+      {
+       "id": "B",
+       "text": "We find him very friends."
+      },
+      {
+       "id": "C",
+       "text": "We find him very friendly."
+      },
+      {
+       "id": "D",
+       "text": "We find him very friend."
+      }
+     ],
+     "answer": "C",
+     "explain": "Find + tân ngữ + tính từ: thấy ai, cái gì như thế nào. Trước to V phải có it: find it + tính từ + to V."
+    },
+    {
+     "id": "g8-grammar-31-q14",
+     "level": "understanding",
+     "prompt": "Câu này sai: “The long walk made them feeling hungry.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The long walk made them felt hungry."
+      },
+      {
+       "id": "B",
+       "text": "The long walk made them to feel hungry."
+      },
+      {
+       "id": "C",
+       "text": "The long walk made them feeling hungry."
+      },
+      {
+       "id": "D",
+       "text": "The long walk made them feel hungry."
+      }
+     ],
+     "answer": "D",
+     "explain": "Make + tân ngữ + động từ nguyên thể không to: khiến ai làm gì. Không thêm -ing, -s, -ed."
+    },
+    {
+     "id": "g8-grammar-31-q15",
+     "level": "understanding",
+     "prompt": "Câu này sai: “They kept the secret very carefulness.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "They kept the secret very careful."
+      },
+      {
+       "id": "B",
+       "text": "They kept the secret very care."
+      },
+      {
+       "id": "C",
+       "text": "They kept the secret very carefully."
+      },
+      {
+       "id": "D",
+       "text": "They kept the secret very carefulness."
+      }
+     ],
+     "answer": "C",
+     "explain": "Từ cần điền tả tân ngữ thì dùng tính từ. Từ cần điền tả cách làm việc đó thì dùng trạng từ."
+    },
+    {
+     "id": "g8-grammar-31-q16",
+     "level": "understanding",
+     "prompt": "Câu này sai: “This song makes him sadly.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "This song makes him sadly."
+      },
+      {
+       "id": "B",
+       "text": "This song makes him sadness."
+      },
+      {
+       "id": "C",
+       "text": "This song makes him sad."
+      },
+      {
+       "id": "D",
+       "text": "This song makes sad him."
+      }
+     ],
+     "answer": "C",
+     "explain": "Make + tân ngữ + tính từ: tính từ tả tân ngữ, đứng sau tân ngữ, không có to."
+    },
+    {
+     "id": "g8-grammar-31-q17",
+     "level": "understanding",
+     "prompt": "Câu này sai: “We must keep the river cleanliness.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "We must keep the river clean."
+      },
+      {
+       "id": "B",
+       "text": "We must keep the river cleanliness."
+      },
+      {
+       "id": "C",
+       "text": "We must keep clean the river."
+      },
+      {
+       "id": "D",
+       "text": "We must keep the river cleanly."
+      }
+     ],
+     "answer": "A",
+     "explain": "Keep + tân ngữ + tính từ: giữ cho ai, cái gì ở trạng thái nào. Không dùng trạng từ hay danh từ ở chỗ này."
+    },
+    {
+     "id": "g8-grammar-31-q18",
+     "level": "understanding",
+     "prompt": "Câu này sai: “I find hard to say goodbye.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "I find hard to say goodbye."
+      },
+      {
+       "id": "B",
+       "text": "I find it hardly to say goodbye."
+      },
+      {
+       "id": "C",
+       "text": "I find it is hard to say goodbye."
+      },
+      {
+       "id": "D",
+       "text": "I find it hard to say goodbye."
+      }
+     ],
+     "answer": "D",
+     "explain": "Find + tân ngữ + tính từ: thấy ai, cái gì như thế nào. Trước to V phải có it: find it + tính từ + to V."
+    },
+    {
+     "id": "g8-grammar-31-q19",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Mum makes my brother washing the dishes.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Mum makes my brother wash the dishes."
+      },
+      {
+       "id": "B",
+       "text": "Mum makes my brother washing the dishes."
+      },
+      {
+       "id": "C",
+       "text": "Mum makes my brother washes the dishes."
+      },
+      {
+       "id": "D",
+       "text": "Mum makes my brother to wash the dishes."
+      }
+     ],
+     "answer": "A",
+     "explain": "Make + tân ngữ + động từ nguyên thể không to: khiến ai làm gì. Không thêm -ing, -s, -ed."
+    },
+    {
+     "id": "g8-grammar-31-q20",
+     "level": "understanding",
+     "prompt": "Câu này sai: “The fire kept the room warms.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The fire kept the room warms."
+      },
+      {
+       "id": "B",
+       "text": "The fire kept the room warm."
+      },
+      {
+       "id": "C",
+       "text": "The fire kept the room warmly."
+      },
+      {
+       "id": "D",
+       "text": "The fire kept the room warmth."
+      }
+     ],
+     "answer": "B",
+     "explain": "Từ cần điền tả tân ngữ thì dùng tính từ. Từ cần điền tả cách làm việc đó thì dùng trạng từ."
+    },
+    {
+     "id": "g8-grammar-31-t2",
+     "level": "understanding",
+     "prompt": "Bỏ từ thừa và viết lại phần trong ngoặc: The film made (me to cry) _____.",
+     "accept": [
+      "me cry"
+     ],
+     "explain": "Make + tân ngữ + động từ không có to."
+    },
+    {
+     "id": "g8-grammar-31-q21",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Bài kiểm tra làm tôi lo lắng.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The test made me nervous."
+      },
+      {
+       "id": "B",
+       "text": "The test made nervous me."
+      },
+      {
+       "id": "C",
+       "text": "The test made me nervously."
+      },
+      {
+       "id": "D",
+       "text": "The test made me to nervous."
+      }
+     ],
+     "answer": "A",
+     "explain": "Make + tân ngữ + tính từ: tính từ tả tân ngữ, đứng sau tân ngữ, không có to."
+    },
+    {
+     "id": "g8-grammar-31-q22",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Cô giáo giữ cho lớp trật tự.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The teacher keeps the class quietness."
+      },
+      {
+       "id": "B",
+       "text": "The teacher keeps the class to quiet."
+      },
+      {
+       "id": "C",
+       "text": "The teacher keeps the class quietly."
+      },
+      {
+       "id": "D",
+       "text": "The teacher keeps the class quiet."
+      }
+     ],
+     "answer": "D",
+     "explain": "Keep + tân ngữ + tính từ: giữ cho ai, cái gì ở trạng thái nào. Không dùng trạng từ hay danh từ ở chỗ này."
+    },
+    {
+     "id": "g8-grammar-31-q23",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Tôi thấy khó ngủ ở nơi ồn ào.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I find it is hard sleep in noisy places."
+      },
+      {
+       "id": "B",
+       "text": "I find hard to sleep in noisy places."
+      },
+      {
+       "id": "C",
+       "text": "I find it hard to sleep in noisy places."
+      },
+      {
+       "id": "D",
+       "text": "I find it hardly to sleep in noisy places."
+      }
+     ],
+     "answer": "C",
+     "explain": "Find + tân ngữ + tính từ: thấy ai, cái gì như thế nào. Trước to V phải có it: find it + tính từ + to V."
+    },
+    {
+     "id": "g8-grammar-31-q24",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Câu chuyện làm chúng tôi suy nghĩ.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The story made us to think."
+      },
+      {
+       "id": "B",
+       "text": "The story made us thinking."
+      },
+      {
+       "id": "C",
+       "text": "The story made us thought."
+      },
+      {
+       "id": "D",
+       "text": "The story made us think."
+      }
+     ],
+     "answer": "D",
+     "explain": "Make + tân ngữ + động từ nguyên thể không to: khiến ai làm gì. Không thêm -ing, -s, -ed."
+    },
+    {
+     "id": "g8-grammar-31-q25",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Tôi tìm ra nhà bạn ấy một cách dễ dàng.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I found his house ease."
+      },
+      {
+       "id": "B",
+       "text": "I found his house easily."
+      },
+      {
+       "id": "C",
+       "text": "I found his house easiness."
+      },
+      {
+       "id": "D",
+       "text": "I found his house easy."
+      }
+     ],
+     "answer": "B",
+     "explain": "Từ cần điền tả tân ngữ thì dùng tính từ. Từ cần điền tả cách làm việc đó thì dùng trạng từ."
+    },
+    {
+     "id": "g8-grammar-31-q26",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Mưa làm sân ướt.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The rain made the yard wet."
+      },
+      {
+       "id": "B",
+       "text": "The rain made the yard to wet."
+      },
+      {
+       "id": "C",
+       "text": "The rain made wet the yard."
+      },
+      {
+       "id": "D",
+       "text": "The rain made the yard wetly."
+      }
+     ],
+     "answer": "A",
+     "explain": "Make + tân ngữ + tính từ: tính từ tả tân ngữ, đứng sau tân ngữ, không có to."
+    },
+    {
+     "id": "g8-grammar-31-q27",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Hàng rào giữ cho bọn trẻ an toàn.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The fence keeps safe the children."
+      },
+      {
+       "id": "B",
+       "text": "The fence keeps the children safe."
+      },
+      {
+       "id": "C",
+       "text": "The fence keeps the children safety."
+      },
+      {
+       "id": "D",
+       "text": "The fence keeps the children to safe."
+      }
+     ],
+     "answer": "B",
+     "explain": "Keep + tân ngữ + tính từ: giữ cho ai, cái gì ở trạng thái nào. Không dùng trạng từ hay danh từ ở chỗ này."
+    },
+    {
+     "id": "g8-grammar-31-q28",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Em trai tôi thấy bộ phim này rất chán.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My brother finds this film very bore."
+      },
+      {
+       "id": "B",
+       "text": "My brother finds this film very boringly."
+      },
+      {
+       "id": "C",
+       "text": "My brother finds this film very bored."
+      },
+      {
+       "id": "D",
+       "text": "My brother finds this film very boring."
+      }
+     ],
+     "answer": "D",
+     "explain": "Find + tân ngữ + tính từ: thấy ai, cái gì như thế nào. Trước to V phải có it: find it + tính từ + to V."
+    },
+    {
+     "id": "g8-grammar-31-q29",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Thầy giáo bắt Nam viết lại bài luận.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The teacher made Nam wrote the essay again."
+      },
+      {
+       "id": "B",
+       "text": "The teacher made Nam to write the essay again."
+      },
+      {
+       "id": "C",
+       "text": "The teacher made Nam write the essay again."
+      },
+      {
+       "id": "D",
+       "text": "The teacher made Nam writing the essay again."
+      }
+     ],
+     "answer": "C",
+     "explain": "Make + tân ngữ + động từ nguyên thể không to: khiến ai làm gì. Không thêm -ing, -s, -ed."
+    },
+    {
+     "id": "g8-grammar-31-q30",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Tôi thấy câu hỏi này dễ.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I found this question easily."
+      },
+      {
+       "id": "B",
+       "text": "I found this question easy."
+      },
+      {
+       "id": "C",
+       "text": "I found this question ease."
+      },
+      {
+       "id": "D",
+       "text": "I found this question easiness."
+      }
+     ],
+     "answer": "B",
+     "explain": "Từ cần điền tả tân ngữ thì dùng tính từ. Từ cần điền tả cách làm việc đó thì dùng trạng từ."
+    },
+    {
+     "id": "g8-grammar-31-t3",
+     "level": "application",
+     "prompt": "Viết lại câu, dùng make: We were tired because of the long trip. → The long trip _____ tired.",
+     "accept": [
+      "made us"
+     ],
+     "explain": "Made + tân ngữ us + tính từ tired."
+    },
+    {
+     "id": "g8-grammar-31-m01",
+     "level": "test",
+     "prompt": "The win made our coach _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "pride"
+      },
+      {
+       "id": "B",
+       "text": "to proud"
+      },
+      {
+       "id": "C",
+       "text": "proudly"
+      },
+      {
+       "id": "D",
+       "text": "proud"
+      }
+     ],
+     "answer": "D",
+     "explain": "Make + tân ngữ + tính từ: tính từ tả tân ngữ, đứng sau tân ngữ, không có to.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-31-m02",
+     "level": "test",
+     "prompt": "Coffee keeps my father _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "to awake"
+      },
+      {
+       "id": "B",
+       "text": "awake"
+      },
+      {
+       "id": "C",
+       "text": "wake"
+      },
+      {
+       "id": "D",
+       "text": "wakes"
+      }
+     ],
+     "answer": "B",
+     "explain": "Keep + tân ngữ + tính từ: giữ cho ai, cái gì ở trạng thái nào. Không dùng trạng từ hay danh từ ở chỗ này.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-31-m03",
+     "level": "test",
+     "prompt": "They found the journey _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "tiring"
+      },
+      {
+       "id": "B",
+       "text": "tire"
+      },
+      {
+       "id": "C",
+       "text": "tiredness"
+      },
+      {
+       "id": "D",
+       "text": "to tiring"
+      }
+     ],
+     "answer": "A",
+     "explain": "Find + tân ngữ + tính từ: thấy ai, cái gì như thế nào. Trước to V phải có it: find it + tính từ + to V.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-31-m04",
+     "level": "test",
+     "prompt": "The loud noise made the dog _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "barking"
+      },
+      {
+       "id": "B",
+       "text": "bark"
+      },
+      {
+       "id": "C",
+       "text": "barks"
+      },
+      {
+       "id": "D",
+       "text": "to bark"
+      }
+     ],
+     "answer": "B",
+     "explain": "Make + tân ngữ + động từ nguyên thể không to: khiến ai làm gì. Không thêm -ing, -s, -ed.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-31-m05",
+     "level": "test",
+     "prompt": "The cat made my trousers _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "to dirty"
+      },
+      {
+       "id": "B",
+       "text": "dirty"
+      },
+      {
+       "id": "C",
+       "text": "dirtily"
+      },
+      {
+       "id": "D",
+       "text": "dirt"
+      }
+     ],
+     "answer": "B",
+     "explain": "Từ cần điền tả tân ngữ thì dùng tính từ. Từ cần điền tả cách làm việc đó thì dùng trạng từ.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-31-m06",
+     "level": "test",
+     "prompt": "Câu này sai: “Loud music makes the baby angrily.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Loud music makes the baby angry."
+      },
+      {
+       "id": "B",
+       "text": "Loud music makes angry the baby."
+      },
+      {
+       "id": "C",
+       "text": "Loud music makes the baby angrily."
+      },
+      {
+       "id": "D",
+       "text": "Loud music makes the baby to angry."
+      }
+     ],
+     "answer": "A",
+     "explain": "Make + tân ngữ + tính từ: tính từ tả tân ngữ, đứng sau tân ngữ, không có to.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-31-m07",
+     "level": "test",
+     "prompt": "Câu này sai: “Sunglasses keep your eyes to safe.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Sunglasses keep your eyes safe."
+      },
+      {
+       "id": "B",
+       "text": "Sunglasses keep your eyes safety."
+      },
+      {
+       "id": "C",
+       "text": "Sunglasses keep your eyes to safe."
+      },
+      {
+       "id": "D",
+       "text": "Sunglasses keep safe your eyes."
+      }
+     ],
+     "answer": "A",
+     "explain": "Keep + tân ngữ + tính từ: giữ cho ai, cái gì ở trạng thái nào. Không dùng trạng từ hay danh từ ở chỗ này.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-31-m08",
+     "level": "test",
+     "prompt": "Câu này sai: “He finds easy to make friends.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "He finds it is easy to make friends."
+      },
+      {
+       "id": "B",
+       "text": "He finds it easy to make friends."
+      },
+      {
+       "id": "C",
+       "text": "He finds easy to make friends."
+      },
+      {
+       "id": "D",
+       "text": "He finds it easily to make friends."
+      }
+     ],
+     "answer": "B",
+     "explain": "Find + tân ngữ + tính từ: thấy ai, cái gì như thế nào. Trước to V phải có it: find it + tính từ + to V.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-31-m09",
+     "level": "test",
+     "prompt": "Câu này sai: “The bright light made him closing his eyes.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The bright light made him to close his eyes."
+      },
+      {
+       "id": "B",
+       "text": "The bright light made him closing his eyes."
+      },
+      {
+       "id": "C",
+       "text": "The bright light made him close his eyes."
+      },
+      {
+       "id": "D",
+       "text": "The bright light made him closed his eyes."
+      }
+     ],
+     "answer": "C",
+     "explain": "Make + tân ngữ + động từ nguyên thể không to: khiến ai làm gì. Không thêm -ing, -s, -ed.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-31-m10",
+     "level": "test",
+     "prompt": "Câu này sai: “He read the letter very slower.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "He read the letter very slowness."
+      },
+      {
+       "id": "B",
+       "text": "He read the letter very slower."
+      },
+      {
+       "id": "C",
+       "text": "He read the letter very slowly."
+      },
+      {
+       "id": "D",
+       "text": "He read the letter very slow."
+      }
+     ],
+     "answer": "C",
+     "explain": "Từ cần điền tả tân ngữ thì dùng tính từ. Từ cần điền tả cách làm việc đó thì dùng trạng từ.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-31-m11",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Chiếc đèn mới làm căn phòng sáng hơn.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The new lamp makes the room brighter."
+      },
+      {
+       "id": "B",
+       "text": "The new lamp makes the room to brighter."
+      },
+      {
+       "id": "C",
+       "text": "The new lamp makes the room more brightly."
+      },
+      {
+       "id": "D",
+       "text": "The new lamp makes the room brightness."
+      }
+     ],
+     "answer": "A",
+     "explain": "Make + tân ngữ + tính từ: tính từ tả tân ngữ, đứng sau tân ngữ, không có to.",
+     "of": "application"
+    },
+    {
+     "id": "g8-grammar-31-m12",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Bà luôn giữ cho bếp gọn gàng.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Grandma always keeps tidy the kitchen."
+      },
+      {
+       "id": "B",
+       "text": "Grandma always keeps the kitchen tidily."
+      },
+      {
+       "id": "C",
+       "text": "Grandma always keeps the kitchen tidiness."
+      },
+      {
+       "id": "D",
+       "text": "Grandma always keeps the kitchen tidy."
+      }
+     ],
+     "answer": "D",
+     "explain": "Keep + tân ngữ + tính từ: giữ cho ai, cái gì ở trạng thái nào. Không dùng trạng từ hay danh từ ở chỗ này.",
+     "of": "application"
+    },
+    {
+     "id": "g8-grammar-31-m13",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Chúng tôi thấy cần học thêm từ mới.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "We find it necessarily to learn more new words."
+      },
+      {
+       "id": "B",
+       "text": "We find it is necessary learn more new words."
+      },
+      {
+       "id": "C",
+       "text": "We find it necessary to learn more new words."
+      },
+      {
+       "id": "D",
+       "text": "We find necessary to learn more new words."
+      }
+     ],
+     "answer": "C",
+     "explain": "Find + tân ngữ + tính từ: thấy ai, cái gì như thế nào. Trước to V phải có it: find it + tính từ + to V.",
+     "of": "application"
+    },
+    {
+     "id": "g8-grammar-31-m14",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Kiểu tóc này làm chị trông trẻ hơn.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "This haircut makes you looks younger."
+      },
+      {
+       "id": "B",
+       "text": "This haircut makes you to look younger."
+      },
+      {
+       "id": "C",
+       "text": "This haircut makes you look younger."
+      },
+      {
+       "id": "D",
+       "text": "This haircut makes you looking younger."
+      }
+     ],
+     "answer": "C",
+     "explain": "Make + tân ngữ + động từ nguyên thể không to: khiến ai làm gì. Không thêm -ing, -s, -ed.",
+     "of": "application"
+    },
+    {
+     "id": "g8-grammar-31-m15",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Cô ấy luôn làm bài tập rất cẩn thận.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "She always does her homework very careful."
+      },
+      {
+       "id": "B",
+       "text": "She always does her homework very care."
+      },
+      {
+       "id": "C",
+       "text": "She always does her homework very carefulness."
+      },
+      {
+       "id": "D",
+       "text": "She always does her homework very carefully."
+      }
+     ],
+     "answer": "D",
+     "explain": "Từ cần điền tả tân ngữ thì dùng tính từ. Từ cần điền tả cách làm việc đó thì dùng trạng từ.",
+     "of": "application"
+    }
+   ],
+   "map": {
+    "title": "Sau make, keep, find là gì?",
+    "branches": [
+     {
+      "when": "Làm cho ai, cái gì như thế nào",
+      "use": "make + tân ngữ + tính từ",
+      "example": "The film made me sad."
+     },
+     {
+      "when": "Giữ cho ai, cái gì như thế nào",
+      "use": "keep + tân ngữ + tính từ",
+      "example": "Gloves keep your hands warm."
+     },
+     {
+      "when": "Thấy ai, cái gì như thế nào",
+      "use": "find + tân ngữ + tính từ",
+      "example": "I find this game boring."
+     },
+     {
+      "when": "Khiến ai làm gì",
+      "use": "make + tân ngữ + V",
+      "example": "The joke made us laugh."
+     },
+     {
+      "when": "Tả cách làm một việc",
+      "use": "động từ + tân ngữ + trạng từ",
+      "example": "He closed the door quietly."
      }
     ]
    }

@@ -800,14 +800,15 @@
   },
   {
    "title": "Câu tường thuật và mệnh đề quan hệ",
-   "note": "Kể lại lời người khác, nói rõ người và vật",
+   "note": "Kể lại lời người khác, nói rõ người, vật, nơi chốn và thời gian",
    "topics": [
     "reported-statements",
     "reported-yes-no",
     "reported-wh-questions",
     "relative-pronouns",
     "defining-relative-clauses",
-    "non-defining-relative-clauses"
+    "non-defining-relative-clauses",
+    "relative-adverbs"
    ],
    "review": {
     "slug": "on-tap-4",
@@ -846,13 +847,33 @@
      {
       "id": "g9-on-tap-4-2",
       "level": "review",
-      "prompt": "Điền dạng lùi thì: “I have found a wallet.” → Nam said that he _____ a wallet.",
-      "accept": [
-       "had found",
-       "'d found"
+      "prompt": "The village _____ we stayed had no shops, _____ was a problem for us.",
+      "options": [
+       {
+        "id": "A",
+        "text": "which / that"
+       },
+       {
+        "id": "B",
+        "text": "where / that"
+       },
+       {
+        "id": "C",
+        "text": "which / which"
+       },
+       {
+        "id": "D",
+        "text": "where / which"
+       }
       ],
-      "explain": "Have found lùi thành had found.",
-      "topic": "reported-statements"
+      "answer": "D",
+      "explain": "Where thay nơi chốn; which sau dấu phẩy nói về cả ý phía trước.",
+      "why": {
+       "A": "We stayed đã đủ ý nên dùng where; sau dấu phẩy không dùng that.",
+       "B": "Sau dấu phẩy không dùng that.",
+       "C": "We stayed đã đủ ý nên dùng where."
+      },
+      "topic": "relative-adverbs"
      },
      {
       "id": "g9-on-tap-4-3",
@@ -37954,6 +37975,1366 @@
       "when": "Không được",
       "use": "dùng that hoặc bỏ đại từ",
       "example": "My bike, which is new, is red."
+     }
+    ]
+   }
+  },
+  {
+   "id": "g9-grammar-31",
+   "slug": "relative-adverbs",
+   "titleVi": "Where, when, why và which thay cả ý",
+   "titleEn": "Relative Adverbs; which for a Whole Idea",
+   "core": false,
+   "units": [],
+   "goal": "Chọn where, when, why hay which bằng cách xem mệnh đề đã đủ ý chưa; dùng which cho cả ý phía trước và those who.",
+   "theory": [
+    {
+     "title": "Mệnh đề đã đủ ý chưa?",
+     "items": [
+      "the house where she lives: she lives đã đủ ý nên dùng where.",
+      "the house which she bought: bought cái gì? Còn thiếu tân ngữ nên dùng which hoặc that.",
+      "Đừng thấy danh từ chỉ nơi chốn là chọn ngay where."
+     ]
+    },
+    {
+     "title": "Where thay cho in which, at which",
+     "items": [
+      "the house where she lives = the house in which she lives (trang trọng hơn).",
+      "Đã có where thì bỏ in, at, there: không nói the house where she lives in, the house where she lives there."
+     ]
+    },
+    {
+     "title": "When và why",
+     "items": [
+      "when đi sau danh từ chỉ thời gian: the day when we met. Có thể bỏ when: the day we met.",
+      "why chỉ đi sau reason: the reason why she cried. Có thể bỏ why: the reason she cried."
+     ]
+    },
+    {
+     "title": "Which thay cho cả ý phía trước",
+     "items": [
+      "He passed every exam, which was a surprise: điều bất ngờ là việc anh ấy đỗ hết.",
+      "Phải có dấu phẩy trước which, không dùng that hay what. Động từ sau which ở số ít.",
+      "Cách thử: đổi which thành and this."
+     ]
+    },
+    {
+     "title": "Those who, anyone who",
+     "items": [
+      "Those who = những người mà, đi với động từ số nhiều: Those who read a lot write well.",
+      "Anyone who, everyone who đi với động từ số ít: Anyone who wants to come is welcome."
+     ]
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "danh từ chỉ nơi chốn + where + S + V",
+     "use": "Mệnh đề đã có đủ chủ ngữ và tân ngữ.",
+     "example": "This is the lake where we swim."
+    },
+    {
+     "pattern": "danh từ chỉ thời gian + when + S + V; the reason why + S + V",
+     "use": "Lúc nào, vì sao.",
+     "example": "Sunday is the day when we rest."
+    },
+    {
+     "pattern": "câu thứ nhất, which + V",
+     "use": "Nói thêm về cả ý phía trước.",
+     "example": "He shouted at us, which was wrong."
+    }
+   ],
+   "examples": [
+    {
+     "en": "This is the street *where* I learned to ride a bike.",
+     "vi": "Đây là con phố nơi tôi học đi xe đạp."
+    },
+    {
+     "en": "2024 was the year *when* we moved to Hue.",
+     "vi": "2024 là năm chúng tôi chuyển đến Huế."
+    },
+    {
+     "en": "She told me the reason *why* she was crying.",
+     "vi": "Cô ấy nói cho tôi lí do cô ấy khóc."
+    },
+    {
+     "en": "The lake *which* we visited was very deep.",
+     "vi": "Cái hồ chúng tôi đến thăm rất sâu."
+    },
+    {
+     "en": "My brother cooked dinner, *which* was a nice surprise.",
+     "vi": "Anh trai tôi nấu bữa tối, đó là một bất ngờ thú vị."
+    },
+    {
+     "en": "All the shops were closed, *which* was strange.",
+     "vi": "Tất cả cửa hàng đều đóng cửa, điều đó thật lạ."
+    },
+    {
+     "en": "*Those who* ride motorbikes must wear helmets.",
+     "vi": "Những người đi xe máy phải đội mũ bảo hiểm."
+    },
+    {
+     "en": "*Anyone who* finds my cat will get a gift.",
+     "vi": "Ai tìm thấy con mèo của tôi sẽ được tặng quà."
+    }
+   ],
+   "words": [
+    {
+     "word": "reason",
+     "ipa": "/ˈriːzn/"
+    },
+    {
+     "word": "surprise",
+     "ipa": "/səˈpraɪz/"
+    },
+    {
+     "word": "annoying",
+     "ipa": "/əˈnɔɪɪŋ/"
+    },
+    {
+     "word": "charity",
+     "ipa": "/ˈtʃærəti/"
+    },
+    {
+     "word": "attract",
+     "ipa": "/əˈtrækt/"
+    },
+    {
+     "word": "design",
+     "ipa": "/dɪˈzaɪn/"
+    }
+   ],
+   "errors": [
+    {
+     "wrong": "This is the room where I sleep in.",
+     "right": "This is the room where I sleep.",
+     "why": "Where đã có nghĩa “ở trong đó” nên bỏ in."
+    },
+    {
+     "wrong": "The city where I visited was old.",
+     "right": "The city which I visited was old.",
+     "why": "Visited còn thiếu tân ngữ nên dùng which hoặc that."
+    },
+    {
+     "wrong": "That is the reason which she left.",
+     "right": "That is the reason why she left.",
+     "why": "She left đã đủ ý, nói lí do dùng why."
+    },
+    {
+     "wrong": "He was late, that made us angry.",
+     "right": "He was late, which made us angry.",
+     "why": "Nói thêm về cả ý phía trước dùng which, không dùng that."
+    },
+    {
+     "wrong": "Those who wants tickets must wait.",
+     "right": "Those who want tickets must wait.",
+     "why": "Those là số nhiều nên dùng want."
+    },
+    {
+     "wrong": "The day where we met was rainy.",
+     "right": "The day when we met was rainy.",
+     "why": "The day là thời gian nên dùng when."
+    }
+   ],
+   "questions": [
+    {
+     "id": "g9-grammar-31-q01",
+     "level": "recognition",
+     "prompt": "The school _____ my mother teaches is very old.",
+     "options": [
+      {
+       "id": "A",
+       "text": "where"
+      },
+      {
+       "id": "B",
+       "text": "who"
+      },
+      {
+       "id": "C",
+       "text": "when"
+      },
+      {
+       "id": "D",
+       "text": "which"
+      }
+     ],
+     "answer": "A",
+     "explain": "Danh từ chỉ nơi chốn, mệnh đề phía sau đã đủ ý thì dùng where. Which, who cần thay cho chủ ngữ hoặc tân ngữ còn thiếu."
+    },
+    {
+     "id": "g9-grammar-31-q02",
+     "level": "recognition",
+     "prompt": "2010 was the year _____ my sister was born.",
+     "options": [
+      {
+       "id": "A",
+       "text": "why"
+      },
+      {
+       "id": "B",
+       "text": "where"
+      },
+      {
+       "id": "C",
+       "text": "who"
+      },
+      {
+       "id": "D",
+       "text": "when"
+      }
+     ],
+     "answer": "D",
+     "explain": "When đi sau danh từ chỉ thời gian (day, year, time). Why đi sau the reason."
+    },
+    {
+     "id": "g9-grammar-31-q03",
+     "level": "recognition",
+     "prompt": "The house _____ they bought has a garden.",
+     "options": [
+      {
+       "id": "A",
+       "text": "where"
+      },
+      {
+       "id": "B",
+       "text": "when"
+      },
+      {
+       "id": "C",
+       "text": "which"
+      },
+      {
+       "id": "D",
+       "text": "who"
+      }
+     ],
+     "answer": "C",
+     "explain": "Mệnh đề còn thiếu chủ ngữ hoặc tân ngữ thì dùng which. Mệnh đề đã đủ ý thì dùng where. Không chọn theo danh từ đứng trước."
+    },
+    {
+     "id": "g9-grammar-31-q04",
+     "level": "recognition",
+     "prompt": "Minh forgot my birthday, _____ made me sad.",
+     "options": [
+      {
+       "id": "A",
+       "text": "what"
+      },
+      {
+       "id": "B",
+       "text": "which"
+      },
+      {
+       "id": "C",
+       "text": "who"
+      },
+      {
+       "id": "D",
+       "text": "that"
+      }
+     ],
+     "answer": "B",
+     "explain": "Dấu phẩy + which nói thêm về cả ý phía trước. That, what không dùng được ở đây; who chỉ người."
+    },
+    {
+     "id": "g9-grammar-31-q05",
+     "level": "recognition",
+     "prompt": "_____ want to join the club should write their names here.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Who"
+      },
+      {
+       "id": "B",
+       "text": "Those which"
+      },
+      {
+       "id": "C",
+       "text": "Those who"
+      },
+      {
+       "id": "D",
+       "text": "Those"
+      }
+     ],
+     "answer": "C",
+     "explain": "Those who + động từ số nhiều: những người mà. Anyone who, everyone who + động từ số ít. Chỉ người nên không dùng which."
+    },
+    {
+     "id": "g9-grammar-31-q06",
+     "level": "recognition",
+     "prompt": "The village _____ I grew up is by a river.",
+     "options": [
+      {
+       "id": "A",
+       "text": "which"
+      },
+      {
+       "id": "B",
+       "text": "where"
+      },
+      {
+       "id": "C",
+       "text": "whose"
+      },
+      {
+       "id": "D",
+       "text": "when"
+      }
+     ],
+     "answer": "B",
+     "explain": "Danh từ chỉ nơi chốn, mệnh đề phía sau đã đủ ý thì dùng where. Which, who cần thay cho chủ ngữ hoặc tân ngữ còn thiếu."
+    },
+    {
+     "id": "g9-grammar-31-q07",
+     "level": "recognition",
+     "prompt": "I don't know the reason _____ she is angry.",
+     "options": [
+      {
+       "id": "A",
+       "text": "why"
+      },
+      {
+       "id": "B",
+       "text": "where"
+      },
+      {
+       "id": "C",
+       "text": "when"
+      },
+      {
+       "id": "D",
+       "text": "which"
+      }
+     ],
+     "answer": "A",
+     "explain": "When đi sau danh từ chỉ thời gian (day, year, time). Why đi sau the reason."
+    },
+    {
+     "id": "g9-grammar-31-q08",
+     "level": "recognition",
+     "prompt": "The house _____ they live has a garden.",
+     "options": [
+      {
+       "id": "A",
+       "text": "who"
+      },
+      {
+       "id": "B",
+       "text": "where"
+      },
+      {
+       "id": "C",
+       "text": "which"
+      },
+      {
+       "id": "D",
+       "text": "when"
+      }
+     ],
+     "answer": "B",
+     "explain": "Mệnh đề còn thiếu chủ ngữ hoặc tân ngữ thì dùng which. Mệnh đề đã đủ ý thì dùng where. Không chọn theo danh từ đứng trước."
+    },
+    {
+     "id": "g9-grammar-31-q09",
+     "level": "recognition",
+     "prompt": "Our team won the match, _____ was a big surprise.",
+     "options": [
+      {
+       "id": "A",
+       "text": "that"
+      },
+      {
+       "id": "B",
+       "text": "what"
+      },
+      {
+       "id": "C",
+       "text": "where"
+      },
+      {
+       "id": "D",
+       "text": "which"
+      }
+     ],
+     "answer": "D",
+     "explain": "Dấu phẩy + which nói thêm về cả ý phía trước. That, what không dùng được ở đây; who chỉ người."
+    },
+    {
+     "id": "g9-grammar-31-q10",
+     "level": "recognition",
+     "prompt": "Anyone who _____ help can ask me.",
+     "options": [
+      {
+       "id": "A",
+       "text": "needs"
+      },
+      {
+       "id": "B",
+       "text": "needing"
+      },
+      {
+       "id": "C",
+       "text": "to need"
+      },
+      {
+       "id": "D",
+       "text": "need"
+      }
+     ],
+     "answer": "A",
+     "explain": "Those who + động từ số nhiều: những người mà. Anyone who, everyone who + động từ số ít. Chỉ người nên không dùng which."
+    },
+    {
+     "id": "g9-grammar-31-t1",
+     "level": "recognition",
+     "prompt": "Điền where, when hoặc why: The factory _____ my father works is very big.",
+     "accept": [
+      "where"
+     ],
+     "explain": "The factory là nơi chốn, my father works đã đủ ý."
+    },
+    {
+     "id": "g9-grammar-31-q11",
+     "level": "understanding",
+     "prompt": "Câu này sai: “This is the shop who we first met.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "This is the shop when we first met."
+      },
+      {
+       "id": "B",
+       "text": "This is the shop where we first met."
+      },
+      {
+       "id": "C",
+       "text": "This is the shop which we first met."
+      },
+      {
+       "id": "D",
+       "text": "This is the shop who we first met."
+      }
+     ],
+     "answer": "B",
+     "explain": "Danh từ chỉ nơi chốn, mệnh đề phía sau đã đủ ý thì dùng where. Which, who cần thay cho chủ ngữ hoặc tân ngữ còn thiếu."
+    },
+    {
+     "id": "g9-grammar-31-q12",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Do you remember the day why we won the cup?” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Do you remember the day where we won the cup?"
+      },
+      {
+       "id": "B",
+       "text": "Do you remember the day who we won the cup?"
+      },
+      {
+       "id": "C",
+       "text": "Do you remember the day when we won the cup?"
+      },
+      {
+       "id": "D",
+       "text": "Do you remember the day why we won the cup?"
+      }
+     ],
+     "answer": "C",
+     "explain": "When đi sau danh từ chỉ thời gian (day, year, time). Why đi sau the reason."
+    },
+    {
+     "id": "g9-grammar-31-q13",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Sa Pa is a town where attracts many tourists.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Sa Pa is a town which attracts many tourists."
+      },
+      {
+       "id": "B",
+       "text": "Sa Pa is a town when attracts many tourists."
+      },
+      {
+       "id": "C",
+       "text": "Sa Pa is a town who attracts many tourists."
+      },
+      {
+       "id": "D",
+       "text": "Sa Pa is a town where attracts many tourists."
+      }
+     ],
+     "answer": "A",
+     "explain": "Mệnh đề còn thiếu chủ ngữ hoặc tân ngữ thì dùng which. Mệnh đề đã đủ ý thì dùng where. Không chọn theo danh từ đứng trước."
+    },
+    {
+     "id": "g9-grammar-31-q14",
+     "level": "understanding",
+     "prompt": "Câu này sai: “The bus was late, what meant we missed the film.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The bus was late, when meant we missed the film."
+      },
+      {
+       "id": "B",
+       "text": "The bus was late, that meant we missed the film."
+      },
+      {
+       "id": "C",
+       "text": "The bus was late, which meant we missed the film."
+      },
+      {
+       "id": "D",
+       "text": "The bus was late, what meant we missed the film."
+      }
+     ],
+     "answer": "C",
+     "explain": "Dấu phẩy + which nói thêm về cả ý phía trước. That, what không dùng được ở đây; who chỉ người."
+    },
+    {
+     "id": "g9-grammar-31-q15",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Those who to live near the school walk there.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Those who lives near the school walk there."
+      },
+      {
+       "id": "B",
+       "text": "Those who living near the school walk there."
+      },
+      {
+       "id": "C",
+       "text": "Those who live near the school walk there."
+      },
+      {
+       "id": "D",
+       "text": "Those who to live near the school walk there."
+      }
+     ],
+     "answer": "C",
+     "explain": "Those who + động từ số nhiều: những người mà. Anyone who, everyone who + động từ số ít. Chỉ người nên không dùng which."
+    },
+    {
+     "id": "g9-grammar-31-q16",
+     "level": "understanding",
+     "prompt": "Câu này sai: “The hotel whose they stayed had a pool.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The hotel whose they stayed had a pool."
+      },
+      {
+       "id": "B",
+       "text": "The hotel when they stayed had a pool."
+      },
+      {
+       "id": "C",
+       "text": "The hotel which they stayed had a pool."
+      },
+      {
+       "id": "D",
+       "text": "The hotel where they stayed had a pool."
+      }
+     ],
+     "answer": "D",
+     "explain": "Danh từ chỉ nơi chốn, mệnh đề phía sau đã đủ ý thì dùng where. Which, who cần thay cho chủ ngữ hoặc tân ngữ còn thiếu."
+    },
+    {
+     "id": "g9-grammar-31-q17",
+     "level": "understanding",
+     "prompt": "Câu này sai: “That is the reason who the shop closed.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "That is the reason why the shop closed."
+      },
+      {
+       "id": "B",
+       "text": "That is the reason who the shop closed."
+      },
+      {
+       "id": "C",
+       "text": "That is the reason which the shop closed."
+      },
+      {
+       "id": "D",
+       "text": "That is the reason where the shop closed."
+      }
+     ],
+     "answer": "A",
+     "explain": "When đi sau danh từ chỉ thời gian (day, year, time). Why đi sau the reason."
+    },
+    {
+     "id": "g9-grammar-31-q18",
+     "level": "understanding",
+     "prompt": "Câu này sai: “I like the café where sells fresh juice.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "I like the café where sells fresh juice."
+      },
+      {
+       "id": "B",
+       "text": "I like the café when sells fresh juice."
+      },
+      {
+       "id": "C",
+       "text": "I like the café who sells fresh juice."
+      },
+      {
+       "id": "D",
+       "text": "I like the café which sells fresh juice."
+      }
+     ],
+     "answer": "D",
+     "explain": "Mệnh đề còn thiếu chủ ngữ hoặc tân ngữ thì dùng which. Mệnh đề đã đủ ý thì dùng where. Không chọn theo danh từ đứng trước."
+    },
+    {
+     "id": "g9-grammar-31-q19",
+     "level": "understanding",
+     "prompt": "Câu này sai: “She shares her lunch with us, what is very kind of her.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "She shares her lunch with us, what is very kind of her."
+      },
+      {
+       "id": "B",
+       "text": "She shares her lunch with us, which is very kind of her."
+      },
+      {
+       "id": "C",
+       "text": "She shares her lunch with us, where is very kind of her."
+      },
+      {
+       "id": "D",
+       "text": "She shares her lunch with us, that is very kind of her."
+      }
+     ],
+     "answer": "B",
+     "explain": "Dấu phẩy + which nói thêm về cả ý phía trước. That, what không dùng được ở đây; who chỉ người."
+    },
+    {
+     "id": "g9-grammar-31-q20",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Everyone who to know him likes him.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Everyone who knows him likes him."
+      },
+      {
+       "id": "B",
+       "text": "Everyone who to know him likes him."
+      },
+      {
+       "id": "C",
+       "text": "Everyone who know him likes him."
+      },
+      {
+       "id": "D",
+       "text": "Everyone who knowing him likes him."
+      }
+     ],
+     "answer": "A",
+     "explain": "Those who + động từ số nhiều: những người mà. Anyone who, everyone who + động từ số ít. Chỉ người nên không dùng which."
+    },
+    {
+     "id": "g9-grammar-31-t2",
+     "level": "understanding",
+     "prompt": "Bỏ từ thừa và viết lại phần trong ngoặc: The tent (where we slept in) _____ was cold.",
+     "accept": [
+      "where we slept",
+      "which we slept in",
+      "that we slept in",
+      "we slept in",
+      "in which we slept"
+     ],
+     "explain": "Where đã có nghĩa “ở trong đó” nên bỏ in."
+    },
+    {
+     "id": "g9-grammar-31-q21",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Thư viện nơi tôi học bài đóng cửa lúc năm giờ.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The library which I study closes at five."
+      },
+      {
+       "id": "B",
+       "text": "The library who I study closes at five."
+      },
+      {
+       "id": "C",
+       "text": "The library where I study closes at five."
+      },
+      {
+       "id": "D",
+       "text": "The library when I study closes at five."
+      }
+     ],
+     "answer": "C",
+     "explain": "Danh từ chỉ nơi chốn, mệnh đề phía sau đã đủ ý thì dùng where. Which, who cần thay cho chủ ngữ hoặc tân ngữ còn thiếu."
+    },
+    {
+     "id": "g9-grammar-31-q22",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Mùa hè là lúc chúng tôi đi biển.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Summer is the time when we go to the beach."
+      },
+      {
+       "id": "B",
+       "text": "Summer is the time which we go to the beach."
+      },
+      {
+       "id": "C",
+       "text": "Summer is the time why we go to the beach."
+      },
+      {
+       "id": "D",
+       "text": "Summer is the time where we go to the beach."
+      }
+     ],
+     "answer": "A",
+     "explain": "When đi sau danh từ chỉ thời gian (day, year, time). Why đi sau the reason."
+    },
+    {
+     "id": "g9-grammar-31-q23",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Công viên chúng tôi đến thăm rất đẹp.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The park who we visited was beautiful."
+      },
+      {
+       "id": "B",
+       "text": "The park which we visited was beautiful."
+      },
+      {
+       "id": "C",
+       "text": "The park where we visited was beautiful."
+      },
+      {
+       "id": "D",
+       "text": "The park when we visited was beautiful."
+      }
+     ],
+     "answer": "B",
+     "explain": "Mệnh đề còn thiếu chủ ngữ hoặc tân ngữ thì dùng which. Mệnh đề đã đủ ý thì dùng where. Không chọn theo danh từ đứng trước."
+    },
+    {
+     "id": "g9-grammar-31-q24",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Nó nói dối, điều đó làm mẹ buồn.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "He told a lie, which upset Mum."
+      },
+      {
+       "id": "B",
+       "text": "He told a lie, that upset Mum."
+      },
+      {
+       "id": "C",
+       "text": "He told a lie, what upset Mum."
+      },
+      {
+       "id": "D",
+       "text": "He told a lie, who upset Mum."
+      }
+     ],
+     "answer": "A",
+     "explain": "Dấu phẩy + which nói thêm về cả ý phía trước. That, what không dùng được ở đây; who chỉ người."
+    },
+    {
+     "id": "g9-grammar-31-q25",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Những ai đến sớm sẽ có chỗ tốt.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Those come early will get good seats."
+      },
+      {
+       "id": "B",
+       "text": "Who come early will get good seats."
+      },
+      {
+       "id": "C",
+       "text": "Those which come early will get good seats."
+      },
+      {
+       "id": "D",
+       "text": "Those who come early will get good seats."
+      }
+     ],
+     "answer": "D",
+     "explain": "Those who + động từ số nhiều: những người mà. Anyone who, everyone who + động từ số ít. Chỉ người nên không dùng which."
+    },
+    {
+     "id": "g9-grammar-31-q26",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Đây là căn phòng nơi ông tôi từng làm việc.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "This is the room when my grandfather used to work."
+      },
+      {
+       "id": "B",
+       "text": "This is the room which my grandfather used to work."
+      },
+      {
+       "id": "C",
+       "text": "This is the room where my grandfather used to work."
+      },
+      {
+       "id": "D",
+       "text": "This is the room whose my grandfather used to work."
+      }
+     ],
+     "answer": "C",
+     "explain": "Danh từ chỉ nơi chốn, mệnh đề phía sau đã đủ ý thì dùng where. Which, who cần thay cho chủ ngữ hoặc tân ngữ còn thiếu."
+    },
+    {
+     "id": "g9-grammar-31-q27",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Không ai biết lí do anh ấy bỏ đi.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Nobody knows the reason which he went away."
+      },
+      {
+       "id": "B",
+       "text": "Nobody knows the reason when he went away."
+      },
+      {
+       "id": "C",
+       "text": "Nobody knows the reason where he went away."
+      },
+      {
+       "id": "D",
+       "text": "Nobody knows the reason why he went away."
+      }
+     ],
+     "answer": "D",
+     "explain": "When đi sau danh từ chỉ thời gian (day, year, time). Why đi sau the reason."
+    },
+    {
+     "id": "g9-grammar-31-q28",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Cây cầu nơi họ chụp ảnh rất cũ.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The bridge when they took photos is very old."
+      },
+      {
+       "id": "B",
+       "text": "The bridge where they took photos is very old."
+      },
+      {
+       "id": "C",
+       "text": "The bridge who they took photos is very old."
+      },
+      {
+       "id": "D",
+       "text": "The bridge which they took photos is very old."
+      }
+     ],
+     "answer": "B",
+     "explain": "Mệnh đề còn thiếu chủ ngữ hoặc tân ngữ thì dùng which. Mệnh đề đã đủ ý thì dùng where. Không chọn theo danh từ đứng trước."
+    },
+    {
+     "id": "g9-grammar-31-q29",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Trời mưa cả tuần, điều này làm nông dân lo lắng.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "It rained all week, when worried the farmers."
+      },
+      {
+       "id": "B",
+       "text": "It rained all week, that worried the farmers."
+      },
+      {
+       "id": "C",
+       "text": "It rained all week, what worried the farmers."
+      },
+      {
+       "id": "D",
+       "text": "It rained all week, which worried the farmers."
+      }
+     ],
+     "answer": "D",
+     "explain": "Dấu phẩy + which nói thêm về cả ý phía trước. That, what không dùng được ở đây; who chỉ người."
+    },
+    {
+     "id": "g9-grammar-31-q30",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Ai muốn đi thì phải báo cô giáo.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Anyone who wants to go must tell the teacher."
+      },
+      {
+       "id": "B",
+       "text": "Anyone who want to go must tell the teacher."
+      },
+      {
+       "id": "C",
+       "text": "Anyone who wanting to go must tell the teacher."
+      },
+      {
+       "id": "D",
+       "text": "Anyone who to want to go must tell the teacher."
+      }
+     ],
+     "answer": "A",
+     "explain": "Those who + động từ số nhiều: những người mà. Anyone who, everyone who + động từ số ít. Chỉ người nên không dùng which."
+    },
+    {
+     "id": "g9-grammar-31-t3",
+     "level": "application",
+     "prompt": "Nối hai câu bằng which: He didn't say goodbye. This was rude. → He didn't say goodbye, _____.",
+     "accept": [
+      "which was rude"
+     ],
+     "explain": "Which thay this và nói về cả việc không chào."
+    },
+    {
+     "id": "g9-grammar-31-m01",
+     "level": "test",
+     "prompt": "The park _____ we play football is near my house.",
+     "options": [
+      {
+       "id": "A",
+       "text": "who"
+      },
+      {
+       "id": "B",
+       "text": "when"
+      },
+      {
+       "id": "C",
+       "text": "where"
+      },
+      {
+       "id": "D",
+       "text": "which"
+      }
+     ],
+     "answer": "C",
+     "explain": "Danh từ chỉ nơi chốn, mệnh đề phía sau đã đủ ý thì dùng where. Which, who cần thay cho chủ ngữ hoặc tân ngữ còn thiếu.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-31-m02",
+     "level": "test",
+     "prompt": "Monday is the day _____ we have PE.",
+     "options": [
+      {
+       "id": "A",
+       "text": "when"
+      },
+      {
+       "id": "B",
+       "text": "why"
+      },
+      {
+       "id": "C",
+       "text": "where"
+      },
+      {
+       "id": "D",
+       "text": "who"
+      }
+     ],
+     "answer": "A",
+     "explain": "When đi sau danh từ chỉ thời gian (day, year, time). Why đi sau the reason.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-31-m03",
+     "level": "test",
+     "prompt": "The museum _____ opened last week is free.",
+     "options": [
+      {
+       "id": "A",
+       "text": "where"
+      },
+      {
+       "id": "B",
+       "text": "when"
+      },
+      {
+       "id": "C",
+       "text": "who"
+      },
+      {
+       "id": "D",
+       "text": "which"
+      }
+     ],
+     "answer": "D",
+     "explain": "Mệnh đề còn thiếu chủ ngữ hoặc tân ngữ thì dùng which. Mệnh đề đã đủ ý thì dùng where. Không chọn theo danh từ đứng trước.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-31-m04",
+     "level": "test",
+     "prompt": "The lift was broken, _____ was annoying.",
+     "options": [
+      {
+       "id": "A",
+       "text": "what"
+      },
+      {
+       "id": "B",
+       "text": "where"
+      },
+      {
+       "id": "C",
+       "text": "which"
+      },
+      {
+       "id": "D",
+       "text": "that"
+      }
+     ],
+     "answer": "C",
+     "explain": "Dấu phẩy + which nói thêm về cả ý phía trước. That, what không dùng được ở đây; who chỉ người.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-31-m05",
+     "level": "test",
+     "prompt": "We thanked those _____ helped us.",
+     "options": [
+      {
+       "id": "A",
+       "text": "whom"
+      },
+      {
+       "id": "B",
+       "text": "who"
+      },
+      {
+       "id": "C",
+       "text": "which"
+      },
+      {
+       "id": "D",
+       "text": "whose"
+      }
+     ],
+     "answer": "B",
+     "explain": "Those who + động từ số nhiều: những người mà. Anyone who, everyone who + động từ số ít. Chỉ người nên không dùng which.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-31-m06",
+     "level": "test",
+     "prompt": "Câu này sai: “The restaurant whose he works is always busy.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The restaurant which he works is always busy."
+      },
+      {
+       "id": "B",
+       "text": "The restaurant whose he works is always busy."
+      },
+      {
+       "id": "C",
+       "text": "The restaurant when he works is always busy."
+      },
+      {
+       "id": "D",
+       "text": "The restaurant where he works is always busy."
+      }
+     ],
+     "answer": "D",
+     "explain": "Danh từ chỉ nơi chốn, mệnh đề phía sau đã đủ ý thì dùng where. Which, who cần thay cho chủ ngữ hoặc tân ngữ còn thiếu.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-31-m07",
+     "level": "test",
+     "prompt": "Câu này sai: “Tell me the reason where you were late.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Tell me the reason who you were late."
+      },
+      {
+       "id": "B",
+       "text": "Tell me the reason where you were late."
+      },
+      {
+       "id": "C",
+       "text": "Tell me the reason which you were late."
+      },
+      {
+       "id": "D",
+       "text": "Tell me the reason why you were late."
+      }
+     ],
+     "answer": "D",
+     "explain": "When đi sau danh từ chỉ thời gian (day, year, time). Why đi sau the reason.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-31-m08",
+     "level": "test",
+     "prompt": "Câu này sai: “This is the beach which we found the shells.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "This is the beach who we found the shells."
+      },
+      {
+       "id": "B",
+       "text": "This is the beach where we found the shells."
+      },
+      {
+       "id": "C",
+       "text": "This is the beach which we found the shells."
+      },
+      {
+       "id": "D",
+       "text": "This is the beach when we found the shells."
+      }
+     ],
+     "answer": "B",
+     "explain": "Mệnh đề còn thiếu chủ ngữ hoặc tân ngữ thì dùng which. Mệnh đề đã đủ ý thì dùng where. Không chọn theo danh từ đứng trước.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-31-m09",
+     "level": "test",
+     "prompt": "Câu này sai: “He gave all his prize money to charity, what surprised us.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "He gave all his prize money to charity, that surprised us."
+      },
+      {
+       "id": "B",
+       "text": "He gave all his prize money to charity, what surprised us."
+      },
+      {
+       "id": "C",
+       "text": "He gave all his prize money to charity, which surprised us."
+      },
+      {
+       "id": "D",
+       "text": "He gave all his prize money to charity, where surprised us."
+      }
+     ],
+     "answer": "C",
+     "explain": "Dấu phẩy + which nói thêm về cả ý phía trước. That, what không dùng được ở đây; who chỉ người.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-31-m10",
+     "level": "test",
+     "prompt": "Câu này sai: “Those who to have finished may go home.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Those who have finished may go home."
+      },
+      {
+       "id": "B",
+       "text": "Those who having finished may go home."
+      },
+      {
+       "id": "C",
+       "text": "Those who to have finished may go home."
+      },
+      {
+       "id": "D",
+       "text": "Those who has finished may go home."
+      }
+     ],
+     "answer": "A",
+     "explain": "Those who + động từ số nhiều: những người mà. Anyone who, everyone who + động từ số ít. Chỉ người nên không dùng which.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-31-m11",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Thị trấn nơi cô ấy sinh ra rất nhỏ.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The town when she was born is very small."
+      },
+      {
+       "id": "B",
+       "text": "The town where she was born is very small."
+      },
+      {
+       "id": "C",
+       "text": "The town which she was born is very small."
+      },
+      {
+       "id": "D",
+       "text": "The town who she was born is very small."
+      }
+     ],
+     "answer": "B",
+     "explain": "Danh từ chỉ nơi chốn, mệnh đề phía sau đã đủ ý thì dùng where. Which, who cần thay cho chủ ngữ hoặc tân ngữ còn thiếu.",
+     "of": "application"
+    },
+    {
+     "id": "g9-grammar-31-m12",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Tôi nhớ buổi tối mất điện.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I remember the evening where the lights went out."
+      },
+      {
+       "id": "B",
+       "text": "I remember the evening when the lights went out."
+      },
+      {
+       "id": "C",
+       "text": "I remember the evening which the lights went out."
+      },
+      {
+       "id": "D",
+       "text": "I remember the evening why the lights went out."
+      }
+     ],
+     "answer": "B",
+     "explain": "When đi sau danh từ chỉ thời gian (day, year, time). Why đi sau the reason.",
+     "of": "application"
+    },
+    {
+     "id": "g9-grammar-31-m13",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Khách sạn bố tôi thiết kế ở Đà Nẵng.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The hotel when my father designed is in Da Nang."
+      },
+      {
+       "id": "B",
+       "text": "The hotel who my father designed is in Da Nang."
+      },
+      {
+       "id": "C",
+       "text": "The hotel which my father designed is in Da Nang."
+      },
+      {
+       "id": "D",
+       "text": "The hotel where my father designed is in Da Nang."
+      }
+     ],
+     "answer": "C",
+     "explain": "Mệnh đề còn thiếu chủ ngữ hoặc tân ngữ thì dùng which. Mệnh đề đã đủ ý thì dùng where. Không chọn theo danh từ đứng trước.",
+     "of": "application"
+    },
+    {
+     "id": "g9-grammar-31-m14",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Lan đỗ trường chuyên, điều đó làm cả nhà tự hào.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Lan got into a gifted school, which made her family proud."
+      },
+      {
+       "id": "B",
+       "text": "Lan got into a gifted school, where made her family proud."
+      },
+      {
+       "id": "C",
+       "text": "Lan got into a gifted school, that made her family proud."
+      },
+      {
+       "id": "D",
+       "text": "Lan got into a gifted school, what made her family proud."
+      }
+     ],
+     "answer": "A",
+     "explain": "Dấu phẩy + which nói thêm về cả ý phía trước. That, what không dùng được ở đây; who chỉ người.",
+     "of": "application"
+    },
+    {
+     "id": "g9-grammar-31-m15",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Những ai không có vé thì không được vào.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Those who don't have a ticket can't go in."
+      },
+      {
+       "id": "B",
+       "text": "Those who doesn't have a ticket can't go in."
+      },
+      {
+       "id": "C",
+       "text": "Those who not have a ticket can't go in."
+      },
+      {
+       "id": "D",
+       "text": "Those who aren't have a ticket can't go in."
+      }
+     ],
+     "answer": "A",
+     "explain": "Those who + động từ số nhiều: những người mà. Anyone who, everyone who + động từ số ít. Chỉ người nên không dùng which.",
+     "of": "application"
+    }
+   ],
+   "map": {
+    "title": "Where, when, why hay which?",
+    "branches": [
+     {
+      "when": "Nơi chốn, mệnh đề đã đủ ý",
+      "use": "where + S + V",
+      "example": "the town where I was born"
+     },
+     {
+      "when": "Thời gian, mệnh đề đã đủ ý",
+      "use": "when + S + V",
+      "example": "the year when we met"
+     },
+     {
+      "when": "Lí do",
+      "use": "the reason why + S + V",
+      "example": "the reason why he left"
+     },
+     {
+      "when": "Mệnh đề còn thiếu chủ ngữ hoặc tân ngữ",
+      "use": "which / that",
+      "example": "the town which I love"
+     },
+     {
+      "when": "Nói thêm về cả ý phía trước",
+      "use": ", which + V",
+      "example": "It rained all day, which was annoying."
      }
     ]
    }
