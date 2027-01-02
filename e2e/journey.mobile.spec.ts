@@ -31,9 +31,15 @@ test("Hành trình: bốn chặng, nút việc nên làm trước, chọn lớp 
   await expect(grades.getByRole("button", { name: "Lớp 7" })).toHaveAttribute("aria-pressed", "true");
 });
 
-const ME = `(select id from users where email = '${ACCOUNTS.student2}')`;
-const clean = () => q(`with a as (delete from placement_attempts where user_id = ${ME} and source_code = 'E2E'), b as (delete from review_events where user_id = ${ME} and given = 'e2e'), c as (delete from exam_attempts where user_id = ${ME} and answers ? 'e2e') delete from learning_activities where user_id = ${ME} and (resource_ref = 'e2e' or kind = 'practice.answer')`);
-/** Kết quả học giả lập để đi từ chặng này sang chặng kế tiếp; xóa sau khi kiểm thử. */
+// Học sinh riêng của tệp này: các bài kiểm thử khác không làm đổi số chặng
+const EMAIL = "hs.hanhtrinh@edulingua.local";
+const ME = `(select id from users where email = '${EMAIL}')`;
+const clean = () => q("delete from users where email = $1", [EMAIL]);
+const create = async () => {
+  await clean();
+  await q("insert into users (email, password_hash, full_name, role, grade, consent_accepted_at) select $1, password_hash, 'Hoàng Hành Trình', role, 7, consent_accepted_at from users where email = $2", [EMAIL, ACCOUNTS.student2]);
+};
+/** Kết quả học giả lập để đi từ chặng này sang chặng kế tiếp. */
 const STEPS = [
   async () => {},
   () => q(`insert into placement_attempts (user_id, source_code, test, status, submitted_at, profile) select ${ME}, 'E2E', '{"items":[]}', 'SUBMITTED', now(), '{"gradeLevel":7,"skills":[{"skill":"LISTENING","correct":2,"total":4,"percent":50,"band":"OK"}]}'`),
@@ -46,11 +52,11 @@ const STEPS = [
 ];
 
 test.describe("bản đồ", () => {
-  test.beforeAll(clean);
+  test.beforeAll(create);
   test.afterAll(clean);
   test("mọi nhãn nằm trong màn hình, không đè nhau ở từng chặng, 320–1440 px", async ({ page }) => {
     test.setTimeout(150_000);
-    await login(page, ACCOUNTS.student2);
+    await login(page, EMAIL);
     for (const [step, go] of STEPS.entries()) {
       await go();
       for (const w of step === 0 ? [320, 360, 390, 430, 700, 768, 1024, 1280, 1440] : [320, 390, 768, 1280]) {
