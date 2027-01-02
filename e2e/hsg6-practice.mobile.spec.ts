@@ -99,7 +99,8 @@ test("Bộ đề 1 lớp 6: vào từ mục Bộ đề, kiểm tra từng câu, 
   expect(await overflowing(page, 390)).toEqual([]);
   const shotDir = process.env.LISTEN_SHOTS; if (shotDir) await page.getByTestId(`lesson-${code}-1`).screenshot({ path: `${shotDir}/lock-lesson.png` });
   await page.getByTestId(`lesson-${code}-1`).click();
-  await expect(page).toHaveURL(/\/exam\//);
+  const [open] = await sql<{ id: string }>("select a.id from exam_attempts a join exam_sets s on s.id = a.exam_set_id where s.code = $1 and a.status = 'IN_PROGRESS'", [code]);
+  await expect(page).toHaveURL(new RegExp(`/exam/${open.id}$`));
   await sql("delete from exam_attempts a using exam_sets s where s.id = a.exam_set_id and s.code = $1", [code]);
 
   // API: đề cũ không mở chế độ luyện
