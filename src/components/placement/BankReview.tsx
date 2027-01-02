@@ -21,7 +21,7 @@ export function BankReview({ base, grade, status, data, allItems }: { base: stri
       <div>
         <h1 className="font-headline text-2xl font-bold">Ngân hàng câu kiểm tra đầu vào</h1>
         <p className="text-sm text-ink-muted">
-          Câu hỏi theo khối và độ khó. Câu do AI soạn nháp chỉ được dùng trong bài kiểm tra <b>sau khi thầy cô duyệt</b>. Kỹ năng chưa có câu nào được duyệt ở một khối thì bài kiểm tra khối đó vẫn dùng đề HSG có sẵn. Từ vựng luôn sinh tự động từ từ điển.
+          Câu hỏi theo khối và độ khó. Câu do AI soạn nháp chỉ được dùng trong bài kiểm tra <b>sau khi thầy cô duyệt</b>. Mỗi chặng của bài kiểm tra có 18 câu của một lớp: câu đã duyệt được dùng trước, còn thiếu thì lấy từ bộ câu có sẵn. Bài đọc, bài nghe chỉ được thay khi đã duyệt đủ 3 câu của bài đó. Từ vựng dùng bộ câu có sẵn.
         </p>
       </div>
       <BankFlash />
@@ -31,7 +31,7 @@ export function BankReview({ base, grade, status, data, allItems }: { base: stri
           <thead className="bg-slate-50 text-xs"><tr><th className="px-3 py-2 text-left">Khối</th>{PLACEMENT_SKILLS.filter((s) => s !== "VOCABULARY").map((s) => <th key={s} className="px-2 py-2">{PLACEMENT_SKILL_VI[s]}</th>)}</tr></thead>
           <tbody>
             {[6, 7, 8, 9].map((g) => (
-              <tr key={g} className="border-t border-slate-100"><td className="px-3 py-1.5 font-bold">Lớp {g}</td>{PLACEMENT_SKILLS.filter((s) => s !== "VOCABULARY").map((s) => <td key={s} className="px-2 py-1.5 text-center font-mono tabular">{cov[g][s] || <span className="text-ink-muted">HSG</span>}</td>)}</tr>
+              <tr key={g} className="border-t border-slate-100"><td className="px-3 py-1.5 font-bold">Lớp {g}</td>{PLACEMENT_SKILLS.filter((s) => s !== "VOCABULARY").map((s) => <td key={s} className="px-2 py-1.5 text-center font-mono tabular">{cov[g][s] || <span className="text-ink-muted">Có sẵn</span>}</td>)}</tr>
             ))}
           </tbody>
         </table>
