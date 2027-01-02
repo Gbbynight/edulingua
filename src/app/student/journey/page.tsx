@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { cookies } from "next/headers";
+import { RotateCcw } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { getJourneyData } from "@/server/services/journey.service";
@@ -20,18 +21,19 @@ export default async function JourneyPage() {
   return (
     <>
       <JourneyMap journey={journey} streakDays={d.streakDays} />
-      <div className="mx-auto flex max-w-6xl flex-col gap-8 px-4 pb-10 pt-7 sm:px-6 xl:px-8">
+      <div className="mx-auto flex max-w-7xl flex-col gap-8 px-4 pb-10 pt-7 sm:px-6 xl:px-8">
         <section aria-labelledby="journey-stages-h" className="flex flex-col gap-3">
           <h2 id="journey-stages-h" className="font-headline text-2xl font-semibold">Bốn chặng của em</h2>
           <StageList stages={journey.stages} />
           {/* Chặng 2 đang là việc nên làm trước thì nút cam ở trên đã dẫn tới đây */}
           {batch > 0 && journey.at !== 1 && (
-            <div className="flex items-center justify-between gap-3 rounded-3xl bg-white px-5 py-4 shadow-sm" data-testid="journey-review">
-              <div className="flex min-w-0 flex-col">
+            <div className="flex items-center justify-between gap-3 rounded-3xl bg-[#d3f3ea] px-4 py-4 sm:px-5" data-testid="journey-review">
+              <span className="hidden h-12 w-12 shrink-0 place-items-center rounded-full bg-ngoc-dam text-white sm:grid"><RotateCcw className="h-6 w-6" aria-hidden /></span>
+              <div className="flex min-w-0 flex-1 flex-col">
                 <h3 className="font-headline text-lg font-semibold">Ôn {batch} câu sai</h3>
                 <p className="text-[15px] text-ink-muted">Mỗi ngày một ít là đủ. Hôm nay có {d.dueToday} câu cần ôn.</p>
               </div>
-              <Link href={`/student/review/session?n=${REVIEW_BATCH}`} className="inline-flex min-h-11 shrink-0 items-center rounded-2xl border-2 border-ngoc-dam px-4 text-[15px] font-bold text-ngoc-dam">Ôn ngay</Link>
+              <Link href={`/student/review/session?n=${REVIEW_BATCH}`} className="inline-flex min-h-11 shrink-0 items-center rounded-2xl bg-ngoc-dam px-4 text-[15px] font-bold text-white">Ôn ngay</Link>
             </div>
           )}
         </section>

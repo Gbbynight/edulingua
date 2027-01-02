@@ -5,14 +5,14 @@ import { BookOpen, Headphones, LayoutGrid, Languages, PenLine, Volume2, type Luc
 import type { PlacementSkill } from "@/lib/placement";
 import { GRADE_COOKIE, gradeCookieValue, initialGrade, JOURNEY_GRADES, JOURNEY_SKILLS, skillHref, type JourneyGrade } from "@/lib/journey";
 
-/** Màu từng kĩ năng theo màu dạng bài ở trang Ôn luyện (lib/exam-category); chữ trắng tương phản ≥ 4,5:1. */
-const LOOK: Record<PlacementSkill, { name: string; Icon: LucideIcon; bg: string; ink: string }> = {
-  LISTENING: { name: "Nghe", Icon: Headphones, bg: "bg-[#a21caf]", ink: "text-[#a21caf]" },
-  PRONUNCIATION: { name: "Phát âm", Icon: Volume2, bg: "bg-[#6d28d9]", ink: "text-[#6d28d9]" },
-  VOCABULARY: { name: "Từ vựng", Icon: Languages, bg: "bg-[#be123c]", ink: "text-[#be123c]" },
-  GRAMMAR: { name: "Ngữ pháp", Icon: LayoutGrid, bg: "bg-[#0369a1]", ink: "text-[#0369a1]" },
-  READING: { name: "Đọc hiểu", Icon: BookOpen, bg: "bg-[#047857]", ink: "text-[#047857]" },
-  WRITING: { name: "Viết câu", Icon: PenLine, bg: "bg-[#a8480a]", ink: "text-[#a8480a]" },
+/** Mỗi kĩ năng một màu (theo màu dạng bài ở trang Ôn luyện): nền nhạt, biểu tượng và chữ đậm; tương phản ≥ 4,5:1. */
+const LOOK: Record<PlacementSkill, { name: string; Icon: LucideIcon; card: string; coin: string; ink: string }> = {
+  LISTENING: { name: "Nghe", Icon: Headphones, card: "bg-[#fbe3fb]", coin: "bg-[#a21caf]", ink: "text-[#8d1899]" },
+  PRONUNCIATION: { name: "Phát âm", Icon: Volume2, card: "bg-[#e9e0fd]", coin: "bg-[#6d28d9]", ink: "text-[#5f22c0]" },
+  VOCABULARY: { name: "Từ vựng", Icon: Languages, card: "bg-[#ffe1e7]", coin: "bg-[#be123c]", ink: "text-[#a81035]" },
+  GRAMMAR: { name: "Ngữ pháp", Icon: LayoutGrid, card: "bg-[#d9effc]", coin: "bg-[#0369a1]", ink: "text-[#035c8c]" },
+  READING: { name: "Đọc hiểu", Icon: BookOpen, card: "bg-[#d5f5e5]", coin: "bg-[#047857]", ink: "text-[#046a4d]" },
+  WRITING: { name: "Viết câu", Icon: PenLine, card: "bg-[#ffe8cf]", coin: "bg-[#b4500f]", ink: "text-[#96430c]" },
 };
 
 function rememberGrade(userId: string, grade: JourneyGrade) {
@@ -44,20 +44,20 @@ export function SkillPicker({ userId, grade: first, percent }: { userId: string;
       </div>
       <ul className="grid grid-cols-2 gap-3 lg:grid-cols-3 lg:gap-4" data-testid="journey-skills">
         {JOURNEY_SKILLS.map((s) => {
-          const { name, Icon, bg, ink } = LOOK[s];
+          const { name, Icon, card, coin, ink } = LOOK[s];
           const pct = percent[s];
           return (
             <li key={s}>
-              <Link href={skillHref(s, grade)} prefetch={false} className={`hover-lift flex h-full flex-col gap-2.5 rounded-3xl p-4 text-white lg:flex-row lg:items-center lg:gap-4 lg:p-5 ${bg}`} data-testid={`skill-${s}`}>
+              <Link href={skillHref(s, grade)} prefetch={false} className={`hover-lift flex h-full flex-col gap-2.5 rounded-3xl p-4 text-cham lg:flex-row lg:items-center lg:gap-4 lg:p-5 ${card}`} data-testid={`skill-${s}`}>
                 <span className="flex items-center justify-between lg:contents">
-                  <Icon className="h-9 w-9 shrink-0 lg:h-12 lg:w-12" strokeWidth={1.8} aria-hidden />
+                  <span className={`grid h-11 w-11 shrink-0 place-items-center rounded-2xl text-white lg:h-14 lg:w-14 ${coin}`}><Icon className="h-6 w-6 lg:h-7 lg:w-7" aria-hidden /></span>
                   <span className={`rounded-full bg-white px-3 py-1 text-sm font-bold lg:order-last lg:px-4 lg:py-2 lg:text-[15px] ${ink}`}>Luyện</span>
                 </span>
                 <span className="flex min-w-0 flex-1 flex-col gap-1.5">
                   <span className="font-headline text-lg font-semibold lg:text-xl">{name}</span>
                   {pct !== undefined && (
                     <span className="flex items-center gap-2" data-testid={`percent-${s}`}>
-                      <span className="h-2.5 flex-1 overflow-hidden rounded-full bg-white/30" aria-hidden><span className="block h-full rounded-full bg-white" style={{ width: `${pct}%` }} /></span>
+                      <span className="h-2.5 flex-1 overflow-hidden rounded-full bg-white" aria-hidden><span className={`block h-full rounded-full ${coin}`} style={{ width: `${pct}%` }} /></span>
                       <span className="text-sm font-bold tabular"><span className="sr-only">Đúng </span>{pct}%</span>
                     </span>
                   )}
