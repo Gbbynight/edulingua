@@ -1,8 +1,8 @@
 import { gradeLabel } from "@/lib/exam-grade";
 import { cache } from "react";
-import { and, asc, eq, inArray, ne, sql, type SQL, type SQLWrapper } from "drizzle-orm";
+import { and, asc, eq, inArray, ne, or, sql, type SQL, type SQLWrapper } from "drizzle-orm";
 import type { DB } from "../db/client";
-import { examAttempts, examQuestionGroups, examQuestions, examSets, mistakeEntries, reviewEvents, users, type ExplanationDetail, type QuestionAnswer } from "../db/schema";
+import { examAttempts, examQuestionGroups, examQuestions, examSets, learningActivities, mistakeEntries, reviewEvents, users, type ExplanationDetail, type QuestionAnswer } from "../db/schema";
 import { ApiError } from "../http";
 import { isCorrect } from "@/lib/grading";
 import { recordActivity } from "./activity.service";
@@ -63,6 +63,26 @@ export async function reconcileSchedules(db: DB, userIds: string[]) {
       review_stage = 0, next_review_at = updated_at, mastered_at = null, correct_streak = 0,
       review_enrolled_at = coalesce(review_enrolled_at, updated_at), synced_wrong_count = wrong_count
     where user_id in (${ids}) and wrong_count <> synced_wrong_count`);
+}
+
+/** Lượt ôn được tính ở chặng 2 trang Hành trình: trả lời đúng, không phải câu vừa xem lời giải. */
+export const countedReview = (userId: string) => and(eq(reviewEvents.userId, userId), eq(reviewEvents.mode, "REVIEW"), eq(reviewEvents.correct, true), eq(reviewEvents.assisted, false));
+/** Câu trong kho chưa có lượt ôn nào được tính. */
+export const uncountedMistake = (userId: string) => sql`not exists (select 1 from ${reviewEvents} where ${countedReview(userId)} and ${reviewEvents.questionId} = ${mistakeEntries.questionId})`;
+/** Mốc "đã ôn đúng hết kho câu sai" – ghi một lần, để chặng 2 không mở lại khi sau này em làm sai thêm. */
+export const REVIEW_CLEARED_KIND = "review.cleared";
+
+async function markCleared(db: DB, userId: string) {
+  const [seen] = await db.select({ id: learningActivities.id }).from(learningActivities).where(and(eq(learningActivities.userId, userId), eq(learningActivities.kind, REVIEW_CLEARED_KIND))).limit(1);
+  if (seen) return;
+  const [left] = await db
+    .select({ id: mistakeEntries.questionId })
+    .from(mistakeEntries)
+    .innerJoin(examQuestions, eq(examQuestions.id, mistakeEntries.questionId))
+    .innerJoin(examSets, eq(examSets.id, examQuestions.examSetId))
+    .where(and(eq(mistakeEntries.userId, userId), or(eligibleSql(ELIG), eligibleSql(ELIG, true)), uncountedMistake(userId)))
+    .limit(1);
+  if (!left) await recordActivity(db, userId, "HSG", REVIEW_CLEARED_KIND);
 }
 
 export type ReviewFilters = { group?: KnowledgeGroup; topic?: string; set?: string; grade?: number; minWrong?: number };
@@ -329,12 +349,18 @@ async function weakGroups(db: DB, userId: string): Promise<Set<KnowledgeGroup>> 
 }
 
 /** Bắt đầu phiên ôn: chọn câu theo thứ tự ưu tiên (lib/smart-review.ts buildQueue), trả câu hỏi không kèm đáp án. */
-export async function startSession(db: DB, userId: string, size: number | "all", filters: ReviewFilters, now = new Date(), only?: string) {
-  const [rows, weak] = await Promise.all([loadItems(db, userId), weakGroups(db, userId)]);
+export async function startSession(db: DB, userId: string, size: number | "all", filters: ReviewFilters, now = new Date(), only?: string, uncounted = false) {
+  const [rows, weak, counted] = await Promise.all([
+    loadItems(db, userId),
+    weakGroups(db, userId),
+    // uncounted: mở từ chặng 2 trang Hành trình – chỉ lấy câu ôn đúng thì được tính thêm
+    uncounted ? db.selectDistinct({ id: reviewEvents.questionId }).from(reviewEvents).where(countedReview(userId)).then((x) => new Set(x.map((e) => e.id))) : null,
+  ]);
   const candidates = rows
     .map((r) => ({ r, tag: tagOf(r) }))
     // only: "Tự làm lại" một câu cụ thể từ Kho câu sai (vẫn phải là câu cần ôn)
     .filter((x) => (only ? x.r.questionId === only : matches(x.r, x.tag, filters)))
+    .filter((x) => !counted || (!counted.has(x.r.questionId) && !(x.r.assistedUntil && x.r.assistedUntil.getTime() > now.getTime())))
     .map(({ r, tag }) => ({ questionId: r.questionId, stage: r.stage, nextReviewAt: r.nextReviewAt, masteredAt: r.masteredAt, wrongCount: r.wrongCount, lapseCount: r.lapseCount, topicWeak: weak.has(tag.group) }));
   const queue = buildQueue(candidates, now, size === "all" ? "all" : size);
   const payloads = await loadPayloads(db, queue.map((q) => q.questionId));
@@ -501,6 +527,7 @@ export async function submitAnswer(db: DB, userId: string, input: AnswerInput, n
       if (!ev) throw requestReused();
       // Hoạt động học thật (chuỗi ngày học, nhiệm vụ "Ôn câu sai" hôm nay) – chỉ ghi khi lượt ôn được tính
       await recordActivity(tx as unknown as DB, userId, "HSG", "review.answer", { resourceRef: q.id });
+      if (correct && !out.assisted) await markCleared(tx as unknown as DB, userId);
       return feedbackFrom(q, ev, { mastered: out.state.masteredAt !== null, reactivated: out.reactivated, duplicate: false });
     });
   }

@@ -16,7 +16,7 @@ export default async function JourneyPage() {
   const [d, jar] = await Promise.all([getJourneyData(getDb(), user.id), cookies()]);
   const journey = buildJourney({ ...d, grade: initialGrade(undefined, user.id, user.grade) });
   const percent = Object.fromEntries(d.skills.map((s) => [s.skill, s.current]));
-  const batch = Math.min(REVIEW_BATCH, d.reviewableNow);
+  const batch = Math.min(REVIEW_BATCH, d.dueToday);
   return (
     <>
       <JourneyMap journey={journey} streakDays={d.streakDays} />
@@ -29,7 +29,7 @@ export default async function JourneyPage() {
             <div className="flex items-center justify-between gap-3 rounded-3xl bg-white px-5 py-4 shadow-sm" data-testid="journey-review">
               <div className="flex min-w-0 flex-col">
                 <h3 className="font-headline text-lg font-semibold">Ôn {batch} câu sai</h3>
-                <p className="text-[15px] text-ink-muted">Mỗi ngày một ít là đủ. Hôm nay có {d.reviewableNow} câu cần ôn.</p>
+                <p className="text-[15px] text-ink-muted">Mỗi ngày một ít là đủ. Hôm nay có {d.dueToday} câu cần ôn.</p>
               </div>
               <Link href={`/student/review/session?n=${REVIEW_BATCH}`} className="inline-flex min-h-11 shrink-0 items-center rounded-2xl border-2 border-ngoc-dam px-4 text-[15px] font-bold text-ngoc-dam">Ôn ngay</Link>
             </div>

@@ -1,9 +1,9 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { BookOpen, Headphones, LayoutGrid, Languages, PenLine, Volume2, type LucideIcon } from "lucide-react";
 import type { PlacementSkill } from "@/lib/placement";
-import { GRADE_COOKIE, gradeCookieValue, JOURNEY_GRADES, JOURNEY_SKILLS, skillHref, type JourneyGrade } from "@/lib/journey";
+import { GRADE_COOKIE, gradeCookieValue, initialGrade, JOURNEY_GRADES, JOURNEY_SKILLS, skillHref, type JourneyGrade } from "@/lib/journey";
 
 /** Màu từng kĩ năng theo màu dạng bài ở trang Ôn luyện (lib/exam-category); chữ trắng tương phản ≥ 4,5:1. */
 const LOOK: Record<PlacementSkill, { name: string; Icon: LucideIcon; bg: string; ink: string }> = {
@@ -22,6 +22,12 @@ function rememberGrade(userId: string, grade: JourneyGrade) {
 /** Chọn lớp rồi vào đúng bài luyện của lớp đó. Đổi lớp không đổi phần trăm: đó là năng lực chung của em. */
 export function SkillPicker({ userId, grade: first, percent }: { userId: string; grade: JourneyGrade; percent: Partial<Record<PlacementSkill, number>> }) {
   const [grade, setGrade] = useState(first);
+  // Bấm Quay lại: trình duyệt dùng lại trang đã tải nên `first` có thể cũ hơn lựa chọn vừa nhớ
+  useEffect(() => {
+    const saved = document.cookie.split("; ").find((c) => c.startsWith(`${GRADE_COOKIE}=`))?.slice(GRADE_COOKIE.length + 1);
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- đọc một lần sau khi trang đã hydrate
+    setGrade(initialGrade(saved, userId, first));
+  }, [userId, first]);
   function pick(g: JourneyGrade) {
     setGrade(g);
     rememberGrade(userId, g);

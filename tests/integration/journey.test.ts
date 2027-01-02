@@ -74,5 +74,25 @@ describe("Số liệu trang Hành trình", () => {
     await event(qs[2].id, false, false);
     expect(await data()).toMatchObject({ reviewed: 1, unreviewed: 2 });
     expect(await data(other)).toMatchObject({ reviewed: 0, unreviewed: 0, examsSubmitted: 0 });
+
+    // Phiên ôn mở từ chặng 2 chỉ gồm câu chưa tính và chưa bị coi là "vừa xem lời giải"
+    const review = await import("@/server/services/review.service");
+    await db.execute(sql`update mistake_entries set assisted_until = now() + interval '1 hour' where user_id = ${me} and question_id = ${qs[1].id}`);
+    expect((await data()).reviewableNow).toBe(1);
+    const session = async (fromJourney: boolean) => (await review.startSession(db, me, 10, {}, new Date(), undefined, fromJourney)).questions.map((q) => q.questionId);
+    expect(await session(true)).toEqual([qs[2].id]);
+    expect(await session(false)).toHaveLength(3);
+
+    // Ôn đúng nốt hai câu còn lại: chặng 2 xong hẳn, làm sai thêm không mở lại
+    await db.execute(sql`update mistake_entries set assisted_until = null where user_id = ${me}`);
+    for (const q of qs.slice(1)) {
+      expect((await data()).reviewCleared).toBe(false);
+      const [src] = await rows<{ i: number }>(sql`select (answer->>'correctIndex')::int i from exam_questions where id = ${q.id}`);
+      await review.submitAnswer(db, me, { questionId: q.id, given: src.i, requestId: randomUUID(), mode: "REVIEW" });
+    }
+    expect(await data()).toMatchObject({ reviewed: 3, unreviewed: 0, reviewCleared: true });
+    const [more] = await rows<{ id: string }>(sql`select q.id from exam_questions q join exam_sets s on s.id = q.exam_set_id where s.code = ${CODE} and q.type = 'MCQ' order by q.position offset 5 limit 1`);
+    await db.execute(sql`insert into mistake_entries (user_id, question_id, wrong_count, synced_wrong_count) values (${me}, ${more.id}, 1, 1)`);
+    expect(await data()).toMatchObject({ unreviewed: 1, reviewCleared: true });
   });
 });

@@ -12,12 +12,13 @@ describe("Hành trình bốn chặng", () => {
   });
 
   it("chặng 2: đủ 30 câu ôn đúng; có ít hơn 30 câu sai thì ôn hết là xong", () => {
-    expect(at({ placementDone: true, reviewed: 29, unreviewed: 50, reviewableNow: 50 })).toMatchObject({ at: 1, task: { title: "Ôn 10 câu sai", text: expect.stringContaining("thêm 1 câu"), href: "/student/review/session?n=10" } });
+    expect(at({ placementDone: true, reviewed: 29, unreviewed: 50, reviewableNow: 50 })).toMatchObject({ at: 1, task: { title: "Ôn 10 câu sai", text: expect.stringContaining("thêm 1 câu"), href: "/student/review/session?n=10&tu=hanh-trinh" } });
     expect(at({ reviewed: 30, unreviewed: 50 }).stages[1].done).toBe(true);
     const few = at({ placementDone: true, reviewed: 8, unreviewed: 4, reviewableNow: 4 });
-    expect(few.stages[1]).toMatchObject({ done: false, state: "8/12 câu", rule: "Ôn đúng cả 12 câu đã làm sai" });
+    expect(few.stages[1]).toMatchObject({ done: false, state: "8/12 câu", rule: "Ôn đúng 12 câu đã làm sai" });
     expect(few.task.title).toBe("Ôn 4 câu sai");
     expect(at({ reviewed: 12, unreviewed: 0 }).stages[1].done).toBe(true);
+    expect(at({ reviewed: 12, unreviewed: 5, reviewCleared: true }).stages[1].done).toBe(true); // đã xong thì làm sai thêm không tụt chặng
   });
 
   it("chặng 2 chưa có gì để ôn: dẫn tới làm đề, không dẫn vào trang trống; thi không sai câu nào là xong", () => {

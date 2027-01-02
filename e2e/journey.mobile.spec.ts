@@ -23,6 +23,12 @@ test("Hành trình: bốn chặng, nút việc nên làm trước, chọn lớp 
   await expect(grades.getByRole("button", { name: "Lớp 9" })).toHaveAttribute("aria-pressed", "true");
   await page.getByTestId("skill-GRAMMAR").click();
   await expect(page).toHaveURL(/\/student\/grammar\?grade=9$/);
+  await page.goBack();
+  await grades.getByRole("button", { name: "Lớp 7" }).click();
+  await page.getByTestId("skill-GRAMMAR").click();
+  await expect(page).toHaveURL(/grade=7$/);
+  await page.goBack();
+  await expect(grades.getByRole("button", { name: "Lớp 7" })).toHaveAttribute("aria-pressed", "true");
 });
 
 const ME = `(select id from users where email = '${ACCOUNTS.student2}')`;

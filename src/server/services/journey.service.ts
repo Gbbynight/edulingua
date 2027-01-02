@@ -11,7 +11,7 @@ import { activityDays } from "./activity.service";
 import { PRACTICE_KIND } from "./exam-practice.service";
 import { recentEvidence } from "./path.service";
 import { latestProfile } from "./placement.service";
-import { eligibleSql, reviewSummaryForRequest } from "./review.service";
+import { countedReview, eligibleSql, REVIEW_CLEARED_KIND, reviewSummaryForRequest, uncountedMistake } from "./review.service";
 
 /** Hoạt động đã nộp bài → kĩ năng đã luyện. */
 const KIND_SKILL: Record<string, PlacementSkill> = {
@@ -51,20 +51,20 @@ export async function practisedSkills(db: DB, userId: string): Promise<Placement
   return [...new Set([...kinds.map((k) => KIND_SKILL[k.kind]), ...taught.flatMap((t) => lessonSkillToPlacement(t.skill) ?? []), ...sets])];
 }
 
-/** Câu sai đã ôn đúng (không tính lượt vừa xem đáp án) và câu trong kho chưa ôn đúng lần nào (kể cả câu tạm ẩn vì đang thi dở). */
-async function reviewProgress(db: DB, userId: string) {
-  const right = and(eq(reviewEvents.userId, userId), eq(reviewEvents.mode, "REVIEW"), eq(reviewEvents.correct, true), eq(reviewEvents.assisted, false));
+/** Câu sai đã ôn đúng, câu chưa ôn đúng lần nào (kể cả câu tạm ẩn vì đang thi dở) và trong đó câu ôn được ngay để tính thêm. */
+async function reviewProgress(db: DB, userId: string, now: Date) {
   const cols = { userId: mistakeEntries.userId, type: examQuestions.type, setStatus: examSets.status, setId: examSets.id, enrolledAt: mistakeEntries.reviewEnrolledAt, resolved: mistakeEntries.resolved };
-  const [[a], [b]] = await Promise.all([
-    db.select({ n: sql<number>`count(distinct ${reviewEvents.questionId})::int` }).from(reviewEvents).where(right),
+  const [[a], [b], cleared] = await Promise.all([
+    db.select({ n: sql<number>`count(distinct ${reviewEvents.questionId})::int` }).from(reviewEvents).where(countedReview(userId)),
     db
-      .select({ n: sql<number>`count(*)::int` })
+      .select({ n: sql<number>`count(*)::int`, ready: sql<number>`count(*) filter (where (${eligibleSql(cols)}) and (${mistakeEntries.assistedUntil} is null or ${mistakeEntries.assistedUntil} <= ${now}))::int` })
       .from(mistakeEntries)
       .innerJoin(examQuestions, eq(examQuestions.id, mistakeEntries.questionId))
       .innerJoin(examSets, eq(examSets.id, examQuestions.examSetId))
-      .where(and(eq(mistakeEntries.userId, userId), or(eligibleSql(cols), eligibleSql(cols, true)), sql`not exists (select 1 from ${reviewEvents} where ${right} and ${reviewEvents.questionId} = ${mistakeEntries.questionId})`)),
+      .where(and(eq(mistakeEntries.userId, userId), or(eligibleSql(cols), eligibleSql(cols, true)), uncountedMistake(userId))),
+    db.select({ id: learningActivities.id }).from(learningActivities).where(and(eq(learningActivities.userId, userId), eq(learningActivities.kind, REVIEW_CLEARED_KIND))).limit(1),
   ]);
-  return { reviewed: a.n, unreviewed: b.n };
+  return { reviewed: a.n, unreviewed: b.n, reviewableNow: b.ready, reviewCleared: cleared.length > 0 };
 }
 
 export async function getJourneyData(db: DB, userId: string, now = new Date()) {
@@ -72,7 +72,7 @@ export async function getJourneyData(db: DB, userId: string, now = new Date()) {
     latestProfile(db, userId),
     recentEvidence(db, userId, new Date(now.getTime() - 30 * 86_400_000)),
     practisedSkills(db, userId),
-    reviewProgress(db, userId),
+    reviewProgress(db, userId, now),
     // Đề nộp trắng (hết giờ mà chưa trả lời câu nào) không tính là đã thi
     db.select({ n: sql<number>`count(*)::int` }).from(examAttempts).where(and(eq(examAttempts.userId, userId), eq(examAttempts.status, "SUBMITTED"), isNotNull(examAttempts.submittedAt), sql`exists (select 1 from jsonb_each_text(${examAttempts.answers}) e where coalesce(e.value, '') <> '')`)),
     activityDays(db, userId),
@@ -81,7 +81,8 @@ export async function getJourneyData(db: DB, userId: string, now = new Date()) {
   return {
     placementDone: Boolean(prof),
     ...progress,
-    reviewableNow: review.toReview,
+    /** Câu cần ôn hôm nay theo Smart Review, gồm cả câu đến hạn ôn lại. */
+    dueToday: review.toReview,
     practised,
     examsSubmitted: exams.n,
     streakDays: computeStreak(days, localDate(now)),

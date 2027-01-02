@@ -4,7 +4,7 @@
  * Xong chặng khi:
  *  1. Kiểm tra đầu vào: đã nộp bài đầu vào.
  *  2. Ôn câu sai: ôn đúng 30 câu đã làm sai trong Smart Review (lượt vừa xem đáp án không tính).
- *     Chưa có đủ 30 câu sai thì ôn đúng hết số câu đang có. Đã thi mà không sai câu nào cũng là xong.
+ *     Chưa có đủ 30 câu sai thì ôn đúng hết số câu đang có; đã xong thì không mở lại khi làm sai thêm. Đã thi mà không sai câu nào cũng là xong.
  *  3. Luyện kĩ năng: mỗi kĩ năng ít nhất một bài.
  *  4. Thi thử: nộp ít nhất một đề có làm bài.
  * Không chặng nào bị khóa: em làm theo thứ tự nào cũng được tính, kết quả có từ trước cũng được tính.
@@ -49,7 +49,9 @@ export type JourneyInput = {
   reviewed: number;
   /** Số câu sai trong kho chưa ôn đúng lần nào. */
   unreviewed: number;
-  /** Số câu ôn được ngay hôm nay. */
+  /** Đã từng ôn đúng hết kho câu sai: chặng 2 xong hẳn, làm sai thêm cũng không mở lại. */
+  reviewCleared?: boolean;
+  /** Số câu ôn ngay được và ôn đúng thì tính thêm. */
   reviewableNow: number;
   practised: PlacementSkill[];
   examsSubmitted: number;
@@ -60,7 +62,7 @@ export type JourneyStage = { n: 1 | 2 | 3 | 4; name: string; rule: string; state
 export type JourneyTask = { title: string; text: string; cta: string; href: string };
 export type Journey = { stages: JourneyStage[]; doneCount: number; /** 0–3: chặng đang học; 4: đã lên đỉnh. */ at: number; task: JourneyTask };
 
-const reviewSession = `/student/review/session?n=${REVIEW_BATCH}`;
+const reviewSession = `/student/review/session?n=${REVIEW_BATCH}&tu=hanh-trinh`;
 const joinVi = (xs: string[]) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} và ${xs.at(-1)}`);
 
 export function buildJourney(i: JourneyInput): Journey {
@@ -69,7 +71,7 @@ export function buildJourney(i: JourneyInput): Journey {
   const practised = JOURNEY_SKILLS.length - missing.length;
   const examHref = `/student/hsg?grade=${i.grade}&type=BO_DE`;
   const noMistakes = goal === 0;
-  const done = [i.placementDone, noMistakes ? i.examsSubmitted > 0 : i.reviewed >= goal, missing.length === 0, i.examsSubmitted > 0];
+  const done = [i.placementDone, i.reviewCleared || (noMistakes ? i.examsSubmitted > 0 : i.reviewed >= goal), missing.length === 0, i.examsSubmitted > 0];
   const firstOpen = done.indexOf(false);
   const at = firstOpen < 0 ? 4 : firstOpen;
 
@@ -77,7 +79,7 @@ export function buildJourney(i: JourneyInput): Journey {
   const skillTo = missing.length ? skillHref(missing[0], i.grade) : "/student/practice";
   const defs: Omit<JourneyStage, "done" | "current" | "n">[] = [
     { name: "Kiểm tra đầu vào", rule: "Làm xong bài đầu vào", state: "Khoảng 20 phút", href: "/student/placement" },
-    { name: "Ôn câu sai", rule: noMistakes || goal === REVIEW_GOAL ? `Ôn đúng ${REVIEW_GOAL} câu đã làm sai` : `Ôn đúng cả ${goal} câu đã làm sai`, state: noMistakes ? "Chưa có câu sai nào" : `${i.reviewed}/${goal} câu`, href: reviewHref },
+    { name: "Ôn câu sai", rule: noMistakes || goal === REVIEW_GOAL ? `Ôn đúng ${REVIEW_GOAL} câu đã làm sai` : `Ôn đúng ${goal} câu đã làm sai`, state: noMistakes ? "Chưa có câu sai nào" : `${i.reviewed}/${goal} câu`, href: reviewHref },
     { name: "Luyện kĩ năng", rule: "Luyện mỗi kĩ năng ít nhất một bài", state: `${practised}/${JOURNEY_SKILLS.length} kĩ năng`, href: skillTo },
     { name: "Thi thử", rule: "Nộp một đề thi thử", state: "Chưa nộp đề nào", href: examHref },
   ];
@@ -89,8 +91,8 @@ export function buildJourney(i: JourneyInput): Journey {
       noMistakes
         ? { title: "Làm một đề để bắt đầu", text: "Em chưa có câu sai nào để ôn. Câu làm sai trong đề sẽ tự vào kho.", cta: "Chọn đề", href: examHref }
         : i.reviewableNow === 0
-          ? { title: "Ôn câu đã làm sai", text: "Hôm nay chưa có câu ôn được ngay. Em xem lịch ôn nhé.", cta: "Xem lịch ôn", href: reviewHref }
-          : { title: `Ôn ${Math.min(REVIEW_BATCH, i.reviewableNow)} câu sai`, text: `Mỗi ngày một ít. Ôn đúng thêm ${goal - i.reviewed} câu là xong chặng 2.`, cta: "Vào chặng 2", href: reviewHref },
+          ? { title: "Ôn câu đã làm sai", text: "Câu vừa xem lời giải thì hôm sau ôn lại mới được tính. Em quay lại sau nhé.", cta: "Xem lịch ôn", href: reviewHref }
+          : { title: `Ôn ${Math.min(REVIEW_BATCH, i.reviewableNow)} câu sai`, text: `Ôn đúng thêm ${goal - i.reviewed} câu là xong chặng 2. Câu vừa xem lời giải thì hôm sau ôn mới tính.`, cta: "Vào chặng 2", href: reviewHref },
     () => ({ title: `Luyện một bài ${PLACEMENT_SKILL_VI[missing[0]]}`, text: `Còn ${missing.length > 3 ? `${missing.length} kĩ năng` : joinVi(missing.map((s) => PLACEMENT_SKILL_VI[s]))} nữa là xong chặng 3.`, cta: practised ? "Tiếp tục chặng 3" : "Vào chặng 3", href: skillTo }),
     () => ({ title: "Thi thử một đề", text: "Nộp bài là em lên tới đỉnh Mẫu Sơn.", cta: "Vào chặng 4", href: examHref }),
     () => ({ title: "Em đã lên tới đỉnh!", text: "Giỏi lắm. Em thử sức với một đề mới nhé.", cta: "Chọn đề mới", href: examHref }),
