@@ -81,6 +81,12 @@ for (const role of ["student", "teacher", "admin"] as const) {
       const key = url.split("#")[0];
       if (seen.has(key) || SKIP.some((r) => r.test(key))) continue;
       seen.add(key);
+      // File mẫu tải về: không mở thành trang được, chỉ cần tải được
+      if (/\.docx$/.test(key)) {
+        const file = await page.request.get(key);
+        if (!file.ok()) broken.push(`${key} → ${file.status()}`);
+        continue;
+      }
       const res = await page.goto(key, { waitUntil: "domcontentloaded" });
       const status = res?.status() ?? 0;
       await page.waitForLoadState("load").catch(() => undefined);
