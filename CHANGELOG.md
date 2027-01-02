@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## [0.44.0] – 02/01/2027 – Ngữ pháp – there is, make/keep/find, where/when/why và luyện mệnh đề quan hệ
+- Lớp 6, chuyên đề mới: There is, there are. Phân biệt “ở đâu có gì” với “ai có gì”, chọn is hay are, câu hỏi và phủ định.
+- Lớp 8, chuyên đề mới: Make, keep, find + tân ngữ + tính từ; make + tân ngữ + động từ.
+- Lớp 9, chuyên đề mới: Where, when, why, which thay cả ý phía trước, those who.
+- Lớp 9, ba bài mệnh đề quan hệ: thêm hai câu hỏi chọn từ nối, khung xem khi nào bỏ được từ nối, dấu phẩy làm đổi nghĩa, luyện trộn và nối hai câu thành một.
+
 ## [0.43.1] – 02/01/2027 – Trang Luyện nhiều màu, có tranh minh họa
 - Trang Luyện có tranh ba bạn học nhóm ở đầu trang; mỗi phần luyện là một thẻ màu riêng, cả thẻ là vùng bấm.
 - Chia hai nhóm cho dễ tìm: “Bài của thầy cô và ôn thi”, “Luyện từng phần”. Đủ mười mục, giữ nguyên tên, mô tả, số liệu và đường dẫn.
