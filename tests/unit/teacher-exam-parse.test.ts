@@ -252,9 +252,48 @@ describe("Không ghép sai đáp án trong im lặng", () => {
     expect(r.content.notes.join()).toMatch(/câu 6 đến 10/);
   });
 
+  it("“1 TIẾT” không phải đề số 1; bảng mã đề xếp cạnh nhau; tên đề kèm môn hoặc kèm luôn đáp án", () => {
+    const two: WBlock = { table: [["Câu", "Đề 1", "Đề 2"], ["1", "A", "D"], ["2", "B", "C"], ["3", "C", "B"], ["4", "D", "A"]] };
+    expect(letters(build([doc("EXAM", ["ĐỀ KIỂM TRA 1 TIẾT", "ĐỀ 2", ...mcq(1, 4)]), doc("ANSWER", [two])]).qs)).toBe("D C B A");
+    expect(build([doc("EXAM", ["ĐỀ KIỂM TRA 1 TIẾT LỚP 8", ...mcq(1, 4)]), doc("ANSWER", [two])]).report.missing).toBe(4);
+    const side: WBlock = { table: [["Câu", "101", "102", "Câu", "101", "102"], ["1", "A", "D", "3", "C", "B"], ["2", "B", "C", "4", "D", "A"]] };
+    expect(letters(build([doc("EXAM", ["MÃ ĐỀ 102", ...mcq(1, 4)]), doc("ANSWER", [side])]).qs)).toBe("D C B A");
+    for (const key of [["MÃ ĐỀ 101 - MÔN TIẾNG ANH", "1. A 2. B 3. C", "MÃ ĐỀ 102 - MÔN TIẾNG ANH", "1. D 2. B 3. A"], ["Đề 101: 1A 2B 3C", "Đề 102: 1D 2B 3A"]])
+      expect(letters(build([doc("EXAM", ["MÃ ĐỀ 102", ...mcq(1, 3)]), doc("ANSWER", key)]).qs)).toBe("D B A");
+  });
+
+  it("nhiều cách ghi tiêu đề phần đáp án ở cuối đề", () => {
+    for (const h of ["ĐÁP ÁN", "ĐÁP ÁN UNIT 3", "ĐÁP ÁN - UNIT 3", "ANSWER KEY UNIT 3", "ĐÁP ÁN TIẾNG ANH 8", "ĐÁP ÁN KIỂM TRA 15 PHÚT", "B. ĐÁP ÁN", "Đáp án bài tập", "KEY"]) {
+      const { qs } = build([doc("EXAM", ["Part 1. Choose the best answer.", ...mcq(1, 3), h, "1. A", "2. B", "3. C"])]);
+      expect([qs.length, letters(qs)], h).toEqual([3, "A B C"]);
+    }
+  });
+
+  it("đề chia mục, mỗi mục đều có Part 1: so mục với mục", () => {
+    const exam = (names: string[]) => doc("EXAM", names.flatMap((n, i) => [`SECTION ${n}`, "Part 1. Choose the best answer.", ...mcq(1, 2, `w${i}`)]));
+    const key = ["SECTION I", "1. A 2. A", "SECTION II", "1. B 2. B", "SECTION III", "1. C 2. C"];
+    expect(letters(build([exam(["I. PHONETICS", "II. GRAMMAR", "III. READING"]), doc("ANSWER", key)]).qs)).toBe("A A B B C C");
+    expect(letters(build([exam(["II. GRAMMAR", "III. READING"]), doc("ANSWER", key)]).qs)).toBe("B B C C");
+    expect(letters(build([exam(["I. PHONETICS", "II. GRAMMAR"]), doc("ANSWER", ["SECTION II. GRAMMAR", "Part 1", "1. B 2. B"])]).qs)).toBe("  B B");
+  });
+
+  it("lời dẫn “Chọn A, B, C hoặc D…” không phải đáp án; chữ “C.” trong phương án không phải phương án C", () => {
+    const a = build([doc("EXAM", ["Chọn đáp án đúng.", ...mcq(1, 2), "Chọn đáp án A, B, C hoặc D đúng nhất để điền vào chỗ trống.", ...mcq(3, 3)])]);
+    expect([letters(a.qs), a.content.groups.length]).toEqual(["  ", 2]);
+    const { qs } = build([doc("EXAM", ["Part 1. Choose the best answer.", "1. Oranges give us ______.", "A. vitamin C.\tB. vitamin D.", "C. vitamin A.\tD. vitamin B.", "2. Where is it?", "A. In Washington D. C. near the river", "B. In Paris", "C. In Rome", "D. In Hanoi"])]);
+    expect(qs.map((q) => q.options)).toEqual([["vitamin C.", "vitamin D.", "vitamin A.", "vitamin B."], ["In Washington D. C. near the river", "In Paris", "In Rome", "In Hanoi"]]);
+  });
+
+  it("lời giải ghi “Câu 2 (TH)” rồi “Đáp án: C” ở dòng dưới; “1a 2b 3c”", () => {
+    expect(letters(build([doc("EXAM", mcq(1, 3)), doc("ANSWER", ["Câu 1: B", "Câu 2 (TH)", "Đáp án: C", "Câu 3. Chọn D"])]).qs)).toBe("B C D");
+    expect(letters(build([doc("EXAM", mcq(1, 3)), doc("ANSWER", ["1a 2b 3c"])]).qs)).toBe("A B C");
+  });
+
   it("bảng hai cột, mỗi ô một câu; bài đọc rất dài; quá nhiều phần", () => {
     const cell = (n: number) => `${n}. She ______ it ${n}.\nA. go\nB. goes\nC. going\nD. gone`;
     expect(build([doc("EXAM", ["Part 1. Choose the best answer.", { table: [[cell(1), cell(3)], [cell(2), cell(4)]] }])]).qs.map((q) => [q.number, q.options.length])).toEqual([["1", 4], ["2", 4], ["3", 4], ["4", 4]]);
+    const rows = build([doc("EXAM", ["Part 1. Choose the best answer.", { table: [["1. She ______ home.", "2. They ______ here."], ["A. go", "A. is"], ["B. goes", "B. are"], ["C. going", "C. be"], ["D. gone", "D. was"]] }])]);
+    expect(rows.qs.map((q) => q.options)).toEqual([["go", "goes", "going", "gone"], ["is", "are", "be", "was"]]);
     const long = build([doc("EXAM", ["Part 1. Read the passage and choose the correct answer.", { table: [["start " + "word ".repeat(9000) + "finish", "Notes"], ["x", "y"]] }, ...mcq(1, 3)])]);
     expect(long.qs).toHaveLength(3);
     expect(JSON.stringify(long.content.groups[0].passage)).toMatch(/start .*finish/);

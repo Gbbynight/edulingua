@@ -182,6 +182,18 @@ describe("Đọc đề", () => {
     await expect(store.storage().get(gone)).rejects.toThrow();
   });
 
+  it("tải, đọc rồi xóa cùng một file Word hai lần vẫn được", async () => {
+    const { id } = await create();
+    const word = makeDocx([{ runs: ["Xem hình"], image: 1 }, ...EXAM], { images: [PNG] });
+    for (const count of [1, 2]) {
+      const up = await upload(T(), id, "de.docx", word);
+      const r = await svc.analyzeExam(db, T(), id, { version: (await svc.getExam(db, T(), id)).version });
+      expect(JSON.stringify(r.exam.content)).toContain(r.exam.files.find((f) => f.extracted)!.id);
+      await svc.removeFile(db, T(), id, up.file.id);
+      expect((await svc.getExam(db, T(), id)).files.at(-1)!.name).toBe(`Hình ${count} trong de.docx`);
+    }
+  });
+
   it("phần dán; chưa có file đề thì báo", async () => {
     const { id, version } = await create();
     expect(await status(svc.analyzeExam(db, T(), id, { version }))).toBe("422 NO_EXAM");

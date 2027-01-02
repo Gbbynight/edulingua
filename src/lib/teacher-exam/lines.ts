@@ -53,6 +53,15 @@ function tableLines(cells: Rich[][][], src: number): Line[] {
   if (cells.some((r) => r.some((c) => paras(c).filter((p) => starts(p.trim())).length >= 2))) return cells.flat().flatMap((c) => paras(c).map((r) => text(r)));
   // Mỗi ô một câu hỏi trọn vẹn, xếp hai cột: đọc từng ô; số tăng theo cột thì đọc hết cột trái rồi tới cột phải
   const own = (c: Rich) => /^(?:(?:question|câu)\s*)?\d{1,3}\s*[.:)/]/i.test(c.text.trim()) && starts(c) && !/^\D*\d{1,3}\s*[.:)/]?\s*(?:_{3,}|$)/.test(c.text.trim());
+  const option = (c: Rich) => OPTION_START.test(c.text.trim());
+  // Hàng trên là hai câu hỏi, các hàng dưới là phương án của từng câu: đọc hết cột này mới sang cột kia
+  if (flat.some((r) => r.filter(own).length >= 2) && flat.some((r) => r.some((c) => c.text.trim() && !own(c))) && flat.every((r) => r.every((c) => !c.text.trim() || own(c) || option(c))) && flat[0].some(own)) {
+    const starts = flat.flatMap((r, i) => (r.some(own) ? [i] : []));
+    return starts.flatMap((s, k) => {
+      const part = cells.slice(s, starts[k + 1] ?? cells.length);
+      return Array.from({ length: Math.max(...part.map((r) => r.length)) }, (_, c) => part.flatMap((r) => paras(r[c] ?? []).map((x) => text(x)))).flat();
+    });
+  }
   if (flat.some((r) => r.filter(own).length >= 2) && flat.every((r) => r.every((c) => !c.text.trim() || own(c)))) {
     const nums = (cs: Rich[]) => cs.filter((c) => c.text.trim()).map((c) => Number(/\d{1,3}/.exec(c.text)![0]));
     const rising = (ns: number[]) => ns.every((n, i) => !i || n > ns[i - 1]);

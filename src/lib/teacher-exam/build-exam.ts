@@ -1,6 +1,6 @@
 import { BLANK, fold, MARK, Rich, tidy, type Block } from "./blocks";
 import { answersFromCopy, inlineMarks, type CopyAnswer } from "./answers-copy";
-import { acceptedFrom, choiceOf, examCode, inlineAnswer, key, parseAnswers, pickCode, type AnswerEntry } from "./parse-answers";
+import { acceptedFrom, choiceOf, CODE_LINE, examCode, inlineAnswer, key, labelOf, numberOf, parseAnswers, pickCode, type AnswerEntry } from "./parse-answers";
 import { ERROR_RE, parseExam, type RawExam, type RawGroup, type RawQuestion } from "./parse-exam";
 import { examContentSchema, MAX_QUESTIONS, round, type ExamContent, type ExamMeta, type FileRole, type Group, type OriginalDoc, type Passage, type Question } from "./model";
 import { roleByName } from "./uploads";
@@ -64,10 +64,11 @@ const MAX_GROUPS = 80;
 /** Đề đang đăng là đề số mấy / mã đề nào (để lấy đúng cột đáp án). */
 function codeOf(raw: RawExam, fileName: string, test: number): string | null {
   if (raw.tests.length) return examCode(raw.tests[Math.min(test, raw.tests.length - 1)]);
-  const ma = raw.header.find((h) => /\bma\s*de\b/.test(fold(h)) && examCode(h));
-  for (const h of [...(ma ? [ma] : []), ...raw.header, fileName.replace(/\.\w+$/, "").replace(/[_-]+/g, " ")]) {
-    const c = examCode(h);
-    if (c) return c;
+  // Ưu tiên dòng ghi rõ mã đề, rồi dòng chỉ có tên đề; cùng mức mà ghi hai số khác nhau thì coi như không biết
+  const tiers = [raw.header.filter((h) => /\bma\s*de\b/.test(fold(h))), raw.header.filter((h) => CODE_LINE.test(h)), raw.header, [fileName.replace(/\.\w+$/, "").replace(/[_-]+/g, " ")]];
+  for (const t of tiers) {
+    const codes = [...new Set(t.flatMap((h) => examCode(h) ?? []))];
+    if (codes.length) return codes.length === 1 ? codes[0] : null;
   }
   return null;
 }
@@ -201,16 +202,20 @@ function apply(q: RawQuestion, e: { value: string; explanation: string }, to: Fo
 }
 const name = (c: number[]) => c.map((i) => String.fromCharCode(65 + i)).join(", ");
 
-/** Chuỗi câu đánh số liên tục; đề đánh số lại từ 1 ở mỗi phần thì có nhiều chuỗi. */
-type Run<T> = { items: T[]; heading: string };
+/** Chuỗi câu đánh số liên tục; đề đánh số lại từ 1 ở mỗi phần thì có nhiều chuỗi. `paths`: các tiêu đề bao ngoài. */
+type Run<T> = { items: T[]; paths: string[][] };
 function examRuns(exam: RawExam): Run<RawQuestion>[] {
   const runs: Run<RawQuestion>[] = [];
   for (const g of exam.groups) {
     g.questions.forEach((q, i) => {
       const r = runs[runs.length - 1];
       const top = r ? Math.max(...r.items.map((x) => x.number)) : 0;
-      if (!r || (i === 0 && q.number <= top) || (q.number === 1 && r.items.some((x) => x.number === 1))) runs.push({ items: [q], heading: `${g.section} ${g.title}` });
-      else r.items.push(q);
+      const path = [g.section, g.title];
+      if (!r || (i === 0 && q.number <= top) || (q.number === 1 && r.items.some((x) => x.number === 1))) runs.push({ items: [q], paths: [path] });
+      else {
+        r.items.push(q);
+        if (!i) r.paths.push(path);
+      }
     });
   }
   return runs;
@@ -220,14 +225,45 @@ function entryRuns(entries: readonly AnswerEntry[], byHeading: boolean): Run<Ans
   for (const e of entries) {
     const r = runs[runs.length - 1];
     const last = r?.items[r.items.length - 1];
-    if (!last || e.number < last.number || (byHeading && e.headingIndex !== last.headingIndex)) runs.push({ items: [e], heading: e.heading });
+    if (!last || e.number < last.number || (byHeading && e.headingIndex !== last.headingIndex)) runs.push({ items: [e], paths: [e.path] });
     else r.items.push(e);
   }
   return runs;
 }
-const ROMAN: Record<string, string> = { i: "1", ii: "2", iii: "3", iv: "4", v: "5", vi: "6", vii: "7", viii: "8", ix: "9", x: "10" };
-const labelKey = (h: string) => (fold(h).match(/(?:section|phan|part|bai|exercise|task)\s*\.?\s*([ivx]+|\d+|[a-h])\b|^\s*([ivx]+)\s*[.:)/-]/g) ?? []).map((x) => x.replace(/[^a-z\d]+/g, " ").trim().split(" ").pop()!).map((x) => ROMAN[x] ?? (/^[a-h]$/.test(x) ? String(x.charCodeAt(0) - 96) : x)).join(".");
-const sameLabel = (exam: string, answer: string) => exam === answer || exam.endsWith(`.${answer}`);
+
+/** Tiêu đề trong đáp án có chỉ đúng phần này của đề không? So mục với mục, phần với phần; null = không đủ thông tin. */
+function samePlace(exam: readonly string[], answer: readonly string[]): boolean | null {
+  const E = exam.flatMap((h) => labelOf(h) ?? []), A = answer.flatMap((h) => labelOf(h) ?? []);
+  if (!E.length || !A.length) return null;
+  let compared = 0;
+  for (const [i, a] of A.entries()) {
+    let at = E.findIndex((e) => e.word === a.word);
+    if (at < 0) at = A.length === E.length ? i : A.length === 1 && E.length > 1 ? (/^(?:section|phan|roman)$/.test(a.word) ? 0 : E.length - 1) : -1;
+    if (at < 0) continue;
+    compared++;
+    if (E[at].n !== a.n) return false;
+  }
+  return compared ? true : null;
+}
+const fits = (r: Run<RawQuestion>, a: Run<AnswerEntry>) => {
+  const all = r.paths.map((p) => samePlace(p, a.paths[0]));
+  return all.includes(true) ? true : all.every((x) => x === null) ? null : false;
+};
+
+/** Ghép theo tên phần: chỉ nhận khi hai bên chỉ đúng vào nhau, không thì bỏ trống. */
+function pairByLabel(eRuns: Run<RawQuestion>[], aRuns: Run<AnswerEntry>[]): [Run<RawQuestion>, AnswerEntry[]][] {
+  const hits = eRuns.map((r) => aRuns.flatMap((a, i) => (fits(r, a) ? [i] : [])));
+  return eRuns.flatMap((r, k): [Run<RawQuestion>, AnswerEntry[]][] => {
+    const mine = hits[k];
+    const rivals = hits.flatMap((h, i) => (h.some((x) => mine.includes(x)) ? [i] : []));
+    if (!mine.length || rivals.some((i) => hits[i].join() !== mine.join())) return [];
+    if (rivals.length === 1) {
+      const items = mine.flatMap((i) => aRuns[i].items);
+      return new Set(items.map((e) => e.number)).size === items.length ? [[r, items]] : [];
+    }
+    return rivals.length === mine.length ? [[r, aRuns[mine[rivals.indexOf(k)]].items]] : [];
+  });
+}
 
 function matchEntries(exam: RawExam, entries: AnswerEntry[], give: (q: RawQuestion, e: AnswerEntry) => void, tell: (q: RawQuestion, note: string) => void, notes: string[]) {
   const eRuns = examRuns(exam);
@@ -238,22 +274,10 @@ function matchEntries(exam: RawExam, entries: AnswerEntry[], give: (q: RawQuesti
     const byHead = entryRuns(entries, true);
     const aRuns = byReset.length === eRuns.length ? byReset : byHead.length === eRuns.length ? byHead : null;
     // Cùng số phần vẫn phải xem tên phần: đáp án có thể ghi Part B trước Part A, hoặc thiếu hẳn một phần
-    const agree = aRuns?.every((a, i) => {
-      const x = labelKey(eRuns[i].heading), y = labelKey(a.heading);
-      return !x || !y || sameLabel(x, y);
-    });
-    if (aRuns && agree) eRuns.forEach((r, i) => pairs.push([r, aRuns[i].items]));
+    if (aRuns?.every((a, i) => fits(eRuns[i], a) !== false)) eRuns.forEach((r, i) => pairs.push([r, aRuns[i].items]));
     else {
-      // Số phần không bằng nhau: chỉ ghép phần có tên trùng nhau, không đoán theo thứ tự
-      const free = new Set(byHead);
-      for (const r of eRuns) {
-        const k = labelKey(r.heading);
-        const hit = k ? [...free].filter((a) => labelKey(a.heading) && sameLabel(k, labelKey(a.heading))) : [];
-        if (hit.length === 1) {
-          free.delete(hit[0]);
-          pairs.push([r, hit[0].items]);
-        }
-      }
+      // Không đoán theo thứ tự: chỉ ghép phần có tên trùng nhau
+      pairs.push(...pairByLabel(eRuns, byHead));
       if (pairs.length < eRuns.length) notes.push(`Đề đánh số lại từ đầu ở mỗi phần (${eRuns.length} phần) nhưng tên hoặc số phần trong đáp án không khớp. Hệ thống chỉ ghép những phần chắc chắn; các câu còn lại để trống đáp án cho thầy cô chọn.`);
     }
   }
@@ -400,7 +424,7 @@ function attachScript(groups: Group[], blocks: readonly Block[], notes: string[]
   const head: string[] = [];
   for (const l of lines) {
     const m = /^(?:part|section|bài|track|phần)\s*\.?\s*(\d+|[IVX]+)\b\s*[.:\-–]?\s*(.*)$/i.exec(l);
-    if (m && l.length < 120) parts.push({ n: Number(ROMAN[m[1].toLowerCase()] ?? m[1]), lines: m[2] ? [m[2]] : [] });
+    if (m && l.length < 120) parts.push({ n: Number(numberOf(m[1].toLowerCase())), lines: m[2] ? [m[2]] : [] });
     else (parts[parts.length - 1]?.lines ?? head).push(l);
   }
   const join = (ls: string[]) => tidy(ls.join("\n")).slice(0, 30_000);
@@ -467,7 +491,7 @@ export function roleByContent(fileName: string, blocks: readonly Block[]): FileR
   const raw = parseExam(blocks);
   const qs = raw.groups.flatMap((g) => g.questions);
   const text = tidy(blocks.slice(0, 12).map((b) => (b.k === "p" ? Rich.fromRuns(b.runs).text : "")).join("\n"));
-  if (qs.some((q) => q.options.length >= 2)) return "EXAM";
+  if (qs.some((q) => q.options.length >= 2 || q.lines.some((l) => l.text.includes(BLANK)))) return "EXAM";
   const entries = parseAnswers(blocks);
   const letters = entries.filter((e) => /^[A-H]\b/.test(e.value)).length;
   if (/^\W*(?:đáp án|answer key|key)\b/i.test(text) || (letters >= 3 && letters >= entries.length * 0.4) || blocks.filter((b) => b.k === "p" && inlineAnswer(Rich.fromRuns(b.runs).text)).length >= Math.max(3, entries.length * 0.6)) return /hướng dẫn chấm/i.test(text) ? "GUIDE" : "ANSWER";

@@ -146,7 +146,10 @@ export function parseExam(blocks: readonly Block[], opts: { test?: number } = {}
   }
 
   const p = new Parser(exam, blocks);
-  for (let i = 0; i < lines.length; i++) if (p.feed(lines[i], lines[i + 1])) break;
+  for (let i = 0; i < lines.length; i++) {
+    const ahead = lines.slice(i + 1, i + 9).filter((l) => l.kind !== "text" || l.rich.text.trim());
+    if (p.feed(lines[i], ahead)) break;
+  }
   p.finish(lines[lines.length - 1]?.src ?? 0);
   return exam;
 }
@@ -163,6 +166,8 @@ class Parser {
   private explaining = false;
   /** Phương án C đứng cùng hàng với A (xếp theo cột), chờ B ở hàng sau. */
   private waiting: { q: RawQuestion; option: RawOption } | null = null;
+  /** Dòng ngay dưới dòng đang đọc. */
+  private below = "";
   private mode: "exam" | "script" = "exam";
 
   constructor(
@@ -177,7 +182,9 @@ class Parser {
   }
 
   /** Trả về true khi phần còn lại là đáp án (dừng đọc đề). */
-  feed(l: Line, next?: Line): boolean {
+  feed(l: Line, ahead: readonly Line[] = []): boolean {
+    const next = ahead[0];
+    this.below = next?.kind === "text" ? next.rich.text.trim() : "";
     if (l.kind !== "text") {
       if (this.mode === "script") this.pushScript(l.src);
       else this.object(l);
@@ -187,7 +194,7 @@ class Parser {
     const t = tidy(rich.text);
     if (!t) return false;
 
-    if (this.seenQuestion && isAnswerHeading(t)) {
+    if (this.seenQuestion && isAnswerHeading(t, this.listFollows(ahead))) {
       this.exam.answerBlocks.push(...this.blocks.slice(l.src));
       return true;
     }
@@ -271,6 +278,16 @@ class Parser {
     }
     this.continuation(rich, t, l, next);
     return false;
+  }
+
+  /** Trong vài dòng tới có danh sách đánh số lại từ đầu hoặc bảng đáp án. */
+  private listFollows(ahead: readonly Line[]): boolean {
+    const top = this.q?.number ?? this.exam.groups.at(-1)?.questions.at(-1)?.number ?? 0;
+    return ahead.slice(0, 3).some((l) => {
+      if (l.kind !== "text") return l.kind === "table" && Boolean(l.answers);
+      const m = QUESTION_RE.exec(l.rich.text.trim());
+      return m !== null && Number(m[1] ?? m[2]) <= top;
+    });
   }
 
   /** "A. reading", "D. Speaking" là phương án của câu đang đọc hay tên một mục lớn? */
@@ -370,6 +387,10 @@ class Parser {
     if (!hold) {
       const between = m && second ? rich.text.slice(m[0].length, m[0].length + second.index) : "";
       if (!m || !second || /\s\*?\(?B\s?[.)]/i.test(between)) return false;
+      const after = rich.text.slice(m[0].length + second.index + second[0].length);
+      // "vitamin C." hay "Washington D. C." nằm trong phương án A: hàng dưới phải là "B. … D. …" mới là xếp theo cột
+      const columns = /^\*?\(?B\s?[.)]/i.test(this.below) && (/\s\(?D\s?[.)]\s*\S/i.test(this.below) || /(?:\t| {2,})$/.test(`${between}${second[0][0]}`));
+      if (!columns || /\s\(?B\s?[.)]/i.test(after)) return false;
       const at = m[0].length + second.index;
       q.options.push(option(0, m[0].length, at));
       this.waiting = { q, option: option(at + 1, at + second[0].length, rich.length) };

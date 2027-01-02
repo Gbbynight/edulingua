@@ -429,9 +429,17 @@ export async function removeFile(db: DB, ownerId: string, examId: string, fileId
     const text = JSON.stringify(e.content);
     if (text.includes(f.id)) throw new ApiError(409, "IN_USE", f.role === "AUDIO" ? "File nghe này đang được dùng trong đề. Hãy bỏ chọn file nghe ở phần đó trước, đợi đề lưu xong rồi xóa." : "Hình này đang được dùng trong đề. Hãy bỏ hình ra khỏi câu hỏi trước, đợi đề lưu xong rồi xóa.");
     // Hình lấy từ file Word này: hình đề còn dùng thì giữ và cho hiện trong danh sách file, hình không dùng thì xóa theo
-    const taken = (await filesOf(t, examId)).filter((x) => x.extractedFrom === f.id);
+    const all = await filesOf(t, examId);
+    const taken = all.filter((x) => x.extractedFrom === f.id);
     const gone = [f, ...taken.filter((x) => !text.includes(x.id))];
-    for (const [i, x] of taken.filter((y) => text.includes(y.id)).entries()) await tx.update(teacherExamFiles).set({ extractedFrom: null, name: `Hình ${i + 1} trong ${f.name}`.slice(0, 250) }).where(eq(teacherExamFiles.id, x.id));
+    const names = new Set(all.map((x) => x.name));
+    for (const x of taken.filter((y) => text.includes(y.id))) {
+      let n = 1;
+      while (names.has(`Hình ${n} trong ${f.name}`.slice(0, 250))) n++;
+      const name = `Hình ${n} trong ${f.name}`.slice(0, 250);
+      names.add(name);
+      await tx.update(teacherExamFiles).set({ extractedFrom: null, name }).where(eq(teacherExamFiles.id, x.id));
+    }
     await tx.delete(teacherExamFiles).where(inArray(teacherExamFiles.id, gone.map((x) => x.id)));
     return gone.map((x) => x.storageKey);
   });
