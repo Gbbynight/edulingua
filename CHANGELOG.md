@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## [0.33.0] – 02/01/2027 – Mind map từ vựng thêm từ cùng gốc và cùng vần
+- Mind map **Từ cùng gốc** dày hơn: 102 từ mới vào các sơ đồ cũ (ví dụ "help" có thêm "helpfulness"), cùng 26 sơ đồ mới như "sun", "safe", "regular", "count".
+- Mind map **Cùng vần** thêm 28 sơ đồ.
+- Cả ba kiểu hiện có 379 sơ đồ, khoảng 2.400 từ. Kết quả học và lịch ôn cũ giữ nguyên.
+- Từ chưa có ở **Từ điển** được thêm vào, có phiên âm, nghĩa và câu ví dụ, chờ giáo viên duyệt.
+
 ## [0.32.0] – 02/01/2027 – Mind map từ vựng thêm 88 chủ đề, lọc mức dễ, vừa, khó
 - Mind map từ vựng thêm 88 sơ đồ chủ đề hay gặp trong đề thi: môi trường, sức khỏe, công nghệ, giáo dục, cảm xúc và đời sống. Cả ba kiểu hiện có 325 sơ đồ, khoảng 2.100 từ.
 - Danh sách sơ đồ có nút lọc **Dễ, Vừa, Khó**. Kết quả học và lịch ôn cũ giữ nguyên.
