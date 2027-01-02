@@ -5,7 +5,7 @@ import { orNotFound } from "@/server/page-guard";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { StartButton } from "@/components/given-exam/StartButton";
-import { fmtScore, type Reveal } from "@/lib/teacher-exam/assign";
+import { fmtScore, revealText, type Reveal } from "@/lib/teacher-exam/assign";
 import { viTime } from "@/lib/teacher-exam/time";
 import { assignmentForStudent } from "@/server/services/teacher-exam-assign.service";
 
@@ -20,7 +20,7 @@ export default async function GivenExam({ params }: { params: Promise<{ id: stri
   const facts: [string, string][] = [
     ["Kiểu bài", r.mode === "TEST" ? "Kiểm tra" : "Tự luyện"], ["Số câu", String(r.questionCount)], ["Thời gian", r.durationMinutes ? `${r.durationMinutes} phút` : "Không giới hạn"],
     ["Số lượt làm", r.maxAttempts ? `${Math.max(0, r.maxAttempts - r.attempts.length)} lượt còn lại trên ${r.maxAttempts}` : "Không giới hạn"], ["Hạn nộp", r.dueAt ? viTime(r.dueAt) : "Không có"],
-    ["Xem đáp án", r.mode === "TEST" && r.revealWhen === "AFTER_SUBMIT" ? "khi đã dùng hết lượt làm" : REVEAL[r.revealWhen as Reveal]],
+    ["Xem đáp án", r.mode === "TEST" && r.revealWhen === "AFTER_SUBMIT" ? revealText("AFTER_SUBMIT", "TEST", r.maxAttempts !== null).toLowerCase() : REVEAL[r.revealWhen as Reveal]],
   ];
   return (
     <div className="mx-auto flex max-w-3xl flex-col gap-5 px-4 py-6 sm:px-6">

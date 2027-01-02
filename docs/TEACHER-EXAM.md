@@ -47,7 +47,7 @@ Hai bảng mới, không sửa bảng cũ. Gỡ bỏ: xóa hai bảng là đủ.
 - Quyền `exam.author` chỉ cấp cho giáo viên (`src/lib/rbac.ts`), kiểm tra ở máy chủ cho từng lần gọi.
 - Đề của người khác trả về 404, không cho biết đề có tồn tại.
 - Loại file nhận theo nội dung thật, không theo đuôi tên. Từ chối .doc, file có macro, PDF.
-- Giới hạn: Word 15 MB, bài nghe 40 MB, hình 5 MB, mỗi đề 150 MB, mỗi giáo viên 250 MB (`src/lib/teacher-exam/uploads.ts`).
+- Giới hạn: Word 15 MB, bài nghe 40 MB, hình 4 MB, mỗi đề 150 MB, mỗi giáo viên 250 MB (`src/lib/teacher-exam/uploads.ts`).
 - Không gửi tài liệu ra dịch vụ bên ngoài.
 
 ## Tự lưu và mất mạng

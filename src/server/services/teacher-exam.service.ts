@@ -581,7 +581,13 @@ async function keepImages(db: DB, ownerId: string, examId: string, f: ExamFile, 
     }
     const key = `${FILE_FOLDER}/${randomUUID()}.${kind.ext}`;
     await storage().put(key, img.data, kind.mime);
-    const row = await addFileRow(db, ownerId, { examId, role: "IMAGE", name: `${f.id}-${img.id}.${kind.ext}`, mime: kind.mime, sizeBytes: img.data.length, sha256, storageKey: key, extractedFrom: f.id });
+    let row: ExamFile;
+    try {
+      row = await addFileRow(db, ownerId, { examId, role: "IMAGE", name: `${f.id}-${img.id}.${kind.ext}`, mime: kind.mime, sizeBytes: img.data.length, sha256, storageKey: key, extractedFrom: f.id });
+    } catch (e) {
+      await storage().remove(key).catch(() => undefined);
+      throw e;
+    }
     if (row.storageKey !== key) await storage().remove(key).catch(() => undefined);
     out[img.id] = row.id;
   }

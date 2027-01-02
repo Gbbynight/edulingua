@@ -104,7 +104,7 @@ export function GivenRunner({ userId, id, title, isPublic, test, groups, initial
   }, [flush]);
 
   function answer(q: StudentQuestion, v: Val) {
-    if (finished.current) return;
+    if (finished.current || sending) return; // đang nộp: không nhận thêm để khỏi mất câu âm thầm
     live.current = { ...live.current, [q.id]: v };
     setAnswers(live.current);
     pending.current[q.id] = filled(v) ? v : null;

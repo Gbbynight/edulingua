@@ -4,7 +4,7 @@ import type { FileRole } from "./model";
 /** Giới hạn file tải lên – dùng chung cho trình duyệt (báo sớm) và máy chủ (kiểm tra thật). */
 export const PART_BYTES = 1_000_000;
 const MB = 1024 * 1024;
-export const LIMITS = { doc: 15 * MB, audio: 40 * MB, image: 5 * MB, filesPerExam: 30, perExam: 150 * MB, perTeacher: 250 * MB } as const;
+export const LIMITS = { doc: 15 * MB, audio: 40 * MB, /** Dưới 4,5 MB, mức Vercel cho một lần trả dữ liệu. */ image: 4 * MB, filesPerExam: 30, perExam: 150 * MB, perTeacher: 250 * MB } as const;
 export const ACCEPT = ".docx,.mp3,.wav,.m4a,.png,.jpg,.jpeg,.webp,.gif";
 export type FileFamily = "doc" | "audio" | "image";
 export const familyOfRole = (r: FileRole): FileFamily => (r === "AUDIO" ? "audio" : r === "IMAGE" ? "image" : "doc");

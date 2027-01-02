@@ -81,10 +81,14 @@ export const assignActionSchema = z.discriminatedUnion("action", [
  * Bài kiểm tra: em nào đã xem được đáp án thì không được có thêm lượt làm.
  * Chặn khi mở lại bài, lùi hạn hay thêm lượt mà việc đó cho em ấy làm tiếp.
  */
-async function guardSeen(tx: DB, a: Assignment, next: Pick<Assignment, "maxAttempts" | "dueAt">, now: Date) {
-  if (a.mode !== "TEST" || (next.dueAt && next.dueAt <= now)) return;
+async function guardSeen(tx: DB, a: Assignment, next: { maxAttempts: number | null; dueAt: Date | null; revealWhen: string }, now: Date) {
+  if (a.mode !== "TEST") return;
   const rows = await tx.select({ used: sql<number>`count(*)::int`, sent: sql<number>`(count(*) filter (where ${S.status} = 'SUBMITTED'))::int` }).from(S).where(eq(S.assignmentId, a.id)).groupBy(S.studentId);
-  if (rows.some((r) => r.sent > 0 && answersOpen(a, r.sent) && (next.maxAttempts === null || r.used < next.maxAttempts))) throw new ApiError(409, "REVEALED", "Có em đã xem được đáp án của bài này nên không thể cho làm thêm. Hãy giao lại thành bài mới.");
+  const seen = rows.filter((r) => r.sent > 0 && answersOpen(a, r.sent));
+  // Đổi lúc công bố sau khi có em đã xem thì đáp án vẫn lộ, mà lần đổi sau lại tưởng là chưa ai xem
+  if (seen.length && next.revealWhen !== a.revealWhen) throw new ApiError(409, "REVEALED", "Có em đã xem được đáp án nên không đổi được lúc công bố đáp án.");
+  if (next.dueAt && next.dueAt <= now) return;
+  if (seen.some((r) => next.maxAttempts === null || r.used < next.maxAttempts)) throw new ApiError(409, "REVEALED", "Có em đã xem được đáp án của bài này nên không thể cho làm thêm. Hãy giao lại thành bài mới.");
 }
 
 export async function changeAssignment(db: DB, teacherId: string, id: string, raw: z.input<typeof assignActionSchema>) {

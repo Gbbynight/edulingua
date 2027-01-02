@@ -173,6 +173,7 @@ describe("Học sinh làm bài", () => {
     const a = await give(await makeExam(), { maxAttempts: 1, revealWhen: "AFTER_SUBMIT" });
     await asg.submitSubmission(db, H(), await start(a), { answers: {} });
     expect(await status(asg.changeAssignment(db, T(), a, { action: "edit", limits: { ...base, maxAttempts: 2 } as never }))).toBe("409 REVEALED");
+    expect(await status(asg.changeAssignment(db, T(), a, { action: "edit", limits: { ...base, maxAttempts: 1, revealWhen: "MANUAL" } as never }))).toBe("409 REVEALED");
     // Không thêm lượt cho em đã xem thì vẫn lùi hạn được cho em chưa làm
     expect(await status(asg.changeAssignment(db, T(), a, { action: "edit", limits: { ...base, maxAttempts: 1, dueAt: new Date(Date.now() + 3600_000).toISOString() } as never }))).toBe(200);
     const b = await give(await makeExam(), { maxAttempts: 2, revealWhen: "AFTER_SUBMIT" });
