@@ -8,7 +8,7 @@ import { PrepositionIcon, PrepositionScene } from "./PrepositionScene";
 
 const Marked = ({ text }: { text: string }) => markedParts(text).map(([x, on], i) => (on ? <strong key={i} className="text-accent-orange">{x}</strong> : <span key={i}>{x}</span>));
 const plain = (s: string) => s.replaceAll("*", "");
-const chip = (on: boolean) => `min-h-11 rounded-xl px-4 font-bold ${on ? "bg-cham text-white" : "border-2 border-outline-variant bg-white text-ink"}`;
+export const chip = (on: boolean) => `min-h-11 rounded-xl px-4 font-bold ${on ? "bg-cham text-white" : "border-2 border-outline-variant bg-white text-ink"}`;
 
 /** Phần đầu mục Lý thuyết: hình tháp, cặp đối chiếu, trục thời gian (lớp 8), vai trò trong câu (lớp 9). */
 export function PrepositionLab({ grade, slug }: { grade: number; slug: string }) {
@@ -78,10 +78,10 @@ function Pyramid({ grade, start }: { grade: number; start: Kind }) {
   );
 }
 
-function Contrasts({ items }: { items: Lab["contrasts"] }) {
+export function Contrasts({ items, testId = "prep-contrasts" }: { items: Lab["contrasts"]; testId?: string }) {
   return (
-    <div className="card p-4 sm:p-5" data-testid="prep-contrasts">
-      <h3 className="font-headline font-semibold">Hai câu đều đúng, khác nhau ở đâu?</h3>
+    <div className="card p-4 sm:p-5" data-testid={testId}>
+      <h3 className="font-headline font-semibold">Hai cách nói đều đúng, khác nhau ở đâu?</h3>
       <ul className="divide-y divide-ke">
         {items.map((c) => (
           <li key={c.a.en} className="py-4">
@@ -127,7 +127,7 @@ function DeadlineLine() {
   );
 }
 
-function Feedback({ ok, children }: { ok: boolean; children: React.ReactNode }) {
+export function Feedback({ ok, children }: { ok: boolean; children: React.ReactNode }) {
   return <p className={`rounded-2xl px-4 py-3 font-semibold ${ok ? "bg-success-container text-on-success-container" : "bg-warning-container text-on-warning-container"}`}>{ok ? "Đúng rồi! " : "Chưa đúng. "}{children}</p>;
 }
 

@@ -1,0 +1,59 @@
+import { describe, expect, it } from "vitest";
+import { AGREEMENT, describeWord, ENDS, finderSentence, FINDERS, STARTS } from "@/lib/agreement";
+import { checkPuzzle } from "@/lib/comparison";
+import { isChoice, normalizeAnswer, type GrammarBook } from "@/lib/grammar";
+import grade7 from "../../content/grammar/grade7.json";
+import grade8 from "../../content/grammar/grade8.json";
+import grade9 from "../../content/grammar/grade9.json";
+
+const BOOKS = [grade7, grade8, grade9] as unknown as GrammarBook[];
+const labs = Object.entries(AGREEMENT);
+
+describe("hòa hợp chủ ngữ – động từ, danh từ ghép, nối câu", () => {
+  it("mỗi khóa là một chuyên đề có thật", () => {
+    const slugs = BOOKS.flatMap((b) => b.topics.map((t) => `${b.grade}/${t.slug}`));
+    for (const [key] of labs) expect(slugs).toContain(key);
+  });
+  it("ghép từ: 12 từ khác nhau, no one viết rời, câu luôn dùng is", () => {
+    const words = STARTS.flatMap(([s]) => ENDS.map(([e]) => describeWord(s, e)));
+    expect(new Set(words.map((w) => w.word)).size).toBe(12);
+    expect(words.map((w) => w.word)).toContain("no one");
+    for (const w of words) expect(w.sentence).toMatch(/\b[Ii]s\b/);
+    expect(describeWord("any", "one").sentence).toBe("Is anyone at the gate?");
+    expect(describeWord("no", "one").sentence).toBe("No one is at the gate.");
+  });
+  it("tìm từ quyết định: chỉ neither ... nor chia theo phần sau", () => {
+    for (const x of FINDERS) {
+      expect(x.parts).toHaveLength(2);
+      expect(x.main).toBe(x.parts[0].startsWith("Neither") ? 1 : 0);
+      expect(x.verbs[0]).not.toBe(x.verbs[1]);
+    }
+  });
+  it.each(labs)("%s: câu chọn có đáp án, không dồn một phía; cặp đối chiếu đánh dấu đủ", (_, lab) => {
+    const at = lab.drill.items.map((x) => {
+      expect(x.options).toContain(x.answer);
+      expect(new Set(x.options).size).toBe(2);
+      expect(x.en.split("___")).toHaveLength(2);
+      return x.options.indexOf(x.answer);
+    });
+    expect(at.filter((i) => i === 0).length).toBeGreaterThanOrEqual(2);
+    expect(at.filter((i) => i === 1).length).toBeGreaterThanOrEqual(2);
+    for (const s of (lab.contrasts ?? []).flatMap((c) => [c.a.en, c.b.en])) expect(s.split("*"), s).toHaveLength(3);
+  });
+  it.each(labs.flatMap(([key, l]) => l.puzzles.map((p) => [`${key}: ${p.vi}`, p] as const)))("%s: mảnh ghép = đáp án + một từ bẫy", (_, p) => {
+    expect([...p.tiles].sort()).toEqual([...p.answer, p.trap].sort());
+    expect(p.answer.at(-1)).toMatch(/\.$/);
+    expect(checkPuzzle(p, p.answer).ok).toBe(true);
+    expect(checkPuzzle(p, p.tiles)).toEqual({ ok: false, message: p.why });
+  });
+  it("câu trong phần luyện không trùng đáp án bài tập của cùng chuyên đề và bài ôn tập", () => {
+    for (const b of BOOKS) for (const [key, lab] of labs.filter(([k]) => k.startsWith(`${b.grade}/`))) {
+      const t = b.topics.find((x) => `${b.grade}/${x.slug}` === key)!;
+      const shown = [...lab.puzzles.map((p) => p.answer.join(" ")), ...(lab.contrasts ?? []).flatMap((c) => [c.a.en, c.b.en]), ...lab.drill.items.map((x) => x.en.replace("___", x.answer)), ...(lab.finder ? FINDERS.map(finderSentence) : [])].map((s) => normalizeAnswer(s.replaceAll("*", "")));
+      for (const q of [...t.questions, ...b.stages.flatMap((s) => s.review.questions)]) for (const a of isChoice(q) ? [q.options.find((o) => o.id === q.answer)!.text] : q.accept) {
+        expect(shown, q.id).not.toContain(normalizeAnswer(a));
+        expect(shown, q.id).not.toContain(normalizeAnswer(q.prompt.replace("_____", a)));
+      }
+    }
+  });
+});
