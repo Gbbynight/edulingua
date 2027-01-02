@@ -38,12 +38,16 @@ export default defineConfig({
         ]
       : []),
   ],
-  webServer: {
+  webServer: [
+    // Máy chủ AI giả: kiểm thử chạy nguyên đường gọi AI mà không ra mạng, không tốn tiền
+    { command: `npx tsx e2e/fake-anthropic-server.ts ${PORT + 1}`, url: `http://127.0.0.1:${PORT + 1}/`, reuseExistingServer: false, timeout: 30_000 },
+    {
     // Yêu cầu đã chạy `npm run build` trước
     command: `npx next start -p ${PORT}`,
     url: `http://localhost:${PORT}/api/v1/health`,
     reuseExistingServer: false,
     timeout: 60_000,
-    env: { DATABASE_URL: testDb, APP_URL: `http://localhost:${PORT}`, NODE_ENV: "production", STORAGE_DIR: "storage/e2e", AI_SPEECH_PROVIDER: "", AI_SPEECH_API_KEY: "" },
-  },
+    env: { DATABASE_URL: testDb, APP_URL: `http://localhost:${PORT}`, NODE_ENV: "production", STORAGE_DIR: "storage/e2e", AI_SPEECH_PROVIDER: "", AI_SPEECH_API_KEY: "", AI_LLM_PROVIDER: "anthropic", AI_LLM_API_KEY: "e2e-fake-key", AI_LLM_MODEL: "", AI_LLM_MONTHLY_BUDGET_USD: "20", AI_LLM_TEACHER_MONTHLY_USD: "20", ANTHROPIC_BASE_URL: `http://127.0.0.1:${PORT + 1}` },
+    },
+  ],
 });

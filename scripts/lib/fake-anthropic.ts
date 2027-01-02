@@ -2,13 +2,14 @@ import { createServer, type Server } from "node:http";
 
 /**
  * Máy chủ AI GIẢ cho kiểm thử: nói đúng giao thức của Anthropic (SSE) để chạy nguyên SDK thật, không tốn tiền, không ra mạng.
- * Câu trả lời dựng từ chính dữ liệu gửi lên: luôn chọn phương án thứ hai (B), riêng câu có chữ "[ai:X]" trong đề thì chọn X.
+ * Câu trả lời dựng từ chính dữ liệu gửi lên: luôn chọn phương án thứ hai (B), riêng câu có chữ "[ai:X]" trong đề thì chọn X; "[ai:lỗi]" thì báo máy chủ quá tải.
  */
 type Q = { ref: string; number: string; type: string; prompt: string; options?: string[]; teacherAnswer?: string[] };
 type Body = { model: string; system: string; max_tokens: number; messages: { content: string }[]; output_config: { effort: string; format: { type: string; schema: unknown } } };
 export type Reply = { data?: unknown; text?: string; stop?: string; status?: number; error?: string; cut?: boolean; delay?: number; usage?: { input: number; output: number } };
 
 export function defaultReply(b: Body): Reply {
+  if (b.messages[0].content.includes("[ai:lỗi]")) return { status: 529 };
   const d = JSON.parse(b.messages[0].content) as { text?: string; passage?: string; transcript?: string; part: string; instructions: string; questions: Q[] };
   const pick = (q: Q) => /\[ai:([A-L])\]/.exec(q.prompt)?.[1] ?? "B";
   const ans = (q: Q) => ({ letters: q.options ? [pick(q)] : [], texts: q.options ? [] : ["right answer"] });

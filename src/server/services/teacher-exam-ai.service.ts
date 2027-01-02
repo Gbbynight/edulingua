@@ -166,7 +166,7 @@ function answerOf(q: Pick<Question, "type" | "options">, a: { letters: string[];
   // Câu chọn một mà AI đưa nhiều đáp án: không tự chọn giúp
   return { correct: q.type === "MCQ" && correct.length !== 1 ? [] : correct, accepted: isChoice(q.type) ? [] : [...new Set(a.texts.map((t) => cut(t, 1000)).filter(Boolean))].slice(0, 8) };
 }
-const lines = (rows: [string, string][]) => rows.filter(([, v]) => v.trim()).map(([k, v]) => `${k}: ${v.trim()}`).join("\n");
+const lines = (rows: [string, string][]) => rows.filter(([, v]) => v.trim()).map(([k, v]) => `${k}:${v.startsWith("\n") ? v.trimEnd() : ` ${v.trim()}`}`).join("\n");
 const refs = (qs: readonly Question[]) => new Map(qs.map((q, i) => [`q${i + 1}`, q]));
 
 type Out = [string, Payload[Kind]][];

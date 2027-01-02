@@ -19,6 +19,9 @@ export function differs(q: Question, a: Ans): boolean {
   return !q.accepted.some((t) => gradeQuestion(probe, t));
 }
 
+/** Lời giải nói đáp án của giáo viên có thể sai. Câu điền chữ: AI được xem đáp án giáo viên nên theo nhận xét của AI, không so chữ. */
+const disputes = (q: Question, p: Explain) => !missingAnswer(q) && (isChoice(q.type) ? differs(q, p) || (!p.agree && !hasAnswer(q, p)) : !p.agree);
+
 export function locate(c: ExamContent, id: string): { q: Question; g: Group } | null {
   for (const g of c.groups) for (const q of g.questions) if (q.id === id) return { q, g };
   return null;
@@ -43,7 +46,7 @@ export function verdict(c: ExamContent, s: Suggestion): Verdict {
   if (!at) return null;
   const { q } = at;
   if (s.kind === "OPEN") return (s.payload.sample && s.payload.sample !== q.sample) || (s.payload.rubric && s.payload.rubric !== q.rubric) || (s.payload.guide && !q.explanation) ? "OFFER" : null;
-  if (s.kind === "EXPLAIN") return !missingAnswer(q) && (!s.payload.agree || differs(q, s.payload)) ? "CONFLICT" : s.payload.text !== q.explanation || missingAnswer(q) ? "OFFER" : null;
+  if (s.kind === "EXPLAIN") return disputes(q, s.payload) ? "CONFLICT" : s.payload.text !== q.explanation || missingAnswer(q) ? "OFFER" : null;
   if (differs(q, s.payload)) return "CONFLICT";
   if (s.payload.issue !== "NONE") return "DOUBT";
   return missingAnswer(q) ? (hasAnswer(q, s.payload) ? "OFFER" : "DOUBT") : null;
@@ -62,7 +65,7 @@ export function applySuggestion(c: ExamContent, s: Suggestion): ExamContent {
   });
 }
 function applyExplain(q: Question, p: Explain): Question {
-  const key = missingAnswer(q) || differs(q, p) ? withAnswer(q, p) : q;
+  const key = hasAnswer(q, p) && (missingAnswer(q) || disputes(q, p)) ? withAnswer(q, p) : q;
   return { ...key, explanation: p.text || q.explanation, translation: p.translation || q.translation };
 }
 

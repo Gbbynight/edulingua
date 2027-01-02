@@ -79,6 +79,11 @@ describe("Giáo viên quyết định cuối cùng", () => {
     const mk = (id: string, agree: boolean, correct: number[]): Suggestion => ({ id, target: id, kind: "EXPLAIN", state: "PENDING", hash: hashOf("EXPLAIN", g.questions.find((q) => q.id === id)!, g), payload: { agree, correct, accepted: [], reason: "", text: "Vì sao", translation: "" } });
     expect(verdict(c, mk("m1", true, [1]))).toBe("OFFER");
     expect(verdict(c, mk("m2", false, [1]))).toBe("CONFLICT");
+    // Câu điền chữ: AI đồng ý thì không báo mâu thuẫn dù viết khác, và giữ nguyên đáp án giáo viên
+    const t4 = mk("t4", true, []);
+    (t4.payload as { accepted: string[] }).accepted = ["finished"];
+    expect(verdict(c, t4)).toBe("OFFER");
+    expect(allQuestions(applySuggestion(c, t4))[3].accepted).toEqual(["have done"]);
     expect(allQuestions(applySuggestion(c, mk("m2", false, [1])))[1]).toMatchObject({ correct: [1], explanation: "Vì sao" });
     expect(allQuestions(applySuggestion(c, mk("m1", true, [1])))[0]).toMatchObject({ correct: [1], explanation: "Vì sao" });
   });
