@@ -36,6 +36,7 @@ test("Hôm nay: chọn 5, 10, 20 câu để ôn; có bảng kĩ năng, lịch tu
   await expect(page.getByTestId("skill-progress")).toBeVisible();
   await expect(page.getByTestId("week-card").getByRole("listitem")).toHaveCount(7);
   await expect(page.getByTestId("journey-strip")).toContainText("1/4 chặng");
+  await expect(page.getByTestId("strip-badges")).toHaveText("0/6 huy hiệu");
   const card = page.getByTestId("review-today");
   await expect(card.getByTestId("review-start")).toHaveText("Ôn 10 câu");
   await expect(card.getByRole("link", { name: "Ôn 20 câu" })).toHaveAttribute("href", "/student/review/session?n=20");

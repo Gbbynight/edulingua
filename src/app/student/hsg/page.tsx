@@ -70,7 +70,7 @@ export default async function HsgHub({ searchParams }: { searchParams: Promise<{
         Icon={Trophy}
         title={entrance ? <>Ôn thi vào 10 THPT – Tiếng Anh</> : <>Ôn luyện Tiếng Anh &amp; Học sinh giỏi lớp 6–9</>}
         subtitle={entrance ? "Đề theo cấu trúc thi tuyển sinh lớp 10: 40 câu, 60 phút. Làm xong được chấm điểm ngay, xem giải thích từng câu; câu sai tự vào kho để ôn lại." : "Chọn khối và dạng bài em muốn luyện. Làm xong được chấm điểm ngay, xem giải thích từng câu; câu sai tự vào kho để ôn lại."}
-        mascot="thinking"
+        mascot
         back={{ href: "/student/practice", label: "Luyện" }}
         overlap
         stats={[

@@ -95,4 +95,28 @@ describe("Số liệu trang Hành trình", () => {
     await db.execute(sql`insert into mistake_entries (user_id, question_id, wrong_count, synced_wrong_count) values (${me}, ${more.id}, 1, 1)`);
     expect(await data()).toMatchObject({ unreviewed: 1, reviewCleared: true });
   });
+
+  it("huy hiệu: chỉ mở xem không tính ngày học; đã nhận thì giữ dù số liệu đổi; ghi mốc không thêm ngày học", async () => {
+    const { getBadges, studyDays } = await import("@/server/services/badge.service");
+    const { buildJourney } = await import("@/lib/journey");
+    await db.execute(sql`delete from learning_activities where user_id = ${other}`);
+    const d = await data(other);
+    const none = buildJourney({ ...d, grade: 6 });
+    const earned = async (x: typeof d, j: typeof none) => (await getBadges(db, other, x, j)).filter((b) => b.earned).map((b) => b.id);
+    const week = (kind: string) => db.execute(sql`insert into learning_activities (user_id, module, kind, activity_date) select ${other}, 'UTILITIES', ${kind}, date '2025-01-10' + g from generate_series(0, 6) g`);
+
+    await week("speaking.topic_view");
+    await week("dictionary.lookup");
+    expect(await earned(d, none)).toEqual([]);
+
+    await week("grammar.check");
+    const full = { ...d, placementDone: true, reviewed: 30, examsSubmitted: 1, practised: ["LISTENING", "PRONUNCIATION", "VOCABULARY", "GRAMMAR", "READING", "WRITING"] as typeof d.practised };
+    const all = ["TRY", "STEADY", "ACCURATE", "EXPLORE", "SUMMIT"];
+    expect(await earned(full, buildJourney({ ...full, grade: 6 }))).toEqual(all);
+    expect(await earned(d, none)).toEqual(all); // số liệu tụt về 0: vẫn giữ
+    await earned(full, buildJourney({ ...full, grade: 6 }));
+    expect(await rows(sql`select activity_date::text d, count(*)::int n from learning_activities where user_id = ${other} and kind like 'badge.%' group by 1`)).toEqual([{ d: "2025-01-16", n: 5 }]);
+    expect(await studyDays(db, other)).toHaveLength(7);
+    expect((await earned(await data(), buildJourney({ ...(await data()), grade: 6 }))).includes("PERSIST")).toBe(false);
+  });
 });

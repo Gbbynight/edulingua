@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## [0.42.0] – 02/01/2027 – Bộ sưu tập huy hiệu và linh vật chú cáo
+- Sáu huy hiệu, tính từ kết quả học thật của từng em: **Thử sức** (nộp đề thi thử đầu tiên), **Đều đặn** (học 7 ngày liên tiếp), **Kiên trì** (học đủ 30 ngày), **Chính xác** (ôn đúng 30 câu từng sai), **Khám phá** (luyện đủ 6 kĩ năng), **Đỉnh Mẫu Sơn** (xong cả bốn chặng).
+- Kết quả có từ trước được tính luôn. Huy hiệu đã nhận thì không mất. Ngày học chỉ tính khi em có làm bài; mở xem hay tra từ thì không tính.
+- Trang Hôm nay cho em biết còn mấy ngày nữa thì nhận huy hiệu Đều đặn.
+- Linh vật mới của web là **chú cáo** đeo ba lô, quàng khăn thổ cẩm, thay bông hoa hồi ở bản đồ Hành trình, trang Hôm nay, đầu các trang luyện và trang báo lỗi. Hoa hồi giữ làm hoa văn huy hiệu, lịch tuần.
+- Không có migration, không cần `db:update-content`.
+
 ## [0.41.0] – 02/01/2027 – AI hỗ trợ giáo viên soạn đề
 - Trang soạn đề có phần “AI hỗ trợ soạn đề”: soát toàn bộ đề, bổ sung đáp án, viết lời giải chi tiết, gợi ý bài mẫu và tiêu chí chấm, nhận diện lại cấu trúc đề.
 - AI khác đáp án của giáo viên thì hiện cả hai kèm lý do để giáo viên chọn. AI không tự sửa đề.

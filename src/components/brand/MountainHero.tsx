@@ -1,6 +1,5 @@
 import type { LucideIcon } from "lucide-react";
-import type { MascotState } from "@/lib/mascot";
-import { Hoi } from "./Hoi";
+import { Fox } from "./Fox";
 import { BackLink } from "@/components/ui/BackLink";
 
 /** Dãy núi Xứ Lạng ở chân đầu trang (thiết kế D). Chỉ để trang trí. */
@@ -17,7 +16,7 @@ export function Mountains({ className = "h-20" }: { className?: string }) {
 export type HeroStat = { label: string; value: string | number };
 
 /**
- * Đầu trang chuẩn thiết kế D: nền chàm, dãy núi, nhãn nhỏ màu lửa, tiêu đề lớn, mô tả, số liệu thật, linh vật Hồi.
+ * Đầu trang chuẩn thiết kế D: nền chàm, dãy núi, nhãn nhỏ màu lửa, tiêu đề lớn, mô tả, số liệu thật, chú cáo.
  * `overlap`: chừa khoảng dưới để thẻ đầu tiên của trang nổi lên đè chân núi (dùng `-mt-16` ở thẻ đó).
  */
 export function MountainHero({
@@ -39,7 +38,8 @@ export function MountainHero({
   title: React.ReactNode;
   subtitle?: React.ReactNode;
   stats?: HeroStat[];
-  mascot?: MascotState;
+  /** Chú cáo đứng bên phải tiêu đề (từ 640 px). */
+  mascot?: boolean;
   overlap?: boolean;
   maxWidth?: string;
   /** Đường quay lại trang mẹ, ví dụ { href: "/student/practice", label: "Luyện" }. */
@@ -61,7 +61,7 @@ export function MountainHero({
             <h1 id={id} className="text-balance font-headline text-3xl font-bold leading-tight sm:text-4xl">{title}</h1>
             {subtitle && <p className="max-w-2xl text-base text-[#D3DCEC]">{subtitle}</p>}
           </div>
-          {mascot && <Hoi state={mascot} size={64} className="hidden shrink-0 sm:block sm:h-24 sm:w-24" />}
+          {mascot && <Fox className="hidden h-32 shrink-0 sm:block" />}
         </div>
         {stats && stats.length > 0 && (
           <dl className={`grid max-w-xl gap-3 ${stats.length >= 3 ? "grid-cols-3" : "grid-cols-2"}`}>

@@ -11,7 +11,7 @@ Ký hiệu: ✅ chạy thật & có kiểm thử • 🟡 chạy một phần �
 | R2 | Trang giới thiệu, 4 phân hệ | Landing | `/` | ✅ | E2E |
 | R3 | Trang chủ học sinh, lộ trình, 4 phân hệ, bài GV giao | Adventure Path, Mobile | `/student` | ✅ (số liệu từ CSDL) | E2E `student.spec`, `teacher-admin.spec` |
 | R3.1 | Điều hướng cố định desktop, Bottom Bar mobile | Adventure Path, Mobile | `NavLinks.tsx` | ✅ | E2E `mobile.spec` |
-| R3.2 | XP, huy hiệu, streak, thử thách | Adventure Path | Streak từ hoạt động thật; XP/huy hiệu: ghi chú chờ duyệt | 🟡 ❓ | integration (streak) |
+| R3.2 | XP, huy hiệu, streak, thử thách | Adventure Path | Streak và 6 huy hiệu từ hoạt động thật (`lib/badges.ts`); XP, thử thách: chờ duyệt | 🟡 ❓ | unit, integration, E2E (huy hiệu) |
 | R4.1 | Luyện nói: thẻ chủ đề song ngữ, ảnh, nhãn cấp độ, lọc/tìm, đã luyện/chưa | Luyện nói danh sách | `/student/speaking` | ✅ | E2E |
 | R4.2 | 3 chủ đề MVP (Technology, Environment, School Life) với từ vựng BRD | – | seed `content.ts` | ✅ (chờ GV rà soát IPA) | E2E |
 | R4.3 | Bước 1: từ vựng, IPA, nghĩa, nghe mẫu | 5 bước | `/student/speaking/[slug]` | 🟡 nghe = TTS trình duyệt; audio bản xứ ⏳ | E2E |

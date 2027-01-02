@@ -2,11 +2,12 @@ import { Suspense } from "react";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { ArrowRight, Backpack, BookOpen, CalendarClock, Check, GraduationCap, Languages, ListChecks, Mic, PlayCircle, Trophy } from "lucide-react";
-import { Hoi } from "@/components/brand/Hoi";
+import { Fox } from "@/components/brand/Fox";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { MODULE_HREF } from "@/lib/assignment-links";
 import { activityDays } from "@/server/services/activity.service";
+import { getBadges, studyDays } from "@/server/services/badge.service";
 import { getJourneyData } from "@/server/services/journey.service";
 import { getStudentPath } from "@/server/services/path.service";
 import { RecommendationList, SkillProgress } from "@/components/student/PathViews";
@@ -15,6 +16,7 @@ import { getStudentDashboard } from "@/server/services/student.service";
 import { JoinClassForm } from "@/components/student/JoinClassForm";
 import type { GradeLevel } from "@/lib/placement";
 import type { Recommendation } from "@/lib/path";
+import { daysToSteady } from "@/lib/badges";
 import { buildJourney, initialGrade } from "@/lib/journey";
 import { callName, formatDue, localDate, weekDays } from "@/lib/learning";
 import { InstallHint } from "@/components/pwa/InstallGuide";
@@ -51,14 +53,17 @@ const CTA_VI: Record<string, string> = { PLACEMENT: "Bắt đầu kiểm tra", M
 
 async function JourneyNow({ userId, grade }: { userId: string; grade: number | null }) {
   const data = await getJourneyData(getDb(), userId);
-  return <JourneyStrip journey={buildJourney({ ...data, grade: initialGrade(undefined, userId, grade) })} />;
+  const journey = buildJourney({ ...data, grade: initialGrade(undefined, userId, grade) });
+  const badges = await getBadges(getDb(), userId, data, journey);
+  return <JourneyStrip journey={journey} badges={badges.filter((b) => b.earned).length} />;
 }
 
 /** Trang Hôm nay: một việc chính, ba thẻ trong ngày, bài thầy cô giao, bốn chặng, lối tắt. Mọi số lấy từ kết quả học thật. */
 export default async function StudentHome() {
   const user = await requireRole(["STUDENT"], "/student");
   const db = getDb();
-  const [d, path, review, days, given] = await Promise.all([getStudentDashboard(db, user.id), getStudentPath(db, user.id), reviewSummaryForRequest(db, user.id), activityDays(db, user.id), examsToDo(db, user.id)]);
+  const [d, path, review, days, given, worked] = await Promise.all([getStudentDashboard(db, user.id), getStudentPath(db, user.id), reviewSummaryForRequest(db, user.id), activityDays(db, user.id), examsToDo(db, user.id), studyDays(db, user.id)]);
+  const toSteady = daysToSteady(worked, localDate());
 
   // Việc hôm nay = 3 đề xuất đầu của lộ trình (đánh dấu theo hoạt động thật trong ngày); ôn câu sai chia lượt 10 câu cho vừa sức
   const batch = Math.min(10, review.toReview);
@@ -124,7 +129,7 @@ export default async function StudentHome() {
       <section className="relative overflow-hidden bg-[#c8f2fe] text-cham md:bg-gradient-to-b md:from-[#c8f2fe] md:from-[calc(100vw/3)] md:to-nen md:to-[calc(100vw/3)] xl:min-h-[clamp(450px,31vw,560px)] xl:bg-none xl:pb-8" aria-labelledby="hello">
         <div className="relative mx-auto flex max-w-7xl flex-col md:min-h-[calc(100vw/3+150px)] xl:static xl:min-h-0">
           <div className="relative z-10 flex items-center gap-3 px-4 py-4 sm:px-6 md:max-w-[36vw] md:flex-col md:items-start md:pt-8 xl:max-w-[560px] xl:pb-3 xl:pt-7">
-            <Hoi state={allDone ? "celebrate" : "welcome"} size={60} className="shrink-0 md:hidden xl:hidden" />
+            <Fox className="-my-1 h-20 shrink-0 md:hidden" />
             <div className="flex min-w-0 flex-col gap-1">
               <span className="text-[15px] font-bold text-ngoc-dam first-letter:uppercase">{today}{className ? ` · ${className}` : user.grade ? ` · Lớp ${user.grade}` : ""}</span>
               <h1 id="hello" className="text-balance font-headline text-3xl font-bold leading-tight xl:text-[40px]">Chào {callName(user.fullName)}!</h1>
@@ -155,7 +160,7 @@ export default async function StudentHome() {
 
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3 xl:gap-5">
           <ReviewTodayCard s={review} />
-          <WeekCard streak={d.streakDays} week={weekDays(days, localDate())} />
+          <WeekCard streak={d.streakDays} toSteady={toSteady} week={weekDays(days, localDate())} />
           <section className="flex flex-col gap-3 rounded-3xl bg-[#d3f3ea] p-5 md:col-span-2 lg:col-span-1" aria-labelledby="missions-h">
             <div className="flex items-center gap-3">
               <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-ngoc-dam text-white"><ListChecks className="h-6 w-6" aria-hidden /></span>
