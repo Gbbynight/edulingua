@@ -2,13 +2,13 @@ import type { Puzzle } from "./comparison";
 import type { Contrast } from "./prepositions";
 
 /**
- * Hòa hợp chủ ngữ – động từ, danh từ đứng trước danh từ, ba cách nối câu, mạo từ, kiểm tra danh từ, hai chữ to (lớp 6–9).
+ * Hòa hợp chủ ngữ – động từ, danh từ đứng trước danh từ, ba cách nối câu, mạo từ, kiểm tra danh từ, hai chữ to, từ phủ định, đảo ngữ (lớp 6–9).
  * Khóa là "lớp/slug". Mọi phần ở đây để luyện, không ghi điểm.
  */
 export type Choice = { /** Chỗ trống viết là ___ */ en: string; vi?: string; options: string[]; answer: string; why: string };
 /** Chủ ngữ cắt thành từng cụm; `main` là cụm quyết định động từ. */
 export type Finder = { parts: string[]; main: number; verbs: [right: string, wrong: string]; rest: string; why: string };
-export type AgreementLab = { contrasts?: Contrast[]; drill: { title: string; note: string; items: Choice[] }; puzzles: Puzzle[]; maker?: boolean; finder?: boolean; checker?: boolean };
+export type AgreementLab = { contrasts?: Contrast[]; drill: { title: string; note: string; items: Choice[] }; puzzles: Puzzle[]; maker?: boolean; finder?: boolean; checker?: boolean; orders?: boolean };
 
 export const STARTS = [["some", "nào đó"], ["any", "bất kì"], ["no", "không"], ["every", "mọi"]] as const;
 export const ENDS = [["body", "người"], ["one", "người"], ["thing", "vật, việc"]] as const;
@@ -55,6 +55,57 @@ const nouns = "chủ ngữ, động từ, từ nói rõ loại nào, rồi danh 
 const join = "câu thứ nhất, từ nối, rồi câu thứ hai";
 
 export const AGREEMENT: Record<string, AgreementLab> = {
+  "8/negative-words": {
+    contrasts: [
+      { a: { en: "I *no longer* eat meat.", vi: "Tôi không còn ăn thịt nữa." }, b: { en: "I *don't* eat meat *any more*.", vi: "Tôi không ăn thịt nữa." }, tip: "Hai câu cùng nghĩa. No longer đứng trước động từ; any more đứng cuối và phía trước phải có not." },
+      { a: { en: "She works *hard*.", vi: "Cô ấy làm việc chăm chỉ." }, b: { en: "She *hardly* works.", vi: "Cô ấy hầu như không làm việc." }, tip: "Chỉ khác -ly và vị trí mà nghĩa gần như ngược nhau." },
+      { a: { en: "There is *no* rice.", vi: "Không có gạo." }, b: { en: "There is *hardly any* rice.", vi: "Hầu như không có gạo (còn rất ít)." }, tip: "No là hết hẳn. Hardly any là còn rất ít." },
+    ],
+    drill: {
+      title: "Luyện trộn: chỉ phủ định một lần", note: "Nhìn xem câu đã có từ phủ định chưa.",
+      items: [
+        c("I ___ hardly open my eyes.", "can / can't", "can", "Hardly đã có nghĩa phủ định nên dùng can."),
+        c("We don't go there ___.", "no more / any more", "any more", "Câu đã có don't nên dùng any more."),
+        c("The lake is ___ deep.", "no longer / any more", "no longer", "No longer đứng sau is; any more đứng cuối câu."),
+        c("There is hardly ___ sugar in this cake.", "no / any", "any", "Sau hardly dùng any."),
+        c("He trained ___ and won the race.", "hard / hardly", "hard", "Tập chăm chỉ là hard."),
+        c("My aunt hardly ___ cooks.", "never / ever", "ever", "Hardly ever: hầu như không bao giờ."),
+        c("She no longer ___ glasses.", "wears / doesn't wear", "wears", "Sau no longer là động từ khẳng định."),
+        c("They ___ speak to us any more.", "don't / no longer", "don't", "Với any more, phía trước cần not."),
+      ],
+    },
+    puzzles: [
+      p("Anh trai tôi không còn chơi bóng rổ nữa.", "plays / My brother / no longer / basketball. / doesn't", "My brother / no longer / plays / basketball.", "doesn't", "Đã có no longer thì không dùng doesn't.", "chủ ngữ, no longer, động từ, rồi phần còn lại"),
+      p("Tôi không giận bạn nữa.", "angry with you / I'm not / no more. / any more.", "I'm not / angry with you / any more.", "no more.", "Câu đã có not nên dùng any more.", "chủ ngữ và be not, tính từ, rồi any more"),
+      p("Tôi hầu như không nhớ tên anh ấy.", "hardly / his name. / I can't / remember / I can", "I can / hardly / remember / his name.", "I can't", "Hardly đã có nghĩa phủ định nên dùng can.", "I can, hardly, động từ, rồi phần còn lại"),
+    ],
+  },
+  "9/inversion": {
+    orders: true,
+    contrasts: [
+      { a: { en: "I *have never* heard this song.", vi: "Tôi chưa bao giờ nghe bài hát này." }, b: { en: "*Never have* I heard this song.", vi: "Chưa bao giờ tôi nghe bài hát này." }, tip: "Never ở giữa câu: trật tự thường. Never đứng đầu câu: đảo ngữ, nhấn mạnh hơn." },
+      { a: { en: "He isn't rich, *and he isn't* famous.", vi: "Anh ấy không giàu và cũng không nổi tiếng." }, b: { en: "He isn't rich, *nor is he* famous.", vi: "Anh ấy không giàu và cũng không nổi tiếng." }, tip: "Nor thay cho and ... not, nên sau nor không còn not." },
+      { a: { en: "*Hardly had* I spoken *when* he shouted.", vi: "Tôi vừa nói thì anh ấy quát lên." }, b: { en: "*No sooner had* I spoken *than* he shouted.", vi: "Tôi vừa nói thì anh ấy quát lên." }, tip: "Cùng nghĩa. Hardly đi với when, no sooner đi với than." },
+    ],
+    drill: {
+      title: "Luyện trộn: đảo hay không đảo?", note: "Tìm từ phủ định và xem nó đứng ở đâu.",
+      items: [
+        c("Our cat doesn't like fish, nor ___ milk.", "it likes / does it like", "does it like", "Sau nor phải đảo ngữ."),
+        c("Never ___ such loud music.", "have they heard / they have heard", "have they heard", "Never đứng đầu câu nên đảo."),
+        c("I ___ that man before.", "have never seen / never have I seen", "have never seen", "Never ở giữa câu, sau chủ ngữ I, nên không đảo."),
+        c("Rarely does my sister ___ TV.", "watches / watch", "watch", "Đã mượn does nên động từ về nguyên thể."),
+        c("No sooner had we gone out ___ it started to snow.", "when / than", "than", "No sooner đi với than."),
+        c("The soup wasn't hot, nor ___ tasty.", "was it / wasn't it", "was it", "Nor đã có nghĩa không nên không thêm not."),
+        c("Not only ___ English, but she also teaches French.", "does she teach / she teaches", "does she teach", "Sau not only đứng đầu câu phải đảo ngữ."),
+        c("Hardly had I opened the door ___ the dog ran out.", "than / when", "when", "Trong bài thi, hardly đi với when."),
+      ],
+    },
+    puzzles: [
+      p("Tôi không biết bơi và cũng không biết lặn.", "nor / dive. / can / I can't swim, / I / can't", "I can't swim, / nor / can / I / dive.", "can't", "Nor đã có nghĩa không nên dùng can.", "câu thứ nhất, nor, trợ động từ, chủ ngữ, rồi động từ"),
+      p("Hiếm khi anh ấy nói về gia đình mình.", "he / Rarely / talks / does / talk / about his family.", "Rarely / does / he / talk / about his family.", "talks", "Đã mượn does nên động từ về nguyên thể: talk.", "rarely, trợ động từ, chủ ngữ, động từ, rồi phần còn lại"),
+      p("Chưa bao giờ tôi thấy mệt như vậy.", "have / so tired. / felt / Never / I / feel", "Never / have / I / felt / so tired.", "feel", "Sau have dùng V3: felt.", "never, have, chủ ngữ, động từ V3, rồi phần còn lại"),
+    ],
+  },
   "6/articles": {
     contrasts: [
       { a: { en: "*an* onion", vi: "một củ hành" }, b: { en: "*a* red onion", vi: "một củ hành tím" }, tip: "Xét từ đứng ngay sau. Red bắt đầu bằng âm phụ âm nên dùng a." },
