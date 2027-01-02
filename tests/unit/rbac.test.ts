@@ -110,3 +110,11 @@ describe("Ôn luyện HSG – trình chiếu & nhập đề (v0.12)", () => {
     expect(can("STUDENT", "content.moderate")).toBe(false);
   });
 });
+
+describe("Đăng đề của giáo viên", () => {
+  it("chỉ giáo viên soạn đề riêng; quản trị viên và học sinh không mở được bản thảo", () => {
+    expect(can("TEACHER", "exam.author")).toBe(true);
+    expect(can("ADMIN", "exam.author")).toBe(false);
+    expect(can("STUDENT", "exam.author")).toBe(false);
+  });
+});

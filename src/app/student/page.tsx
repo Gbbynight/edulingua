@@ -14,6 +14,8 @@ import { callName, formatDue } from "@/lib/learning";
 import { InstallHint } from "@/components/pwa/InstallGuide";
 import { XuLangAppEntry } from "@/components/discover/DiscoverEntry";
 import { reviewSummaryForRequest } from "@/server/services/review.service";
+import { GivenCard } from "@/components/given-exam/GivenCard";
+import { examsToDo } from "@/server/services/teacher-exam-assign.service";
 import { ReviewTodayCard } from "@/components/review/ReviewTodayCard";
 
 export const metadata: Metadata = { title: "Hành trình học tập" };
@@ -41,7 +43,7 @@ const KIND_VI: Record<string, string> = {
 export default async function StudentHome() {
   const user = await requireRole(["STUDENT"], "/student");
   const db = getDb();
-  const [d, path, review] = await Promise.all([getStudentDashboard(db, user.id), getStudentPath(db, user.id), reviewSummaryForRequest(db, user.id)]);
+  const [d, path, review, given] = await Promise.all([getStudentDashboard(db, user.id), getStudentPath(db, user.id), reviewSummaryForRequest(db, user.id), examsToDo(db, user.id)]);
   const firstName = callName(user.fullName);
 
   // Nhiệm vụ hôm nay = 3 đề xuất đầu của lộ trình cá nhân (đánh dấu theo hoạt động thật trong ngày)
@@ -148,7 +150,8 @@ export default async function StudentHome() {
                 </span>
               )}
             </div>
-            {d.assignments.length === 0 ? (
+            {given.length > 0 && <ul className="flex flex-col gap-2" data-testid="given-list">{given.map((r) => <GivenCard key={r.id} r={r} />)}</ul>}
+            {d.assignments.length === 0 ? given.length > 0 ? null : (
               <p className="rounded-2xl bg-nen p-4 text-base text-ink-muted" data-testid="no-assignments">
                 {d.classes.length === 0 ? "Em chưa tham gia lớp nào. Nhập mã lớp do thầy cô cung cấp để nhận bài tập." : "Chưa có bài tập nào sắp đến hạn."}
               </p>
@@ -165,11 +168,12 @@ export default async function StudentHome() {
                 ))}
               </ul>
             )}
-            {d.classes.length > 0 && (
-              <Link href="/student/lessons" className="btn-ghost self-start" data-testid="lessons-link">
+            <div className="flex flex-wrap gap-2">
+              <Link href="/student/exams" className="btn-ghost" data-testid="given-link"><CalendarClock className="h-4 w-4" aria-hidden /> Đề của thầy cô</Link>
+              {d.classes.length > 0 && <Link href="/student/lessons" className="btn-ghost" data-testid="lessons-link">
                 <GraduationCap className="h-4 w-4" aria-hidden /> Tất cả bài học của thầy cô
-              </Link>
-            )}
+              </Link>}
+            </div>
             <JoinClassForm compact={d.classes.length > 0} />
           </div>
         </section>

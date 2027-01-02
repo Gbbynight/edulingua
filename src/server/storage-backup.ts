@@ -4,23 +4,26 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { isNotNull } from "drizzle-orm";
 import type { DB } from "./db/client";
-import { localLessons, stories, storyExerciseAttempts, storyRecordings, tourGuideTalks, wordRecordings } from "./db/schema";
+import { localLessons, stories, storyExerciseAttempts, storyRecordings, teacherExamFiles, teacherExamRecordings, teacherExamReleaseFiles, tourGuideTalks, wordRecordings } from "./db/schema";
 import type { StorageDriver } from "./storage";
 
 export type BackupManifest = { createdAt: string; driver: string; files: { key: string; size: number; sha256: string; kind: string }[]; missing: string[] };
 
-/** Tất cả file đang được CSDL tham chiếu (audio truyện, bản ghi đọc, luyện từ, kể lại, bài nói hướng dẫn viên, ảnh bìa bài địa phương). */
+/** Tất cả file đang được CSDL tham chiếu (audio truyện, bản ghi đọc, luyện từ, kể lại, bài nói hướng dẫn viên, ảnh bìa bài địa phương, file đề của giáo viên, bài nói của học sinh). */
 export async function referencedKeys(db: DB) {
-  const [a, b, c, d, e, f] = await Promise.all([
+  const [a, b, c, d, e, f, g, h] = await Promise.all([
     db.select({ k: stories.audioPath }).from(stories).where(isNotNull(stories.audioPath)),
     db.select({ k: storyRecordings.filePath }).from(storyRecordings),
     db.select({ k: wordRecordings.filePath }).from(wordRecordings),
     db.select({ k: storyExerciseAttempts.retellAudioPath }).from(storyExerciseAttempts).where(isNotNull(storyExerciseAttempts.retellAudioPath)),
     db.select({ k: tourGuideTalks.filePath }).from(tourGuideTalks),
     db.select({ k: localLessons.coverPath }).from(localLessons).where(isNotNull(localLessons.coverPath)),
+    // đề nhân bản, bản đã giao dùng chung file; union tự bỏ khóa trùng
+    db.select({ k: teacherExamFiles.storageKey }).from(teacherExamFiles).union(db.select({ k: teacherExamReleaseFiles.storageKey }).from(teacherExamReleaseFiles)),
+    db.select({ k: teacherExamRecordings.filePath }).from(teacherExamRecordings),
   ]);
   const out: { key: string; kind: string }[] = [];
-  for (const [rows, kind] of [[a, "story-audio"], [b, "reading"], [c, "word"], [d, "retell"], [e, "tour-guide"], [f, "discover-cover"]] as const) for (const r of rows) if (r.k) out.push({ key: r.k, kind });
+  for (const [rows, kind] of [[a, "story-audio"], [b, "reading"], [c, "word"], [d, "retell"], [e, "tour-guide"], [f, "discover-cover"], [g, "teacher-exam"], [h, "exam-speaking"]] as const) for (const r of rows) if (r.k) out.push({ key: r.k, kind });
   return out;
 }
 

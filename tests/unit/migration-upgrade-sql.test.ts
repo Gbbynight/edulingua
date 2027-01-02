@@ -7,7 +7,7 @@ const FILE = "docs/sql/nang-cap-0016-0017.sql";
 const TOOL = "scripts/windows/edulingua-backup.ps1";
 
 function generate(): string {
-  return execFileSync(process.execPath, ["--import", "tsx", "scripts/migration-sql.ts", "0016_smart_review", "edulingua_app"], { encoding: "utf8" });
+  return execFileSync(process.execPath, ["--import", "tsx", "scripts/migration-sql.ts", "0016_smart_review", "edulingua_app", "--to=0017_review_legacy"], { encoding: "utf8" });
 }
 
 describe("File nâng cấp production 0016 + 0017", () => {

@@ -20,6 +20,7 @@ import type { PronunciationResult } from "@/lib/pronunciation";
 import type { RetellRubric, StoryExerciseResult, StoryExercises } from "@/lib/story-exercises";
 import type { Answers, ItemResult, LessonContent } from "@/lib/lessons";
 import type { LocalLessonMeta, Rubric } from "@/lib/discover";
+import type { ExamContent, OriginalDoc } from "@/lib/teacher-exam/model";
 import type { PlacementAnswers, PlacementItemResult, PlacementProfile, PlacementSkill, PlacementTest } from "@/lib/placement";
 
 // ---------- Enums ----------
@@ -823,4 +824,200 @@ export const tourGuideTalks = pgTable(
     createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
   },
   (t) => [index("tour_guide_talks_user_story_idx").on(t.userId, t.storyId), index("tour_guide_talks_status_idx").on(t.status)],
+);
+
+// ---------- Đề do giáo viên đăng (Góc giáo viên → Đăng đề) ----------
+/**
+ * Bản thảo đề của giáo viên. Luôn riêng tư: chỉ người soạn đọc được, học sinh không có đường nào tới bảng này.
+ * `content` chứa cả đáp án nên chỉ trả về cho người soạn. Khi giao cho lớp (giai đoạn sau), nội dung được chụp
+ * thành một bản cố định trong exam_sets; sửa bản thảo không làm đổi bài học sinh đã làm.
+ */
+export const teacherExams = pgTable(
+  "teacher_exams",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    ownerId: uuid("owner_id").notNull().references(() => users.id, { onDelete: "restrict" }),
+    title: varchar("title", { length: 160 }).notNull(),
+    grade: smallint("grade"), // 6–9, null = chưa chọn
+    /** Loại đề: xem EXAM_KINDS trong lib/teacher-exam/model.ts */
+    kind: varchar("kind", { length: 20 }).notNull().default("PRACTICE"),
+    /** BASIC | MEDIUM | ADVANCED | HSG */
+    level: varchar("level", { length: 20 }),
+    durationMinutes: smallint("duration_minutes"),
+    scale: real("scale").notNull().default(10),
+    schoolYear: varchar("school_year", { length: 9 }),
+    /** WORD | PASTE | MANUAL | COPY */
+    method: varchar("method", { length: 10 }).notNull(),
+    status: contentStatusEnum("status").notNull().default("DRAFT"),
+    content: jsonb("content").$type<ExamContent>().notNull().default({ groups: [], notes: [] }),
+    /** Bản gốc rút gọn để đối chiếu hai bên. */
+    original: jsonb("original").$type<OriginalDoc[]>().notNull().default([]),
+    /** Tăng 1 mỗi lần lưu – chống ghi đè bản mới hơn. */
+    version: integer("version").notNull().default(1),
+    /** Số câu và số câu cần sửa, tính lúc lưu để trang danh sách không phải đọc cả nội dung. */
+    questionCount: smallint("question_count").notNull().default(0),
+    issueCount: smallint("issue_count").notNull().default(0),
+    /** Mã do trình duyệt tạo cho mỗi lần đăng: bấm nhiều lần chỉ tạo một đề. */
+    clientKey: uuid("client_key").notNull(),
+    ...timestamps,
+  },
+  (t) => [uniqueIndex("teacher_exams_client_uq").on(t.ownerId, t.clientKey), index("teacher_exams_owner_idx").on(t.ownerId, t.status, t.updatedAt)],
+);
+
+/** File giáo viên tải lên (đề, đáp án, bài nghe, hình) – lưu riêng tư, chỉ đọc qua API sau khi kiểm tra người sở hữu. */
+export const teacherExamFiles = pgTable(
+  "teacher_exam_files",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    examId: uuid("exam_id").notNull().references(() => teacherExams.id, { onDelete: "cascade" }),
+    /** EXAM | ANSWER | GUIDE | AUDIO | SCRIPT | IMAGE */
+    role: varchar("role", { length: 10 }).notNull(),
+    name: varchar("name", { length: 255 }).notNull(),
+    mime: varchar("mime", { length: 100 }).notNull(),
+    sizeBytes: integer("size_bytes").notNull(),
+    sha256: varchar("sha256", { length: 64 }).notNull(),
+    storageKey: varchar("storage_key", { length: 200 }).notNull(),
+    /** Hình lấy ra từ file Word (không hiện trong danh sách file). */
+    extractedFrom: uuid("extracted_from"),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [uniqueIndex("teacher_exam_files_uq").on(t.examId, t.sha256, t.name), index("teacher_exam_files_key_idx").on(t.storageKey)],
+);
+
+/**
+ * Bản phát hành của một đề (Giai đoạn 3): nội dung CHỤP LẠI tại lúc giao hoặc gửi duyệt, không bao giờ sửa.
+ * Giáo viên sửa tiếp bản thảo thì lần giao sau tạo bản phát hành mới; bài làm cũ vẫn trỏ về bản đã làm.
+ */
+export const teacherExamReleases = pgTable(
+  "teacher_exam_releases",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    /** null khi bản thảo đã bị xóa hẳn – bản phát hành và bài làm vẫn giữ. */
+    examId: uuid("exam_id").references(() => teacherExams.id, { onDelete: "set null" }),
+    ownerId: uuid("owner_id").notNull().references(() => users.id, { onDelete: "restrict" }),
+    number: smallint("number").notNull(),
+    /** `version` của bản thảo lúc chụp: chưa sửa gì thì dùng lại bản phát hành cũ. */
+    sourceVersion: integer("source_version").notNull(),
+    title: varchar("title", { length: 160 }).notNull(),
+    grade: smallint("grade"),
+    kind: varchar("kind", { length: 20 }).notNull(),
+    level: varchar("level", { length: 20 }),
+    durationMinutes: smallint("duration_minutes"),
+    scale: real("scale").notNull(),
+    schoolYear: varchar("school_year", { length: 9 }),
+    content: jsonb("content").$type<ExamContent>().notNull(),
+    questionCount: smallint("question_count").notNull(),
+    /** NONE | PENDING | CHANGES | REJECTED | PUBLISHED | WITHDRAWN – trạng thái ở kho đề chung. */
+    shareStatus: varchar("share_status", { length: 10 }).notNull().default("NONE"),
+    shareNote: text("share_note"),
+    shareRequestedAt: timestamp("share_requested_at", { withTimezone: true }),
+    reviewedBy: uuid("reviewed_by").references(() => users.id, { onDelete: "set null" }),
+    reviewedAt: timestamp("reviewed_at", { withTimezone: true }),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [uniqueIndex("teacher_exam_releases_uq").on(t.examId, t.number), index("teacher_exam_releases_share_idx").on(t.shareStatus, t.shareRequestedAt), index("teacher_exam_releases_owner_idx").on(t.ownerId)],
+);
+
+/** Hình và bài nghe mà bản phát hành dùng: giữ file trong kho kể cả khi bản thảo bỏ file đó. */
+export const teacherExamReleaseFiles = pgTable(
+  "teacher_exam_release_files",
+  {
+    releaseId: uuid("release_id").notNull().references(() => teacherExamReleases.id, { onDelete: "cascade" }),
+    fileId: uuid("file_id").notNull(),
+    role: varchar("role", { length: 10 }).notNull(),
+    name: varchar("name", { length: 255 }).notNull(),
+    mime: varchar("mime", { length: 100 }).notNull(),
+    sizeBytes: integer("size_bytes").notNull(),
+    sha256: varchar("sha256", { length: 64 }).notNull(),
+    storageKey: varchar("storage_key", { length: 200 }).notNull(),
+  },
+  (t) => [primaryKey({ columns: [t.releaseId, t.fileId] }), index("teacher_exam_release_files_key_idx").on(t.storageKey)],
+);
+
+/** Một lần giao đề cho một lớp; `class_id` null = đề đã duyệt vào kho chung, học sinh tự luyện. */
+export const teacherExamAssignments = pgTable(
+  "teacher_exam_assignments",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    /** Bản phát hành cho lượt làm MỚI. Lượt đã bắt đầu giữ bản riêng ở teacher_exam_submissions.release_id. */
+    releaseId: uuid("release_id").notNull().references(() => teacherExamReleases.id, { onDelete: "restrict" }),
+    classId: uuid("class_id").references(() => classes.id, { onDelete: "cascade" }),
+    ownerId: uuid("owner_id").notNull().references(() => users.id, { onDelete: "restrict" }),
+    /** PRACTICE | TEST */
+    mode: varchar("mode", { length: 10 }).notNull(),
+    instructions: varchar("instructions", { length: 1000 }),
+    durationMinutes: smallint("duration_minutes"),
+    maxAttempts: smallint("max_attempts"),
+    opensAt: timestamp("opens_at", { withTimezone: true }),
+    dueAt: timestamp("due_at", { withTimezone: true }),
+    shuffleQuestions: boolean("shuffle_questions").notNull().default(false),
+    shuffleOptions: boolean("shuffle_options").notNull().default(false),
+    /** AFTER_SUBMIT | AFTER_DUE | MANUAL */
+    revealWhen: varchar("reveal_when", { length: 12 }).notNull(),
+    revealedAt: timestamp("revealed_at", { withTimezone: true }),
+    closedAt: timestamp("closed_at", { withTimezone: true }),
+    clientKey: uuid("client_key").notNull(),
+    ...timestamps,
+  },
+  (t) => [
+    uniqueIndex("teacher_exam_assignments_client_uq").on(t.ownerId, t.clientKey, t.classId),
+    index("teacher_exam_assignments_class_idx").on(t.classId, t.createdAt),
+    index("teacher_exam_assignments_owner_idx").on(t.ownerId, t.createdAt),
+    index("teacher_exam_assignments_release_idx").on(t.releaseId),
+  ],
+);
+
+export type ExamGiven = Record<string, number[] | string>;
+export type ExamMark = { right: boolean | null; points: number };
+export type ExamManualMark = { points: number; comment?: string };
+
+/** Một lượt làm bài của học sinh. */
+export const teacherExamSubmissions = pgTable(
+  "teacher_exam_submissions",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    assignmentId: uuid("assignment_id").notNull().references(() => teacherExamAssignments.id, { onDelete: "cascade" }),
+    releaseId: uuid("release_id").notNull().references(() => teacherExamReleases.id, { onDelete: "restrict" }),
+    studentId: uuid("student_id").notNull().references(() => users.id, { onDelete: "cascade" }),
+    attemptNo: smallint("attempt_no").notNull(),
+    status: attemptStatusEnum("status").notNull().default("IN_PROGRESS"),
+    startedAt: timestamp("started_at", { withTimezone: true }).notNull().defaultNow(),
+    deadlineAt: timestamp("deadline_at", { withTimezone: true }),
+    submittedAt: timestamp("submitted_at", { withTimezone: true }),
+    autoSubmitted: boolean("auto_submitted").notNull().default(false),
+    /** Số gieo để đảo câu, đảo phương án giống nhau mỗi lần mở lại bài. */
+    seed: integer("seed").notNull(),
+    answers: jsonb("answers").$type<ExamGiven>().notNull().default({}),
+    plays: jsonb("plays").$type<Record<string, number>>().notNull().default({}),
+    marks: jsonb("marks").$type<Record<string, ExamMark>>(),
+    manual: jsonb("manual").$type<Record<string, ExamManualMark>>().notNull().default({}),
+    score: real("score"),
+    maxScore: real("max_score"),
+    gradingStatus: gradingStatusEnum("grading_status").notNull().default("AUTO"),
+    feedback: text("feedback"),
+    gradedBy: uuid("graded_by").references(() => users.id, { onDelete: "set null" }),
+    gradedAt: timestamp("graded_at", { withTimezone: true }),
+    lastSavedAt: timestamp("last_saved_at", { withTimezone: true }),
+  },
+  (t) => [
+    uniqueIndex("teacher_exam_submissions_no_uq").on(t.assignmentId, t.studentId, t.attemptNo),
+    uniqueIndex("teacher_exam_submissions_open_uq").on(t.assignmentId, t.studentId).where(sql`${t.status} = 'IN_PROGRESS'`),
+    index("teacher_exam_submissions_student_idx").on(t.studentId, t.startedAt),
+    index("teacher_exam_submissions_release_idx").on(t.releaseId),
+  ],
+);
+
+/** Bản ghi âm câu nói của học sinh – file mã hóa, chỉ học sinh đó và giáo viên của lớp nghe được. */
+export const teacherExamRecordings = pgTable(
+  "teacher_exam_recordings",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    submissionId: uuid("submission_id").notNull().references(() => teacherExamSubmissions.id, { onDelete: "cascade" }),
+    questionId: varchar("question_id", { length: 40 }).notNull(),
+    filePath: varchar("file_path", { length: 200 }).notNull(),
+    sizeBytes: integer("size_bytes").notNull(),
+    durationMs: integer("duration_ms").notNull(),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [uniqueIndex("teacher_exam_recordings_uq").on(t.submissionId, t.questionId)],
 );
