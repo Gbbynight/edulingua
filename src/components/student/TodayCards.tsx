@@ -19,7 +19,7 @@ export function WeekCard({ streak, week }: { streak: number; week: ReturnType<ty
       </h2>
       <ol className="grid grid-cols-7 gap-1">
         {week.map((d) => (
-          <li key={d.date} className="flex flex-col items-center gap-1" data-studied={d.studied}>
+          <li key={d.date} className="flex flex-col items-center gap-1" data-studied={d.studied} aria-current={d.today ? "date" : undefined}>
             <span className={`text-sm font-bold ${d.today ? "rounded-full bg-cham px-2 text-white" : "px-1"}`}>{d.label}</span>
             <svg viewBox="0 0 120 124" className="w-full max-w-11" role="img" aria-label={d.studied ? "Có học" : "Chưa học"}>
               <path d={STAR} fill={d.studied ? "#f0a92b" : "#fff"} stroke={d.studied ? "#b4500f" : "#dcc27a"} strokeWidth="5" />
@@ -29,7 +29,7 @@ export function WeekCard({ streak, week }: { streak: number; week: ReturnType<ty
           </li>
         ))}
       </ol>
-      <p className="mt-auto text-base">{studiedToday ? "Hôm nay em đã học rồi. Giữ nhịp nhé!" : streak > 0 ? "Học một bài hôm nay để giữ chuỗi ngày." : "Học một bài để bông hoa đầu tiên sáng lên."}</p>
+      <p className="mt-auto text-base">{studiedToday ? "Hôm nay em đã học rồi. Giữ nhịp nhé!" : streak > 0 ? "Học một bài hôm nay để giữ chuỗi ngày." : week.some((d) => d.studied) ? "Học một bài hôm nay để bắt đầu lại chuỗi ngày." : "Học một bài để bông hoa đầu tiên sáng lên."}</p>
     </section>
   );
 }
@@ -45,8 +45,9 @@ export function JourneyStrip({ journey }: { journey: Journey }) {
           <h2 id="strip-h" className="flex items-center gap-2 font-headline text-lg font-semibold sm:text-xl"><MapIcon className="h-6 w-6 shrink-0 text-ngoc-dam" aria-hidden /> Hành trình của em</h2>
           <span className="shrink-0 text-base font-bold text-ngoc-dam">{journey.doneCount}/4 chặng</span>
         </div>
-        <ol className="relative grid grid-cols-4">
+        <div className="relative">
           <span aria-hidden className="absolute left-[12.5%] right-[12.5%] top-[21px] h-1 rounded-full bg-[#c5d6e6]" />
+        <ol className="relative grid grid-cols-4">
           {journey.stages.map((s, i) => {
             const Icon = s.done ? Check : ICONS[i];
             return (
@@ -58,6 +59,7 @@ export function JourneyStrip({ journey }: { journey: Journey }) {
             );
           })}
         </ol>
+        </div>
         <Link href="/student/journey" className="inline-flex min-h-11 items-center gap-1 self-start text-base font-bold text-ngoc-dam underline underline-offset-4">Mở bản đồ <ArrowRight className="h-4 w-4" aria-hidden /></Link>
       </div>
     </section>

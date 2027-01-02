@@ -11,4 +11,5 @@ title: Trang Hôm nay và Hành trình sáng hơn, có tranh minh họa
 ## PROGRESS
 - **Đã làm:** `TodayCards`, `ReviewTodayCard`, `JourneyMap`, `SkillPicker`, `weekDays`; bốn ảnh nén ở `public/images/student` (ảnh AI do chủ dự án cung cấp, 73–167 KB).
 - **Đã kiểm tra:** unit; E2E nhãn bản đồ không đè nhau ở 320–1440 px qua từng chặng; các E2E liên quan trang Hôm nay.
+- **Rà soát độc lập:** không có lỗi bảo mật, phân quyền. Đã sửa: nút chính bị cắt khi tên hoặc mô tả dài; thẻ đè lời chào trên máy tính bảng; số bài được giao đếm thiếu; mất lời báo "Đã tham gia lớp"; lời nhắn câu tạm ẩn và chuỗi ngày; số liệu bốn chặng tải sau nội dung chính. Thêm `e2e/today.mobile.spec.ts`.
 - **Còn thiếu:** huy hiệu, trợ lý AI trong các bản tham khảo chưa làm (chờ duyệt phạm vi).

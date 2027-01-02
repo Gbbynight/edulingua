@@ -1,6 +1,7 @@
+import { Suspense } from "react";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { ArrowRight, Backpack, BookOpen, CalendarClock, Check, GraduationCap, Languages, ListChecks, Mic, PlayCircle, Plus, Trophy } from "lucide-react";
+import { ArrowRight, Backpack, BookOpen, CalendarClock, Check, GraduationCap, Languages, ListChecks, Mic, PlayCircle, Trophy } from "lucide-react";
 import { Hoi } from "@/components/brand/Hoi";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
@@ -48,12 +49,16 @@ const KIND_VI: Record<string, string> = {
 /** Chữ trên nút chính theo loại việc. */
 const CTA_VI: Record<string, string> = { PLACEMENT: "Bắt đầu kiểm tra", MISTAKES: "Ôn ngay", ASSIGNMENT: "Làm bài", STORY: "Đọc truyện", REVIEW_WORDS: "Ôn từ" };
 
+async function JourneyNow({ userId, grade }: { userId: string; grade: number | null }) {
+  const data = await getJourneyData(getDb(), userId);
+  return <JourneyStrip journey={buildJourney({ ...data, grade: initialGrade(undefined, userId, grade) })} />;
+}
+
 /** Trang Hôm nay: một việc chính, ba thẻ trong ngày, bài thầy cô giao, bốn chặng, lối tắt. Mọi số lấy từ kết quả học thật. */
 export default async function StudentHome() {
   const user = await requireRole(["STUDENT"], "/student");
   const db = getDb();
-  const [d, path, review, days, jd, given] = await Promise.all([getStudentDashboard(db, user.id), getStudentPath(db, user.id), reviewSummaryForRequest(db, user.id), activityDays(db, user.id), getJourneyData(db, user.id), examsToDo(db, user.id)]);
-  const journey = buildJourney({ ...jd, grade: initialGrade(undefined, user.id, user.grade) });
+  const [d, path, review, days, given] = await Promise.all([getStudentDashboard(db, user.id), getStudentPath(db, user.id), reviewSummaryForRequest(db, user.id), activityDays(db, user.id), examsToDo(db, user.id)]);
 
   // Việc hôm nay = 3 đề xuất đầu của lộ trình (đánh dấu theo hoạt động thật trong ngày); ôn câu sai chia lượt 10 câu cho vừa sức
   const batch = Math.min(10, review.toReview);
@@ -73,7 +78,7 @@ export default async function StudentHome() {
   const today = new Intl.DateTimeFormat("vi-VN", { weekday: "long", day: "2-digit", month: "2-digit", timeZone: "Asia/Ho_Chi_Minh" }).format(new Date());
   const className = d.classes[0]?.name;
 
-  const due = given.length + d.assignments.length;
+  const due = given.length + d.assignments.length > 0;
   const teacher = (
     <section className="flex flex-col gap-3 rounded-3xl bg-white p-4 shadow-sm sm:p-5" aria-labelledby="teacher-h">
       <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
@@ -81,7 +86,7 @@ export default async function StudentHome() {
         <div className="flex min-w-[200px] flex-1 flex-col">
           <h2 id="teacher-h" className="font-headline text-xl font-semibold">Thầy cô giao</h2>
           <p className="text-[15px] text-ink-muted" data-testid={due ? undefined : "no-assignments"}>
-            {due ? `${due} bài cần làm` : d.classes.length ? "Chưa có bài tập nào sắp đến hạn." : "Em chưa tham gia lớp nào. Nhập mã lớp do thầy cô cung cấp để nhận bài tập."}
+            {due ? "Em có bài cần làm." : d.classes.length ? "Chưa có bài tập nào sắp đến hạn." : "Em chưa tham gia lớp nào. Nhập mã lớp do thầy cô cung cấp để nhận bài tập."}
           </p>
         </div>
         <Link href="/student/exams" className="inline-flex min-h-11 items-center gap-2 text-[15px] font-bold text-[#1a589f] underline underline-offset-4" data-testid="given-link">
@@ -107,36 +112,31 @@ export default async function StudentHome() {
           ))}
         </ul>
       )}
-      {d.classes.length === 0 ? (
-        <JoinClassForm />
-      ) : (
-        <details className="group" data-testid="join-more">
-          <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-1.5 text-[15px] font-bold text-[#1a589f] [&::-webkit-details-marker]:hidden"><Plus className="h-5 w-5 group-open:rotate-45" aria-hidden /> Tham gia thêm lớp</summary>
-          <p className="pb-2 text-[15px] text-ink-muted">Lớp của em: {d.classes.map((c) => `${c.name} (${c.teacherName})`).join(", ")}</p>
-          <JoinClassForm compact />
-        </details>
-      )}
+      {d.classes.length > 0 && <p className="text-[15px] text-ink-muted">Lớp của em: {d.classes.map((c) => `${c.name} (${c.teacherName})`).join(", ")}</p>}
+      {/* Cùng một biểu mẫu trước và sau khi vào lớp, để lời báo "Đã tham gia lớp" không mất khi trang cập nhật */}
+      <JoinClassForm compact={d.classes.length > 0} collapsible />
     </section>
   );
 
   return (
     <>
       {/* Đầu trang: lời chào và việc nên làm ngay trên tranh hai bạn học sinh (ảnh AI do chủ dự án cung cấp) */}
-      <section className="relative overflow-hidden bg-[#c8f2fe] text-cham md:bg-gradient-to-b md:from-[#c8f2fe] md:from-[calc(100vw/3)] md:to-nen md:to-[calc(100vw/3)] xl:h-[clamp(450px,31vw,560px)] xl:bg-none" aria-labelledby="hello">
+      <section className="relative overflow-hidden bg-[#c8f2fe] text-cham md:bg-gradient-to-b md:from-[#c8f2fe] md:from-[calc(100vw/3)] md:to-nen md:to-[calc(100vw/3)] xl:min-h-[clamp(450px,31vw,560px)] xl:bg-none xl:pb-8" aria-labelledby="hello">
         <div className="relative mx-auto flex max-w-7xl flex-col md:min-h-[calc(100vw/3+150px)] xl:static xl:min-h-0">
           <div className="relative z-10 flex items-center gap-3 px-4 py-4 sm:px-6 md:max-w-[36vw] md:flex-col md:items-start md:pt-8 xl:max-w-[560px] xl:pb-3 xl:pt-7">
             <Hoi state={allDone ? "celebrate" : "welcome"} size={60} className="shrink-0 md:hidden xl:hidden" />
             <div className="flex min-w-0 flex-col gap-1">
               <span className="text-[15px] font-bold text-ngoc-dam first-letter:uppercase">{today}{className ? ` · ${className}` : user.grade ? ` · Lớp ${user.grade}` : ""}</span>
-              <h1 id="hello" className="text-balance font-headline text-3xl font-bold leading-tight xl:text-5xl">Chào {callName(user.fullName)}!</h1>
+              <h1 id="hello" className="text-balance font-headline text-3xl font-bold leading-tight xl:text-[40px]">Chào {callName(user.fullName)}!</h1>
               <span className="text-[15px] font-semibold"><span data-testid="level-chip">{bandFor(user.level, path.gradeLevel)}</span></span>
             </div>
           </div>
           <picture>
             <source media="(min-width: 768px)" srcSet="/images/student/hoc-sinh.webp" />
-            <img src="/images/student/hoc-sinh-phone.webp" alt="" fetchPriority="high" className="h-48 w-full object-cover object-[50%_22%] sm:h-60 md:absolute md:right-1/2 md:top-0 md:h-auto md:w-screen md:max-w-none md:translate-x-1/2 xl:right-0 xl:top-[40%] xl:w-[max(100%,1350px)] xl:-translate-y-[40%] xl:translate-x-0" />
+            <img src="/images/student/hoc-sinh-phone.webp" alt="" fetchPriority="high" className="h-48 w-full object-cover object-[50%_22%] sm:h-60 md:absolute md:right-1/2 md:top-0 md:h-auto md:w-screen md:max-w-none md:translate-x-1/2 xl:right-0 xl:h-full xl:w-[max(100%,1350px)] xl:translate-x-0 xl:object-[100%_40%]" />
           </picture>
-          <div className="relative z-10 px-4 pb-1 sm:px-6 md:absolute md:inset-x-0 md:bottom-0 xl:static xl:max-w-[500px]">
+          <div className="absolute inset-y-0 left-0 hidden w-[560px] bg-gradient-to-r from-[#c8f2fe] from-55% to-transparent xl:block" aria-hidden />
+          <div className="relative z-10 px-4 pb-1 sm:px-6 md:mt-auto xl:mt-0 xl:max-w-[500px]">
             <div className="-mt-8 flex flex-col gap-2 rounded-3xl bg-white p-5 shadow-[0_6px_18px_rgb(20_60_90/0.18)] md:mt-0" data-testid="next-card">
               <span className="text-[15px] font-bold text-ngoc-dam">{allDone ? "Hôm nay em đã xong hết" : todo ? `Việc nên làm trước · ${KIND_VI[todo.kind] ?? "Học"}` : "Gợi ý cho em"}</span>
               <h2 className="font-headline text-2xl font-bold leading-snug">{allDone ? "Tuyệt vời! Giữ nhịp này nhé." : todo?.title ?? "Đọc thêm một truyện"}</h2>
@@ -151,7 +151,7 @@ export default async function StudentHome() {
 
       <div className="mx-auto flex max-w-7xl flex-col gap-5 px-4 pb-10 pt-5 sm:px-6 xl:gap-6">
         {/* Có bài sắp đến hạn thì đưa lên trước */}
-        {due > 0 && teacher}
+        {due && teacher}
 
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3 xl:gap-5">
           <ReviewTodayCard s={review} />
@@ -173,12 +173,16 @@ export default async function StudentHome() {
                 </li>
               ))}
             </ol>
+            {quests.length === 0 && <p className="text-base">Chưa có việc nào. Em chọn một mục ở phần Khám phá thêm nhé.</p>}
           </section>
         </div>
 
-        {due === 0 && teacher}
+        {!due && teacher}
 
-        <JourneyStrip journey={journey} />
+        {/* Tải sau nội dung chính: số liệu bốn chặng cần nhiều truy vấn, không để chậm việc nên làm trước */}
+        <Suspense fallback={<div className="h-56 rounded-3xl bg-[#a9d9ea]" aria-hidden />}>
+          <JourneyNow userId={user.id} grade={user.grade} />
+        </Suspense>
 
         {(path.skills.length > 0 || moreRecs.length > 0) && (
           <div className={`grid gap-5 ${path.skills.length && moreRecs.length ? "lg:grid-cols-5" : ""}`}>

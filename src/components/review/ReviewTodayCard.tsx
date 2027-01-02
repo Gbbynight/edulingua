@@ -34,7 +34,7 @@ export function ReviewTodayCard({ s }: { s: ReviewSummary }) {
           Em chưa có câu sai nào, tuyệt vời! Làm thử <Link href="/student/hsg" className="font-bold text-[#5f22c0] underline">một đề</Link>; câu chưa đúng sẽ tự vào đây để ôn.
         </p>
       ) : (
-        <p className="text-base">{s.paused.count > 0 && s.total === 0 ? "Câu sai đang tạm ẩn vì em làm dở đề. Nộp bài xong sẽ ôn được." : "Hôm nay không có câu đến hạn. Em nghỉ ôn một hôm nhé."}</p>
+        <p className="text-base">{s.paused.count > 0 ? `${s.paused.count} câu đang tạm ẩn vì em làm dở đề. Nộp bài xong sẽ ôn được.` : "Hôm nay không có câu đến hạn. Em nghỉ ôn một hôm nhé."}</p>
       )}
       {(s.total > 0 || s.paused.count > 0) && <Link href="/student/review" className="inline-flex min-h-11 items-center self-start text-[15px] font-bold text-[#5f22c0] underline underline-offset-4">Xem kho câu sai</Link>}
     </section>
