@@ -11,7 +11,7 @@ test("học sinh làm bài kiểm tra đầu vào theo chặng, bài dở giữ 
   await q(`delete from placement_attempts pa using users u where u.id = pa.user_id and u.email = $1`, [ACCOUNTS.student]);
   await login(page, ACCOUNTS.student);
   await page.goto("/student");
-  await page.getByTestId("placement-card").getByRole("link", { name: /kiểm tra đầu vào|làm lại/ }).click();
+  await page.getByTestId("mission").filter({ hasText: "kiểm tra đầu vào" }).click();
   await expect(page).toHaveURL(/\/student\/placement$/);
   await page.getByTestId("placement-start").click();
   await expect(page).toHaveURL(/\/student\/placement\/[0-9a-f-]{36}$/);

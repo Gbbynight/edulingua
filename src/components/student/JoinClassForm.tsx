@@ -1,13 +1,14 @@
 "use client";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { KeyRound } from "lucide-react";
+import { KeyRound, Plus } from "lucide-react";
 import { apiFetch, ClientApiError } from "@/lib/client-api";
 
-export function JoinClassForm({ compact = false }: { compact?: boolean }) {
+export function JoinClassForm({ compact = false, collapsible = false }: { compact?: boolean; /** Đã có lớp thì thu gọn, bấm mới mở. */ collapsible?: boolean }) {
   const [code, setCode] = useState("");
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
   const [busy, setBusy] = useState(false);
+  const [open, setOpen] = useState(!(collapsible && compact));
   const router = useRouter();
 
   async function submit(e: React.FormEvent) {
@@ -26,6 +27,12 @@ export function JoinClassForm({ compact = false }: { compact?: boolean }) {
     }
   }
 
+  if (!open)
+    return (
+      <button type="button" onClick={() => setOpen(true)} className="inline-flex min-h-11 items-center gap-1.5 self-start text-[15px] font-bold text-[#1a589f]" data-testid="join-more">
+        <Plus className="h-5 w-5" aria-hidden /> Tham gia thêm lớp
+      </button>
+    );
   return (
     <form onSubmit={submit} className={`flex flex-col gap-2 ${compact ? "" : "rounded-2xl border border-slate-200 p-4"}`} aria-label="Tham gia lớp bằng mã">
       <label htmlFor="join-code" className="label flex items-center gap-1.5">

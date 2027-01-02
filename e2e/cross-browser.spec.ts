@@ -13,10 +13,8 @@ test("luồng học sinh chính chạy được: trang chủ lộ trình, đọc
 
   await page.goto("/student");
   await expect(page.getByTestId("mission").first()).toBeVisible();
-  // Có hồ sơ năng lực → thanh tiến độ từng kỹ năng; chưa có → lời mời làm bài kiểm tra đầu vào (không vẽ số liệu giả)
-  const card = page.getByTestId("placement-card");
-  await expect(card).toBeVisible();
-  if ((await card.getByTestId("skill-progress").count()) === 0) await expect(card.getByRole("link", { name: "Làm bài kiểm tra đầu vào" })).toBeVisible();
+  await expect(page.getByTestId("next-cta")).toBeVisible();
+  await expect(page.getByTestId("week-card").getByRole("listitem")).toHaveCount(7);
 
   const sent = page.waitForResponse((r) => r.url().endsWith(`/api/v1/stories/${slug}/progress`) && Boolean(r.request().postData()?.includes('"sentences"')));
   await page.goto(`/student/stories/${slug}`);

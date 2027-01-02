@@ -30,6 +30,16 @@ export function computeStreak(days: Iterable<string>, today: string): number {
   return streak;
 }
 
+/** Bảy ngày của tuần này (Thứ Hai → Chủ nhật): ngày nào có học thật, ngày nào là hôm nay. */
+export function weekDays(days: Iterable<string>, today: string) {
+  const set = new Set(days);
+  const fromMonday = (new Date(`${today}T00:00:00Z`).getUTCDay() + 6) % 7;
+  return ["T2", "T3", "T4", "T5", "T6", "T7", "CN"].map((label, i) => {
+    const date = addDays(today, i - fromMonday);
+    return { label, date, studied: set.has(date), today: i === fromMonday };
+  });
+}
+
 /** Lặp lại ngắt quãng theo BRD 5.1: 1 → 3 → 7 → 30 ngày. */
 export const SRS_INTERVALS_DAYS = [1, 3, 7, 30] as const;
 
