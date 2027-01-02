@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { CalendarClock, Check, ChevronRight, Lightbulb, Lock } from "lucide-react";
+import { LockedLessonNote, examRoomHref } from "@/components/exam/LockedLessonNote";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { listListening, type ListeningHead } from "@/server/services/listening.service";
@@ -78,12 +79,12 @@ export default async function ListeningHub({ searchParams }: { searchParams: Pro
                     <span className="min-w-0 flex-1">
                       <span className="font-semibold">{l.topic}</span>
                       <span className="block text-sm text-ink-muted">{l.kind}</span>
-                      {l.locked ? <span className="block text-sm font-semibold text-amber-900">Em đang thi dở đề này</span> : l.schedule && <span className="flex items-center gap-1 text-sm font-semibold text-ngoc-dam"><Check className="h-4 w-4 shrink-0" aria-hidden /> Cao nhất {l.schedule.best.correct}/{l.schedule.best.total} câu. {l.schedule.due === null ? "Đã nghe lại đủ." : dueText(l.schedule, today)}</span>}
+                      {l.locked ? <LockedLessonNote /> : l.schedule && <span className="flex items-center gap-1 text-sm font-semibold text-ngoc-dam"><Check className="h-4 w-4 shrink-0" aria-hidden /> Cao nhất {l.schedule.best.correct}/{l.schedule.best.total} câu. {l.schedule.due === null ? "Đã nghe lại đủ." : dueText(l.schedule, today)}</span>}
                     </span>
                     {l.locked ? <Lock className="h-5 w-5 shrink-0 text-amber-900" aria-hidden /> : <ChevronRight className="h-5 w-5 shrink-0" aria-hidden />}
                   </>
                 );
-                return <li key={l.id} data-testid={`listening-${l.id}`}>{l.locked ? <div className="flex min-h-14 items-center gap-3 py-3">{body}</div> : <Link href={`/student/listening/${l.id}`} prefetch={false} className="flex min-h-14 items-center gap-3 rounded-xl py-3 hover:bg-nen">{body}</Link>}</li>;
+                return <li key={l.id} data-testid={`listening-${l.id}`}>{l.attemptId ? <Link href={examRoomHref(l.attemptId)} prefetch={false} className="flex min-h-14 items-center gap-3 rounded-xl py-3 hover:bg-amber-50" data-locked="true">{body}</Link> : <Link href={`/student/listening/${l.id}`} prefetch={false} className="flex min-h-14 items-center gap-3 rounded-xl py-3 hover:bg-nen">{body}</Link>}</li>;
               })}
             </ul>
           </li>

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, CalendarClock, Check, Lightbulb, Lock } from "lucide-react";
 import { CATEGORY_STYLE } from "@/lib/exam-category";
 import { gradeLabel } from "@/lib/exam-grade";
+import { LockedLessonNote, examRoomHref } from "@/components/exam/LockedLessonNote";
 import type { ListeningHead } from "@/server/services/listening.service";
 
 /** Mục Kĩ năng nghe: bài nghe của các Bộ đề, gom theo dạng bài. Bấm vào là mở Luyện nghe 6 bước; Bộ đề giữ nguyên. */
@@ -33,7 +34,7 @@ export function ListeningSkillList({ items, showGrade, today }: { items: Listeni
                       <span className="font-bold">{l.setName}{showGrade && <span className="text-sm font-normal text-ink-muted"> · {gradeLabel(l.grade)}</span>}</span>
                       <span className="text-sm text-ink-muted">{l.topic}</span>
                       {l.inReview && <span className="text-sm font-semibold text-amber-900">Bản thử nghiệm</span>}
-                      {l.locked ? <span className="text-sm font-semibold text-amber-900">Em đang thi dở đề này</span> : l.schedule && <span className="flex items-center gap-1 text-sm font-semibold text-ngoc-dam tabular"><Check className="h-4 w-4 shrink-0" aria-hidden /> Cao nhất {l.schedule.best.correct}/{l.schedule.best.total} câu</span>}
+                      {l.locked ? <LockedLessonNote /> : l.schedule && <span className="flex items-center gap-1 text-sm font-semibold text-ngoc-dam tabular"><Check className="h-4 w-4 shrink-0" aria-hidden /> Cao nhất {l.schedule.best.correct}/{l.schedule.best.total} câu</span>}
                     </span>
                     {l.locked ? <Lock className="h-4 w-4 shrink-0 text-amber-900" aria-hidden /> : <ArrowRight className="h-4 w-4 shrink-0" aria-hidden />}
                   </>
@@ -41,7 +42,7 @@ export function ListeningSkillList({ items, showGrade, today }: { items: Listeni
                 const cls = "flex h-full min-h-14 items-center justify-between gap-2 rounded-2xl border-2 px-3 py-2";
                 return (
                   <li key={l.id} data-testid={`listening-skill-${l.id}`}>
-                    {l.locked ? <div className={`${cls} border-amber-200 bg-amber-50`} data-locked="true">{body}</div> : <Link href={`/student/listening/${l.id}?from=hsg`} prefetch={false} className={`${cls} border-slate-200 bg-white hover:border-aurora-blue`}>{body}</Link>}
+                    {l.attemptId ? <Link href={examRoomHref(l.attemptId)} prefetch={false} className={`${cls} border-amber-200 bg-amber-50 hover:border-amber-900`} data-locked="true">{body}</Link> : <Link href={`/student/listening/${l.id}?from=hsg`} prefetch={false} className={`${cls} border-slate-200 bg-white hover:border-aurora-blue`}>{body}</Link>}
                   </li>
                 );
               })}

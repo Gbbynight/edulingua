@@ -74,6 +74,7 @@ describe("Luyện theo kĩ năng – lấy bài từ Bộ đề", () => {
     const locked = (l: { locked: boolean; setCode: string }) => l.locked;
     expect([...new Set((await svc.listSkillLessons(db, student)).filter(locked).map((l) => l.setCode))]).toEqual(["HSG6-BD08"]);
     expect((await svc.listSkillLessons(db, other)).some(locked)).toBe(false);
+    expect((await svc.listSkillLessons(db, student)).every((l) => l.attemptId === (l.locked ? attemptId : null))).toBe(true);
     await db.execute(sql`update exam_attempts set deadline_at = now() - interval '1 hour' where id = ${attemptId}`);
     expect((await svc.listSkillLessons(db, student)).some(locked)).toBe(false);
   });
