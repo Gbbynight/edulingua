@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## [0.38.0] – 02/01/2027 – Ngữ pháp – kiểm tra danh từ, go to school hay go to the school, hai chữ to
+- Lớp 7, chuyên đề mới: Nhìn trước, ngó sau. Không nói I buy book; dùng đúng this, that, these, those; phía trước chỉ một trong a, the, my, this. Có khung bấm thử để xem câu đúng hay sai.
+- Lớp 8, chuyên đề mới: The với nơi chốn và nhóm người. Go to school và go to the school, at home, the cinema, the rich, the poor.
+- Lớp 6, bài Mạo từ: thêm lý do có an và cách xét từ đứng ngay sau (an apple, a green apple), cặp so sánh, luyện nhanh, ghép câu.
+- Lớp 9, bài V-ing: thêm phần so sánh hai chữ to (want to speak, look forward to meeting), luyện nhanh, ghép câu. Bài Hòa hợp chủ ngữ và động từ thêm the poor, the rich đi với số nhiều.
+- Mỗi chuyên đề mới có 48 câu bài tập và kiểm tra.
+
 ## [0.37.1] – 02/01/2027 – Hộp hỏi nộp bài luôn hiện trước mắt học sinh
 - Bài thầy cô giao: bấm **Nộp bài** khi đang ở cuối trang thì hộp hỏi nộp bài hiện ngay dưới thanh đầu trang. Trước đây hộp nằm khuất trên đầu trang nên em tưởng nút không chạy.
 
