@@ -13,6 +13,7 @@ const typing = (t: EventTarget | null) => t instanceof HTMLElement && /^(INPUT|T
 /**
  * Trình chiếu chữa bài: mỗi câu một trang, chữ to, dùng được trên TV lớp học.
  * Chỉ nhận nội dung đề, KHÔNG nhận bài làm hay tên học sinh nên không thể hiện nhầm lên màn hình lớp.
+ * Cỡ chữ gốc lớn theo bề ngang màn hình, để em ngồi cuối lớp đọc được trên TV.
  * Chuyển câu thì đáp án, giải thích, dịch nghĩa tự ẩn.
  */
 export function PresentView({ examId, content, onClose }: { examId: string; content: ExamContent; onClose: () => void }) {
@@ -97,7 +98,7 @@ export function PresentView({ examId, content, onClose }: { examId: string; cont
           </ul>
         </div>
       )}
-      <div ref={body} className="flex-1 overflow-auto p-4 sm:p-8" style={{ fontSize: `${size * 1.5}rem` }}>
+      <div ref={body} className="flex-1 overflow-auto p-4 sm:p-8" style={{ fontSize: `calc(${size} * max(1.5rem, 1.9vw))` }}>
         {src && <div className="mb-4"><ExamAudio key={src} src={src} label="Bài nghe" /></div>}
         <div className={g.passage.length ? "grid gap-6 lg:grid-cols-2" : ""}>
           {g.passage.length > 0 && <div className="de-thi rounded-2xl bg-nen p-4 text-[0.75em] lg:max-h-[65vh] lg:overflow-auto"><PassageView passage={g.passage} examId={examId} /></div>}
