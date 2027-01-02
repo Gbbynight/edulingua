@@ -1,6 +1,6 @@
 # PROGRESS – Theo dõi tiến độ EduLingua 6–9
 
-Cập nhật: **02/01/2027** • Phiên bản: **0.34.1** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
+Cập nhật: **02/01/2027** • Phiên bản: **0.35.0** • Giai đoạn hiện tại: **4 – Phát triển chức năng (đợt 1: Ôn HSG, Flashcard; đợt 2: Báo cáo giáo viên; đợt 3: Đề HSG 4 kỹ năng; đợt 4: Kho truyện & đọc thành tiếng; đợt 5: Từ điển 3.000 từ; v0.8.1: Gia sư phát âm & quản lý học liệu; v0.8.2: lưu trữ S3, bài tập truyện, GV nhận xét, CI; v0.8.3: trạng thái đọc, giao diện bài tập, rubric kể lại; v0.8.4: an toàn dữ liệu & triển khai; v0.8.5: tiến độ chính xác, ngoại tuyến, hiệu năng; v0.8.7: sửa flashcard, tiêu chí hoàn thành thống nhất, đồng bộ ngoại tuyến toàn ứng dụng; v0.8.8: chữ chạy đồng bộ từng từ, bản dịch câu, luyện đọc nhại; v0.8.9: PWA học ngoại tuyến, Karaoke hoàn thiện, bản dịch đã duyệt, kiểm tra cấu hình)**
 
 | Giai đoạn | Trạng thái |
 |---|---|
@@ -9,6 +9,12 @@ Cập nhật: **02/01/2027** • Phiên bản: **0.34.1** • Giai đoạn hiệ
 | 3. Nền tảng | ✅ 15/12/2026 |
 | 4. Phát triển chức năng | 🟡 Đợt 1 ✅ Ôn HSG, Kho câu sai, Flashcard • Đợt 2 ✅ Báo cáo GV & xuất Excel/PDF • Đợt 3 ✅ Đề HSG 4 kỹ năng, GV chấm bài viết • Đợt 4 ✅ Kho truyện, chữ chạy, ghi âm • Đợt 5 ✅ Từ điển 3.000 từ Oxford • v0.8.1 ✅ Chạm để Nói dùng chung, quản lý từ vựng (chấm AI chờ khóa thật) • v0.8.2 ✅ Lưu trữ S3, bài tập 5 truyện, GV nghe & nhận xét, CI (đạt trên GitHub) • còn: Luyện nói, Truyện, IPA, Placement, Admin CMS |
 | 5. Kiểm thử & hoàn thiện | ⏳ |
+
+## v0.35.0 – Trang Hành trình mới – bốn chặng lên đỉnh Mẫu Sơn (02/01/2027)
+- **Đã làm:** `lib/journey.ts` (quy tắc), `journey.service.ts` (số liệu thật), `JourneyMap`, `SkillPicker`; `exam-practice.service` ghi hoạt động `practice.answer`. Danh sách "Lộ trình đề xuất" kèm lý do không còn ở trang Hành trình, vẫn có ở trang Hôm nay.
+- **Đã kiểm tra:** unit, integration (tách số liệu giữa hai học sinh), E2E từng chặng ở 320–1440 px: nhãn không đè nhau, không tràn.
+- **Rà soát độc lập:** không có lỗi bảo mật, phân quyền. Đã sửa: quên lớp khi bấm Quay lại; phiên ôn mở từ chặng 2 chỉ gồm câu được tính thêm; chặng 2 đã xong không mở lại; nhãn nút ở trang kết quả đầu vào.
+- **Còn thiếu:** bài luyện từng câu Đọc, Viết, Phát âm làm trước bản này không được lưu nên không tính lại được. Kho đã ôn hết trước bản này (dưới 30 câu) chưa có mốc lưu, nên làm sai thêm thì chặng 2 có thể mở lại một lần.
 
 ## v0.34.1 – Chỉ đăng bản chính thức lên Vercel (02/01/2027)
 - **Đã làm:** `git.deploymentEnabled` trong `vercel.json`, ghi chú ở `docs/DEPLOYMENT.md`.
