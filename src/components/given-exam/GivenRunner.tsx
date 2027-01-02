@@ -34,6 +34,9 @@ export function GivenRunner({ userId, id, title, isPublic, test, groups, initial
   const [at, setAt] = useState(0);
   const [save, setSave] = useState<{ kind: "saved" | "saving" | "offline" | "error"; text?: string }>({ kind: "saved" });
   const [asking, setAsking] = useState(false);
+  const askTitle = useRef<HTMLHeadingElement>(null);
+  // Hộp hỏi nộp bài bám dưới thanh đầu trang: em đang ở câu cuối vẫn thấy ngay, không phải cuộn lên
+  useEffect(() => { if (asking) askTitle.current?.focus({ preventScroll: true }); }, [asking]);
   const [sending, setSending] = useState(false);
   const [err, setErr] = useState<string | null>(null);
   const [offset] = useState(() => new Date(serverNow).getTime() - Date.now());
@@ -184,9 +187,9 @@ export function GivenRunner({ userId, id, title, isPublic, test, groups, initial
       </header>
       <main id="main" className="mx-auto flex w-full max-w-6xl flex-1 flex-col gap-4 px-4 py-4">
         {asking && (
-          <section role="alertdialog" aria-labelledby="sub-h" className="card flex flex-col gap-3 border-2 border-hoi p-4" data-testid="submit-box">
-            <h2 id="sub-h" className="font-headline text-lg font-bold">{left === 0 && deadline !== null ? "Đã hết giờ, đang nộp bài" : blank.length ? `Còn ${blank.length} câu chưa làm. Em vẫn muốn nộp?` : "Em đã làm hết các câu. Nộp bài nhé?"}</h2>
-            {blank.length > 0 && <ul className="flex flex-wrap gap-1.5">{blank.slice(0, 40).map((q) => <li key={q.id}><button type="button" className="min-h-11 min-w-11 rounded-xl border border-slate-300 bg-white px-2 font-bold" onClick={() => { setAsking(false); go(groups.findIndex((x) => x.questions.includes(q)), q.id); }}>{q.number}</button></li>)}</ul>}
+          <section role="alertdialog" aria-labelledby="sub-h" className="card sticky top-20 z-20 flex max-h-[calc(100dvh-6rem)] flex-col gap-3 overflow-auto border-2 border-hoi p-4 shadow-lg" data-testid="submit-box">
+            <h2 id="sub-h" ref={askTitle} tabIndex={-1} className="font-headline text-lg font-bold">{left === 0 && deadline !== null ? "Đã hết giờ, đang nộp bài" : blank.length ? `Còn ${blank.length} câu chưa làm. Em vẫn muốn nộp?` : "Em đã làm hết các câu. Nộp bài nhé?"}</h2>
+            {blank.length > 0 && <ul className="flex max-h-[30dvh] flex-wrap gap-1.5 overflow-auto">{blank.slice(0, 40).map((q) => <li key={q.id}><button type="button" className="min-h-11 min-w-11 rounded-xl border border-slate-300 bg-white px-2 font-bold" onClick={() => { setAsking(false); go(groups.findIndex((x) => x.questions.includes(q)), q.id); }}>{q.number}</button></li>)}</ul>}
             {busy && <p className="font-bold">Em dừng ghi âm và chờ gửi xong bản ghi rồi hãy nộp.</p>}
             {!busy && unsent.length > 0 && <p className="font-bold text-error">Bản ghi âm câu {unsent.map((q) => q.number).join(", ")} chưa gửi xong.</p>}
             {err && <p role="alert" className="font-bold text-error">{err}</p>}
