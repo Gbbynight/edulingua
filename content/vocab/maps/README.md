@@ -9,6 +9,8 @@ Mức CEFR tự lấy từ danh sách Oxford 3000 của web; từ không có m�
 
 Sơ đồ cùng vần thêm `|/âm chung/` ở dòng mở đầu và một dấu `_` trước phần cùng vần của mỗi từ (`br_eak`). Xếp theo **âm**, không theo mặt chữ; `build.py` tự kiểm tra phiên âm có kết thúc bằng âm chung. Kiểu này luyện phát âm và chính tả nên được lấy lại từ của họ từ và chủ đề.
 
+`build.py` cũng ghi các từ ngoài Oxford và ngoài bộ biên soạn lớp 6-9 vào `src/server/db/seed-data/mind-map-words.json`. Các từ này vào Từ điển khi chạy `npm run db:update-content`, với nguồn `mind-map`, chờ giáo viên duyệt và chưa có mức CEFR.
+
 Nghĩa, câu ví dụ và cách nhóm tự soạn, không chép từ sách.
 
 Hình ở `public/vocab`, xem `content/vocab/README.md`.

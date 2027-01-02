@@ -48,7 +48,7 @@ export async function importVocabulary(db: DB, rows: VocabRow[], source: string,
   for (const r of rows) {
     const key = `${r.headword.toLowerCase()}|${r.pos}`;
     const prev = merged.get(key);
-    merged.set(key, prev ? { ...r, ...prev, meaningVi: prev.meaningVi.includes(r.meaningVi) ? prev.meaningVi : `${prev.meaningVi}; ${r.meaningVi}`, cefr: minLevel([prev.cefr, r.cefr]) } : r);
+    merged.set(key, prev ? { ...r, ...prev, meaningVi: prev.meaningVi.includes(r.meaningVi) ? prev.meaningVi : `${prev.meaningVi}; ${r.meaningVi}`, cefr: minLevel([prev.cefr, r.cefr].filter((c) => c !== null)) ?? null } : r);
   }
   const report: ImportReport = { total: merged.size, inserted: 0, filled: 0, enriched: 0, unchanged: 0, conflicts: [] };
   const toInsert: (typeof dictionaryEntries.$inferInsert)[] = [];
@@ -63,7 +63,7 @@ export async function importVocabulary(db: DB, rows: VocabRow[], source: string,
           continue;
         }
         const patch: Partial<typeof dictionaryEntries.$inferInsert> = {};
-        if (!exact.cefr) patch.cefr = r.cefr;
+        if (!exact.cefr && r.cefr) patch.cefr = r.cefr;
         for (const f of OPTIONAL) {
           const incoming = r[f];
           if (!incoming) continue;
@@ -92,7 +92,7 @@ export async function importVocabulary(db: DB, rows: VocabRow[], source: string,
         // Bổ sung CEFR (trình độ thấp nhất của từ) cho mục biên soạn còn trống
         let touched = false;
         for (const e of curated) {
-          if (!e.cefr && !(opts.skipStaffEdited && (e.editedAt || e.reviewed))) {
+          if (!e.cefr && r.cefr && !(opts.skipStaffEdited && (e.editedAt || e.reviewed))) {
             const conds = [eq(dictionaryEntries.id, e.id), stillEmpty("cefr")];
             if (opts.skipStaffEdited) conds.push(isNull(dictionaryEntries.editedAt));
             const done = await tx.update(dictionaryEntries).set({ cefr: r.cefr }).where(and(...conds)).returning({ id: dictionaryEntries.id });

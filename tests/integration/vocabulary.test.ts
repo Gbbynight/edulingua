@@ -4,6 +4,7 @@ import ExcelJS from "exceljs";
 import { freshDatabase } from "../helpers/db";
 import type { DB } from "@/server/db/client";
 import OXFORD from "@/server/db/seed-data/oxford3000.json";
+import MIND_MAP_WORDS from "@/server/db/seed-data/mind-map-words.json";
 import { DICTIONARY_SEED } from "@/server/db/seed-data/dictionary";
 
 let db: DB;
@@ -28,12 +29,12 @@ afterAll(async () => {
 });
 
 describe("Đối soát dữ liệu bộ từ", () => {
-  it("số mục: 125 biên soạn + 2.902 Oxford; 2 dòng trùng hoàn toàn trong file được gộp", async () => {
+  it("số mục: 125 biên soạn + 2.902 Oxford + từ của mind map; 2 dòng trùng hoàn toàn trong file được gộp", async () => {
     expect(OXFORD.length).toBe(2997);
     const keys = new Set(OXFORD.map((r) => `${r.headword.toLowerCase()}|${r.pos}`));
     expect(keys.size).toBe(2995); // modern (adj.) ×2, used (adj.) ×2
     const r = await db.execute(sql`select count(*) filter (where source is null)::int curated, count(*) filter (where source = 'oxford3000')::int ox, count(*) filter (where cefr is null)::int no_cefr from dictionary_entries`);
-    expect(r.rows[0]).toEqual({ curated: DICTIONARY_SEED.length, ox: 2902, no_cefr: 12 });
+    expect(r.rows[0]).toEqual({ curated: DICTIONARY_SEED.length, ox: 2902, no_cefr: 12 + MIND_MAP_WORDS.length });
   });
 
   it("từ đã có trong bộ biên soạn nhưng Oxford có thêm từ loại/nghĩa → vẫn giữ cả hai (không mất nghĩa)", async () => {
@@ -127,10 +128,10 @@ describe("Quản lý học liệu", () => {
     const rev = await admin.listVocabulary(db, T(), { q: "", reviewed: "yes", page: 1, pageSize: 5 } as never);
     expect(rev.rows.map((r) => r.headword)).toContain("homeroom");
     const st = await admin.vocabularyStats(db);
-    expect(st.total).toBe(3028);
+    expect(st.total).toBe(3028 + MIND_MAP_WORDS.length);
     expect(st.counts.reviewed).toBe(1);
-    expect(st.percent.cefr).toBeGreaterThan(99);
-    expect(st.counts.cefr).toBe(st.total - 12); // 12 từ biên soạn không thuộc Oxford 3000
+    expect(st.percent.cefr).toBeGreaterThan(85);
+    expect(st.counts.cefr).toBe(st.total - 12 - MIND_MAP_WORDS.length); // 12 từ biên soạn và từ của mind map không thuộc Oxford 3000
   });
 
   it("xuất Excel rồi nhập lại: không trùng, không ghi đè; file có thêm định nghĩa → chỉ điền ô trống", async () => {

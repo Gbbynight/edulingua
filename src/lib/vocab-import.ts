@@ -9,7 +9,8 @@ export type VocabRow = {
   headword: string;
   ipa: string;
   pos: string;
-  cefr: Cefr;
+  /** null: từ ngoài danh sách Oxford, chưa có mức (không tự đoán). */
+  cefr: Cefr | null;
   meaningVi: string;
   ipaUs?: string | null;
   definitionEn?: string | null;
@@ -62,7 +63,7 @@ export function normalizeRow(r: RawRow): { ok: true; row: VocabRow } | { ok: fal
 const POS_LABEL: Record<string, string> = {
   n: "danh từ", noun: "danh từ", v: "động từ", verb: "động từ", "modal v": "động từ khuyết thiếu", "auxiliary v": "trợ động từ",
   adj: "tính từ", adjective: "tính từ", adv: "trạng từ", adverb: "trạng từ", prep: "giới từ", preposition: "giới từ",
-  conj: "liên từ", pron: "đại từ", det: "từ hạn định", exclam: "thán từ", number: "số từ", "indefinite article": "mạo từ", "definite article": "mạo từ",
+  conj: "liên từ", pron: "đại từ", det: "từ hạn định", exclam: "thán từ", number: "số từ", phr: "cụm từ", "phr v": "cụm động từ", "indefinite article": "mạo từ", "definite article": "mạo từ",
   "det/pron": "từ hạn định/đại từ",
 };
 export function posLabel(pos: string): string {

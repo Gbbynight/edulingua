@@ -73,7 +73,7 @@ function Meet({ words, onDone }: { words: VocabWord[]; onDone: () => void }) {
             </div>
             <Example w={w} />
             {w.hint && <Hint text={w.hint} />}
-            {(w.family || w.patterns) && <details className="group rounded-2xl bg-nen px-3"><summary className="flex min-h-11 cursor-pointer list-none items-center justify-between text-sm font-bold text-ngoc-dam [&::-webkit-details-marker]:hidden">Họ từ, mẫu câu<ChevronDown className="h-5 w-5 group-open:rotate-180" aria-hidden /></summary><div className="pb-3"><Extras w={w} /></div></details>}
+            {(w.family || w.patterns) && <details className="group rounded-2xl bg-nen px-3"><summary className="flex min-h-11 cursor-pointer list-none items-center justify-between text-sm font-bold text-ngoc-dam [&::-webkit-details-marker]:hidden">Từ cùng gốc, mẫu câu<ChevronDown className="h-5 w-5 group-open:rotate-180" aria-hidden /></summary><div className="pb-3"><Extras w={w} /></div></details>}
             <div className="mt-auto flex flex-wrap gap-1.5"><SpeakButton text={w.word} touch /><SpeakButton text={w.word} rate={0.7} touch /><SpeakSentence text={w.example.replaceAll("*", "")} /></div>
           </li>
         ))}
@@ -96,7 +96,7 @@ function Hint({ text }: { text: string }) {
 function Extras({ w }: { w: VocabWord }) {
   return (
     <dl className="flex flex-col gap-2 text-left text-sm">
-      {w.family && <div><dt className="font-bold">Họ từ</dt>{w.family.map((f) => <dd key={f.word + f.pos}><strong lang="en">{f.word}</strong> ({f.pos}): {f.meaning}</dd>)}</div>}
+      {w.family && <div><dt className="font-bold">Từ cùng gốc</dt>{w.family.map((f) => <dd key={f.word + f.pos}><strong lang="en">{f.word}</strong> ({f.pos}): {f.meaning}</dd>)}</div>}
       {w.patterns && <div><dt className="font-bold">Mẫu câu</dt>{w.patterns.map((x) => <dd key={x.en}><strong lang="en">{x.en}</strong>: {x.vi}</dd>)}</div>}
     </dl>
   );
