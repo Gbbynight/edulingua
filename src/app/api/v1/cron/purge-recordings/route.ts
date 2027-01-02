@@ -5,6 +5,7 @@ import { jsonError } from "@/server/http";
 import { audit } from "@/server/services/audit";
 import { purgeExpiredRecordings } from "@/server/services/pronunciation-core";
 import { purgeExpiredTalks, purgeStaleTalkParts } from "@/server/services/discover.service";
+import { purgeStaleExamParts } from "@/server/services/teacher-exam.service";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 60;
@@ -20,7 +21,7 @@ export async function GET(req: NextRequest) {
   const want = Buffer.from(`Bearer ${secret}`);
   if (got.length !== want.length || !timingSafeEqual(got, want)) return jsonError(401, "UNAUTHORIZED", "Sai khóa lịch chạy.");
   const db = getDb();
-  const r = { ...(await purgeExpiredRecordings(db)), talkParts: await purgeStaleTalkParts(), talks: await purgeExpiredTalks(db) };
+  const r = { ...(await purgeExpiredRecordings(db)), talkParts: await purgeStaleTalkParts(), talks: await purgeExpiredTalks(db), examParts: await purgeStaleExamParts() };
   await audit(db, { action: "recordings.purge", subject: "cron", meta: r });
   return NextResponse.json({ ok: true, ...r });
 }

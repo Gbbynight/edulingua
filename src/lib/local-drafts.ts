@@ -3,13 +3,17 @@
  * Khóa gắn với TÀI KHOẢN (máy dùng chung ở phòng máy: em sau không thấy câu trả lời của em trước),
  * và bị xóa hết khi đăng xuất.
  */
-export const DRAFT_PREFIXES = ["edulingua:lesson:", "edulingua:placement:"] as const;
+export const DRAFT_PREFIXES = ["edulingua:lesson:", "edulingua:placement:", "edulingua:teacher-exam:"] as const;
 
 export function lessonDraftKey(userId: string, lessonId: string, version: number): string {
   return `edulingua:lesson:${userId}:${lessonId}:${version}`;
 }
 export function placementDraftKey(userId: string, attemptId: string): string {
   return `edulingua:placement:${userId}:${attemptId}`;
+}
+/** Phần đề giáo viên đang soạn mà chưa lưu được lên máy chủ (mất mạng). */
+export function teacherExamDraftKey(userId: string, examId: string): string {
+  return `edulingua:teacher-exam:${userId}:${examId}`;
 }
 
 /** Xóa mọi bài làm dở trên máy (gọi khi đăng xuất). Trả về số mục đã xóa. */
