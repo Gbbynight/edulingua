@@ -11,13 +11,15 @@ import sensesJson from "../../content/listening/senses.json";
 import senses6 from "../../content/listening/senses-6.json";
 import senses7 from "../../content/listening/senses-7.json";
 import senses8 from "../../content/listening/senses-8.json";
+// Từ vào Từ điển theo mind map chỉ có một nghĩa; ở đây ghi thêm nghĩa dùng trong bài nghe, truyện
+import sensesMindMap from "../../content/listening/senses-mind-map.json";
 import { lookupWord, type NameKind } from "./listening";
 import { lookupCandidates } from "./story-text";
 import { alsoNote, irregularForm, numberMeaning } from "./word-forms";
 
 // Từ thêm cho bài nghe của từng khối để ở tệp riêng (glossary-<khối>.json, senses-<khối>.json), để các khối làm song song không đụng nhau
 const GLOSSARY = { ...glossaryJson, ...glossary7, ...glossary6, ...glossary8 } as unknown as Record<string, [pos: string, ipa: string, meaning: string]>;
-const SENSES = { ...sensesJson, ...senses7, ...senses6, ...senses8 } as unknown as Record<string, [pos: string, meaning: string, ipa?: string]>;
+const SENSES = { ...sensesMindMap, ...sensesJson, ...senses7, ...senses6, ...senses8 } as unknown as Record<string, [pos: string, meaning: string, ipa?: string]>;
 export type WordExtra = { word: string; pos?: string; ipa?: string; meaning: string };
 export type WordSense = { pos: string; meaning: string; ipa?: string };
 export type WordResult<E> = { entry?: E; /** Nghĩa hiện thay cho nghĩa trong từ điển. */ sense?: WordSense; extra?: WordExtra; note?: string };

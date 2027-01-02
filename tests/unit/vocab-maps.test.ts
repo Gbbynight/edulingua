@@ -3,7 +3,11 @@ import { existsSync } from "node:fs";
 import family from "../../content/vocab/maps/family.json";
 import rhyme from "../../content/vocab/maps/rhyme.json";
 import topic from "../../content/vocab/maps/topic.json";
-import { colouredPart, MAP_KINDS, type MapKind, mapCells, mapKindOf, mapListHref, mapRef, parseMapRef, sharedPart, type VocabMap } from "@/lib/vocab-maps";
+import extra from "@/server/db/seed-data/mind-map-words.json";
+import oxford from "@/server/db/seed-data/oxford3000.json";
+import { DICTIONARY_SEED } from "@/server/db/seed-data/dictionary";
+import { posLabel } from "@/lib/vocab-import";
+import { colouredPart, MAP_KINDS, MAP_LEVELS, type MapKind, type MapLevel, mapCells, mapKindOf, mapLevel, mapLevelOf, mapListHref, mapRef, parseMapRef, sharedPart, type VocabMap } from "@/lib/vocab-maps";
 import { isRightWord, parseWriteRef, POS_VI } from "@/lib/vocab-topics";
 
 const maps = [...family, ...topic, ...rhyme] as unknown as VocabMap[];
@@ -35,6 +39,32 @@ describe("mind map từ vựng", () => {
     expect(mapKindOf("abc")).toBe("family");
     expect(mapKindOf()).toBe("family");
     expect(MAP_KINDS.topic.ask("sea")).toContain("“sea”");
+  });
+
+  it("lọc theo mức: địa chỉ đọc lại được, kiểu nào cũng có đủ ba mức", () => {
+    for (const l of Object.keys(MAP_LEVELS) as MapLevel[]) {
+      expect(mapLevelOf(new URLSearchParams(mapListHref("topic", l).split("?")[1]).get("muc")!)).toBe(l);
+      for (const k of Object.keys(MAP_KINDS) as MapKind[]) expect(maps.filter((m) => m.kind === k && mapLevel(m) === l).length, `${k} ${l}`).toBeGreaterThan(4);
+    }
+    expect(mapLevelOf("abc")).toBeUndefined();
+    const at = (slug: string) => mapLevel(maps.find((m) => m.slug === slug)!);
+    expect([at("trai-cay"), at("rac-thai"), at("trai-dat"), at("luat-phap")]).toEqual(["easy", "easy", "medium", "hard"]);
+  });
+
+  it("từ ngoài bộ có sẵn đều có trong phần thêm vào Từ điển, không trùng, đủ phiên âm, nghĩa, ví dụ", () => {
+    const heads = extra.map((w) => w.headword.toLowerCase());
+    expect(new Set(heads).size).toBe(heads.length);
+    const known = new Set([...oxford.map((w) => w.headword), ...DICTIONARY_SEED.map((w) => w[0])].map((w) => w.toLowerCase()));
+    expect(heads.filter((w) => known.has(w))).toEqual([]);
+    // Chỗ trống hai từ, số nhiều và cách viết khác của từ đã có thì không thành mục riêng
+    const missing = new Set(maps.flatMap((m) => [m.hub, ...m.words]).map((w) => w.word.toLowerCase()).filter((w) => !known.has(w) && !heads.includes(w)));
+    expect([...missing].sort()).toEqual(["busy with", "children", "criticise", "promise to", "realise"]);
+    for (const w of extra) {
+      expect(w.cefr, w.headword).toBeNull();
+      expect(w.ipa, w.headword).toMatch(/^\/.+\/$/);
+      expect(w.meaningVi && w.example && w.exampleVi && !w.example.includes("*"), w.headword).toBeTruthy();
+      expect(posLabel(w.pos), w.headword).not.toBe(w.pos);
+    }
   });
 
   it("ô của sơ đồ không trùng nhau và không đè lên từ gốc", () => {

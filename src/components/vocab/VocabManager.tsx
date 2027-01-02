@@ -172,7 +172,7 @@ export function VocabManager({ canModerate, initialStats }: { canModerate: boole
             <option value="">Mọi nguồn</option>
             <option value="curated">Bộ biên soạn lớp 6–9</option>
             <option value="oxford3000">Oxford 3000</option>
-            <option value="other">Thêm tay / nhập Excel</option>
+            <option value="other">Mind map, thêm tay, nhập Excel</option>
           </select>
         </div>
       </div>

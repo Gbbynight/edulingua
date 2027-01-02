@@ -38,7 +38,7 @@ export default async function DictionaryPage({ searchParams }: { searchParams: P
         theme="dictionary"
         eyebrow="Từ điển và thẻ từ"
         title="Từ điển thông minh & Gia sư phát âm IPA"
-        subtitle="Tra Anh–Việt 3.000 từ Oxford (A1–B2) và bộ từ lớp 6–9: phiên âm IPA, nghe phát âm chuẩn và chậm, lưu từ vào sổ tay để ôn tập ngắt quãng."
+        subtitle="Tra Anh–Việt 3.000 từ Oxford (A1–B2), bộ từ lớp 6–9 và từ bổ sung theo mind map: phiên âm IPA, nghe phát âm chuẩn và chậm, lưu từ vào sổ tay để ôn tập ngắt quãng."
         Icon={AudioLines}
         assetKey="module-dictionary"
         stats={[
@@ -74,7 +74,7 @@ export default async function DictionaryPage({ searchParams }: { searchParams: P
             </div>
           </div>
           <p className="text-[11px] leading-relaxed text-ink-muted" data-testid="dict-credit">
-            Nguồn từ vựng: danh sách Oxford 3000 (© Oxford University Press); phiên âm và nghĩa tiếng Việt: tác giả Kim Loan; bộ từ lớp 6–9: nhóm EduLingua biên soạn. Nội dung đang chờ giáo viên rà soát.
+            Nguồn từ vựng: danh sách Oxford 3000 (© Oxford University Press); phiên âm và nghĩa tiếng Việt: tác giả Kim Loan; bộ từ lớp 6–9 và từ bổ sung theo mind map: nhóm EduLingua biên soạn. Nội dung đang chờ giáo viên rà soát.
           </p>
           <div className={`rounded-2xl border p-4 text-xs leading-relaxed ${ai.configured ? "border-emerald-200 bg-emerald-50 text-emerald-900" : "border-amber-200 bg-warning-container text-on-warning-container"}`} data-testid="ai-config">
             <p className="font-bold">{ai.configured ? "Chấm phát âm: đã bật" : "Chấm phát âm: chưa cấu hình"}</p>

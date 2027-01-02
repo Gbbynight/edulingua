@@ -8,6 +8,7 @@ import { freshDatabase } from "../helpers/db";
 import type { DB } from "@/server/db/client";
 import { encodeWav } from "@/lib/wav";
 import { DICTIONARY_SEED } from "@/server/db/seed-data/dictionary";
+import MIND_MAP_WORDS from "@/server/db/seed-data/mind-map-words.json";
 
 /**
  * Bảo đảm cập nhật học liệu (db:update-content, db:seed) KHÔNG làm thay đổi dữ liệu người dùng
@@ -151,8 +152,8 @@ describe("Cập nhật học liệu an toàn (v0.8.4)", () => {
     // Ô trống được điền
     const filled = await q1<{ d: string | null }>(sql`select definition_en d from dictionary_entries where lower(headword) = ${eHead.toLowerCase()} and part_of_speech = ${ePos}`);
     expect(filled.d).toBeTruthy();
-    // Vẫn đủ 3.027 mục từ
-    expect((await q1<{ n: number }>(sql`select count(*)::int n from dictionary_entries`)).n).toBe(3027);
+    // Vẫn đủ 3.027 mục từ, cộng các từ ngoài Oxford của mind map
+    expect((await q1<{ n: number }>(sql`select count(*)::int n from dictionary_entries`)).n).toBe(3027 + MIND_MAP_WORDS.length);
   });
 
   it("chạy lại: không còn gì để đổi (idempotent), không ghi thêm nhật ký", async () => {
