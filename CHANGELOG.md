@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## [0.40.0] – 02/01/2027 – Ngữ pháp – đảo ngữ lớp 9 và no longer, any more, hardly lớp 8
+- Lớp 9, chuyên đề mới: Đảo ngữ với nor, never, not only, hardly. Có khung đổi một câu qua ba kiểu (câu kể, câu hỏi, đảo ngữ) để thấy trợ động từ đứng ở đâu.
+- Lớp 8, chuyên đề mới: Không còn, hầu như không. Phân biệt no longer và not ... any more, hard và hardly, hardly any và hardly ever; chỉ phủ định một lần.
+- Mỗi chuyên đề có 48 câu bài tập và kiểm tra, thêm cặp so sánh, luyện nhanh và ghép câu.
+
 ## [0.39.0] – 02/01/2027 – Trang Hôm nay và Hành trình sáng hơn, có tranh minh họa
 - **Hành trình:** nền tranh bình minh Mẫu Sơn thay cho nền tối; đường mòn nối bốn chặng; mỗi chặng một thẻ màu có thanh tiến độ và lối vào riêng; sáu ô kĩ năng đổi sang màu nhạt.
 - **Hôm nay:** tranh hai bạn học sinh; một việc nên làm trước; ba thẻ Ôn câu sai, Tuần này của em, Việc hôm nay; dải bốn chặng thu nhỏ; lối tắt có màu.
