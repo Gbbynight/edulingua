@@ -72,7 +72,7 @@ export function GradeForm({ id, releaseId, content, answers, marks, manual, reco
               return (
                 <div className="mt-2 flex flex-col gap-2">
                   {q.type === "ESSAY" && typeof text === "string" && <p className="text-sm text-ink-muted">Bài viết có {wordCount(text)} từ.{q.minWords || q.maxWords ? ` Yêu cầu ${[q.minWords && `từ ${q.minWords}`, q.maxWords && `tối đa ${q.maxWords}`].filter(Boolean).join(", ")} từ.` : ""}</p>}
-                  {q.type === "SPEAKING" && (r ? <audio controls preload="none" src={`/api/v1/exam-recordings/${r.id}/audio`} aria-label={`Bản ghi câu ${q.number}`} className="w-full max-w-md" /> : <p className="text-sm">Không có bản ghi âm.</p>)}
+                  {q.type === "SPEAKING" && (r ? <audio controls preload="none" src={`/api/v1/exam-recordings/${r.id}/audio`} aria-label={`Bản ghi câu ${q.number}`} className="w-full max-w-md" /> : <p className="text-sm">{marks[q.id]?.right === null ? "Bản ghi âm đã được tự xóa sau thời hạn lưu." : "Không có bản ghi âm."}</p>)}
                   {q.rubric && needs(q) && <details open><summary className="min-h-11 cursor-pointer py-2 font-bold">Tiêu chí chấm</summary><p className="whitespace-pre-line break-words">{q.rubric}</p></details>}
                   {show ? (
                     <div className="grid gap-2 rounded-2xl border border-outline-variant p-3 sm:grid-cols-[9rem_1fr]">

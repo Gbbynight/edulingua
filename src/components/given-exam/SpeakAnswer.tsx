@@ -8,6 +8,8 @@ import { RecorderError, startRecording, type RecorderHandle } from "@/lib/record
 
 type Saved = { id: string; durationMs: number };
 type Unsent = { uploadId: string; wav: Uint8Array };
+/** `busy`: đang chuẩn bị, ghi hoặc gửi, chưa được rời phần này. */
+export type SpeechState = { saved: Saved | null; unsent: boolean; busy: boolean };
 const MAX_S = 180;
 const clock = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 
@@ -16,22 +18,23 @@ export function SpeakAnswer({ userId, submissionId, questionId, number, prep, sp
   userId: string; submissionId: string; questionId: string; number: string; prep: number | null; speak: number | null; initial: Saved | null;
   /** Thời gian còn lại của bài (ms): tự dừng và gửi trước khi hết giờ. */
   msLeft: () => number;
-  onState: (s: { done: boolean; unsent: boolean }) => void;
+  onState: (s: SpeechState) => void;
 }) {
   const max = Math.min(speak || 60, MAX_S);
   const [saved, setSaved] = useState(initial);
-  const [phase, setPhase] = useState<"idle" | "prep" | "rec" | "sending">("idle");
+  const [phase, setPhase] = useState<"idle" | "prep" | "mic" | "rec" | "sending">("idle");
   const [count, setCount] = useState(0);
   const [url, setUrl] = useState<string | null>(null);
   const [unsent, setUnsent] = useState<Unsent | null>(null);
   const [err, setErr] = useState<string | null>(null);
   const handle = useRef<RecorderHandle | null>(null);
   const alive = useRef(true);
+  const starting = useRef(false);
   const key = `given-rec:${userId}:${submissionId}:${questionId}`;
   const api = `/api/v1/student/exams/submissions/${submissionId}/recordings/${questionId}`;
   const report = useRef(onState);
   useEffect(() => { report.current = onState; });
-  useEffect(() => report.current({ done: saved !== null, unsent: unsent !== null || phase !== "idle" }), [saved, unsent, phase]);
+  useEffect(() => report.current({ saved, unsent: unsent !== null, busy: phase !== "idle" }), [saved, unsent, phase]);
   useEffect(() => {
     alive.current = true;
     void draftGet<Unsent>(key).then((d) => { if (d && alive.current) { setUnsent(d); setUrl(URL.createObjectURL(new Blob([d.wav as BlobPart], { type: "audio/wav" }))); } });
@@ -75,10 +78,13 @@ export function SpeakAnswer({ userId, submissionId, questionId, number, prep, sp
   const stopRef = useRef(stop);
   useEffect(() => { stopRef.current = stop; });
   async function record() {
+    if (starting.current || handle.current) return; // bấm hai lần khi máy đang hỏi quyền micro
+    starting.current = true;
     setErr(null);
+    setPhase("mic");
     try {
       const h = await startRecording((max + 1) * 1000, () => void stopRef.current());
-      if (!alive.current) return h.cancel();
+      if (!alive.current) { starting.current = false; return h.cancel(); }
       handle.current = h;
       setCount(max);
       setPhase("rec");
@@ -86,6 +92,7 @@ export function SpeakAnswer({ userId, submissionId, questionId, number, prep, sp
       setPhase("idle");
       setErr(e instanceof RecorderError ? e.message : "Không bật được micro. Em thử lại nhé.");
     }
+    starting.current = false;
   }
   const recordRef = useRef(record);
   useEffect(() => { recordRef.current = record; });
@@ -115,6 +122,7 @@ export function SpeakAnswer({ userId, submissionId, questionId, number, prep, sp
         </div>
       )}
       {phase === "prep" && <div className="flex flex-wrap items-center gap-3"><p role="timer" className="text-lg font-bold">Chuẩn bị: còn {clock(count)}</p><button type="button" className="btn-primary" onClick={() => void record()}>Nói luôn</button></div>}
+      {phase === "mic" && <p role="status" className="font-bold">Đang bật micro. Nếu máy hỏi, em bấm Cho phép.</p>}
       {phase === "rec" && <div className="flex flex-wrap items-center gap-3"><p role="timer" className="flex items-center gap-2 text-lg font-bold text-error"><span className="h-3 w-3 rounded-full bg-error motion-safe:animate-pulse" aria-hidden /> Đang ghi: còn {clock(count)}</p><button type="button" className="btn-primary" onClick={() => void stop()} data-testid="speak-stop"><Square className="h-4 w-4" aria-hidden /> Dừng và gửi</button></div>}
       {phase === "sending" && <p role="status" className="flex items-center gap-2 font-bold"><Loader2 className="h-4 w-4 motion-safe:animate-spin" aria-hidden /> Đang gửi bản ghi…</p>}
       {saved && phase === "idle" && !unsent && <div className="flex w-full flex-col gap-1"><p className="font-bold text-success" data-testid="speak-saved">Đã gửi bản ghi ({Math.round(saved.durationMs / 1000)} giây).</p><audio controls preload="none" src={`/api/v1/exam-recordings/${saved.id}/audio?t=${saved.durationMs}`} aria-label={`Nghe lại câu ${number}`} className="w-full max-w-md" /></div>}

@@ -168,11 +168,12 @@ export default async function StudentHome() {
                 ))}
               </ul>
             )}
-            {d.classes.length > 0 && (
-              <div className="flex flex-wrap gap-2"><Link href="/student/exams" className="btn-ghost" data-testid="given-link"><CalendarClock className="h-4 w-4" aria-hidden /> Đề thầy cô giao</Link><Link href="/student/lessons" className="btn-ghost" data-testid="lessons-link">
+            <div className="flex flex-wrap gap-2">
+              <Link href="/student/exams" className="btn-ghost" data-testid="given-link"><CalendarClock className="h-4 w-4" aria-hidden /> Đề của thầy cô</Link>
+              {d.classes.length > 0 && <Link href="/student/lessons" className="btn-ghost" data-testid="lessons-link">
                 <GraduationCap className="h-4 w-4" aria-hidden /> Tất cả bài học của thầy cô
-              </Link></div>
-            )}
+              </Link>}
+            </div>
             <JoinClassForm compact={d.classes.length > 0} />
           </div>
         </section>

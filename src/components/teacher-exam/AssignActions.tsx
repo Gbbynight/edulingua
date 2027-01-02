@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { CalendarClock, Eye, Inbox, RefreshCw, RotateCcw } from "lucide-react";
+import { CalendarClock, Eye, Inbox, RefreshCw, RotateCcw, Trash2 } from "lucide-react";
 import { ConfirmAction } from "@/components/ui/ConfirmAction";
 import { apiFetch } from "@/lib/client-api";
 import { type Mode, type Reveal } from "@/lib/teacher-exam/assign";
@@ -9,7 +9,7 @@ import { toLocalInput } from "@/lib/teacher-exam/time";
 import { errorText } from "@/lib/teacher-exam/upload-client";
 import { LimitsFields, limitsBody, type Limits } from "./LimitsFields";
 
-type A = { id: string; mode: string; durationMinutes: number | null; maxAttempts: number | null; opensAt: string | null; dueAt: string | null; revealWhen: string; instructions: string | null; closed: boolean; revealed: boolean };
+type A = { id: string; mode: string; durationMinutes: number | null; maxAttempts: number | null; opensAt: string | null; dueAt: string | null; revealWhen: string; instructions: string | null; closed: boolean; revealed: boolean; /** Chưa em nào vào làm: hủy giao được. */ untouched: boolean };
 
 /** Các việc thầy cô làm với bài đã giao: đổi hạn, thu bài, công bố đáp án, dùng bản đề mới. */
 export function AssignActions({ a, newVersion }: { a: A; newVersion: number | null }) {
@@ -24,6 +24,7 @@ export function AssignActions({ a, newVersion }: { a: A; newVersion: number | nu
     try {
       await apiFetch(`/api/v1/teacher/exam-assignments/${a.id}`, { method: "PATCH", json });
       setEdit(false);
+      if ((json as { action: string }).action === "cancel") return router.push("/teacher/assigned");
       router.refresh();
     } catch (e) {
       setErr(errorText(e));
@@ -40,8 +41,9 @@ export function AssignActions({ a, newVersion }: { a: A; newVersion: number | nu
       )}
       <div className="flex flex-wrap gap-2">
         {!a.closed && <button type="button" className="btn-ghost" aria-expanded={edit} onClick={() => setEdit(!edit)} data-testid="edit-limits"><CalendarClock className="h-4 w-4" aria-hidden /> Đổi thời hạn</button>}
-        {!a.closed && <ConfirmAction question="Thu bài ngay? Em nào đang làm sẽ được nộp với các câu đã trả lời." confirmLabel="Thu bài" className="btn-ghost" disabled={busy} onConfirm={() => act({ action: "close" })} testId="close"><Inbox className="h-4 w-4" aria-hidden /> Thu bài</ConfirmAction>}
+        {!a.closed && <ConfirmAction question={`Thu bài ngay? Em nào đang làm sẽ được nộp với các câu đã trả lời.${a.mode === "TEST" && a.revealWhen === "AFTER_SUBMIT" ? " Thu xong, các em đã nộp xem được đáp án ngay." : ""}`} confirmLabel="Thu bài" className="btn-ghost" disabled={busy} onConfirm={() => act({ action: "close" })} testId="close"><Inbox className="h-4 w-4" aria-hidden /> Thu bài</ConfirmAction>}
         {a.closed && !a.revealed && <button type="button" className="btn-ghost" disabled={busy} onClick={() => void act({ action: "reopen" })} data-testid="reopen"><RotateCcw className="h-4 w-4" aria-hidden /> Mở lại bài</button>}
+        {a.untouched && <ConfirmAction question="Hủy lần giao này? Bài sẽ biến mất khỏi danh sách của học sinh. Đề của thầy cô vẫn còn." confirmLabel="Hủy giao" className="btn-ghost" disabled={busy} onConfirm={() => act({ action: "cancel" })} testId="cancel-assign"><Trash2 className="h-4 w-4" aria-hidden /> Hủy giao</ConfirmAction>}
         {!a.revealed && <ConfirmAction question="Công bố đáp án cho cả lớp? Bài sẽ được thu và không mở lại được." confirmLabel="Công bố" className="btn-ghost" disabled={busy} onConfirm={() => act({ action: "reveal" })} testId="reveal"><Eye className="h-4 w-4" aria-hidden /> Công bố đáp án</ConfirmAction>}
       </div>
       {err && <p role="alert" className="rounded-2xl bg-error-container p-3 font-bold text-on-error-container">{err}</p>}

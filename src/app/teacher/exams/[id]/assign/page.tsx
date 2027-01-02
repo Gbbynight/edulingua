@@ -5,7 +5,7 @@ import { orNotFound } from "@/server/page-guard";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { AssignForm } from "@/components/teacher-exam/AssignForm";
-import { releaseBlockers } from "@/lib/teacher-exam/assign";
+import { releaseBlockers, silentGroups } from "@/lib/teacher-exam/assign";
 import { allQuestions, UNTITLED } from "@/lib/teacher-exam/model";
 import { listTeacherClasses } from "@/server/services/class.service";
 import { examSharing, getExam } from "@/server/services/teacher-exam.service";
@@ -30,7 +30,7 @@ export default async function AssignPage({ params }: { params: Promise<{ id: str
         <div className="card flex flex-col items-start gap-3 p-6"><p className="font-bold">Đề chưa giao được:</p><ul className="list-disc pl-5">{blockers.map((b) => <li key={b}>{b}</li>)}</ul><Link href={`/teacher/exams/${id}?buoc=2`} className="btn-primary">Mở đề để sửa</Link></div>
       ) : !classes.length ? (
         <div className="card flex flex-col items-start gap-3 p-6"><p>Thầy cô chưa có lớp nào. Hãy tạo lớp, gửi mã lớp cho học sinh, rồi quay lại giao đề.</p><Link href="/teacher" className="btn-primary">Tạo lớp</Link></div>
-      ) : <AssignForm examId={id} version={exam.version} classes={classes.map((c) => ({ id: c.id, name: c.name, grade: c.grade, count: c.memberCount }))} minutes={exam.meta.durationMinutes} isPublic={sharing.isPublic} />}
+      ) : <AssignForm examId={id} version={exam.version} classes={classes.map((c) => ({ id: c.id, name: c.name, grade: c.grade, count: c.memberCount }))} minutes={exam.meta.durationMinutes} isPublic={sharing.isPublic} given={sharing.assigned > 0} silent={silentGroups(exam.content)} />}
     </div>
   );
 }

@@ -6,7 +6,7 @@ import Link from "next/link";
 import { ArrowLeft, Download, MonitorPlay } from "lucide-react";
 import { AssignActions } from "@/components/teacher-exam/AssignActions";
 import { MarkedText } from "@/components/ui/MarkedText";
-import { fmtScore, MODE_VI, REVEAL_VI, type Mode, type Reveal } from "@/lib/teacher-exam/assign";
+import { fmtScore, MODE_VI, revealText, type Mode, type Reveal } from "@/lib/teacher-exam/assign";
 import { LETTERS } from "@/lib/teacher-exam/model";
 import { viTime } from "@/lib/teacher-exam/time";
 import { assignmentReport } from "@/server/services/teacher-exam-assign.service";
@@ -20,7 +20,7 @@ export default async function AssignedDetail({ params, searchParams }: { params:
   const a = r.assignment;
   const done = r.rows.filter((x) => x.best).length;
   const scored = r.rows.filter((x) => x.best && x.best.gradingStatus !== "PENDING_MANUAL");
-  const mean = scored.length ? scored.reduce((s, x) => s + (x.best!.score ?? 0), 0) / scored.length : null;
+  const mean = scored.length ? scored.reduce((s, x) => s + ((x.best!.score ?? 0) / (x.best!.maxScore || 1)) * r.release.scale, 0) / scored.length : null;
   const { moi } = await searchParams;
   const shuffled = [a.shuffleQuestions && "câu", a.shuffleOptions && "phương án"].filter(Boolean).join(", ");
   const hardest = [...r.items].filter((i) => i.graded).sort((x, y) => x.full / x.graded - y.full / y.graded);
@@ -32,9 +32,9 @@ export default async function AssignedDetail({ params, searchParams }: { params:
         <h1 className="break-words font-headline text-2xl font-bold sm:text-3xl">{r.release.title}</h1>
         <p>{[a.className, MODE_VI[a.mode as Mode], `Bản ${r.release.number}`, a.durationMinutes ? `${a.durationMinutes} phút` : "Không giới hạn giờ", a.maxAttempts ? `${a.maxAttempts} lượt` : "Không giới hạn lượt"].join(" • ")}</p>
         <p className="text-sm text-ink-muted">{[a.opensAt && `Mở ${viTime(a.opensAt)}`, a.dueAt ? `Hạn ${viTime(a.dueAt)}` : "Không có hạn nộp", shuffled && `Đảo ${shuffled}`, a.closedAt && `Đã thu bài ${viTime(a.closedAt)}`].filter(Boolean).join(" • ")}</p>
-        <p className="text-sm text-ink-muted" data-testid="reveal-state">{r.answersOpen ? "Học sinh đã được xem đáp án." : `Đáp án: ${a.revealWhen === "AFTER_SUBMIT" && a.mode === "TEST" ? "khi học sinh dùng hết lượt làm" : REVEAL_VI[a.revealWhen as Reveal].toLowerCase()}.`}</p>
+        <p className="text-sm text-ink-muted" data-testid="reveal-state">{r.answersOpen && (a.mode === "TEST" || a.revealWhen !== "AFTER_SUBMIT" || a.revealedAt) ? "Học sinh đã được xem đáp án." : `Đáp án: ${revealText(a.revealWhen as Reveal, a.mode as Mode, a.maxAttempts !== null).toLowerCase()}.`}</p>
       </div>
-      <AssignActions key={String(a.updatedAt)} newVersion={r.upgradable ? r.draft!.version : null} a={{ id, mode: a.mode, durationMinutes: a.durationMinutes, maxAttempts: a.maxAttempts, opensAt: a.opensAt?.toISOString() ?? null, dueAt: a.dueAt?.toISOString() ?? null, revealWhen: a.revealWhen, instructions: a.instructions, closed: Boolean(a.closedAt), revealed: Boolean(a.revealedAt) }} />
+      <AssignActions key={String(a.updatedAt)} newVersion={r.upgradable ? r.draft!.version : null} a={{ id, mode: a.mode, durationMinutes: a.durationMinutes, maxAttempts: a.maxAttempts, opensAt: a.opensAt?.toISOString() ?? null, dueAt: a.dueAt?.toISOString() ?? null, revealWhen: a.revealWhen, instructions: a.instructions, closed: Boolean(a.closedAt), revealed: Boolean(a.revealedAt), untouched: r.rows.every((x) => !x.attempts.length) }} />
       <div className="flex flex-wrap gap-2">
         <Link href={`/teacher/assigned/${id}/present`} className="btn-primary"><MonitorPlay className="h-4 w-4" aria-hidden /> Trình chiếu chữa bài</Link>
         <a href={`/api/v1/teacher/exam-assignments/${id}/export`} className="btn-ghost" data-testid="export"><Download className="h-4 w-4" aria-hidden /> Tải bảng điểm Excel</a>

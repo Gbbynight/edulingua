@@ -16,7 +16,7 @@ const MODES: [Mode, string, string, typeof Timer][] = [
 ];
 
 /** Giao đề cho lớp: chọn lớp, chọn kiểu, đặt hạn rồi bấm một nút. */
-export function AssignForm({ examId, version, classes, minutes, isPublic }: { examId: string; version: number; classes: { id: string; name: string; grade: number; count: number }[]; minutes: number | null; isPublic: boolean }) {
+export function AssignForm({ examId, version, classes, minutes, isPublic, given, silent }: { examId: string; version: number; classes: { id: string; name: string; grade: number; count: number }[]; minutes: number | null; isPublic: boolean; /** Đề đã giao ít nhất một lần. */ given: boolean; /** Số phần nghe chưa có file. */ silent: number }) {
   const router = useRouter();
   const [picked, setPicked] = useState<string[]>(classes.length === 1 ? [classes[0].id] : []);
   const [mode, setMode] = useState<Mode>("PRACTICE");
@@ -44,6 +44,7 @@ export function AssignForm({ examId, version, classes, minutes, isPublic }: { ex
   const check = "flex min-h-14 cursor-pointer items-center gap-3 rounded-2xl border-2 px-4 py-2";
   return (
     <div className="flex flex-col gap-7">
+      {silent > 0 && <p className="rounded-2xl bg-warning-container p-4 text-on-warning-container" data-testid="a-silent">Có {silent} phần nghe chưa có file nghe. Học sinh sẽ thấy câu hỏi nhưng không có nút nghe. Nếu thầy cô không tự mở bài nghe ở lớp, hãy quay lại đề để thêm file.</p>}
       <fieldset className="flex flex-col gap-3">
         <legend className="mb-3 font-headline text-xl font-bold">1. Giao cho lớp nào?</legend>
         <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
@@ -69,6 +70,7 @@ export function AssignForm({ examId, version, classes, minutes, isPublic }: { ex
             </label>
           ))}
         </div>
+        {mode === "TEST" && !isPublic && given && <p className="rounded-2xl bg-warning-container p-4 text-on-warning-container" role="status">Đề này đã giao trước đó. Nếu lớp kia đã được xem đáp án, các em có thể truyền cho nhau.</p>}
         {mode === "TEST" && isPublic && <p className="rounded-2xl bg-warning-container p-4 text-on-warning-container" role="status">Đề này đang ở kho đề chung, học sinh có thể đã tự luyện và xem đáp án. Nếu kiểm tra lấy điểm, thầy cô nên dùng đề khác.</p>}
       </fieldset>
       <section className="flex flex-col gap-4" aria-labelledby="lim-h">

@@ -10,6 +10,8 @@ export const MODE_VI: Record<Mode, string> = { PRACTICE: "Tự luyện", TEST: "
 export const REVEALS = ["AFTER_SUBMIT", "AFTER_DUE", "MANUAL"] as const;
 export type Reveal = (typeof REVEALS)[number];
 export const REVEAL_VI: Record<Reveal, string> = { AFTER_SUBMIT: "Ngay khi học sinh nộp bài", AFTER_DUE: "Sau khi hết hạn nộp", MANUAL: "Khi thầy cô bấm công bố" };
+/** Bài kiểm tra: còn lượt làm thì chưa được xem đáp án, nên chữ hiện ra phải nói đúng như vậy. */
+export const revealText = (r: Reveal, mode: Mode, limited: boolean) => (r !== "AFTER_SUBMIT" || mode === "PRACTICE" ? REVEAL_VI[r] : limited ? "Khi đã dùng hết lượt làm" : "Khi thu bài hoặc hết hạn nộp");
 export const SHARE_VI: Record<string, { label: string; cls: string }> = {
   PENDING: { label: "Chờ duyệt", cls: "bg-warning-container text-on-warning-container" },
   CHANGES: { label: "Cần chỉnh sửa", cls: "bg-warning-container text-on-warning-container" },
@@ -54,6 +56,9 @@ export function releaseBlockers(c: ExamContent, meta: Pick<ExamMeta, "title" | "
   else if (Math.abs(totalPoints(c) - meta.scale) > 0.02) out.push(`Tổng điểm các câu là ${fmtPoints(totalPoints(c))}, chưa bằng thang điểm ${fmtPoints(meta.scale)}.`);
   return out;
 }
+
+/** Số phần nghe chưa có file: vẫn giao được (thầy cô có thể tự mở loa ở lớp) nhưng phải báo rõ. */
+export const silentGroups = (c: ExamContent) => c.groups.filter((g) => g.part === "LISTENING" && g.questions.length && !g.audioId && !g.audioUrl && !g.questions.some((q) => q.audioId)).length;
 
 // ---------- Đảo câu, đảo phương án ----------
 

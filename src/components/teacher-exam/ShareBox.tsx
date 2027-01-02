@@ -10,9 +10,11 @@ import { errorText } from "@/lib/teacher-exam/upload-client";
 export function ShareBox({ examId, share, note, getVersion, disabled }: { examId: string; share: string | null; note: string | null; getVersion: () => Promise<number | null>; disabled: boolean }) {
   const [status, setStatus] = useState(share);
   const [err, setErr] = useState<string | null>(null);
+  const [same, setSame] = useState(false);
   const url = `/api/v1/teacher/exams/${examId}/share`;
   const run = async (f: () => Promise<void>) => {
     setErr(null);
+    setSame(false);
     try {
       await f();
     } catch (e) {
@@ -33,9 +35,12 @@ export function ShareBox({ examId, share, note, getVersion, disabled }: { examId
           onConfirm={() => run(async () => {
             const version = await getVersion();
             if (version === null) return setErr("Chưa lưu được đề nên chưa gửi. Hãy thử lại sau ít phút.");
-            setStatus((await apiFetch<{ status: string }>(url, { method: "POST", json: { version } })).status);
+            const next = (await apiFetch<{ status: string }>(url, { method: "POST", json: { version } })).status;
+            setSame(next === "PUBLISHED");
+            setStatus(next);
           })}><Share2 className="h-4 w-4" aria-hidden /> {status === "PUBLISHED" ? "Gửi duyệt bản mới" : "Đề nghị đưa lên kho chung"}</ConfirmAction>
       )}
+      {same && <p role="status" className="font-bold">Đề chưa có thay đổi so với bản đang ở kho chung.</p>}
       {err && <p role="alert" className="font-bold text-error">{err}</p>}
     </div>
   );

@@ -20,12 +20,12 @@ export function ResultView({ files, content, answers, marks, manual, recordings 
   const [redo, setRedo] = useState(false);
   const rec = useMemo(() => new Map(recordings.map((r) => [r.questionId, r.id])), [recordings]);
   const kind = useMemo(() => {
-    const blank = (q: Question) => (q.type === "SPEAKING" ? !rec.has(q.id) : answers[q.id] === undefined);
+    const blank = (q: Question) => (q.type === "SPEAKING" ? marks[q.id]?.right === false : answers[q.id] === undefined);
     return new Map(allQuestions(content).map((q) => {
       const m = finalMark(q, marks[q.id], manual[q.id]);
       return [q.id, { mark: m, group: blank(q) ? "blank" : m === true ? "right" : m === false ? "wrong" : "other" }];
     }));
-  }, [answers, content, manual, marks, rec]);
+  }, [answers, content, manual, marks]);
   const pick = (f: (q: Question) => boolean): ExamContent => ({ notes: [], groups: content.groups.map((g) => ({ ...g, questions: g.questions.filter(f) })).filter((g) => g.questions.length) });
   const count = (k: string) => [...kind.values()].filter((x) => k === "all" || x.group === k).length;
   const redoable = pick((q) => kind.get(q.id)!.mark === false && q.type !== "ESSAY" && q.type !== "SPEAKING");
@@ -49,7 +49,7 @@ export function ResultView({ files, content, answers, marks, manual, recordings 
               return (r || hand || silent || marks[q.id]?.right === null) ? (
                 <div className="mt-2 flex flex-col gap-1">
                   {r && <audio controls preload="none" src={`/api/v1/exam-recordings/${r}/audio`} aria-label={`Bản ghi câu ${q.number}`} className="w-full max-w-md" />}
-                  {silent && <p>Không có bản ghi âm.</p>}
+                  {silent && <p>{marks[q.id]?.right === null ? "Bản ghi âm đã được tự xóa sau thời hạn lưu." : "Không có bản ghi âm."}</p>}
                   <p className="font-bold">{hand ? `Thầy cô chấm: ${fmtScore(hand.points)}/${fmtScore(q.points)} điểm` : marks[q.id]?.right === null ? `Chưa chấm (tối đa ${fmtScore(q.points)} điểm)` : ""}</p>
                   {hand?.comment && <p className="whitespace-pre-line break-words"><strong>Nhận xét:</strong> {hand.comment}</p>}
                 </div>

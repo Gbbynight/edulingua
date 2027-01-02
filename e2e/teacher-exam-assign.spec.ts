@@ -123,8 +123,11 @@ test("trình chiếu: chuyển câu tự ẩn đáp án, phím tắt, chọn câ
   await gv.goto(`/teacher/exams/${id}/present`);
   const show = gv.getByTestId("present-view");
   await expect(show).toContainText("1 / 9");
-  await gv.keyboard.press("d");
-  await expect(gv.getByTestId("p-answer-box")).toBeVisible();
+  // Phím tắt chỉ chạy khi trang đã sẵn sàng
+  await expect(async () => {
+    await gv.keyboard.press("d");
+    await expect(gv.getByTestId("p-answer-box")).toBeVisible({ timeout: 700 });
+  }).toPass();
   await gv.keyboard.press("g");
   await expect(show).toContainText("Giải thích câu 1");
   await gv.keyboard.press("n");
@@ -209,4 +212,65 @@ test("kho chung: gửi duyệt, quản trị yêu cầu sửa rồi duyệt, h�
   await gv.goto(`/teacher/exams/${exam.id}/versions`);
   await expect(gv.getByTestId("versions").locator("> li")).toHaveCount(2);
   await shot(gv, "phien-ban");
+});
+
+test("làm trên hai trang, ghi âm rồi chuyển phần, mất mạng tới khi bị thu bài: không mất bài âm thầm", async ({ browser }) => {
+  test.setTimeout(120_000);
+  const gv = await as(browser, ACCOUNTS.teacher);
+  const title = "Kiểm tra E2E hai trang";
+  const { id, version } = await createExam(gv, title);
+  await gv.goto("/teacher");
+  await gv.goto(`/teacher/exams/${id}/assign`);
+  const classId = (await api<{ classes: { id: string }[] }>(gv, "GET", "/api/v1/teacher/classes")).body.classes[0].id;
+  const give = async () => (await api<{ assignments: { id: string }[] }>(gv, "POST", `/api/v1/teacher/exams/${id}/assign`, { version, assign: { clientKey: crypto.randomUUID(), classIds: [classId], mode: "TEST", durationMinutes: null, maxAttempts: 1, opensAt: null, dueAt: null, revealWhen: "MANUAL" } })).body.assignments[0].id;
+  // Giao nhầm thì hủy được khi chưa ai làm
+  const wrong = await give();
+  await gv.goto(`/teacher/assigned/${wrong}`);
+  await gv.getByTestId("cancel-assign").click();
+  await gv.getByTestId("cancel-assign-confirm").click();
+  await gv.waitForURL("**/teacher/assigned");
+  await expect(gv.locator(`a[href*="${wrong}"]`)).toHaveCount(0);
+
+  const aid = await give();
+  const old = await as(browser, ACCOUNTS.student);
+  const sid = (await api<{ submissionId: string }>(old, "POST", `/api/v1/student/exams/${aid}/start`)).body.submissionId;
+  await old.goto(`/exam/giao/${sid}`);
+  await pick(old, "happy");
+  await saved(old);
+  // Cùng em ấy mở ở máy khác và đổi câu 1
+  const hs = await as(browser, ACCOUNTS.student);
+  await hs.goto(`/exam/giao/${sid}`);
+  const q1 = (p: Page, text: string) => p.getByTestId("question").filter({ hasText: "(happy)" }).getByTestId("option").filter({ hasText: text }).getByRole("radio");
+  await q1(hs, "table").check();
+  await saved(hs);
+  // Ghi âm: đang ghi thì không chuyển phần; gửi xong, chuyển đi rồi quay lại vẫn còn bản ghi
+  for (let i = 0; i < 3; i++) await hs.getByTestId("next-group").click();
+  await hs.getByTestId("speak-start").click();
+  await expect(hs.getByTestId("speak-stop")).toBeVisible();
+  await hs.getByRole("button", { name: "Phần trước" }).click();
+  await expect(hs.getByTestId("hold")).toBeVisible();
+  await hs.waitForTimeout(1500);
+  await hs.getByTestId("speak-stop").click();
+  await expect(hs.getByTestId("speak-saved")).toBeVisible({ timeout: 15_000 });
+  await hs.getByRole("button", { name: "Phần trước" }).click();
+  await hs.getByTestId("next-group").click();
+  await expect(hs.getByTestId("speak-saved")).toBeVisible();
+  // Mất mạng, viết thêm; thầy cô thu bài trong lúc đó
+  await hs.getByRole("button", { name: "Phần trước" }).click();
+  await hs.context().setOffline(true);
+  await hs.getByLabel("Trả lời câu 7").fill("I were tall");
+  await expect(hs.getByTestId("save-state")).toHaveAttribute("data-state", "offline", { timeout: 15_000 });
+  // Trang mở từ lâu bấm nộp: không được đưa câu 1 về đáp án cũ
+  await old.getByTestId("submit").click();
+  await old.getByTestId("submit-yes").click();
+  await expect(old.getByTestId("answers-locked")).toBeVisible();
+  await hs.context().setOffline(false);
+  await expect(hs.getByTestId("late-notice")).toContainText("Có 1 câu", { timeout: 20_000 });
+  await shot(hs, "cau-gui-muon");
+  await gv.goto(`/teacher/assigned/${aid}`);
+  await gv.getByTestId("reveal").click();
+  await gv.getByTestId("reveal-confirm").click();
+  await expect(gv.getByTestId("reveal-state")).toContainText("đã được xem đáp án");
+  await hs.goto(`/student/exams/ket-qua/${sid}`);
+  await expect(hs.getByTestId("f-wrong")).toContainText("(1)"); // câu 1 giữ lựa chọn sửa sau cùng
 });

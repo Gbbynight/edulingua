@@ -13,7 +13,7 @@ import { DocxError, readDocx, type DocxResult } from "../docx/read-docx";
 import { ApiError } from "../http";
 import { storage } from "../storage";
 import { audit } from "./audit";
-import { releaseForStaff, releaseMeta } from "./teacher-exam-release.service";
+import { dropUnusedReleases, releaseForStaff, releaseMeta } from "./teacher-exam-release.service";
 import { blocksSchema } from "@/lib/teacher-exam/blocks";
 import { buildExam, roleByContent, type SourceDoc } from "@/lib/teacher-exam/build-exam";
 import { checkExam } from "@/lib/teacher-exam/check-exam";
@@ -175,9 +175,10 @@ export async function deleteExam(db: DB, ownerId: string, id: string) {
     const e = await ownExam(t, ownerId, id, true);
     if (e.status !== "ARCHIVED") throw new ApiError(409, "NOT_ARCHIVED", "Hãy lưu trữ đề trước khi xóa hẳn.");
     const files = await filesOf(t, id);
+    const released = await dropUnusedReleases(t, id);
     await tx.delete(teacherExams).where(eq(teacherExams.id, id));
     await audit(t, { actorId: ownerId, action: "teacher_exam.delete", subject: id, meta: { title: e.title, questions: e.questionCount } });
-    return files.map((f) => f.storageKey);
+    return [...files.map((f) => f.storageKey), ...released];
   });
   await removeUnused(db, keys);
 }
@@ -403,7 +404,7 @@ async function addFileRow(db: DB, ownerId: string, v: typeof teacherExamFiles.$i
     if (!v.extractedFrom && files.filter((f) => !f.extractedFrom).length >= LIMITS.filesPerExam) throw new ApiError(422, "LIMIT", `Mỗi đề tối đa ${LIMITS.filesPerExam} file.`);
     if (files.reduce((s, f) => s + f.sizeBytes, 0) + v.sizeBytes > LIMITS.perExam) throw new ApiError(422, "LIMIT", `Tổng dung lượng file của một đề tối đa ${fmtSize(LIMITS.perExam)}.`);
     const used = await usedBytes(t, ownerId);
-    if (used + v.sizeBytes > LIMITS.perTeacher) throw new ApiError(422, "QUOTA", `Kho file của thầy cô đã dùng ${fmtSize(used)} trên ${fmtSize(LIMITS.perTeacher)}. Hãy xóa hẳn các đề cũ trong mục “Đã lưu trữ” hoặc bỏ bớt file nghe.`);
+    if (used + v.sizeBytes > LIMITS.perTeacher) throw new ApiError(422, "QUOTA", `Kho file của thầy cô đã dùng ${fmtSize(used)} trên ${fmtSize(LIMITS.perTeacher)}. Hãy xóa hẳn các đề chưa giao trong mục “Đã lưu trữ” hoặc dùng file nghe nhẹ hơn. File của đề đã giao được giữ lại để học sinh và thầy cô xem lại bài.`);
     const [row] = await tx.insert(teacherExamFiles).values(v).returning();
     return row;
   });

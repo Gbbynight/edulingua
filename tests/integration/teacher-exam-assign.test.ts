@@ -155,8 +155,48 @@ describe("Học sinh làm bài", () => {
     const s = await start(a);
     await asg.saveSubmission(db, H(), s, { answers: { q1: [1] } });
     await db.update(teacherExamSubmissions).set({ deadlineAt: new Date(Date.now() - 60_000) }).where(eq(teacherExamSubmissions.id, s));
-    await asg.submitSubmission(db, H(), s, { answers: ALL });
+    // Báo thật số câu không kịp: q1 đã lưu từ trước, còn q2, q3, q4
+    expect(await asg.submitSubmission(db, H(), s, { answers: ALL })).toMatchObject({ missed: 3 });
     expect(await asg.resultForStudent(db, H(), s)).toMatchObject({ score: 2, autoSubmitted: true });
+  });
+
+  it("nộp từ trang mở từ lâu chỉ gửi câu chưa lưu, không đổi câu đã lưu ở máy khác", async () => {
+    const s = await start(await give(await makeExam()));
+    await asg.saveSubmission(db, H(), s, { answers: { q1: [0], q2: [1] } });
+    await asg.saveSubmission(db, H(), s, { answers: { q1: [1] } });
+    expect(await asg.submitSubmission(db, H(), s, { answers: { q3: [1] } })).toMatchObject({ missed: 0 });
+    expect(await asg.resultForStudent(db, H(), s)).toMatchObject({ score: 6 });
+  });
+
+  it("em đã xem đáp án thì không được làm thêm: mở lại, lùi hạn, thêm lượt đều bị chặn", async () => {
+    const base = { durationMinutes: null, opensAt: null, dueAt: null, revealWhen: "AFTER_SUBMIT" as const, instructions: "" };
+    const a = await give(await makeExam(), { maxAttempts: 1, revealWhen: "AFTER_SUBMIT" });
+    await asg.submitSubmission(db, H(), await start(a), { answers: {} });
+    expect(await status(asg.changeAssignment(db, T(), a, { action: "edit", limits: { ...base, maxAttempts: 2 } as never }))).toBe("409 REVEALED");
+    // Không thêm lượt cho em đã xem thì vẫn lùi hạn được cho em chưa làm
+    expect(await status(asg.changeAssignment(db, T(), a, { action: "edit", limits: { ...base, maxAttempts: 1, dueAt: new Date(Date.now() + 3600_000).toISOString() } as never }))).toBe(200);
+    const b = await give(await makeExam(), { maxAttempts: 2, revealWhen: "AFTER_SUBMIT" });
+    await asg.submitSubmission(db, H(), await start(b), { answers: {} });
+    await asg.changeAssignment(db, T(), b, { action: "close" });
+    expect(await status(asg.changeAssignment(db, T(), b, { action: "reopen" }))).toBe("409 REVEALED");
+  });
+
+  it("hủy giao nhầm khi chưa ai làm; đã có em làm thì không hủy được", async () => {
+    const e = await makeExam();
+    const a = await give(e);
+    expect(await status(asg.changeAssignment(db, T2(), a, { action: "cancel" }))).toBe("404 NOT_FOUND");
+    await asg.changeAssignment(db, T(), a, { action: "cancel" });
+    expect(await status(start(a))).toBe("404 NOT_FOUND");
+    const b = await give(e);
+    await start(b);
+    expect(await status(asg.changeAssignment(db, T(), b, { action: "cancel" }))).toBe("409 HAS_WORK");
+  });
+
+  it("gửi lại cùng một lần bấm nhưng đã đổi lựa chọn thì báo rõ, không nhận nhầm", async () => {
+    const e = await makeExam(), clientKey = randomUUID();
+    const a = await give(e, { clientKey });
+    expect(await give(e, { clientKey })).toBe(a);
+    expect(await status(give(e, { clientKey, maxAttempts: 3 }))).toBe("409 ALREADY_ASSIGNED");
   });
 
   it("thu bài, đổi hạn, mở lại; đã công bố thì không mở lại, không vào làm được", async () => {
@@ -320,6 +360,26 @@ describe("Kho đề chung", () => {
     expect((await asg.listForStudent(db, H2())).shared.some((x) => x.id === item.id)).toBe(false);
     expect(await status(start(item.id, H2()))).toBe("404 NOT_FOUND");
     expect(await asg.resultForStudent(db, H2(), s)).toMatchObject({ open: true, score: 6 });
+  });
+  it("đang kiểm tra bằng đề này thì chưa đưa lên kho chung được", async () => {
+    const e = await makeExam();
+    const { releaseId } = await rel.requestShare(db, T(), e.id, e.version);
+    const a = await give(e);
+    expect(await status(rel.reviewShare(db, ids.admin, releaseId, { decision: "PUBLISH" }))).toBe("409 TEST_RUNNING");
+    const e2 = await makeExam();
+    await give(e2);
+    expect(await status(rel.requestShare(db, T(), e2.id, e2.version))).toBe("409 TEST_RUNNING");
+    await asg.changeAssignment(db, T(), a, { action: "reveal" });
+    expect(await status(rel.reviewShare(db, ids.admin, releaseId, { decision: "PUBLISH" }))).toBe(200);
+  });
+  it("xóa hẳn đề: bản chờ duyệt, chưa giao bị xóa theo; bản đã giao còn nguyên", async () => {
+    const e = await makeExam();
+    await rel.requestShare(db, T(), e.id, e.version);
+    const kept = await makeExam();
+    const a = await give(kept);
+    for (const x of [e, kept]) { await ex.setArchived(db, T(), x.id, true); await ex.deleteExam(db, T(), x.id); }
+    expect((await rel.listShareQueue(db)).some((r) => r.status === "PENDING")).toBe(false);
+    expect((await asg.assignmentRelease(db, T(), a)).questionCount).toBe(5);
   });
   it("rút lại đề đang chờ duyệt", async () => {
     const e = await makeExam();

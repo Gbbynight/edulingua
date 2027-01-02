@@ -10,7 +10,7 @@ import { wordCount } from "@/lib/grading";
 import { givenExamDraftKey } from "@/lib/local-drafts";
 import type { Given, StudentGroup, StudentQuestion } from "@/lib/teacher-exam/assign";
 import { LETTERS } from "@/lib/teacher-exam/model";
-import { SpeakAnswer } from "./SpeakAnswer";
+import { SpeakAnswer, type SpeechState } from "./SpeakAnswer";
 
 type Val = number[] | string;
 type Patch = Record<string, Val | null>;
@@ -39,8 +39,10 @@ export function GivenRunner({ userId, id, title, isPublic, test, groups, initial
   const [offset] = useState(() => new Date(serverNow).getTime() - Date.now());
   const [deadline, setDeadline] = useState(() => (deadlineAt ? new Date(deadlineAt).getTime() : null));
   const [left, setLeft] = useState<number | null>(() => (deadlineAt ? Math.max(0, Math.floor((new Date(deadlineAt).getTime() - new Date(serverNow).getTime()) / 1000)) : null));
-  const [speech, setSpeech] = useState<Record<string, { done: boolean; unsent: boolean }>>(() => Object.fromEntries(recordings.map((r) => [r.questionId, { done: true, unsent: false }])));
+  const [speech, setSpeech] = useState<Record<string, SpeechState>>(() => Object.fromEntries(recordings.map((r) => [r.questionId, { saved: r, unsent: false, busy: false }])));
+  const [hold, setHold] = useState(false);
   const pending = useRef<Patch>({});
+  const submitRef = useRef<() => Promise<void>>(async () => undefined);
   const live = useRef(answers);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const running = useRef<Promise<void> | null>(null);
@@ -53,9 +55,10 @@ export function GivenRunner({ userId, id, title, isPublic, test, groups, initial
       else localStorage.removeItem(key);
     } catch { /* bộ nhớ trình duyệt bị chặn: vẫn gửi lên máy chủ như thường */ }
   }, [key]);
-  const leave = useCallback(() => {
+  /** `missed`: có câu tới máy chủ sau khi bài đã khóa. Giữ bản trên máy để trang kết quả báo cho học sinh. */
+  const leave = useCallback((missed: number) => {
     finished.current = true;
-    pending.current = {};
+    if (!missed) pending.current = {};
     keep();
     router.replace(result);
   }, [keep, result, router]);
@@ -74,14 +77,14 @@ export function GivenRunner({ userId, id, title, isPublic, test, groups, initial
         setDeadline(r.deadlineAt ? new Date(r.deadlineAt).getTime() : null);
         setSave(Object.keys(pending.current).length ? { kind: "saving" } : { kind: "saved" });
       } catch (e) {
-        if (e instanceof ClientApiError && (e.code === "TIME_UP" || e.code === "ALREADY_SUBMITTED")) return leave();
+        if (e instanceof ClientApiError && (e.code === "TIME_UP" || e.code === "ALREADY_SUBMITTED")) return void submitRef.current(); // bài đã khóa: bước nộp cho biết câu nào không kịp
         setSave(e instanceof ClientApiError && e.status === 0 ? { kind: "offline" } : { kind: "error", text: e instanceof ClientApiError ? e.message : undefined });
       }
     })();
     running.current = job;
     await job;
     running.current = null;
-  }, [api, keep, leave]);
+  }, [api, keep]);
 
   useEffect(() => {
     try {
@@ -118,15 +121,16 @@ export function GivenRunner({ userId, id, title, isPublic, test, groups, initial
     await running.current;
     if (finished.current) return;
     try {
-      const all: Patch = { ...pending.current };
-      for (const [k, v] of Object.entries(live.current)) all[k] = filled(v) ? v : null;
-      await apiFetch(`${api}/submit`, { method: "POST", json: { answers: all } });
-      leave();
+      // Chỉ gửi câu chưa lưu. Gửi cả bài thì một trang mở từ lâu sẽ ghi đè câu em vừa sửa ở máy khác.
+      const r = await apiFetch<{ missed: number }>(`${api}/submit`, { method: "POST", json: { answers: pending.current } });
+      leave(r.missed);
     } catch (e) {
+      setAsking(true);
       setErr(e instanceof ClientApiError && e.status === 0 ? "Mất mạng nên chưa nộp được. Bài làm vẫn được giữ trên máy. Em kết nối mạng rồi bấm Nộp bài lại." : e instanceof ClientApiError ? e.message : "Chưa nộp được. Em thử lại nhé.");
       setSending(false);
     }
   }, [api, leave]);
+  useEffect(() => { submitRef.current = submit; });
 
   // Hết giờ: hỏi lại máy chủ một lần (thầy cô có thể vừa gia hạn) rồi mới nộp
   useEffect(() => {
@@ -150,10 +154,13 @@ export function GivenRunner({ userId, id, title, isPublic, test, groups, initial
   }, [deadline, offset, api, submit]);
 
   const g = groups[at];
-  const done = (q: StudentQuestion) => (q.type === "SPEAKING" ? isPublic || Boolean(speech[q.id]?.done) : filled(answers[q.id]));
+  const done = (q: StudentQuestion) => (q.type === "SPEAKING" ? isPublic || Boolean(speech[q.id]?.saved) : filled(answers[q.id]));
   const blank = qs.filter((q) => !done(q));
   const unsent = qs.filter((q) => speech[q.id]?.unsent);
+  const busy = qs.some((q) => speech[q.id]?.busy);
   const go = (i: number, qid?: string) => {
+    if (busy && i !== at) return setHold(true); // đang ghi hoặc đang gửi: chuyển phần sẽ mất bản ghi
+    setHold(false);
     setAt(i);
     requestAnimationFrame(() => (qid ? document.getElementById(`q-${qid}`)?.scrollIntoView({ block: "center" }) : scrollTo({ top: 0 })));
   };
@@ -180,9 +187,10 @@ export function GivenRunner({ userId, id, title, isPublic, test, groups, initial
           <section role="alertdialog" aria-labelledby="sub-h" className="card flex flex-col gap-3 border-2 border-hoi p-4" data-testid="submit-box">
             <h2 id="sub-h" className="font-headline text-lg font-bold">{left === 0 && deadline !== null ? "Đã hết giờ, đang nộp bài" : blank.length ? `Còn ${blank.length} câu chưa làm. Em vẫn muốn nộp?` : "Em đã làm hết các câu. Nộp bài nhé?"}</h2>
             {blank.length > 0 && <ul className="flex flex-wrap gap-1.5">{blank.slice(0, 40).map((q) => <li key={q.id}><button type="button" className="min-h-11 min-w-11 rounded-xl border border-slate-300 bg-white px-2 font-bold" onClick={() => { setAsking(false); go(groups.findIndex((x) => x.questions.includes(q)), q.id); }}>{q.number}</button></li>)}</ul>}
-            {unsent.length > 0 && <p className="font-bold text-error">Bản ghi âm câu {unsent.map((q) => q.number).join(", ")} chưa gửi xong.</p>}
+            {busy && <p className="font-bold">Em dừng ghi âm và chờ gửi xong bản ghi rồi hãy nộp.</p>}
+            {!busy && unsent.length > 0 && <p className="font-bold text-error">Bản ghi âm câu {unsent.map((q) => q.number).join(", ")} chưa gửi xong.</p>}
             {err && <p role="alert" className="font-bold text-error">{err}</p>}
-            <div className="flex flex-wrap gap-2"><button type="button" className="btn-quest" disabled={sending} onClick={() => void submit()} data-testid="submit-yes">{sending ? "Đang nộp…" : "Nộp bài"}</button><button type="button" className="btn-ghost" disabled={sending} onClick={() => setAsking(false)}>Làm tiếp</button></div>
+            <div className="flex flex-wrap gap-2"><button type="button" className="btn-quest" disabled={sending || (busy && left !== 0)} onClick={() => void submit()} data-testid="submit-yes">{sending ? "Đang nộp…" : "Nộp bài"}</button><button type="button" className="btn-ghost" disabled={sending} onClick={() => setAsking(false)}>Làm tiếp</button></div>
           </section>
         )}
         <details className="card p-3">
@@ -209,13 +217,14 @@ export function GivenRunner({ userId, id, title, isPublic, test, groups, initial
                   {q.imageIds.map((f) => <ExamImage key={f} examId={files} id={f} />)}
                   {q.type === "SPEAKING" ? (
                     isPublic ? <p className="rounded-2xl bg-nen p-4">Em tự nói câu này thành tiếng. Nộp bài xong em so với bài mẫu (nếu có). Bài tự luyện không ghi âm.</p>
-                    : <SpeakAnswer userId={userId} submissionId={id} questionId={q.id} number={q.number} prep={q.prepSeconds} speak={q.speakSeconds} initial={recordings.find((r) => r.questionId === q.id) ?? null} msLeft={msLeft} onState={(s) => setSpeech((m) => (m[q.id]?.done === s.done && m[q.id]?.unsent === s.unsent ? m : { ...m, [q.id]: s }))} />
+                    : <SpeakAnswer userId={userId} submissionId={id} questionId={q.id} number={q.number} prep={q.prepSeconds} speak={q.speakSeconds} initial={speech[q.id]?.saved ?? null} msLeft={msLeft} onState={(s) => setSpeech((m) => { const o = m[q.id]; return o && o.saved === s.saved && o.unsent === s.unsent && o.busy === s.busy ? m : { ...m, [q.id]: s }; })} />
                   ) : <AnswerField q={q} value={answers[q.id]} onChange={(v) => answer(q, v)} />}
                 </div>
               </li>
             ))}
           </ol>
         </section>
+        {hold && busy && <p role="alert" className="rounded-2xl bg-warning-container p-4 font-bold text-on-warning-container" data-testid="hold">Em đang ghi âm hoặc bản ghi đang gửi. Dừng và chờ gửi xong rồi hãy chuyển phần.</p>}
         <nav aria-label="Chuyển phần" className="mt-auto flex items-center justify-between gap-2 py-3">
           <button type="button" className="btn-ghost" disabled={at === 0} onClick={() => go(at - 1)}><ChevronLeft className="h-5 w-5" aria-hidden /> Phần trước</button>
           <span className="font-bold tabular">{at + 1}/{groups.length}</span>

@@ -11,5 +11,5 @@ title: Giao đề giáo viên soạn, chấm điểm, trình chiếu, kho đề 
 
 ## PROGRESS
 - **Đã làm:** Giai đoạn 3 của chức năng Đăng đề: năm bảng `teacher_exam_releases`, `teacher_exam_release_files`, `teacher_exam_assignments`, `teacher_exam_submissions`, `teacher_exam_recordings`; API giáo viên, học sinh, quản trị; tài liệu `docs/TEACHER-EXAM.md`.
-- **Đã kiểm tra:** KETQUA
+- **Đã kiểm tra:** 4.361 kiểm thử unit, integration và 194 kiểm thử E2E đạt (1 kiểm thử E2E bỏ qua); lint, typecheck, build đạt. Một phiên rà soát độc lập nêu 2 lỗi nặng, 6 lỗi vừa, 14 lỗi nhỏ; đã sửa lỗi nặng, lỗi vừa và phần lớn lỗi nhỏ, có kiểm thử cho các lỗi chính.
 - **Còn thiếu:** AI đọc đề và gợi ý (Giai đoạn 4); ngân hàng câu hỏi riêng; đưa câu sai của đề giáo viên vào Smart Review; chưa thử trên điện thoại thật, TV thật và chưa có giáo viên dùng thử.

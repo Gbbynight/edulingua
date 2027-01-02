@@ -5,10 +5,11 @@ import { orNotFound } from "@/server/page-guard";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { ArrowLeft } from "lucide-react";
+import { LateNotice } from "@/components/given-exam/LateNotice";
 import { ResultView } from "@/components/given-exam/ResultView";
 import { fmtScore } from "@/lib/teacher-exam/assign";
 import { viTime } from "@/lib/teacher-exam/time";
-import { resultForStudent } from "@/server/services/teacher-exam-assign.service";
+import { assignmentForStudent, resultForStudent } from "@/server/services/teacher-exam-assign.service";
 
 export const metadata: Metadata = { title: "Kết quả bài làm" };
 
@@ -17,10 +18,13 @@ export default async function GivenResult({ params }: { params: Promise<{ id: st
   const user = await requireRole(["STUDENT"], `/student/exams/ket-qua/${id}`);
   const r = await orNotFound(resultForStudent(getDb(), user.id, id));
   if (r.inProgress) redirect(`/exam/giao/${id}`);
+  // Bài đã hủy khỏi kho chung, lớp đã lưu trữ…: trang bài không còn, đưa về danh sách
+  const listed = await assignmentForStudent(getDb(), user.id, r.assignmentId).then(() => true, () => false);
   const wait = r.gradingStatus === "PENDING_MANUAL";
   return (
     <div className="mx-auto flex max-w-5xl flex-col gap-5 px-4 py-6 sm:px-6">
-      <Link href={`/student/exams/${r.assignmentId}`} className="inline-flex min-h-11 items-center gap-1 self-start font-bold text-aurora-blue"><ArrowLeft className="h-4 w-4" aria-hidden /> Về bài</Link>
+      <Link href={listed ? `/student/exams/${r.assignmentId}` : "/student/exams"} className="inline-flex min-h-11 items-center gap-1 self-start font-bold text-aurora-blue"><ArrowLeft className="h-4 w-4" aria-hidden /> {listed ? "Về bài" : "Đề của thầy cô"}</Link>
+      <LateNotice userId={user.id} id={id} />
       <div className="card flex flex-col gap-3 p-5">
         <h1 className="break-words font-headline text-2xl font-bold">{r.title}</h1>
         <p className="text-sm text-ink-muted">Lượt {r.attemptNo} • nộp lúc {viTime(r.submittedAt)}{r.autoSubmitted ? " • hệ thống tự nộp khi hết giờ hoặc khi thầy cô thu bài" : ""}</p>

@@ -1,5 +1,5 @@
 "use client";
-import { REVEAL_VI, REVEALS, type Mode, type Reveal } from "@/lib/teacher-exam/assign";
+import { REVEALS, revealText, type Mode, type Reveal } from "@/lib/teacher-exam/assign";
 import { fromLocalInput } from "@/lib/teacher-exam/time";
 
 export type Limits = { duration: string; attempts: string; opensAt: string; dueAt: string; revealWhen: Reveal; instructions: string };
@@ -23,7 +23,7 @@ export function LimitsFields({ value: v, mode, onChange }: { value: Limits; mode
       </label>
       <label className="flex flex-col gap-1"><span className="label">Học sinh được xem đáp án khi nào?</span>
         <select className="field" value={v.revealWhen} onChange={(e) => onChange({ revealWhen: e.target.value as Reveal })} data-testid="a-reveal">
-          {REVEALS.map((r) => <option key={r} value={r}>{r === "AFTER_SUBMIT" && mode === "TEST" ? "Khi đã dùng hết lượt làm" : REVEAL_VI[r]}</option>)}
+          {REVEALS.map((r) => <option key={r} value={r}>{revealText(r, mode, v.attempts !== "")}</option>)}
         </select>
       </label>
       <label className="flex flex-col gap-1"><span className="label">Giờ mở đề (có thể để trống)</span>

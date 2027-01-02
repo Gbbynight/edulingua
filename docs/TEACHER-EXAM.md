@@ -95,6 +95,18 @@ Năm bảng mới, không sửa bảng cũ. SQL cho Supabase: `docs/sql/nang-cap
 - `answersOpen` là nơi duy nhất quyết định lúc mở đáp án. Bài kiểm tra còn lượt làm thì chưa mở.
 - Bài nghe chỉ tải được sau khi máy chủ ghi một lượt nghe. Không gửi tên file gốc cho học sinh.
 
+- Bài kiểm tra mà có em đã xem được đáp án thì không mở lại, lùi hạn, thêm lượt theo cách cho em đó làm tiếp (`guardSeen`).
+- Đề đang dùng để kiểm tra, chưa công bố đáp án thì không đưa lên kho chung được (`guardRunningTests`).
+
+### Không mất bài của học sinh
+- Câu trả lời ghi vào máy học sinh trước, gửi lên máy chủ sau. Lúc nộp chỉ gửi các câu chưa lưu, nên trang mở từ lâu không ghi đè câu đã sửa ở máy khác.
+- Câu tới máy chủ sau khi bài đã khóa thì không tính điểm, và trang kết quả báo rõ bao nhiêu câu không kịp.
+- Đang ghi âm hoặc đang gửi bản ghi thì chưa chuyển phần được. Bản ghi chưa gửi xong được giữ trên máy.
+
+### Giới hạn cần biết
+- Mỗi giáo viên có 250 MB file. File của đề đã giao được giữ để xem lại bài, nên vẫn tính vào mức này cả khi xóa bản thảo.
+- Bản ghi âm tự xóa theo `RECORDING_RETENTION_DAYS`. Thầy cô nên chấm câu nói trước thời hạn đó.
+
 ### Ai được làm gì
 | | Giáo viên soạn | Giáo viên khác | Học sinh | Quản trị viên |
 |---|---|---|---|---|

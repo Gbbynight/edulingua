@@ -112,7 +112,7 @@ export function QuestionEditor({ q, group, groups, examId, files, upload, action
             ) : (
               <>
                 <SmallNumber label="Chuẩn bị (giây)" value={q.prepSeconds} max={1800} onChange={(n) => set({ prepSeconds: n }, "prep")} />
-                <SmallNumber label="Nói (giây)" value={q.speakSeconds} max={1800} onChange={(n) => set({ speakSeconds: n }, "speak")} />
+                <SmallNumber label="Nói (giây, tối đa 180)" value={q.speakSeconds} max={180} onChange={(n) => set({ speakSeconds: n }, "speak")} />
               </>
             )}
           </div>

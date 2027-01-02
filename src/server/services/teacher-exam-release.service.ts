@@ -10,7 +10,7 @@ import type { DB } from "../db/client";
 import { classes, teacherExamAssignments, teacherExamFiles, teacherExamReleaseFiles, teacherExamReleases, teacherExams, users } from "../db/schema";
 import { ApiError } from "../http";
 import { can, type Role } from "@/lib/rbac";
-import { releaseBlockers } from "@/lib/teacher-exam/assign";
+import { answersOpen, releaseBlockers } from "@/lib/teacher-exam/assign";
 import { examContentSchema, type ExamContent, type ExamKind, type ExamMeta, type Level } from "@/lib/teacher-exam/model";
 import { audit } from "./audit";
 
@@ -105,7 +105,28 @@ export async function listReleases(db: DB, ownerId: string, examId: string) {
   return { exam: e, releases: rows.map((r) => ({ ...r, assigned: used.filter((u) => u.releaseId === r.id).map(({ id, className }) => ({ id, className })) })) };
 }
 
+/** Xóa hẳn bản thảo thì xóa luôn các bản phát hành chưa giao ai, chưa có bài làm và không ở kho chung. Trả về khóa file để dọn. */
+export async function dropUnusedReleases(tx: DB, examId: string): Promise<string[]> {
+  await tx.update(teacherExamReleases).set({ shareStatus: "NONE", shareRequestedAt: null }).where(and(eq(teacherExamReleases.examId, examId), eq(teacherExamReleases.shareStatus, "PENDING")));
+  const idle = await tx.select({ id: teacherExamReleases.id }).from(teacherExamReleases).leftJoin(teacherExamAssignments, eq(teacherExamAssignments.releaseId, teacherExamReleases.id)).where(and(eq(teacherExamReleases.examId, examId), isNull(teacherExamAssignments.id), ne(teacherExamReleases.shareStatus, "PUBLISHED"),
+    sql`not exists (select 1 from teacher_exam_submissions s where s.release_id = ${teacherExamReleases.id})`)); // bài cũ của học sinh còn trỏ tới bản này sau khi lớp chuyển sang bản mới
+  if (!idle.length) return [];
+  const ids = idle.map((x) => x.id);
+  const files = await tx.select({ k: teacherExamReleaseFiles.storageKey }).from(teacherExamReleaseFiles).where(inArray(teacherExamReleaseFiles.releaseId, ids));
+  await tx.delete(teacherExamReleases).where(inArray(teacherExamReleases.id, ids));
+  return files.map((f) => f.k);
+}
+
 // ---------- Kho đề chung ----------
+
+/** Đang kiểm tra bằng đề này mà chưa công bố đáp án thì chưa được đưa lên kho: học sinh tự luyện là xem được đáp án. */
+async function guardRunningTests(tx: DB, r: { id: string; examId: string | null }) {
+  const B = teacherExamAssignments;
+  const rows = await tx.select({ a: B, className: classes.name }).from(B).innerJoin(teacherExamReleases, eq(teacherExamReleases.id, B.releaseId)).innerJoin(classes, eq(classes.id, B.classId))
+    .where(and(eq(B.mode, "TEST"), r.examId ? eq(teacherExamReleases.examId, r.examId) : eq(B.releaseId, r.id)));
+  const busy = [...new Set(rows.filter((x) => !answersOpen(x.a, 0)).map((x) => x.className))];
+  if (busy.length) throw new ApiError(409, "TEST_RUNNING", `Đề đang dùng để kiểm tra lớp ${busy.join(", ")} và chưa công bố đáp án. Đưa lên kho chung lúc này sẽ lộ đáp án. Giáo viên công bố đáp án cho lớp trước, rồi mới đưa đề lên kho.`);
+}
 
 export async function requestShare(db: DB, ownerId: string, examId: string, version: number) {
   return db.transaction(async (tx) => {
@@ -115,6 +136,7 @@ export async function requestShare(db: DB, ownerId: string, examId: string, vers
     const r = await makeRelease(t, exam, version);
     if (r.shareStatus === "PENDING" || r.shareStatus === "PUBLISHED") return { releaseId: r.id, status: r.shareStatus };
     if (r.shareStatus !== "NONE" && r.shareStatus !== "WITHDRAWN") throw new ApiError(409, "UNCHANGED", "Bản này đã được trả lại. Hãy sửa đề theo góp ý rồi gửi lại.");
+    await guardRunningTests(t, r);
     // Mỗi đề chỉ có một bản chờ duyệt: bản gửi sau thay bản gửi trước
     await tx.update(teacherExamReleases).set({ shareStatus: "NONE" }).where(and(eq(teacherExamReleases.examId, examId), eq(teacherExamReleases.shareStatus, "PENDING")));
     await tx.update(teacherExamReleases).set({ shareStatus: "PENDING", shareNote: null, shareRequestedAt: new Date() }).where(eq(teacherExamReleases.id, r.id));
@@ -150,6 +172,7 @@ export async function reviewShare(db: DB, reviewerId: string, releaseId: string,
     const [r] = await tx.select().from(teacherExamReleases).where(and(eq(teacherExamReleases.id, releaseId), ne(teacherExamReleases.shareStatus, "NONE"))).limit(1).for("update");
     if (!r) throw notFound();
     if (r.shareStatus !== (decision === "WITHDRAW" ? "PUBLISHED" : "PENDING")) throw new ApiError(409, "STATUS_CHANGED", "Trạng thái của đề đã thay đổi. Hãy tải lại trang.");
+    if (decision === "PUBLISH") await guardRunningTests(t, r);
     const now = new Date();
     const status = NEXT[decision];
     await tx.update(teacherExamReleases).set({ shareStatus: status, shareNote: note || null, reviewedBy: reviewerId, reviewedAt: now }).where(eq(teacherExamReleases.id, releaseId));

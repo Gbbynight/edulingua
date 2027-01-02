@@ -38,8 +38,14 @@ export async function assignExam(db: DB, teacherId: string, examId: string, raw:
   return db.transaction(async (tx) => {
     const t = tx as unknown as DB;
     const exam = await lockOwnExam(t, teacherId, examId);
-    const done = await tx.select({ id: A.id, classId: A.classId }).from(A).where(and(eq(A.ownerId, teacherId), eq(A.clientKey, a.clientKey)));
-    if (done.length) return { assignments: done, created: false };
+    const done = await tx.select().from(A).where(and(eq(A.ownerId, teacherId), eq(A.clientKey, a.clientKey)));
+    if (done.length) {
+      // Lần bấm trước đã giao xong nhưng trình duyệt không nhận được trả lời, rồi thầy cô đổi lựa chọn: không báo nhầm là đã giao theo lựa chọn mới
+      const pick = (x: { mode: string; durationMinutes: number | null; maxAttempts: number | null; opensAt: Date | null; dueAt: Date | null; shuffleQuestions: boolean; shuffleOptions: boolean; revealWhen: string }, cls: (string | null)[], note: string | null) =>
+        JSON.stringify([[...cls].sort(), x.mode, x.durationMinutes, x.maxAttempts, x.opensAt?.getTime() ?? null, x.dueAt?.getTime() ?? null, x.shuffleQuestions, x.shuffleOptions, x.revealWhen, note || null]);
+      if (pick(done[0], done.map((d) => d.classId), done[0].instructions) !== pick(a, classIds, a.instructions)) throw new ApiError(409, "ALREADY_ASSIGNED", "Lần bấm trước đã giao xong đề này. Hãy mở mục “Bài đã giao” để xem và đổi thời hạn ở đó.");
+      return { assignments: done.map(({ id, classId }) => ({ id, classId })), created: false };
+    }
     const own = await tx.select({ id: classes.id }).from(classes).where(and(inArray(classes.id, classIds), eq(classes.teacherId, teacherId), eq(classes.archived, false)));
     if (own.length !== classIds.length) throw gone("lớp");
     const release = await makeRelease(t, exam, version);
@@ -64,10 +70,22 @@ async function ownAssignment(db: DB, teacherId: string, id: string, lock = false
 export const assignActionSchema = z.discriminatedUnion("action", [
   z.object({ action: z.literal("edit"), limits: assignEditSchema }).strict(),
   z.object({ action: z.literal("close") }).strict(),
+  /** Giao nhầm lớp: bỏ hẳn lần giao, chỉ khi chưa em nào vào làm. */
+  z.object({ action: z.literal("cancel") }).strict(),
   z.object({ action: z.literal("reopen") }).strict(),
   z.object({ action: z.literal("reveal") }).strict(),
   z.object({ action: z.literal("upgrade"), version: z.number().int().min(1) }).strict(),
 ]);
+
+/**
+ * Bài kiểm tra: em nào đã xem được đáp án thì không được có thêm lượt làm.
+ * Chặn khi mở lại bài, lùi hạn hay thêm lượt mà việc đó cho em ấy làm tiếp.
+ */
+async function guardSeen(tx: DB, a: Assignment, next: Pick<Assignment, "maxAttempts" | "dueAt">, now: Date) {
+  if (a.mode !== "TEST" || (next.dueAt && next.dueAt <= now)) return;
+  const rows = await tx.select({ used: sql<number>`count(*)::int`, sent: sql<number>`(count(*) filter (where ${S.status} = 'SUBMITTED'))::int` }).from(S).where(eq(S.assignmentId, a.id)).groupBy(S.studentId);
+  if (rows.some((r) => r.sent > 0 && answersOpen(a, r.sent) && (next.maxAttempts === null || r.used < next.maxAttempts))) throw new ApiError(409, "REVEALED", "Có em đã xem được đáp án của bài này nên không thể cho làm thêm. Hãy giao lại thành bài mới.");
+}
 
 export async function changeAssignment(db: DB, teacherId: string, id: string, raw: z.input<typeof assignActionSchema>) {
   const input = assignActionSchema.parse(raw);
@@ -94,13 +112,19 @@ export async function changeAssignment(db: DB, teacherId: string, id: string, ra
       const dueChanged = l.dueAt?.getTime() !== a.dueAt?.getTime();
       if (dueChanged && l.dueAt && l.dueAt <= now) throw new ApiError(422, "VALIDATION", "Hạn nộp phải ở sau thời điểm hiện tại. Muốn kết thúc ngay, hãy bấm “Thu bài”.", { dueAt: "Hạn nộp đã qua" });
       if (a.revealWhen === "AFTER_DUE" && a.dueAt && now > a.dueAt && (dueChanged || l.revealWhen !== a.revealWhen)) throw new ApiError(409, "REVEALED", "Đáp án đã được công bố theo hạn nộp cũ nên không đổi được hạn. Hãy giao lại thành bài mới.");
+      await guardSeen(t, a, l, now);
       await tx.update(A).set({ durationMinutes: l.durationMinutes, maxAttempts: l.maxAttempts, opensAt: l.opensAt, dueAt: l.dueAt, revealWhen: l.revealWhen, instructions: l.instructions || null, updatedAt: now }).where(eq(A.id, id));
       // Các em đang làm theo hạn mới ngay
       const open = await tx.select({ id: S.id, startedAt: S.startedAt }).from(S).where(and(eq(S.assignmentId, id), eq(S.status, "IN_PROGRESS")));
       for (const s of open) await tx.update(S).set({ deadlineAt: deadlineOf(s.startedAt, l.durationMinutes, l.dueAt) }).where(eq(S.id, s.id));
     } else if (input.action === "reopen") {
       if (a.revealedAt) throw new ApiError(409, "REVEALED", "Đáp án đã công bố nên không mở lại được. Hãy giao lại thành bài mới.");
+      await guardSeen(t, a, a, now);
       await tx.update(A).set({ closedAt: null, updatedAt: now }).where(eq(A.id, id));
+    } else if (input.action === "cancel") {
+      const [one] = await tx.select({ id: S.id }).from(S).where(eq(S.assignmentId, id)).limit(1);
+      if (one) throw new ApiError(409, "HAS_WORK", "Đã có em vào làm nên không hủy được. Thầy cô dùng nút “Thu bài” để kết thúc.");
+      await tx.delete(A).where(eq(A.id, id));
     } else {
       await tx.update(A).set({ closedAt: a.closedAt ?? now, ...(input.action === "reveal" ? { revealedAt: a.revealedAt ?? now } : {}), updatedAt: now }).where(eq(A.id, id));
     }
@@ -282,6 +306,7 @@ export async function startSubmission(db: DB, studentId: string, assignmentId: s
   return db.transaction(async (tx) => {
     // Khóa chia sẻ lần giao: không bắt đầu được đúng lúc giáo viên thu bài hay đổi phiên bản
     const [a] = await tx.select().from(A).where(eq(A.id, assignmentId)).for("share");
+    if (!a) throw gone(); // thầy cô vừa hủy giao
     await tx.execute(sql`select pg_advisory_xact_lock(hashtext(${`texam:${assignmentId}:${studentId}`}))`);
     const mine = await tx.select({ id: S.id, no: S.attemptNo, status: S.status }).from(S).where(and(eq(S.assignmentId, assignmentId), eq(S.studentId, studentId))).orderBy(desc(S.attemptNo));
     if (mine[0]?.status === "IN_PROGRESS") return { submissionId: mine[0].id, resumed: true };
@@ -303,7 +328,16 @@ async function ownSubmission(db: DB, studentId: string, id: string, lock = false
   return s;
 }
 const assignmentOf = async (db: DB, id: string): Promise<Assignment> => (await db.select().from(A).where(eq(A.id, id)).limit(1))[0];
-const contentOf = async (db: DB, releaseId: string): Promise<ExamContent> => examContentSchema.parse((await db.select({ c: R.content }).from(R).where(eq(R.id, releaseId)).limit(1))[0].c);
+/** Nội dung bản phát hành không bao giờ đổi nên giữ vài bản gần nhất trong bộ nhớ: tự lưu mỗi giây không phải đọc lại cả đề. */
+const contents = new Map<string, ExamContent>();
+async function contentOf(db: DB, releaseId: string): Promise<ExamContent> {
+  const hit = contents.get(releaseId);
+  if (hit) return hit;
+  const c = examContentSchema.parse((await db.select({ c: R.content }).from(R).where(eq(R.id, releaseId)).limit(1))[0].c);
+  if (contents.size >= 20) contents.delete(contents.keys().next().value!);
+  contents.set(releaseId, c);
+  return c;
+}
 const recordingsOf = (db: DB, submissionId: string) => db.select({ id: teacherExamRecordings.id, questionId: teacherExamRecordings.questionId, durationMs: teacherExamRecordings.durationMs }).from(teacherExamRecordings).where(eq(teacherExamRecordings.submissionId, submissionId));
 
 /** Phòng làm bài: đề KHÔNG kèm đáp án, lời bài nghe hay ghi chú của giáo viên. */
@@ -344,7 +378,11 @@ export async function submitSubmission(db: DB, studentId: string, id: string, ra
   const { answers } = answersSchema.parse(raw);
   await ownSubmission(db, studentId, id);
   await finalize(db, id, { auto: false, answers });
-  return { submissionId: id };
+  // Câu gửi tới sau khi bài đã khóa thì không được tính: đếm để báo thật cho học sinh
+  const s = await ownSubmission(db, studentId, id);
+  const sent = cleanAnswers(await contentOf(db, s.releaseId), answers);
+  const missed = Object.entries(sent).filter(([k, v]) => JSON.stringify(s.answers[k] ?? null) !== JSON.stringify(v)).length;
+  return { submissionId: id, missed };
 }
 
 /** Chấm và khóa một lượt. Gọi nhiều lần vẫn an toàn: lượt đã nộp thì không đổi gì. */
@@ -373,7 +411,8 @@ async function finalizeExpired(db: DB, f: { assignmentId?: string; studentId?: s
   if (f.assignmentId) conds.push(eq(S.assignmentId, f.assignmentId));
   if (f.studentId) conds.push(eq(S.studentId, f.studentId));
   if (f.teacherId) conds.push(eq(A.ownerId, f.teacherId), isNotNull(A.classId));
-  if (!f.all) conds.push(lt(S.deadlineAt, new Date(Date.now() - GRACE_MS)));
+  // Bài lớp đã thu mà lượt vẫn mở (máy chủ bị ngắt giữa chừng lúc thu) thì cũng nộp nốt
+  if (!f.all) conds.push(or(lt(S.deadlineAt, new Date(Date.now() - GRACE_MS)), and(isNotNull(A.closedAt), isNotNull(A.classId)))!);
   const rows = await db.select({ id: S.id }).from(S).innerJoin(A, eq(A.id, S.assignmentId)).where(and(...conds)).limit(500);
   for (const r of rows) await finalize(db, r.id, { auto: true });
 }
