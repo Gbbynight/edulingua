@@ -100,7 +100,7 @@ Toàn bộ 22 màn hình là mô phỏng tĩnh: không có xác thực, không l
 ## 6. Vấn đề tồn tại cần quyết định
 1. **Cam kết chỉ số IPA** (BRD: <0,5 s, ≥90%; mục 6.3: <1 s): chưa có số liệu thực nghiệm – cần PoC trước khi cam kết (Giai đoạn 4).
 2. **Nguồn học liệu**: 1.000 từ, 10 đề, 5 truyện + audio cần giáo viên biên soạn/rà soát; hiện có 125 từ khởi tạo (chưa rà soát), khung 10 đề, khung 5 truyện.
-3. **Gamification** (XP, huy hiệu, thử thách): chờ phê duyệt phạm vi.
+3. **Gamification**: huy hiệu đã được chủ dự án duyệt ngày 02/01/2027; XP, thử thách chờ phê duyệt phạm vi.
 4. **Đăng nhập Google tài khoản trường**: cần thông tin miền Google Workspace của trường.
 5. **Thông báo xử lý dữ liệu**: bản dự thảo cần pháp chế rà soát.
 6. **Bản quyền ảnh bìa** "The Windmill Dream" (đang dùng tạm ảnh Stitch vẽ cho truyện có bản quyền).

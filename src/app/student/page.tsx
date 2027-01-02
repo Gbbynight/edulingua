@@ -7,6 +7,7 @@ import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
 import { MODULE_HREF } from "@/lib/assignment-links";
 import { activityDays } from "@/server/services/activity.service";
+import { getBadges, studyDays } from "@/server/services/badge.service";
 import { getJourneyData } from "@/server/services/journey.service";
 import { getStudentPath } from "@/server/services/path.service";
 import { RecommendationList, SkillProgress } from "@/components/student/PathViews";
@@ -15,7 +16,7 @@ import { getStudentDashboard } from "@/server/services/student.service";
 import { JoinClassForm } from "@/components/student/JoinClassForm";
 import type { GradeLevel } from "@/lib/placement";
 import type { Recommendation } from "@/lib/path";
-import { longestStreak } from "@/lib/badges";
+import { daysToSteady } from "@/lib/badges";
 import { buildJourney, initialGrade } from "@/lib/journey";
 import { callName, formatDue, localDate, weekDays } from "@/lib/learning";
 import { InstallHint } from "@/components/pwa/InstallGuide";
@@ -52,14 +53,17 @@ const CTA_VI: Record<string, string> = { PLACEMENT: "Bắt đầu kiểm tra", M
 
 async function JourneyNow({ userId, grade }: { userId: string; grade: number | null }) {
   const data = await getJourneyData(getDb(), userId);
-  return <JourneyStrip journey={buildJourney({ ...data, grade: initialGrade(undefined, userId, grade) })} />;
+  const journey = buildJourney({ ...data, grade: initialGrade(undefined, userId, grade) });
+  const badges = await getBadges(getDb(), userId, data, journey);
+  return <JourneyStrip journey={journey} badges={badges.filter((b) => b.earned).length} />;
 }
 
 /** Trang Hôm nay: một việc chính, ba thẻ trong ngày, bài thầy cô giao, bốn chặng, lối tắt. Mọi số lấy từ kết quả học thật. */
 export default async function StudentHome() {
   const user = await requireRole(["STUDENT"], "/student");
   const db = getDb();
-  const [d, path, review, days, given] = await Promise.all([getStudentDashboard(db, user.id), getStudentPath(db, user.id), reviewSummaryForRequest(db, user.id), activityDays(db, user.id), examsToDo(db, user.id)]);
+  const [d, path, review, days, given, worked] = await Promise.all([getStudentDashboard(db, user.id), getStudentPath(db, user.id), reviewSummaryForRequest(db, user.id), activityDays(db, user.id), examsToDo(db, user.id), studyDays(db, user.id)]);
+  const toSteady = daysToSteady(worked, localDate());
 
   // Việc hôm nay = 3 đề xuất đầu của lộ trình (đánh dấu theo hoạt động thật trong ngày); ôn câu sai chia lượt 10 câu cho vừa sức
   const batch = Math.min(10, review.toReview);
@@ -156,7 +160,7 @@ export default async function StudentHome() {
 
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3 xl:gap-5">
           <ReviewTodayCard s={review} />
-          <WeekCard streak={d.streakDays} longest={longestStreak(days)} week={weekDays(days, localDate())} />
+          <WeekCard streak={d.streakDays} toSteady={toSteady} week={weekDays(days, localDate())} />
           <section className="flex flex-col gap-3 rounded-3xl bg-[#d3f3ea] p-5 md:col-span-2 lg:col-span-1" aria-labelledby="missions-h">
             <div className="flex items-center gap-3">
               <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-ngoc-dam text-white"><ListChecks className="h-6 w-6" aria-hidden /></span>

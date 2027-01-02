@@ -46,6 +46,7 @@ export function BadgeShelf({ badges }: { badges: Badge[] }) {
           );
         })}
       </ul>
+      <p className="text-sm text-ink-muted">Ngày học được tính khi em làm bài, ôn từ, ôn câu sai hoặc đọc xong truyện. Chỉ mở xem hay tra từ thì chưa tính. Huy hiệu đã nhận sẽ không mất.</p>
     </section>
   );
 }

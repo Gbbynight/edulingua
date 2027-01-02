@@ -23,7 +23,7 @@ const PHONE: Spot[] = [
   { x: 110, y: 322, dx: 31, dy: 0, side: "right", hx: -60, hy: 51 },
   { x: 226, y: 258, dx: 26, dy: 0, side: "right", hx: -50, hy: 42 },
   { x: 130, y: 209, dx: 26, dy: 0, side: "right", hx: -59, hy: 25 },
-  { x: 280, y: 118, dx: 20, dy: 27, side: "below", hx: -62, hy: 28 },
+  { x: 280, y: 118, dx: 20, dy: 27, side: "below", hx: -60, hy: 27 },
 ];
 
 function Nodes({ stages, at, spots, width, height, size, mascot }: { stages: JourneyStage[]; at: number; spots: Spot[]; width: number; height: number; size: number; /** Lớp chiều cao của chú cáo. */ mascot: string }) {
@@ -82,7 +82,7 @@ function StageCount({ done }: { done: number }) {
     return `M60 62L${at(30, a - b)}L${at(54, a)}L${at(30, a + b)}Z`;
   }).join("");
   return (
-    <span className="inline-flex min-h-8 items-center gap-1.5 rounded-full bg-white px-3 text-sm font-bold" data-testid="journey-count">
+    <span className="inline-flex min-h-8 items-center gap-1.5 rounded-full bg-white px-2 text-[13px] font-bold md:px-3 md:text-sm" data-testid="journey-count">
       <svg width="20" height="20" viewBox="0 0 120 124" aria-hidden><path d={STAR} fill="#c3cede" />{lit && <path d={lit} fill="#f2c14e" />}<circle cx="60" cy="62" r="15" fill="#fff" /></svg>
       {done}/4 chặng
     </span>
