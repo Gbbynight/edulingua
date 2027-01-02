@@ -1,5 +1,21 @@
 # CHANGELOG
 
+## [0.37.0] – 02/01/2027 – Giao đề giáo viên soạn, chấm điểm, trình chiếu, kho đề chung; Đăng đề dành cho giáo viên
+### Giao đề giáo viên soạn, chấm điểm, trình chiếu, kho đề chung
+- Giáo viên giao đề mình soạn cho một hoặc nhiều lớp, kiểu Tự luyện hoặc Kiểm tra: đặt thời gian, số lượt, giờ mở, hạn nộp, đảo câu, đảo phương án và lúc công bố đáp án. Đổi hạn, thu bài, mở lại bài khi cần.
+- Học sinh có mục “Bài thầy cô giao”: tự lưu, làm tiếp khi mất mạng, nghe theo số lượt, đếm số từ, ghi âm câu nói, xem câu đúng, sai, chưa làm, làm lại câu sai. Đáp án chỉ mở đúng lúc giáo viên cho phép.
+- Máy chấm trắc nghiệm, điền từ; giáo viên chấm tự luận, câu nói theo tiêu chí, kèm nhận xét, sửa được điểm từng câu. Có thống kê câu sai nhiều và bảng điểm Excel.
+- Trình chiếu chữa bài cho TV lớp học: toàn màn hình, cỡ chữ, chọn câu, hiện và ẩn đáp án, giải thích, dịch nghĩa, lời bài nghe, phím tắt. Không hiện tên học sinh.
+- Lịch sử phiên bản: sửa đề sau khi giao không đổi bài làm và điểm cũ. Kho đề chung có quản trị viên duyệt, yêu cầu sửa, từ chối, thu hồi.
+- Cần chạy migration `0019_teacher_exam_assign` (chỉ thêm năm bảng mới, không sửa bảng cũ; file SQL: `docs/sql/nang-cap-0019.sql`, chạy sau `nang-cap-0018.sql`) **trước** khi đưa mã lên web. Không cần `db:update-content`.
+
+### Đăng đề dành cho giáo viên
+- Giáo viên tự đăng đề từ file Word: chọn file đề và đáp án, hệ thống tách câu hỏi, ghép đáp án, báo rõ câu thiếu hoặc cần kiểm tra. Có thêm ba cách khác: sao chép và dán, soạn trực tiếp (có khung 20 câu và khung HSG 105 câu), nhân bản đề có sẵn.
+- Màn hình đối chiếu đề gốc với kết quả nhận diện; sửa, thêm, xóa, gộp, tách, đổi dạng câu, thêm hình và bài nghe, hoàn tác.
+- Xem trước như học sinh, làm thử, xem khổ điện thoại, trình chiếu thử. Tự lưu nháp, khôi phục khi mất mạng, không ghi đè bản mới hơn.
+- Mục “Đề của tôi”, đề Word mẫu, đáp án mẫu và trang hướng dẫn bằng hình ảnh. Đề luôn riêng tư, học sinh và giáo viên khác không xem được.
+- Cần chạy migration `0018_teacher_exams` (chỉ thêm hai bảng mới, không sửa bảng cũ; file SQL: `docs/sql/nang-cap-0018.sql`) **trước** khi đưa mã lên web. Không cần `db:update-content`.
+
 ## [0.36.0] – 02/01/2027 – Trang Hành trình mới – bốn chặng lên đỉnh Mẫu Sơn
 - Trang **Hành trình** có bản đồ "Bốn chặng lên đỉnh Mẫu Sơn": Kiểm tra đầu vào, Ôn câu sai, Luyện kĩ năng, Thi thử. Linh vật Hồi đứng ở chặng em đang học; xong chặng nào thì chặng đó có dấu tích vàng.
 - **Xong chặng khi:** làm xong bài đầu vào; ôn đúng 30 câu đã làm sai (có ít hơn 30 câu thì ôn hết; câu vừa xem lời giải thì hôm sau ôn lại mới tính); luyện mỗi kĩ năng ít nhất một bài; nộp một đề. Không chặng nào bị khóa, kết quả có từ trước vẫn được tính.

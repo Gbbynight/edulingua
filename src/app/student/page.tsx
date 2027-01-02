@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { ArrowRight, Backpack, BookOpen, Check, GraduationCap, Languages, ListChecks, Mic, PlayCircle, Plus, Trophy } from "lucide-react";
+import { ArrowRight, Backpack, BookOpen, CalendarClock, Check, GraduationCap, Languages, ListChecks, Mic, PlayCircle, Plus, Trophy } from "lucide-react";
 import { Hoi } from "@/components/brand/Hoi";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
@@ -19,6 +19,8 @@ import { callName, formatDue, localDate, weekDays } from "@/lib/learning";
 import { InstallHint } from "@/components/pwa/InstallGuide";
 import { XuLangAppEntry } from "@/components/discover/DiscoverEntry";
 import { reviewSummaryForRequest } from "@/server/services/review.service";
+import { GivenCard } from "@/components/given-exam/GivenCard";
+import { examsToDo } from "@/server/services/teacher-exam-assign.service";
 import { ReviewTodayCard } from "@/components/review/ReviewTodayCard";
 
 export const metadata: Metadata = { title: "Hôm nay" };
@@ -50,7 +52,7 @@ const CTA_VI: Record<string, string> = { PLACEMENT: "Bắt đầu kiểm tra", M
 export default async function StudentHome() {
   const user = await requireRole(["STUDENT"], "/student");
   const db = getDb();
-  const [d, path, review, days, jd] = await Promise.all([getStudentDashboard(db, user.id), getStudentPath(db, user.id), reviewSummaryForRequest(db, user.id), activityDays(db, user.id), getJourneyData(db, user.id)]);
+  const [d, path, review, days, jd, given] = await Promise.all([getStudentDashboard(db, user.id), getStudentPath(db, user.id), reviewSummaryForRequest(db, user.id), activityDays(db, user.id), getJourneyData(db, user.id), examsToDo(db, user.id)]);
   const journey = buildJourney({ ...jd, grade: initialGrade(undefined, user.id, user.grade) });
 
   // Việc hôm nay = 3 đề xuất đầu của lộ trình (đánh dấu theo hoạt động thật trong ngày); ôn câu sai chia lượt 10 câu cho vừa sức
@@ -71,22 +73,27 @@ export default async function StudentHome() {
   const today = new Intl.DateTimeFormat("vi-VN", { weekday: "long", day: "2-digit", month: "2-digit", timeZone: "Asia/Ho_Chi_Minh" }).format(new Date());
   const className = d.classes[0]?.name;
 
+  const due = given.length + d.assignments.length;
   const teacher = (
     <section className="flex flex-col gap-3 rounded-3xl bg-white p-4 shadow-sm sm:p-5" aria-labelledby="teacher-h">
       <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
         <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-[#1f63b5] text-white"><Backpack className="h-6 w-6" aria-hidden /></span>
         <div className="flex min-w-[200px] flex-1 flex-col">
           <h2 id="teacher-h" className="font-headline text-xl font-semibold">Thầy cô giao</h2>
-          <p className="text-[15px] text-ink-muted" data-testid={d.assignments.length ? undefined : "no-assignments"}>
-            {d.assignments.length ? `${d.assignments.length} bài sắp đến hạn` : d.classes.length ? "Chưa có bài tập nào sắp đến hạn." : "Em chưa tham gia lớp nào. Nhập mã lớp do thầy cô cung cấp để nhận bài tập."}
+          <p className="text-[15px] text-ink-muted" data-testid={due ? undefined : "no-assignments"}>
+            {due ? `${due} bài cần làm` : d.classes.length ? "Chưa có bài tập nào sắp đến hạn." : "Em chưa tham gia lớp nào. Nhập mã lớp do thầy cô cung cấp để nhận bài tập."}
           </p>
         </div>
+        <Link href="/student/exams" className="inline-flex min-h-11 items-center gap-2 text-[15px] font-bold text-[#1a589f] underline underline-offset-4" data-testid="given-link">
+          <CalendarClock className="h-5 w-5" aria-hidden /> Đề của thầy cô
+        </Link>
         {d.classes.length > 0 && (
           <Link href="/student/lessons" className="inline-flex min-h-11 items-center gap-2 text-[15px] font-bold text-[#1a589f] underline underline-offset-4" data-testid="lessons-link">
             <GraduationCap className="h-5 w-5" aria-hidden /> Tất cả bài học của thầy cô
           </Link>
         )}
       </div>
+      {given.length > 0 && <ul className="flex flex-col gap-2" data-testid="given-list">{given.map((r) => <GivenCard key={r.id} r={r} />)}</ul>}
       {d.assignments.length > 0 && (
         <ul className="grid gap-2 lg:grid-cols-2" data-testid="assignment-list">
           {d.assignments.map((a) => (
@@ -144,7 +151,7 @@ export default async function StudentHome() {
 
       <div className="mx-auto flex max-w-7xl flex-col gap-5 px-4 pb-10 pt-5 sm:px-6 xl:gap-6">
         {/* Có bài sắp đến hạn thì đưa lên trước */}
-        {d.assignments.length > 0 && teacher}
+        {due > 0 && teacher}
 
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3 xl:gap-5">
           <ReviewTodayCard s={review} />
@@ -169,7 +176,7 @@ export default async function StudentHome() {
           </section>
         </div>
 
-        {d.assignments.length === 0 && teacher}
+        {due === 0 && teacher}
 
         <JourneyStrip journey={journey} />
 

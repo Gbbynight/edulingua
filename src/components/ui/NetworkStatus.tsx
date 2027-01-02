@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState, useSyncExternalStore } from "react";
+import { usePathname } from "next/navigation";
 import { WifiOff, Wifi } from "lucide-react";
 
 function subscribe(cb: () => void) {
@@ -13,6 +14,7 @@ function subscribe(cb: () => void) {
 
 /** Trạng thái bắt buộc "Mất mạng" / "Đã kết nối lại" (Design System – 6 trạng thái). */
 export function NetworkStatus() {
+  const path = usePathname();
   const online = useSyncExternalStore(subscribe, () => navigator.onLine, () => true);
   const [justReconnected, setJustReconnected] = useState(false);
   useEffect(() => {
@@ -27,7 +29,8 @@ export function NetworkStatus() {
       if (t) clearTimeout(t);
     };
   }, []);
-  if (online && !justReconnected) return null;
+  // Phòng làm bài tự báo mất mạng ở đầu trang; dải này sẽ che đồng hồ và nút Nộp bài
+  if ((online && !justReconnected) || path.startsWith("/exam/giao/")) return null;
   return (
     <div
       role="status"
