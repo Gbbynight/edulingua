@@ -19522,7 +19522,7 @@
       },
       {
        "id": "C",
-       "text": "I find it is hard to say goodbye."
+       "text": "I find hard it to say goodbye."
       },
       {
        "id": "D",
@@ -19846,7 +19846,8 @@
      "level": "application",
      "prompt": "Viết lại câu, dùng make: We were tired because of the long trip. → The long trip _____ tired.",
      "accept": [
-      "made us"
+      "made us",
+      "made us feel"
      ],
      "explain": "Made + tân ngữ us + tính từ tired."
     },
@@ -20039,7 +20040,7 @@
      "options": [
       {
        "id": "A",
-       "text": "He finds it is easy to make friends."
+       "text": "He finds easy it to make friends."
       },
       {
        "id": "B",
@@ -20087,23 +20088,23 @@
     {
      "id": "g8-grammar-31-m10",
      "level": "test",
-     "prompt": "Câu này sai: “He read the letter very slower.” Chọn câu đã sửa đúng.",
+     "prompt": "Câu này sai: “He read the letter very quieter.” Chọn câu đã sửa đúng.",
      "options": [
       {
        "id": "A",
-       "text": "He read the letter very slowness."
+       "text": "He read the letter very quietness."
       },
       {
        "id": "B",
-       "text": "He read the letter very slower."
+       "text": "He read the letter very quieter."
       },
       {
        "id": "C",
-       "text": "He read the letter very slowly."
+       "text": "He read the letter very quietly."
       },
       {
        "id": "D",
-       "text": "He read the letter very slow."
+       "text": "He read the letter very quiet."
       }
      ],
      "answer": "C",

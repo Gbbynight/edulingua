@@ -64,7 +64,7 @@ export const AGREEMENT: Record<string, AgreementLab> = {
       { a: { en: "*There is* a book and two pens.", vi: "Có một quyển sách và hai cái bút." }, b: { en: "*There are* two pens and a book.", vi: "Có hai cái bút và một quyển sách." }, tip: "Nhìn thứ được kể đầu tiên: a book đi với is, two pens đi với are." },
     ],
     drill: {
-      title: "Luyện trộn: có gì ở đâu?", note: "Nhìn danh từ đứng ngay sau be.",
+      title: "Luyện trộn: có gì ở đâu?", note: "Ở đâu có gì, hay ai có gì? Một hay nhiều?",
       items: [
         c("___ a spider on the wall!", "There is / There has", "There is", "There không đi với has."),
         c("There ___ lots of stars tonight.", "is / are", "are", "Stars là số nhiều."),
@@ -111,7 +111,7 @@ export const AGREEMENT: Record<string, AgreementLab> = {
     steps: true,
     contrasts: [
       { a: { en: "The girl *who called me* is Vy.", vi: "Cô gái gọi cho tôi là Vy." }, b: { en: "The girl *who I called* is Vy.", vi: "Cô gái tôi gọi là Vy." }, tip: "Câu đầu: who làm chủ ngữ của called. Câu sau: I đã là chủ ngữ, who làm tân ngữ, có thể dùng whom." },
-      { a: { en: "The man *to whom* I wrote never replied.", vi: "Người đàn ông tôi viết thư cho không hồi âm." }, b: { en: "The man *who* I wrote *to* never replied.", vi: "Người đàn ông tôi viết thư cho không hồi âm." }, tip: "Giới từ đứng trước thì phải dùng whom. Để giới từ ở cuối thì dùng who, that hoặc bỏ từ nối." },
+      { a: { en: "The man *to whom* I wrote never replied.", vi: "Người đàn ông tôi viết thư cho không hồi âm." }, b: { en: "The man *who* I wrote *to* never replied.", vi: "Người đàn ông tôi viết thư cho không hồi âm." }, tip: "Nói về người, giới từ đứng trước thì phải dùng whom. Để giới từ ở cuối thì dùng who, that hoặc bỏ từ nối." },
       { a: { en: "I know a boy *who's* very funny.", vi: "Tôi biết một cậu bé rất hài hước." }, b: { en: "I know a boy *whose* dog is very funny.", vi: "Tôi biết một cậu bé có con chó rất buồn cười." }, tip: "Who's là who is. Whose đứng trước danh từ, chỉ sở hữu." },
     ],
     drill: {
@@ -130,7 +130,7 @@ export const AGREEMENT: Record<string, AgreementLab> = {
     puzzles: [
       join2("The boy won the race. He is my cousin.", "he / is my cousin. / who / won the race / The boy", "The boy / who / won the race / is my cousin.", "he", "Who đã thay he nên bỏ he.", "danh từ, who, phần còn lại của câu thứ nhất, rồi câu thứ hai"),
       join2("I have a friend. Her mother is a vet.", "whose / is a vet. / her / I have / mother / a friend", "I have / a friend / whose / mother / is a vet.", "her", "Whose đã thay her nên bỏ her.", "câu thứ nhất, whose, danh từ, rồi phần còn lại"),
-      join2("The box was heavy. We carried it.", "was heavy. / it / we carried / The box / that", "The box / that / we carried / was heavy.", "it", "That đã thay it nên bỏ it.", "danh từ, that, mệnh đề tả danh từ đó, rồi phần còn lại"),
+      join2("The box was heavy. We carried it.", "was heavy. / it / that we carried / The box", "The box / that we carried / was heavy.", "it", "That đã thay it nên bỏ it.", "danh từ, mệnh đề tả danh từ đó, rồi phần còn lại"),
     ],
   },
   "9/defining-relative-clauses": {
@@ -194,7 +194,7 @@ export const AGREEMENT: Record<string, AgreementLab> = {
         c("The bakery ___ she owns opens at six.", "which / where", "which", "She owns cái gì? Còn thiếu tân ngữ."),
         c("Friday is the day ___ the market is busy.", "when / which", "when", "The market is busy đã đủ ý."),
         c("He ate my cake, ___ was rude.", "that / which", "which", "Nói thêm về cả việc ăn bánh: dấu phẩy + which."),
-        c("The garden ___ we planted is full of bees.", "that / where", "that", "We planted cái gì? Còn thiếu tân ngữ."),
+        c("The garden ___ we bought is full of bees.", "that / where", "that", "We bought cái gì? Còn thiếu tân ngữ."),
         c("The room where we ___ is upstairs.", "study in / study", "study", "Where đã có nghĩa “ở trong đó”."),
         c("Those who ___ early can choose a seat.", "come / comes", "come", "Those là số nhiều."),
         c("The reason ___ I called is simple.", "which / why", "why", "I called đã đủ ý, nói lí do dùng why."),

@@ -26,8 +26,8 @@ export const FORM_TABLES: Record<string, FormTable> = {
   },
   "9/defining-relative-clauses": {
     title: "Khi nào bỏ được từ nối?",
-    note: "Em chọn một danh từ, rồi đổi lần lượt ba kiểu để xem trong mệnh đề đã có chủ ngữ chưa.",
-    pick: "Danh từ nào", kinds: ["Từ nối làm chủ ngữ", "Từ nối làm tân ngữ", "Bỏ từ nối"],
+    note: "Em chọn một danh từ, rồi xem câu khi từ nối là chủ ngữ, là tân ngữ và khi bỏ từ nối.",
+    pick: "Danh từ nào", kinds: ["Là chủ ngữ", "Là tân ngữ", "Bỏ từ nối"],
     views: [
       { name: "the bus", forms: [["The bus *that goes* to school is full.", "Chiếc xe buýt đến trường đã đầy.", "That là chủ ngữ của goes nên không bỏ được."], ["The bus *that we take* is full.", "Chiếc xe buýt chúng tôi đi đã đầy.", "We là chủ ngữ. That là tân ngữ của take."], ["The bus *we take* is full.", "Chiếc xe buýt chúng tôi đi đã đầy.", "That làm tân ngữ nên bỏ được."]] },
       { name: "the man", forms: [["The man *who lives* upstairs is a baker.", "Người đàn ông sống ở tầng trên là thợ làm bánh.", "Who là chủ ngữ của lives nên không bỏ được."], ["The man *who we met* is a baker.", "Người đàn ông chúng tôi gặp là thợ làm bánh.", "We là chủ ngữ. Who là tân ngữ của met."], ["The man *we met* is a baker.", "Người đàn ông chúng tôi gặp là thợ làm bánh.", "Who làm tân ngữ nên bỏ được."]] },

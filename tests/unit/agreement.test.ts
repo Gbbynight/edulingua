@@ -51,12 +51,13 @@ describe("hòa hợp chủ ngữ – động từ, danh từ ghép, nối câu",
       expect(inversion).toMatch(/\b(nor|Never|Rarely|Not only) \*.*\.$/);
     }
   });
-  it("hai câu hỏi chọn từ nối: mỗi loại thiếu có cả người và vật, whose đứng trước danh từ, từ nối đúng quy tắc", () => {
+  it("hai câu hỏi chọn từ nối: mỗi loại thiếu có cả người và vật, từ nối đúng quy tắc", () => {
     for (const gap of ["subject", "object", "owner"] as const) expect(new Set(RELATIVE_ITEMS.filter((x) => x.gap === gap).map((x) => x.kind)).size).toBe(2);
     expect(relativeWords("person", "subject")).not.toContain("whom");
     expect(relativeWords("thing", "object")).not.toContain("who");
+    expect(RELATIVE_ITEMS.filter((x) => x.gap === "owner").map(relativeSentence)).toEqual(["The boy whose bike was stolen is upset.", "The tree whose leaves are red is a maple."]);
     expect([canDrop("subject"), canDrop("object"), canDrop("owner")]).toEqual([false, true, false]);
-    expect(RELATIVE_ITEMS.slice(0, 3).map(relativeSentence)).toEqual(["The woman who sold me this hat was kind.", "The kite which my brother made flies very high.", "The boy whose bike was stolen is upset."]);
+    expect(RELATIVE_ITEMS.slice(0, 2).map(relativeSentence)).toEqual(["The woman who sold me this hat was kind.", "The kite which my brother made flies very high."]);
   });
   it("tìm từ quyết định: chỉ neither ... nor chia theo phần sau", () => {
     for (const x of FINDERS) {

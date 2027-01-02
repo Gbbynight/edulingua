@@ -4906,7 +4906,7 @@
      "items": [
       "Có gì ở đâu: There is a bike in the yard (Trong sân có một chiếc xe đạp).",
       "Ai có gì: I have a bike (Tôi có một chiếc xe đạp).",
-      "Nói về nơi chốn thì bắt đầu bằng there is, there are, không bắt đầu bằng have, has."
+      "Không nói In my town has a library. Nói There is a library in my town, hoặc My town has a library (my town là chủ ngữ)."
      ]
     },
     {
@@ -5025,7 +5025,7 @@
     {
      "wrong": "In my town has a library.",
      "right": "There is a library in my town.",
-     "why": "Nói nơi nào có gì thì dùng there is, không dùng has."
+     "why": "In my town không làm chủ ngữ được. Nói ở đâu có gì thì dùng there is."
     },
     {
      "wrong": "There is many trees in the park.",
@@ -5240,7 +5240,7 @@
      "why": {
       "A": "There không đi với has.",
       "B": "Thiếu in trước my room.",
-      "C": "Nơi chốn không làm chủ ngữ của have."
+      "C": "In my room không làm chủ ngữ được."
      }
     },
     {
@@ -5398,7 +5398,7 @@
      "explain": "There is + a + danh từ số ít + nơi chốn.",
      "why": {
       "A": "There không đi với has.",
-      "C": "Nơi chốn không làm chủ ngữ của has.",
+      "C": "Near my house không làm chủ ngữ được.",
       "D": "A supermarket là số ít nên dùng is."
      }
     },

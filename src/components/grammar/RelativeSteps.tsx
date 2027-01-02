@@ -42,7 +42,7 @@ export function RelativeSteps() {
         </div>
       </div>
       <div ref={resultBox} tabIndex={-1} aria-live="polite" data-testid="relative-result" className="outline-none">
-        {gap && <Feedback ok={done}>{x.why}{done && <> Dùng <b lang="en">{words.join(", ")}</b>{canDrop(x.gap) && ". Từ nối ở đây làm tân ngữ nên cũng có thể bỏ"}{words.includes("whom") && ". Whom trang trọng hơn who"}.</>}</Feedback>}
+        {gap && <Feedback ok={done}>{x.why}{done && <> Dùng <b>{words.map((w, i) => <span key={w}>{i > 0 && (i === words.length - 1 ? " hoặc " : ", ")}<span lang="en">{w}</span></span>)}</b>{canDrop(x.gap) && ". Từ nối ở đây làm tân ngữ nên cũng có thể bỏ"}{words.includes("whom") && ". Whom trang trọng hơn who"}.</>}</Feedback>}
       </div>
       <div className="flex flex-wrap items-center gap-3">
         <button type="button" className={done ? "btn-quest" : "btn-ghost"} onClick={next}>{last ? "Làm lại từ đầu" : done ? "Câu tiếp theo" : "Bỏ qua"}</button>

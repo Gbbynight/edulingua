@@ -17,7 +17,7 @@ test("đại từ quan hệ: trả lời hai câu hỏi thì hiện từ nối, 
   await expect(sentence).toContainText("_____");
   await press("Thiếu chủ ngữ");
   await expect(sentence).toHaveText("The woman who sold me this hat was kind.");
-  await expect(result).toContainText("who, that");
+  await expect(result).toContainText("who hoặc that");
   await press("Câu tiếp theo");
   await press("Vật");
   await press("Thiếu tân ngữ");
