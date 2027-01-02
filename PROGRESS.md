@@ -14,6 +14,11 @@ Cập nhật: **02/01/2027** • Phiên bản: **0.44.0** • Giai đoạn hiệ
 - Không đổi cấu trúc CSDL, không cần `db:update-content`. Ba câu ôn tập cuối chặng (lớp 6, 8, 9 mỗi lớp một câu) được thay để phủ chuyên đề mới; câu hỏi của các chuyên đề cũ không đổi.
 - Còn thiếu: nội dung do AI soạn, chưa được giáo viên bộ môn rà soát.
 
+## v0.43.2 – Đăng đề cho giáo viên: kiểm thử tổng, chữ trình chiếu lớn hơn trên TV (02/01/2027)
+- **Đã làm:** Giai đoạn 5 của chức năng đăng đề: kiểm thử quyền truy cập, đề 105 câu, cả lớp 45 em cùng làm, màn hình từ máy tính bảng tới TV 4K, trợ năng, số lần bấm của giáo viên; kiểm thử Firefox, Safari, khổ iPhone trên GitHub.
+- **Đã kiểm tra:** 4.487 kiểm thử đơn vị và tích hợp đạt; 25 kiểm thử trình duyệt của chức năng đăng đề đạt; lint, typecheck, build đạt; cả lớp 45 em cùng nộp đề 50 câu trên máy kiểm thử đủ bài, đúng điểm; rà soát độc lập không thấy lỗ hổng lộ đáp án.
+- **Còn thiếu:** chưa thử trên điện thoại thật, TV thật, với giáo viên thật; chưa gọi AI thật (phần AI đang khóa).
+
 ## v0.43.1 – Trang Luyện nhiều màu, có tranh minh họa (02/01/2027)
 - **Đã làm:** thiết kế lại trang Luyện theo mẫu Word của chủ dự án; thành phần mới `PracticeCards`; tranh cắt từ mẫu (`public/images/student/luyen*.webp`).
 - **Đã kiểm tra:** E2E mới `practice.mobile.spec.ts` ở 9 cỡ màn hình 320–1900 px (đủ mười lối vào đúng thứ tự, không tràn, tranh không đè chữ, tên lớp rất dài vẫn nằm trong thẻ). Rà soát độc lập: 3 điểm nhỏ về tương phản, giảm chuyển động và kiểm thử, đã sửa.

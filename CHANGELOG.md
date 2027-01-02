@@ -6,6 +6,12 @@
 - Lớp 9, chuyên đề mới: Where, when, why, which thay cả ý phía trước, those who.
 - Lớp 9, ba bài mệnh đề quan hệ: thêm hai câu hỏi chọn từ nối, khung xem khi nào bỏ được từ nối, dấu phẩy làm đổi nghĩa, luyện trộn và nối hai câu thành một.
 
+## [0.43.2] – 02/01/2027 – Đăng đề cho giáo viên: kiểm thử tổng, chữ trình chiếu lớn hơn trên TV
+- Trình chiếu chữa bài: chữ tự lớn theo bề ngang màn hình, để học sinh ngồi cuối lớp đọc được trên TV. Trước đây chữ trên TV 4K vẫn chỉ bằng chữ trên máy tính. Nút A− và A+ vẫn dùng như cũ.
+- Giáo viên mở đường dẫn bài của em chưa nộp thì về trang kết quả lớp, không còn gặp trang báo lỗi.
+- Cập nhật thư viện `ws` lên bản đã vá hai lỗi bảo mật (thư viện đi kèm phần chấm giọng nói, hiện chưa bật).
+- Không đổi cơ sở dữ liệu, không cần chạy lệnh cập nhật.
+
 ## [0.43.1] – 02/01/2027 – Trang Luyện nhiều màu, có tranh minh họa
 - Trang Luyện có tranh ba bạn học nhóm ở đầu trang; mỗi phần luyện là một thẻ màu riêng, cả thẻ là vùng bấm.
 - Chia hai nhóm cho dễ tìm: “Bài của thầy cô và ôn thi”, “Luyện từng phần”. Đủ mười mục, giữ nguyên tên, mô tả, số liệu và đường dẫn.

@@ -39,8 +39,8 @@ test("điện thoại 390px: giao đề, làm bài, kết quả, chấm bài, tr
   await hs.getByLabel("Bài làm câu 8").fill("My school is small but very nice and quiet");
   // Màn hình thấp (bàn phím đang mở), em ở cuối trang: hộp hỏi nộp bài vẫn hiện ngay trước mắt
   await hs.setViewportSize({ width: 390, height: 480 });
-  await hs.evaluate(() => scrollTo(0, document.body.scrollHeight));
-  await expect.poll(() => hs.evaluate(() => scrollY)).toBeGreaterThan(200);
+  // Cuộn lại tới khi trang đã nhận khổ màn hình mới (máy chậm thì cuộn sớm quá sẽ không có gì để cuộn)
+  await expect.poll(() => hs.evaluate(() => { scrollTo(0, document.body.scrollHeight); return scrollY; })).toBeGreaterThan(200);
   await hs.getByTestId("submit").click();
   await expect(hs.getByTestId("submit-yes")).toBeInViewport({ ratio: 1 });
   await expect(hs.getByTestId("submit-box").getByRole("heading")).toBeFocused();
