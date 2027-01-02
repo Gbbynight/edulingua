@@ -21,12 +21,12 @@ const SOFT = {
   indigo: { card: "bg-[#dde3ff]", tile: "bg-[#4153a8]", arrow: "text-[#4153a8]" },
 } as const;
 
-const PRESS = "group relative flex items-center overflow-hidden rounded-3xl outline-offset-3 outline-cham transition-transform hover:-translate-y-0.5 focus-visible:outline-3 motion-reduce:transform-none motion-reduce:transition-none";
+const PRESS = "group relative flex items-center overflow-hidden rounded-3xl outline-offset-3 outline-cham transition-transform motion-safe:hover:-translate-y-0.5 focus-visible:outline-3 motion-reduce:transition-none";
 
 function Arrow({ className }: { className: string }) {
   return (
     <span className={`grid h-9 w-9 shrink-0 place-items-center rounded-full bg-white ${className}`}>
-      <ChevronRight className="h-5 w-5 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none" strokeWidth={3} aria-hidden />
+      <ChevronRight className="h-5 w-5 transition-transform motion-safe:group-hover:translate-x-0.5" strokeWidth={3} aria-hidden />
     </span>
   );
 }
@@ -60,7 +60,7 @@ export function BoldCard({ item, tone }: { item: PracticeItem; tone: keyof typeo
   const t = BOLD[tone];
   return (
     <Link href={item.href} className={`${PRESS} min-h-24 gap-4 p-4 md:min-h-48 md:flex-col md:items-start md:justify-between md:p-5 ${t.card}`} data-testid="hub-item">
-      <item.Icon className="absolute -bottom-6 -right-4 hidden h-36 w-36 opacity-[0.13] md:block" strokeWidth={1.6} aria-hidden />
+      <item.Icon className="absolute -bottom-6 -right-4 hidden h-36 w-36 text-black opacity-[0.12] md:block" strokeWidth={1.6} aria-hidden />
       <span className={`grid h-14 w-14 shrink-0 place-items-center rounded-2xl ${t.tile}`}><item.Icon className="h-8 w-8" aria-hidden /></span>
       <span className="relative flex min-w-0 flex-1 items-center gap-3 md:w-full md:flex-none md:items-end">
         <span className="flex min-w-0 flex-1 flex-col gap-0.5">
