@@ -1,6 +1,6 @@
 {
   "stages": [
-    { "title": "Nền tảng", "note": "Từ loại và những viên gạch đầu tiên của câu", "review": "on-tap-1", "topics": ["mo-dau", 11, 6, 7, 8, 10, 9] },
+    { "title": "Nền tảng", "note": "Từ loại và những viên gạch đầu tiên của câu", "review": "on-tap-1", "topics": ["mo-dau", 11, 6, 7, 8, 10, 9, "there-be"] },
     { "title": "Miêu tả người và vật", "note": "Nói về của ai, như thế nào, ở đâu, khi nào", "review": "on-tap-2", "topics": ["12+13", 14, 15, 19, 20] },
     { "title": "Các thì", "note": "Nói về hiện tại, quá khứ và tương lai", "review": "on-tap-3", "topics": [1, 18, 2, 5, 3, 4] },
     { "title": "Đặt câu", "note": "Hỏi, trả lời, yêu cầu và khuyên nhủ", "review": "on-tap-4", "topics": [23, 22, 24, 21] },
@@ -10,6 +10,11 @@
     "mo-dau": {
       "id": "g6-grammar-00", "slug": "building-sentences", "titleVi": "Cách đặt câu đúng", "titleEn": "How to Build a Correct Sentence", "core": true, "units": [1],
       "goal": "Đặt câu đúng trật tự và biết sau mỗi động từ cần gì: tân ngữ, tính từ, giới từ, to V hay V-ing.",
+      "from": {}
+    },
+    "there-be": {
+      "id": "g6-grammar-26", "slug": "there-is-there-are", "titleVi": "There is, there are: có gì ở đâu", "titleEn": "There is and There are", "core": false, "units": [],
+      "goal": "Nói và hỏi ở đâu có gì bằng there is, there are; phân biệt với have (ai có gì).",
       "from": {}
     },
     "12+13": {

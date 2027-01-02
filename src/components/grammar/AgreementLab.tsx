@@ -5,9 +5,10 @@ import { checkNoun, FRONTS, NOUNS, type Front, type Noun } from "@/lib/noun-chec
 import { FORM_TABLES, type FormTable } from "@/lib/sentence-forms";
 import { SpeakButton } from "@/components/student/SpeakButton";
 import { chip, Contrasts, Feedback } from "./PrepositionLab";
+import { RelativeSteps } from "./RelativeSteps";
 import { SentencePuzzle } from "./SentencePuzzle";
 
-/** Phần đầu mục Lý thuyết: ghép everyone, nobody và kiểm tra danh từ (lớp 7), tìm từ quyết định động từ (lớp 9), đổi dạng câu (lớp 8, 9), cặp đối chiếu. */
+/** Phần đầu mục Lý thuyết: ghép everyone, nobody và kiểm tra danh từ (lớp 7), tìm từ quyết định động từ (lớp 9), hai câu hỏi chọn từ nối (lớp 9), đổi dạng câu (lớp 6, 8, 9), cặp đối chiếu. */
 export function AgreementLab({ id }: { id: string }) {
   const lab = AGREEMENT[id];
   return (
@@ -15,6 +16,7 @@ export function AgreementLab({ id }: { id: string }) {
       {lab.maker && <WordMaker />}
       {lab.finder && <SubjectFinder />}
       {lab.checker && <NounChecker />}
+      {lab.steps && <RelativeSteps />}
       {FORM_TABLES[id] && <FormSwitch table={FORM_TABLES[id]} />}
       {lab.contrasts && <Contrasts items={lab.contrasts} testId="agreement-contrasts" />}
     </>

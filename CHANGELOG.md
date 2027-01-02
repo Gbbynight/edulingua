@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## [0.44.0] – 02/01/2027 – Ngữ pháp – there is, make/keep/find, where/when/why và luyện mệnh đề quan hệ
+- Lớp 6, chuyên đề mới: There is, there are. Phân biệt “ở đâu có gì” với “ai có gì”, chọn is hay are, câu hỏi và phủ định.
+- Lớp 8, chuyên đề mới: Make, keep, find + tân ngữ + tính từ; make + tân ngữ + động từ.
+- Lớp 9, chuyên đề mới: Where, when, why, which thay cả ý phía trước, those who.
+- Lớp 9, ba bài mệnh đề quan hệ: thêm hai câu hỏi chọn từ nối, khung xem khi nào bỏ được từ nối, dấu phẩy làm đổi nghĩa, luyện trộn và nối hai câu thành một.
+
 ## [0.43.2] – 02/01/2027 – Đăng đề cho giáo viên: kiểm thử tổng, chữ trình chiếu lớn hơn trên TV
 - Trình chiếu chữa bài: chữ tự lớn theo bề ngang màn hình, để học sinh ngồi cuối lớp đọc được trên TV. Trước đây chữ trên TV 4K vẫn chỉ bằng chữ trên máy tính. Nút A− và A+ vẫn dùng như cũ.
 - Giáo viên mở đường dẫn bài của em chưa nộp thì về trang kết quả lớp, không còn gặp trang báo lỗi.
