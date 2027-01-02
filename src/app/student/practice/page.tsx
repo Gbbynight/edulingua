@@ -36,7 +36,7 @@ export default async function PracticeHub() {
           { href: "/student/listening", title: "Luyện nghe 6 bước", note: `Bài nghe lớp ${LISTENING_GRADES.join(", ")} · nghe kèm lời, chép từng câu, đổi tốc độ`, Icon: Headphones, tint: "bg-[#DCE8F8] text-[#1D4480]" },
           { href: "/student/speaking", title: "Luyện nói theo chủ đề", note: `${d.catalog.speakingTopics.length} chủ đề · quy trình 5 bước`, Icon: Mic, tint: "bg-[#DDEFEC] text-[#0A524B]" },
           { href: "/student/practice/sounds", title: "Học phát âm", note: `${PRONUNCIATION_LESSON_COUNT} bài có hình miệng, mẹo đọc, bài tập · bảng ${SOUND_COUNT} âm IPA`, Icon: AudioLines, tint: "bg-[#FBE4D2] text-[#7A3409]" },
-          { href: "/student/placement", title: "Kiểm tra đầu vào", note: "Biết em mạnh, yếu ở kỹ năng nào", Icon: ClipboardCheck, tint: "bg-[#ECEEF2] text-cham" },
+          { href: "/student/placement", title: "Kiểm tra đầu vào", note: "Biết em đang ở mức lớp mấy", Icon: ClipboardCheck, tint: "bg-[#ECEEF2] text-cham" },
         ]}
       />
     </div>

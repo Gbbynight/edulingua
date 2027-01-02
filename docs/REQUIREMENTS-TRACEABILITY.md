@@ -26,7 +26,7 @@ Ký hiệu: ✅ chạy thật & có kiểm thử • 🟡 chạy một phần �
 | R7.3 | Lưu từ vào sổ tay | Từ điển IPA | `/api/v1/notebook` | ✅ | integration, E2E |
 | R7.4 | Chạm để nói, chấm %, tô màu âm vị, khẩu hình, cụm âm khó | Từ điển IPA | `/student/practice/sounds` (24 bài Học phát âm, 44 âm, khẩu hình, 12 cặp âm dễ nhầm), `content/pronunciation`, `pronunciation-lessons.service.ts`, `PronunciationPractice` (Từ điển, Sổ tay, truyện), `pronunciation.service.ts`, Azure adapter | 🟡 ghi âm, nghe lại, lịch sử, xóa, kết quả từ/âm tiết/âm vị + mẹo khẩu hình ✅; **chấm thật chưa kiểm thử với khóa Azure** | unit, integration `pronunciation`, E2E `dictionary.spec` |
 | R8.1 | Sổ tay + lặp lại ngắt quãng 1-3-7-30 | Sổ tay Flashcard | `/student/notebook`, `/student/notebook/review` | ✅ | unit, integration, E2E |
-| R8.2 | Placement Test 20 phút | Placement | – | ⏳ GĐ4 | – |
+| R8.2 | Placement Test 20 phút | Placement | `placement_attempts` | ✅ v0.34 – theo chặng lớp 6–9, đủ kỹ năng trừ nói | unit, integration, E2E `placement` |
 | R8.3 | Mistake Bank, lịch sử, thống kê | – | Kho câu sai, lịch sử bài thi ở `/student/hsg` | 🟡 thống kê tổng hợp ⏳ | integration, E2E |
 | R9.1 | GV: tạo lớp/đội tuyển, mã gia nhập, danh sách HS | Teacher LMS | `/teacher`, `/teacher/classes/[id]` | ✅ | integration, E2E |
 | R9.2 | GV: giao bài, đặt hạn | Teacher LMS | `CreateAssignmentForm`, API | ✅ | integration, E2E |

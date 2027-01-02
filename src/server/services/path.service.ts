@@ -95,6 +95,6 @@ export async function getStudentPath(db: DB, userId: string, now = new Date()) {
       .map((a) => ({ title: a.title, href: assignmentHref(a.module, a.resourceRef), dueAt: a.dueAt })),
     todayDone,
   });
-  return { ...path, profileAt: prof?.submittedAt ?? null, hasProfile: Boolean(prof) };
+  return { ...path, profileAt: prof?.submittedAt ?? null, hasProfile: Boolean(prof), gradeLevel: prof?.profile?.gradeLevel ?? null };
 }
 export type StudentPath = Awaited<ReturnType<typeof getStudentPath>>;

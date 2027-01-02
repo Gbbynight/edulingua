@@ -97,7 +97,7 @@ export default async function LandingPage() {
               <span className="chip self-start bg-teal-50 font-mono text-aurora-teal">PLACEMENT TEST • 20 PHÚT</span>
               <h2 className="font-headline text-2xl font-extrabold">Kiểm tra xếp lớp &amp; Lộ trình cá nhân</h2>
               <p className="text-sm leading-relaxed text-ink-muted">
-                Bài kiểm tra đầu vào đánh giá 4 kỹ năng và từ vựng – ngữ pháp để xếp trình độ phù hợp (A1, A2, B1 hoặc Đội tuyển HSG), sau đó gợi ý lộ trình học tập riêng.
+                Bài kiểm tra đầu vào gồm từ vựng, ngữ pháp, phát âm, đọc, nghe và viết, cho biết em đang ở mức lớp 6, 7, 8 hay 9, sau đó gợi ý lộ trình học tập riêng.
               </p>
               <ul className="grid gap-3 text-sm sm:grid-cols-3">
                 {[
