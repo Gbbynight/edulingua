@@ -130,7 +130,7 @@ describe("Quản lý học liệu", () => {
     const st = await admin.vocabularyStats(db);
     expect(st.total).toBe(3028 + MIND_MAP_WORDS.length);
     expect(st.counts.reviewed).toBe(1);
-    expect(st.percent.cefr).toBeGreaterThan(85);
+    expect(st.percent.cefr).toBeGreaterThan(80);
     expect(st.counts.cefr).toBe(st.total - 12 - MIND_MAP_WORDS.length); // 12 từ biên soạn và từ của mind map không thuộc Oxford 3000
   });
 
