@@ -26,7 +26,7 @@ for (const [path, hrefs] of Object.entries(PAGES)) test(`${path}: đủ lối v�
     await cards.first().locator("span > span:nth-child(2)").first().evaluate((e) => { e.setAttribute("data-old", e.textContent ?? ""); e.textContent = "Lớp 8A1 – Đội tuyển học sinh giỏi tiếng Anh cấp huyện năm học 2026–2027, 8A2 – Câu lạc bộ, LopTenRatDaiKhongCoDauCachNaoCaDeThuXuongDong"; });
     const clipped = await cards.evaluateAll((els) => els.flatMap((card) => {
       const c = card.getBoundingClientRect(), arrow = card.querySelector("svg.lucide-chevron-right")!.parentElement!.getBoundingClientRect();
-      return [...card.querySelectorAll("span")].filter((t) => !t.children.length && t.textContent).filter((t) => { const r = document.createRange(); r.selectNodeContents(t); const b = r.getBoundingClientRect(); return b.left < c.left || b.top < c.top || b.bottom > c.bottom || b.right > arrow.left; }).map((t) => t.textContent);
+      return [...card.querySelectorAll("span")].filter((t) => !t.children.length && t.textContent).filter((t) => { const r = document.createRange(); r.selectNodeContents(t); const b = r.getBoundingClientRect(); return b.left < c.left || b.top < c.top || b.bottom > c.bottom || b.right > c.right || (b.right > arrow.left && b.bottom > arrow.top && b.top < arrow.bottom); }).map((t) => t.textContent);
     }));
     expect(clipped, `chữ tràn khỏi thẻ @${w}`).toEqual([]);
     await cards.first().locator("[data-old]").evaluate((e) => { e.textContent = e.getAttribute("data-old"); });

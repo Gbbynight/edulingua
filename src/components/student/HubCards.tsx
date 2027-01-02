@@ -8,8 +8,6 @@ export type HubItem = { href: string; title: string; note: string; Icon: LucideI
 const BOLD = {
   orange: { card: "bg-[#c94a12] text-white", tile: "bg-white text-[#b4400c]", arrow: "text-[#b4400c]" },
   gold: { card: "bg-[#ffce54] text-cham", tile: "bg-cham text-[#ffce54]", arrow: "text-cham" },
-  green: { card: "bg-[#0b7060] text-white", tile: "bg-white text-[#0b7060]", arrow: "text-[#0b7060]" },
-  violet: { card: "bg-[#7a3fb8] text-white", tile: "bg-white text-[#7a3fb8]", arrow: "text-[#7a3fb8]" },
   blue: { card: "bg-[#1f5cc0] text-white", tile: "bg-white text-[#1f5cc0]", arrow: "text-[#1f5cc0]" },
 } as const;
 
@@ -33,10 +31,10 @@ function Arrow({ className }: { className: string }) {
   );
 }
 
-/** Tranh đầu trang (chỉ để trang trí): `luyen` do chủ dự án cung cấp; `thu-vien` vẽ bằng design/student/thu-vien.py. `bg` khớp màu mép trái của tranh. */
+/** Tranh đầu trang (ảnh do chủ dự án cung cấp, chỉ để trang trí). `bg` khớp màu mép trái của tranh. */
 const ART = {
   luyen: { bg: "bg-[linear-gradient(90deg,#e3faf6,#b9f9fc_45%)]", small: 400, large: 664, w: 664, h: 328 },
-  "thu-vien": { bg: "bg-[linear-gradient(90deg,#fff6dc,#ffe3a8_45%)]", small: 500, large: 1328, w: 1328, h: 656 },
+  "thu-vien": { bg: "bg-[linear-gradient(90deg,#e6f5ff,#c6e7fb_45%)]", small: 450, large: 751, w: 751, h: 361 },
 } as const;
 
 /** Đầu trang của hai mục Luyện và Thư viện. */
@@ -94,6 +92,38 @@ export function SoftCard({ item, tone, fox = false }: { item: HubItem; tone: key
       </span>
       {fox && <Fox lazy sizes="100px" className="-my-3 hidden h-26 md:block lg:mr-6" />}
       <Arrow className={t.arrow} />
+    </Link>
+  );
+}
+
+const PICTURE = {
+  green: { card: "bg-[linear-gradient(120deg,#a9efd2,#d9f8ea)]", arrow: "text-[#0a7a63]" },
+  orange: { card: "bg-[linear-gradient(120deg,#ffcf9b,#ffe9cf)]", arrow: "text-[#b4500f]" },
+  violet: { card: "bg-[linear-gradient(120deg,#d9c2ff,#eee3ff)]", arrow: "text-[#7a3fb8]" },
+  blue: { card: "bg-[linear-gradient(120deg,#b3d4ff,#dcebff)]", arrow: "text-[#1f5cc0]" },
+  rose: { card: "bg-[linear-gradient(120deg,#ffbfd0,#ffe2e9)]", arrow: "text-[#b5265a]" },
+} as const;
+
+/**
+ * Thẻ có hình nổi (Thư viện). `picture`: tên tệp trong public/images/student, hoặc "fox" là chú cáo.
+ * `tall`: từ 768 px hình ở trên, chữ ở dưới (hàng ba thẻ); không thì hình luôn nằm bên trái.
+ */
+export function PictureCard({ item, tone, picture, tall = false }: { item: Omit<HubItem, "Icon">; tone: keyof typeof PICTURE; picture: "hinh-truyen" | "hinh-tu-dien" | "hinh-so-tay" | "hinh-tai-ve" | "fox"; tall?: boolean }) {
+  const t = PICTURE[tone];
+  const size = `h-20 w-20 shrink-0 object-contain min-[400px]:h-24 min-[400px]:w-24 lg:h-32 lg:w-32 ${tall ? "md:h-32 md:w-32" : ""}`;
+  return (
+    <Link href={item.href} className={`${PRESS} min-h-28 gap-3 p-3 pr-4 text-cham sm:gap-4 ${tall ? "md:flex-col md:items-start md:justify-between md:p-5" : "lg:min-h-40 lg:px-5"} ${t.card}`} data-testid="hub-item">
+      {picture === "fox" ? (
+        <span className={`grid place-items-center ${size}`}><Fox sizes="130px" className="h-full" /></span>
+      ) : (
+        // eslint-disable-next-line @next/next/no-img-element -- ảnh tĩnh đã nén sẵn, dưới 11 KB
+        <img src={`/images/student/${picture}.webp`} width={190} height={190} alt="" className={size} />
+      )}
+      <span className={`flex min-w-0 flex-1 flex-col gap-0.5 ${tall ? "md:w-full md:flex-none" : ""}`}>
+        <span className="font-headline text-lg font-semibold leading-snug lg:text-xl">{item.title}</span>
+        <span className="text-pretty text-[15px] leading-snug text-[#33405c] [overflow-wrap:anywhere]">{item.note}</span>
+      </span>
+      <span className={tall ? "md:absolute md:right-5 md:top-5" : undefined}><Arrow className={t.arrow} /></span>
     </Link>
   );
 }
