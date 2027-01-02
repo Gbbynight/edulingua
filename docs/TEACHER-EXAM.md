@@ -176,7 +176,8 @@ Bản nháp mới mang dấu “còn nguyên văn đề tham khảo” ở mọi
 `npx vitest run tests/unit/teacher-exam-*.test.ts tests/integration/teacher-exam*.test.ts` và `npx playwright test e2e/teacher-exam`.
 
 ### Kiểm thử tổng (Giai đoạn 5)
-- `e2e/teacher-exam-audit.spec.ts`: thử mọi API và trang của đề, bài giao, bài làm bằng tài khoản học sinh, học sinh lớp khác, giáo viên khác, quản trị và người chưa đăng nhập; đề 105 câu từ Word có một câu thiếu đáp án; năm cỡ màn hình từ máy tính bảng tới TV 4K; trợ năng (axe) trên 16 màn hình; số lần bấm để giao đề 20 câu.
+- `e2e/teacher-exam-access.spec.ts`: thử các API và trang của đề, bài giao, bài làm, bản ghi âm bằng tài khoản học sinh, học sinh lớp khác, giáo viên khác, quản trị và người chưa đăng nhập. Cuối bài chính chủ gửi lại đúng những yêu cầu ấy và phải qua được bước kiểm tra quyền, nên biết chắc người ngoài bị chặn vì không có quyền.
+- `e2e/teacher-exam-audit.spec.ts`: đề 105 câu từ Word có một câu thiếu đáp án; năm cỡ màn hình từ máy tính bảng tới TV 4K; trợ năng (axe) trên 16 màn hình; số lần bấm để giao đề 20 câu.
 - `e2e/teacher-exam-class-load.spec.ts`: 45 em cùng mở, lưu, nộp đề 50 câu. Chạy trên máy kiểm thử, không phải trên web thật.
 - `e2e/teacher-exam.cross-browser.spec.ts`: luồng giao, làm, nộp, trình chiếu. GitHub chạy thêm trên Firefox, Safari (WebKit) và khổ iPhone 13.
 - Dữ liệu gửi thử trong bài kiểm tra quyền phải **đúng khuôn**. Gửi sai khuôn thì máy chủ trả 422 trước khi tới bước kiểm tra chủ đề, bài kiểm thử không chứng minh được gì.

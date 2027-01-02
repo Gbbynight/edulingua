@@ -5,7 +5,7 @@ import { api, createExam } from "./given-exam-helpers";
 import { ACCOUNTS, login } from "./helpers";
 import { overflowing } from "./overflow-helpers";
 
-/** Giai đoạn 5: rà cả chức năng đăng đề về quyền truy cập, đề lớn, màn hình TV và máy tính bảng, trợ năng, số thao tác của giáo viên. */
+/** Giai đoạn 5: rà chức năng đăng đề về đề lớn, màn hình TV và máy tính bảng, trợ năng, số thao tác của giáo viên. */
 const DOCX = "application/vnd.openxmlformats-officedocument.wordprocessingml.document";
 const docx = (name: string, blocks: WBlock[]) => ({ name, mimeType: DOCX, buffer: makeDocx(blocks) });
 const as = async (browser: Browser, who: string, size = { width: 1280, height: 800 }) => {
@@ -25,60 +25,6 @@ const assign = async (page: Page, id: string, mode: "TEST" | "PRACTICE" = "TEST"
   await expect(page.getByTestId("assigned-ok")).toBeVisible();
   return new URL(page.url()).pathname.split("/").pop()!;
 };
-
-test("quyền truy cập: người ngoài không dùng được API và trang nào của đề, bài giao, bài làm", async ({ browser }) => {
-  test.setTimeout(120_000);
-  const gv = await as(browser, ACCOUNTS.teacher);
-  const { id } = await createExam(gv, "Đề kiểm tra quyền");
-  const asg = await assign(gv, id);
-  const hs = await as(browser, ACCOUNTS.student);
-  const sub = await api<{ submissionId: string }>(hs, "POST", `/api/v1/student/exams/${asg}/start`);
-  expect(sub.status).toBe(200);
-  const s = sub.body.submissionId;
-  expect(s).toMatch(/^[0-9a-f-]{36}$/);
-  const X = crypto.randomUUID();
-  // Gửi dữ liệu ĐÚNG khuôn để chắc chắn là bước kiểm tra chủ đề chặn, không phải bước kiểm tra dữ liệu
-  const full = (await api<{ version: number; meta: unknown; content: unknown }>(gv, "GET", `/api/v1/teacher/exams/${id}`)).body;
-  const save = { version: full.version, meta: full.meta, content: full.content };
-  const T = `/api/v1/teacher/exams/${id}`;
-  const calls: [string, string, unknown?][] = [
-    ["GET", T], ["PUT", T, save], ["PATCH", T, { archived: true }], ["DELETE", T],
-    ["POST", `${T}/analyze`, { version: full.version }], ["POST", `${T}/assign`, { version: full.version, assign: { clientKey: X, classIds: [X], mode: "TEST", durationMinutes: 45, maxAttempts: 1, opensAt: null, dueAt: null, revealWhen: "MANUAL" } }], ["POST", `${T}/share`, { version: full.version }], ["DELETE", `${T}/share`],
-    ["GET", `${T}/files/${X}`], ["POST", `${T}/files`, { uploadId: X, total: 1, sha256: "a".repeat(64), name: "a.docx" }], ["DELETE", `${T}/files/${X}`],
-    ["GET", `${T}/ai`], ["POST", `${T}/ai/plan`, { task: "CHECK", scope: null }], ["POST", `${T}/ai/similar`, { clientKey: X }],
-    ["GET", `/api/v1/teacher/exam-assignments/${asg}/export`], ["PATCH", `/api/v1/teacher/exam-assignments/${asg}`, { action: "reveal" }],
-    ["POST", `/api/v1/teacher/exam-submissions/${s}/grade`, { marks: {} }],
-  ];
-  const studentCalls: [string, string, unknown?][] = [
-    ["PATCH", `/api/v1/student/exams/submissions/${s}`, { answers: {} }], ["POST", `/api/v1/student/exams/submissions/${s}/submit`, { answers: {} }],
-    ["GET", `/api/v1/student/exams/submissions/${s}/files/${X}`], ["POST", `/api/v1/student/exams/submissions/${s}/listen`, { groupId: "g1" }],
-  ];
-  const leak = /She looks|Giải thích câu|My school is small|I were tall|"correct"/;
-  for (const who of [ACCOUNTS.student, ACCOUNTS.student2, ACCOUNTS.teacher2, ACCOUNTS.admin, null]) {
-    const p = who ? await as(browser, who) : await (await browser.newContext()).newPage();
-    if (!who) await p.goto("/login");
-    for (const [m, u, b] of [...calls, ...(who === ACCOUNTS.student ? [] : studentCalls)]) {
-      const r = await api(p, m, u, b);
-      // 400, 422: bị chặn vì dữ liệu sai thì cũng không được phép tới trước bước kiểm tra quyền
-      expect([401, 403, 404], `${who ?? "chưa đăng nhập"} ${m} ${u} → ${r.status} ${JSON.stringify(r.body)}`).toContain(r.status);
-      expect(JSON.stringify(r.body)).not.toMatch(leak);
-    }
-    for (const u of [`/teacher/exams/${id}`, `/teacher/exams/${id}/present`, `/teacher/exams/${id}/versions`, `/teacher/assigned/${asg}`, `/admin/teacher-exams/${id}`]) {
-      const html = await (await p.request.get(u)).text();
-      expect(html, `${who} ${u}`).not.toMatch(leak);
-    }
-    await p.context().close();
-  }
-  // Gọi từ trang web khác bằng phiên của giáo viên: bị chặn
-  const evil = await gv.request.fetch(T, { method: "DELETE", headers: { Origin: "https://evil.example" } });
-  expect(evil.status()).toBe(403);
-  // Đề còn nguyên sau mọi lần thử
-  const after = await api<{ version: number }>(gv, "GET", T);
-  expect(after.status).toBe(200);
-  expect(after.body.version).toBe(full.version);
-  // Trang và API không để bộ nhớ đệm dùng chung giữ lại
-  for (const u of [T, `/teacher/exams/${id}`, `/exam/giao/${s}`]) expect((await (u.startsWith("/exam") ? hs : gv).request.get(u)).headers()["cache-control"], u).toMatch(/no-store|private/);
-});
 
 test("đề 105 câu từ Word: đọc, sửa, lưu, giao, làm và nộp nhanh; ghép đúng đáp án khi thiếu câu 34", async ({ browser }) => {
   test.setTimeout(180_000);
@@ -148,6 +94,19 @@ test("màn hình TV, máy tính bảng, máy tính nhỏ: trang và trình chi�
     expect(await overflowing(gv, w), `${w}px trình chiếu có đáp án`).toEqual([]);
     const px = await show.getByText("She looks").first().evaluate((el) => parseFloat(getComputedStyle(el).fontSize));
     expect(px, `cỡ chữ câu hỏi ở ${w}px`).toBeGreaterThanOrEqual(w >= 3840 ? 64 : w >= 1920 ? 36 : 20);
+    // Chữ trong vùng cuộn không làm trang rộng ra nên phải đo riêng: câu có bài đọc và câu trắc nghiệm, cỡ chữ thường rồi lớn nhất
+    const wide = () => show.evaluate((v) => [...v.querySelectorAll<HTMLElement>(".overflow-auto, .de-thi, .de-thi *")].filter((e) => e.scrollWidth > e.clientWidth + 1 && e.clientWidth > 0 && getComputedStyle(e).display !== "inline").map((e) => `${e.tagName} ${e.scrollWidth}>${e.clientWidth}: ${e.innerText.slice(0, 40)}`));
+    for (const big of [false, true]) {
+      for (const [k, n] of [[true, 1], [false, 5]] as const) {
+        if (k) await gv.goto(`/teacher/assigned/${asg}/present`).then(() => expect(show).toBeVisible());
+        if (k && big) for (let i = 0; i < 12; i++) await gv.keyboard.press("+");
+        if (!k) for (let i = 1; i < n; i++) await gv.keyboard.press("ArrowRight");
+        await expect(gv.getByTestId("p-pick")).toContainText(`${n} / 9`);
+        await gv.keyboard.press("d");
+        if (process.env.SHOTS) await gv.screenshot({ path: `${process.env.SHOTS}/p5-${w}-chieu-cau${n}${big ? "-to" : ""}.png` });
+        expect(await wide(), `${w}px câu ${n}${big ? ", chữ to nhất" : ""}`).toEqual([]);
+      }
+    }
     for (const u of ["/student/exams", `/exam/giao/${s}`]) await check(hs, u);
     await expect(hs.getByTestId("option").first(), `trang làm bài ở ${w}px`).toBeVisible();
   }
