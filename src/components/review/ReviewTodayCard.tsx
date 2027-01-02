@@ -6,7 +6,7 @@ import { estimateMinutes } from "@/lib/smart-review";
 const SIZES = [5, 10, 20];
 
 /**
- * Thẻ "Ôn câu sai" trên trang Hôm nay: chọn số câu là vào ôn ngay. Chỉ nói về lượt ôn hôm nay;
+ * Thẻ Smart Review trên trang Hôm nay: chọn số câu là vào ôn ngay. Chỉ nói về lượt ôn hôm nay;
  * số liệu đầy đủ của kho (mới sai, đến hạn, đã ghi nhớ) nằm ở trang Smart Review để em không bị ngợp.
  */
 export function ReviewTodayCard({ s }: { s: ReviewSummary }) {
@@ -15,7 +15,7 @@ export function ReviewTodayCard({ s }: { s: ReviewSummary }) {
   return (
     <section className="flex flex-col gap-3 rounded-3xl bg-[#ede4fd] p-5" aria-labelledby="review-today-h" data-testid="review-today">
       <h2 id="review-today-h" className="flex items-center gap-3 font-headline text-xl font-semibold">
-        <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-[#6d28d9] text-white"><Brain className="h-6 w-6" aria-hidden /></span> Ôn câu sai
+        <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-[#6d28d9] text-white"><Brain className="h-6 w-6" aria-hidden /></span> Smart Review – ôn câu đã sai
       </h2>
       {s.toReview > 0 ? (
         <>
