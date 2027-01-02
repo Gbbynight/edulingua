@@ -20,6 +20,7 @@ import type { PronunciationResult } from "@/lib/pronunciation";
 import type { RetellRubric, StoryExerciseResult, StoryExercises } from "@/lib/story-exercises";
 import type { Answers, ItemResult, LessonContent } from "@/lib/lessons";
 import type { LocalLessonMeta, Rubric } from "@/lib/discover";
+import type { ExamContent, OriginalDoc } from "@/lib/teacher-exam/model";
 import type { PlacementAnswers, PlacementItemResult, PlacementProfile, PlacementSkill, PlacementTest } from "@/lib/placement";
 
 // ---------- Enums ----------
@@ -823,4 +824,62 @@ export const tourGuideTalks = pgTable(
     createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
   },
   (t) => [index("tour_guide_talks_user_story_idx").on(t.userId, t.storyId), index("tour_guide_talks_status_idx").on(t.status)],
+);
+
+// ---------- Đề do giáo viên đăng (Góc giáo viên → Đăng đề) ----------
+/**
+ * Bản thảo đề của giáo viên. Luôn riêng tư: chỉ người soạn đọc được, học sinh không có đường nào tới bảng này.
+ * `content` chứa cả đáp án nên chỉ trả về cho người soạn. Khi giao cho lớp (giai đoạn sau), nội dung được chụp
+ * thành một bản cố định trong exam_sets; sửa bản thảo không làm đổi bài học sinh đã làm.
+ */
+export const teacherExams = pgTable(
+  "teacher_exams",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    ownerId: uuid("owner_id").notNull().references(() => users.id, { onDelete: "restrict" }),
+    title: varchar("title", { length: 160 }).notNull(),
+    grade: smallint("grade"), // 6–9, null = chưa chọn
+    /** Loại đề: xem EXAM_KINDS trong lib/teacher-exam/model.ts */
+    kind: varchar("kind", { length: 20 }).notNull().default("PRACTICE"),
+    /** BASIC | MEDIUM | ADVANCED | HSG */
+    level: varchar("level", { length: 20 }),
+    durationMinutes: smallint("duration_minutes"),
+    scale: real("scale").notNull().default(10),
+    schoolYear: varchar("school_year", { length: 9 }),
+    /** WORD | PASTE | MANUAL | COPY */
+    method: varchar("method", { length: 10 }).notNull(),
+    status: contentStatusEnum("status").notNull().default("DRAFT"),
+    content: jsonb("content").$type<ExamContent>().notNull().default({ groups: [], notes: [] }),
+    /** Bản gốc rút gọn để đối chiếu hai bên. */
+    original: jsonb("original").$type<OriginalDoc[]>().notNull().default([]),
+    /** Tăng 1 mỗi lần lưu – chống ghi đè bản mới hơn. */
+    version: integer("version").notNull().default(1),
+    /** Số câu và số câu cần sửa, tính lúc lưu để trang danh sách không phải đọc cả nội dung. */
+    questionCount: smallint("question_count").notNull().default(0),
+    issueCount: smallint("issue_count").notNull().default(0),
+    /** Mã do trình duyệt tạo cho mỗi lần đăng: bấm nhiều lần chỉ tạo một đề. */
+    clientKey: uuid("client_key").notNull(),
+    ...timestamps,
+  },
+  (t) => [uniqueIndex("teacher_exams_client_uq").on(t.ownerId, t.clientKey), index("teacher_exams_owner_idx").on(t.ownerId, t.status, t.updatedAt)],
+);
+
+/** File giáo viên tải lên (đề, đáp án, bài nghe, hình) – lưu riêng tư, chỉ đọc qua API sau khi kiểm tra người sở hữu. */
+export const teacherExamFiles = pgTable(
+  "teacher_exam_files",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    examId: uuid("exam_id").notNull().references(() => teacherExams.id, { onDelete: "cascade" }),
+    /** EXAM | ANSWER | GUIDE | AUDIO | SCRIPT | IMAGE */
+    role: varchar("role", { length: 10 }).notNull(),
+    name: varchar("name", { length: 255 }).notNull(),
+    mime: varchar("mime", { length: 100 }).notNull(),
+    sizeBytes: integer("size_bytes").notNull(),
+    sha256: varchar("sha256", { length: 64 }).notNull(),
+    storageKey: varchar("storage_key", { length: 200 }).notNull(),
+    /** Hình lấy ra từ file Word (không hiện trong danh sách file). */
+    extractedFrom: uuid("extracted_from"),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [uniqueIndex("teacher_exam_files_uq").on(t.examId, t.sha256, t.name), index("teacher_exam_files_key_idx").on(t.storageKey)],
 );

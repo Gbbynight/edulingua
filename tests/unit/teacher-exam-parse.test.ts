@@ -1,0 +1,214 @@
+import { readFileSync } from "node:fs";
+import { describe, expect, it } from "vitest";
+import { makeDocx, zip, type WBlock, type WNumbering } from "../../scripts/lib/docx-writer";
+import { DocxError, readDocx } from "@/server/docx/read-docx";
+import { buildExam, detectMeta, roleByContent, roleByName, type SourceDoc } from "@/lib/teacher-exam/build-exam";
+import { checkExam } from "@/lib/teacher-exam/check-exam";
+import { allQuestions, totalPoints, type FileRole } from "@/lib/teacher-exam/model";
+
+type Opt = Parameters<typeof makeDocx>[1];
+const doc = (role: FileRole, blocks: WBlock[], opts?: Opt, name = `${role}.docx`): SourceDoc => ({ name, role, blocks: readDocx(makeDocx(blocks, opts)).blocks });
+const build = (docs: SourceDoc[], audios: { id: string; name: string }[] = []) => {
+  const r = buildExam(docs, audios);
+  return { ...r, qs: allQuestions(r.content), report: checkExam(r.content, 10) };
+};
+const mcq = (from: number, to: number, word = "item"): WBlock[] =>
+  Array.from({ length: to - from + 1 }, (_, i) => from + i).flatMap((n) => [`${n}. Sentence number ${n} has one ${word}${n} ______ here.`, `A. red${n}\tB. blue${n}\tC. green${n}\tD. pink${n}`]);
+const L = (n: number) => "ABCD"[n % 4];
+const range = (a: number, b: number) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
+
+describe("Đọc đề từ file Word", () => {
+  it("10 câu, đáp án chung file (danh sách một dòng)", () => {
+    const { qs, report } = build([doc("EXAM", [...mcq(1, 10), "ANSWER KEY", range(1, 10).map((n) => `${n}. ${L(n)}`).join("   ")])]);
+    expect(qs.map((q) => q.number)).toEqual(range(1, 10).map(String));
+    expect(qs.every((q, i) => q.type === "MCQ" && q.options.length === 4 && q.correct[0] === (i + 1) % 4)).toBe(true);
+    expect(qs[0]).toMatchObject({ prompt: "Sentence number 1 has one item1 ______ here.", options: ["red1", "blue1", "green1", "pink1"] });
+    expect(report).toMatchObject({ total: 10, ok: 10, missing: 0, review: 0 });
+  });
+
+  it("50 câu, đáp án ở file riêng dạng bảng ngang", () => {
+    const rows = range(0, 4).flatMap((r) => [range(1, 10).map((i) => String(r * 10 + i)), range(1, 10).map((i) => L(r * 10 + i))]);
+    const { qs, report } = build([doc("EXAM", mcq(1, 50)), doc("ANSWER", ["ĐÁP ÁN", { table: rows }])]);
+    expect(report).toMatchObject({ total: 50, ok: 50 });
+    expect(qs.map((q) => q.correct[0])).toEqual(range(1, 50).map((n) => n % 4));
+  });
+
+  it("bảng đáp án dọc có cột giải thích", () => {
+    const { qs, report } = build([doc("EXAM", mcq(1, 5)), doc("ANSWER", [{ table: [["Câu", "Đáp án", "Giải thích"], ...range(1, 5).map((n) => [String(n), L(n), `Vì câu ${n} cần màu này.`])] }])]);
+    expect(report.ok).toBe(5);
+    expect(qs[2]).toMatchObject({ correct: [3], explanation: "Vì câu 3 cần màu này." });
+  });
+
+  it("thiếu đáp án câu 34: chỉ câu 34 bị báo thiếu, câu 35 đến 105 vẫn đúng đáp án", () => {
+    const key = range(1, 105).filter((n) => n !== 34).map((n) => `${n}. ${L(n)}`);
+    const { qs, report } = build([doc("EXAM", mcq(1, 105)), doc("ANSWER", key)]);
+    expect(report).toMatchObject({ total: 105, missing: 1, ok: 104 });
+    expect(qs[33].correct).toEqual([]);
+    expect(qs.every((q, i) => i === 33 || q.correct[0] === (i + 1) % 4)).toBe(true);
+  });
+
+  it("hai câu trùng số: giữ cả hai câu, báo trùng và không đoán đáp án", () => {
+    const { qs, report } = build([doc("EXAM", [...mcq(1, 3), "3. Another sentence with number three ______ again.", "A. one\tB. two\tC. three\tD. four", ...mcq(4, 5)]), doc("ANSWER", ["1. A", "2. B", "3. C", "4. D", "5. A"])]);
+    expect(qs).toHaveLength(6);
+    const twins = qs.filter((q) => q.number === "3");
+    expect(twins).toHaveLength(2);
+    for (const q of twins) {
+      expect(q.correct).toEqual([]);
+      expect(report.issues.get(q.id)!.some((i) => i.code === "SAME_NUMBER")).toBe(true);
+    }
+    expect(qs[4].correct).toEqual([3]);
+  });
+
+  it("mỗi phần đánh số lại từ 1: đáp án ghép đúng theo từng phần", () => {
+    const { qs, report } = build([
+      doc("EXAM", ["Part 1. Choose the best answer.", ...mcq(1, 4), "Part 2. Choose the best answer.", ...mcq(1, 4, "other")]),
+      doc("ANSWER", ["Part 1", "1. A  2. B  3. C  4. D", "Part 2", "1. D  2. C  3. B  4. A"]),
+    ]);
+    expect(qs.map((q) => q.correct[0])).toEqual([0, 1, 2, 3, 3, 2, 1, 0]);
+    expect(report.ok).toBe(8);
+  });
+
+  it("số thứ tự và A, B, C, D đều do Word tự đánh", () => {
+    const numbering: WNumbering = [
+      { id: 1, abs: 1, fmt: "decimal", text: "%1." },
+      { id: 1, abs: 1, fmt: "upperLetter", text: "%2.", level: 1 },
+    ];
+    const q = (t: string, o: string[]): WBlock[] => [{ runs: [t], num: { id: 1 } }, ...o.map((x) => ({ runs: [x], num: { id: 1, level: 1 } }))];
+    const { qs } = build([doc("EXAM", [...q("She ______ to school.", ["go", "goes", "going", "gone"]), ...q("They ______ tea.", ["drink", "drinks", "drinking", "drank"]), "ĐÁP ÁN", "1. B  2. A"], { numbering })]);
+    expect(qs.map((x) => [x.number, x.options, x.correct])).toEqual([
+      ["1", ["go", "goes", "going", "gone"], [1]],
+      ["2", ["drink", "drinks", "drinking", "drank"], [0]],
+    ]);
+  });
+
+  it("giữ phần gạch chân của câu phát âm và nhận đáp án tô nền", () => {
+    const u = (t: string) => ({ t, u: true });
+    const { qs } = build([doc("EXAM", ["Choose the word whose underlined part is pronounced differently.", ["1. A. cl", u("ea"), "n\tB. br", u("ea"), "d\tC. t", u("ea"), "ch\tD. s", u("ea"), "t"], "2. She ______ here.", ["A. live\t", { t: "B. lives", h: true }, "\tC. living\tD. lived"], "3. We ______ now.", [{ t: "A. are reading", h: true }, "\tB. read\tC. reads\tD. reading"], "4. He ______ yesterday.", ["A. come\tB. comes\tC. ", { t: "came", h: true }, "\tD. coming"]])]);
+    expect(qs[0].options).toEqual(["cl**ea**n", "br**ea**d", "t**ea**ch", "s**ea**t"]);
+    expect(qs[1].correct).toEqual([1]);
+    expect(qs[2].correct).toEqual([0]);
+    expect(qs[3].correct).toEqual([2]);
+  });
+
+  it("nhiều đáp án tương đương và câu tự luận", () => {
+    const { qs } = build([
+      doc("EXAM", ["Part 1. Fill in each blank with ONE suitable word.", "1. I have lived here ______ 2010.", "2. She is good ______ maths.", "Part 2. Write a paragraph (100-120 words) about your hometown.", "3. Write a paragraph about your hometown."]),
+      doc("ANSWER", ["1. since / from", "2. at"]),
+    ]);
+    expect(qs[0]).toMatchObject({ type: "TEXT", accepted: ["since", "from"] });
+    const essay = qs.find((q) => q.type === "ESSAY")!;
+    expect(essay).toMatchObject({ minWords: 100, maxWords: 120 });
+    expect(checkExam({ groups: [], notes: [] }, 10).missing).toBe(0);
+  });
+
+  it("đủ 4 kĩ năng, nhiều bài nghe, bảng và hình ảnh", () => {
+    const png = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==", "base64");
+    const r = readDocx(
+      makeDocx(
+        [
+          "SECTION A. LISTENING",
+          "Part 1. Listen and choose the best answer A, B, C or D.",
+          ...mcq(1, 2),
+          "Part 2. Listen and complete the table.",
+          { table: [["Name", "(3) ______"], ["Age", "(4) ______"]] },
+          "SECTION B. READING",
+          "Part 1. Read the notice and answer the questions.",
+          { runs: [""], image: 1 },
+          ...mcq(5, 6),
+          "SECTION C. WRITING",
+          "Write an essay (120-150 words) on the following topic.",
+          "7. Should students wear uniforms?",
+          "SECTION D. SPEAKING",
+          "8. Talk about your favourite teacher.",
+        ],
+        { images: [png] },
+      ),
+    );
+    expect(r.images).toHaveLength(1);
+    const a1 = "00000000-0000-4000-8000-000000000001", a2 = "00000000-0000-4000-8000-000000000002", img = "00000000-0000-4000-8000-000000000003";
+    const { content } = buildExam([{ name: "de.docx", role: "EXAM", blocks: r.blocks, images: { [r.images[0].id]: img } }], [{ id: a2, name: "Track 10.mp3" }, { id: a1, name: "Track 2.mp3" }]);
+    expect(content.groups.map((g) => g.part)).toEqual(["LISTENING", "LISTENING", "READING", "WRITING", "SPEAKING"]);
+    expect(content.groups.slice(0, 2).map((g) => g.audioId)).toEqual([a1, a2]); // Track 2 đứng trước Track 10
+    expect(content.groups[1].passage.some((p) => p.kind === "table")).toBe(true);
+    expect(content.groups[1].questions.map((q) => q.number)).toEqual(["3", "4"]);
+    expect(JSON.stringify(content.groups[2])).toContain(img);
+    expect(allQuestions(content).map((q) => q.type)).toEqual(["MCQ", "MCQ", "TEXT", "TEXT", "MCQ", "MCQ", "ESSAY", "SPEAKING"]);
+  });
+
+  it("đề HSG 105 câu: đủ câu, đủ phần", () => {
+    const fill = (a: number, b: number, t: string): WBlock[] => range(a, b).map((n) => `${n}. ${t} ${n} ______ word. (MAKE)`);
+    const { qs, report, meta } = build([
+      doc("EXAM", [
+        "ĐỀ ÔN THI HỌC SINH GIỎI LỚP 9", "Thời gian: 150 phút. Thang điểm: 20",
+        "SECTION I. LISTENING", "Part 1. Listen and choose the best answer A, B, C or D.", ...mcq(1, 5), "Part 2. Listen and fill in each blank.", ...fill(6, 15, "The speaker says"),
+        "SECTION II. LEXICO-GRAMMAR", "Part 1. Choose the best answer A, B, C or D. (0,15 points each)", ...mcq(16, 35), "Part 2. Write the correct form of the word in brackets.", ...fill(36, 55, "This is the"),
+        "SECTION III. READING", "Part 1. Choose the best answer A, B, C or D.", ...mcq(56, 75), "Part 2. Fill in each blank with ONE suitable word.", ...fill(76, 85, "We found"),
+        "SECTION IV. WRITING", "Part 1. Rewrite the sentences.", ...fill(86, 105, "Nobody"),
+      ]),
+      doc("ANSWER", range(1, 105).map((n) => `${n}. ${n <= 5 || (n >= 16 && n <= 35) || (n >= 56 && n <= 75) ? L(n) : `word${n}`}`)),
+    ]);
+    expect(qs.map((q) => q.number)).toEqual(range(1, 105).map(String));
+    expect(report.missing).toBe(0);
+    expect(qs[15].points).toBe(0.15);
+    expect(meta).toMatchObject({ grade: 9, kind: "HSG", durationMinutes: 150, scale: 20 });
+  });
+
+  it("đáp án không khớp thì báo, không đoán", () => {
+    const { qs, content } = build([doc("EXAM", mcq(1, 3)), doc("ANSWER", ["1. A", "2. F", "3. C", "9. B"])]);
+    expect(qs[1].correct).toEqual([]);
+    expect(qs[1].notes.join()).toMatch(/4 phương án/);
+    expect(content.notes.join()).toMatch(/câu 9/);
+  });
+
+  it("đề mẫu cho giáo viên tải về đọc được trọn vẹn", () => {
+    const load = (f: string) => readDocx(readFileSync(`public/mau-de/${f}`)).blocks;
+    const { content, report, meta } = build([{ name: "de-mau.docx", role: "EXAM", blocks: load("de-mau.docx") }, { name: "dap-an-mau.docx", role: "ANSWER", blocks: load("dap-an-mau.docx") }]);
+    expect(report).toMatchObject({ total: 20, ok: 20, missing: 0, review: 0 });
+    expect(totalPoints(content)).toBe(10);
+    expect(meta).toMatchObject({ grade: 8, durationMinutes: 45, schoolYear: "2026-2027", scale: 10 });
+  });
+});
+
+describe("File hỏng, file nguy hiểm", () => {
+  const codeOf = (b: Buffer) => {
+    try {
+      readDocx(b);
+      return "OK";
+    } catch (e) {
+      return e instanceof DocxError ? e.code : String(e);
+    }
+  };
+  it("nhận ra .doc cũ, file có macro, file cắt cụt, file không phải Word", () => {
+    expect(codeOf(Buffer.concat([Buffer.from("d0cf11e0a1b11ae1", "hex"), Buffer.alloc(600)]))).toBe("OLD_DOC");
+    expect(codeOf(makeDocx(["1. a"], { extra: { "word/vbaProject.bin": "x" } }))).toBe("MACRO");
+    const ok = makeDocx(mcq(1, 20));
+    expect(codeOf(ok.subarray(0, ok.length - 300))).toBe("BROKEN");
+    expect(codeOf(zip({ "a.txt": "xin chào" }))).toBe("BROKEN");
+    expect(codeOf(Buffer.from("không phải file Word"))).toBe("BROKEN");
+  });
+  it("file nén nổ dung lượng bị chặn", () => {
+    expect(["TOO_LARGE", "BROKEN"]).toContain(codeOf(makeDocx(["1. a"], { extra: { "word/document.xml": Buffer.alloc(80 * 1024 * 1024, 0x20) } })));
+  });
+  it("dòng lặp bất thường không làm treo máy chủ", () => {
+    for (const p of ["_", "_ ", "…", ". ", "A. ", "1. ", "1. A. x B. ", "(1) ", "( ", "/ ", "- ", "\t", "Part 1 "]) {
+      const blocks = [{ k: "p" as const, runs: [{ t: "1. " + p.repeat(Math.floor(12_000 / p.length)) + "x" }] }];
+      const t = performance.now();
+      buildExam([{ name: "a", role: "EXAM", blocks }, { name: "b", role: "ANSWER", blocks }]);
+      expect(performance.now() - t, JSON.stringify(p)).toBeLessThan(2000);
+    }
+  }, 30_000);
+});
+
+describe("Nhận loại file và thông tin chung", () => {
+  it("theo tên file", () => {
+    expect(["De thi HSG.docx", "Đáp án đề 1.docx", "HDC de 1.docx", "Audio script.docx", "Track 1.mp3", "hinh.png", "Đề và đáp án.docx"].map(roleByName)).toEqual(["EXAM", "ANSWER", "GUIDE", "SCRIPT", "AUDIO", "IMAGE", "EXAM"]);
+  });
+  it("tên không rõ thì xem nội dung", () => {
+    const b = (x: WBlock[]) => readDocx(makeDocx(x)).blocks;
+    expect(roleByContent("file1.docx", b(["1. A", "2. B", "3. C", "4. D"]))).toBe("ANSWER");
+    expect(roleByContent("file2.docx", b(mcq(1, 5)))).toBe("EXAM");
+  });
+  it("thông tin đề", () => {
+    expect(detectMeta(["ĐỀ KIỂM TRA CUỐI HỌC KỲ I - LỚP 7", "Năm học: 2026 – 2027", "Thời gian làm bài: 60 phút"], "a.docx")).toMatchObject({ grade: 7, kind: "FINAL", schoolYear: "2026-2027", durationMinutes: 60 });
+  });
+});
