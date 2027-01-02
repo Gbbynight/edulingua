@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## [0.32.0] – 02/01/2027 – Mind map từ vựng thêm 88 chủ đề, lọc mức dễ, vừa, khó
+- Mind map từ vựng thêm 88 sơ đồ chủ đề hay gặp trong đề thi: môi trường, sức khỏe, công nghệ, giáo dục, cảm xúc và đời sống. Cả ba kiểu hiện có 325 sơ đồ, khoảng 2.100 từ.
+- Danh sách sơ đồ có nút lọc **Dễ, Vừa, Khó**. Kết quả học và lịch ôn cũ giữ nguyên.
+- Gần 390 từ trong mind map chưa có ở **Từ điển** nay được thêm vào, có phiên âm, nghĩa và câu ví dụ, chờ giáo viên duyệt.
+- "Họ từ" đổi tên thành **"Từ cùng gốc"** ở mind map và Từ vựng theo chủ đề, để không đọc nhầm thành "học từ".
+
 ## [0.31.2] – 02/01/2027 – Bấm vào bài đang khóa thì quay lại bài thi dở
 - Khi học sinh đang thi dở một đề, các bài luyện của đề đó (Kĩ năng nghe, Luyện nghe 6 bước và các kĩ năng khác, lớp 6 đến 9) vẫn khóa để không lộ đáp án, nhưng giờ ghi rõ **"Nộp bài xong sẽ luyện được"** và có dòng **Làm tiếp bài thi**: bấm vào là về đúng bài đang dở. Trước đây bấm vào không có gì xảy ra.
 - Không đổi cách chấm, cách khóa hay kết quả. Không có migration, không cần `db:update-content`.

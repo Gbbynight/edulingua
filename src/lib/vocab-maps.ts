@@ -8,12 +8,29 @@ export type VocabMap = { slug: string; kind: MapKind; /** Nhóm của sơ đồ 
 
 /** Chữ hiển thị riêng cho từng kiểu sơ đồ; `query` là giá trị ?kieu= ở trang danh sách. */
 export const MAP_KINDS = {
-  family: { title: "Họ từ", query: "ho-tu", around: "từ cùng họ", intro: "Mỗi sơ đồ là một họ từ: biết từ ở giữa, em đoán được các từ quanh nó.", ask: (hub: string) => `Viết từ cùng họ với “${hub}” vào chỗ trống, không dùng lại chính từ “${hub}”.` },
+  family: { title: "Từ cùng gốc", query: "ho-tu", around: "từ cùng gốc", intro: "Mỗi sơ đồ là một nhóm từ cùng gốc (“word family”, còn gọi là họ từ): biết từ ở giữa, em đoán được các từ quanh nó.", ask: (hub: string) => `Viết từ cùng gốc với “${hub}” vào chỗ trống, không dùng lại chính từ “${hub}”.` },
   topic: { title: "Chủ đề", query: "chu-de", around: "từ cùng chủ đề", intro: "Mỗi sơ đồ là một chủ đề gần gũi, các từ quanh nó hay đi cùng nhau trong một tình huống.", ask: (hub: string) => `Viết một từ trong sơ đồ “${hub}” vào chỗ trống, không dùng chính từ “${hub}”.` },
   rhyme: { title: "Cùng vần", query: "cung-van", around: "từ cùng vần", intro: "Mỗi sơ đồ gom các từ có phần cuối đọc giống nhau dù có khi viết khác, giúp em phát âm và viết đúng chính tả.", ask: (hub: string) => `Viết từ cùng vần với “${hub}” vào chỗ trống, không dùng lại chính từ “${hub}”.` },
 } as const satisfies Record<MapKind, unknown>;
 export const mapKindOf = (query?: string): MapKind => (Object.keys(MAP_KINDS) as MapKind[]).find((k) => MAP_KINDS[k].query === query) ?? "family";
-export const mapListHref = (kind: MapKind) => `/student/vocab/so-do?kieu=${MAP_KINDS[kind].query}`;
+export const mapListHref = (kind: MapKind, level?: MapLevel) => `/student/vocab/so-do?kieu=${MAP_KINDS[kind].query}${level ? `&muc=${MAP_LEVELS[level].query}` : ""}`;
+
+/** Mức khó của cả sơ đồ, để lọc danh sách; `query` là giá trị ?muc=. */
+export type MapLevel = "easy" | "medium" | "hard";
+export const MAP_LEVELS = {
+  easy: { title: "Dễ", query: "de" },
+  medium: { title: "Vừa", query: "vua" },
+  hard: { title: "Khó", query: "kho" },
+} as const satisfies Record<MapLevel, unknown>;
+export const mapLevelOf = (query?: string): MapLevel | undefined => (Object.keys(MAP_LEVELS) as MapLevel[]).find((k) => MAP_LEVELS[k].query === query);
+const CEFR_ORDER = ["A1", "A2", "B1", "B2"];
+/** Họ từ xét từ gốc: A1 dễ, A2 vừa, còn lại khó. Chủ đề và cùng vần xét trung bình các từ có mức (A1 là 0, B2 là 3). */
+export function mapLevel(map: Pick<VocabMap, "kind" | "hub" | "words">): MapLevel {
+  const family = map.kind === "family";
+  const known = (family ? [map.hub] : map.words).map((w) => CEFR_ORDER.indexOf(w.cefr ?? "")).filter((n) => n >= 0);
+  const mean = known.length ? known.reduce((a, b) => a + b, 0) / known.length : 3;
+  return mean < 1 || (mean === 1 && !family) ? "easy" : mean < 1.7 ? "medium" : "hard";
+}
 
 /** Phần chung dài nhất với từ gốc (từ 3 chữ) để tô màu: [trước, chung, sau]. */
 export function sharedPart(hub: string, word: string): [string, string, string] {

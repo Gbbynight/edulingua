@@ -1,4 +1,4 @@
-"""Dựng content/vocab/maps/<kiểu>.json từ src/<kiểu>*.txt: python3 -I content/vocab/maps/src/build.py"""
+"""Dựng content/vocab/maps/<kiểu>.json và các từ cần thêm vào Từ điển từ src/<kiểu>*.txt: python3 -I content/vocab/maps/src/build.py"""
 import json, re, sys
 from pathlib import Path
 
@@ -8,9 +8,16 @@ POS = ("n", "v", "adj", "adv", "prep", "pron", "conj", "num", "phr")
 KINDS = ("family", "topic", "rhyme")
 LEVELS = ("A1", "A2", "B1", "B2")
 
-cefr = {}
-for x in json.loads((ROOT / "src/server/db/seed-data/oxford3000.json").read_text("utf-8")):
+SEED = ROOT / "src/server/db/seed-data"
+# Chỗ trống hai từ của sơ đồ, số nhiều và cách viết khác của từ đã có: không phải mục từ riêng
+NOT_ENTRIES = {"busy with", "promise to", "children", "realise", "criticise"}
+DICT_POS = {"n": "n.", "v": "v.", "adj": "adj.", "adv": "adv.", "prep": "prep.", "pron": "pron.", "conj": "conj.", "num": "number", "phr": "phr. v."}
+cefr, in_dictionary = {}, set()
+# Mục của bộ biên soạn lớp 6-9: ["từ", "từ loại", ...
+in_dictionary |= {m.lower() for m in re.findall(r'^\s*\["([^"]+)"', (SEED / "dictionary.ts").read_text("utf-8"), re.M)}
+for x in json.loads((SEED / "oxford3000.json").read_text("utf-8")):
     k = x["headword"].strip().lower()
+    in_dictionary.add(k)
     if x.get("cefr") in LEVELS:
         cefr[k] = min(cefr.get(k, "B2"), x["cefr"])
 
@@ -96,3 +103,14 @@ for kind in KINDS:
     words = {w["word"].lower() for m in group for w in [m["hub"], *m["words"]]}
     (SRC.parent / f"{kind}.json").write_text(json.dumps(group, ensure_ascii=False, indent=1) + "\n", "utf-8")
     print(f"{kind}: {len(group)} sơ đồ, {len(words)} từ, {sum(w in cefr for w in words)} từ thuộc Oxford 3000")
+
+# Từ ngoài bộ Oxford và bộ biên soạn: đưa vào Từ điển qua db:update-content. Không đoán mức CEFR
+extra = {}
+for m in maps:
+    for w in [m["hub"], *m["words"]]:
+        k = w["word"].lower()
+        if k not in in_dictionary and k not in NOT_ENTRIES and k not in extra:
+            pos = "phr." if w["pos"] == "phr" and k.startswith("as ") else DICT_POS[w["pos"]]
+            extra[k] = {"headword": w["word"], "ipa": w["ipa"], "pos": pos, "cefr": None, "meaningVi": w["meaning"], "example": w["example"].replace("*", ""), "exampleVi": w["exampleVi"]}
+(SEED / "mind-map-words.json").write_text("[" + ",\n".join(json.dumps(extra[k], ensure_ascii=False) for k in sorted(extra)) + "]\n", "utf-8")
+print(f"Từ điển: {len(extra)} từ ngoài bộ có sẵn")

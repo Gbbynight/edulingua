@@ -61,7 +61,7 @@ test("mind map từ vựng: xem sơ đồ, điền lại, đặt vào câu, có 
   await noOverflow();
   await shot("m6-result");
   await page.getByTestId("back-link").click();
-  await expect(page.getByText(`Đã học 1/${family.length} sơ đồ họ từ`)).toBeVisible();
+  await expect(page.getByText(`Đã học 1/${family.length} sơ đồ từ cùng gốc`)).toBeVisible();
   await expect(page.locator('[data-testid=map-link][href$="/act"]')).toContainText("Ôn lại ngày");
 
   // Chữ không tràn khỏi ô ở sơ đồ có từ dài

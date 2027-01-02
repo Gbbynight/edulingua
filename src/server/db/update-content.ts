@@ -5,6 +5,7 @@ import { STORY_TRANSLATIONS } from "./seed-data/story-translations";
 import { parseStory } from "../../lib/story-text";
 import { DICTIONARY_SEED } from "./seed-data/dictionary";
 import OXFORD_3000 from "./seed-data/oxford3000.json";
+import MIND_MAP_WORDS from "./seed-data/mind-map-words.json";
 import { importVocabulary } from "./vocab-import";
 import type { VocabRow } from "../../lib/vocab-import";
 import { EXAM_SETS, SPEAKING_TOPICS, STORIES } from "./seed-data/content";
@@ -363,7 +364,9 @@ async function run(db: DB, report: ContentReport, afterRead: NonNullable<UpdateC
   }
   // Bộ Oxford 3000 – trình nhập vốn chỉ thêm mục thiếu & điền ô trống (không ghi đè)
   const ox = await importVocabulary(db, OXFORD_3000 as VocabRow[], "oxford3000", { skipStaffEdited: true });
-  report.vocabulary = { inserted: ox.inserted, filled: ox.filled, enriched: ox.enriched, unchanged: ox.unchanged };
+  // Từ của mind map nằm ngoài bộ Oxford (content/vocab/maps/src/build.py sinh ra)
+  const mm = await importVocabulary(db, MIND_MAP_WORDS as VocabRow[], "mind-map", { skipStaffEdited: true, skipCovered: true });
+  report.vocabulary = { inserted: ox.inserted + mm.inserted, filled: ox.filled + mm.filled, enriched: ox.enriched + mm.enriched, unchanged: ox.unchanged + mm.unchanged };
 }
 
 export function formatReport(r: ContentReport): string {
@@ -375,7 +378,7 @@ export function formatReport(r: ContentReport): string {
   for (const c of real) lines.push(`• [${c.area}] ${c.action}: ${c.key}${c.detail ? ` – ${c.detail}` : ""}`);
   for (const c of skipped) lines.push(`• [${c.area}] ${c.action}: ${c.key} – giữ nguyên bản đã chỉnh`);
   const v = r.vocabulary;
-  lines.push(`• [Từ vựng Oxford 3000] thêm ${v.inserted}, điền ô trống ${v.filled}, bổ sung CEFR ${v.enriched}, giữ nguyên ${v.unchanged}`);
+  lines.push(`• [Từ vựng Oxford 3000 và mind map] thêm ${v.inserted}, điền ô trống ${v.filled}, bổ sung CEFR ${v.enriched}, giữ nguyên ${v.unchanged}`);
   lines.push("Không thay đổi: tài khoản, mật khẩu, phân quyền, lớp học, điểm số, tiến độ, bản ghi âm.");
   return lines.join("\n");
 }
