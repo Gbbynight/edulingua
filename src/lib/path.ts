@@ -108,6 +108,16 @@ export function buildPath(input: PathInput): { skills: SkillNow[]; recommendatio
     push({ id: "placement", kind: "PLACEMENT", title: "Làm bài kiểm tra đầu vào (~20 phút)", href: "/student/placement", reason: "Em chưa làm bài kiểm tra đầu vào nên hệ thống chưa biết em cần củng cố kỹ năng nào. Làm xong, lộ trình sẽ chọn bài theo đúng điểm mạnh, điểm yếu của em.", priority: 90 }, "placement.submit|");
   }
 
+  const level = input.profile?.gradeLevel;
+  if (input.profile && level === undefined) {
+    push({ id: "placement", kind: "PLACEMENT", title: "Làm bài kiểm tra đầu vào mới (~20 phút)", href: "/student/placement", reason: "Bài kiểm tra mới cho biết em đang ở mức lớp 6, 7, 8 hay 9. Kết quả cũ của em chưa có mức lớp.", priority: 80 }, "placement.submit|");
+  }
+  // Mức lớp → bộ đề của lớp kế tiếp (lớp cần học tiếp)
+  if (level !== undefined && input.hsgAvailable && !skills.every((s) => s.band === "STRONG")) {
+    const next = Math.min(9, level + 1);
+    push({ id: `grade-${next}`, kind: "LESSON", title: `Luyện tập tiếng Anh lớp ${next}`, href: `/student/hsg?grade=${next}`, reason: `Bài kiểm tra đầu vào cho thấy em ${level === 5 ? "cần củng cố kiến thức lớp 6" : `đã vững mức lớp ${level}`}${level === 5 || level === 9 ? "" : `, nên học tiếp phần lớp ${next}`}.`, priority: 60 }, "exam.submit|");
+  }
+
   // 3) Ôn từ đến hạn
   const vocab = skills.find((s) => s.skill === "VOCABULARY");
   if (input.notebook.due > 0) {
@@ -142,7 +152,7 @@ export function buildPath(input: PathInput): { skills: SkillNow[]; recommendatio
             : s.skill === "VOCABULARY"
               ? "Gặp từ trong ngữ cảnh, chạm vào từ để tra nghĩa và lưu vào sổ từ."
               : "Đọc có bản dịch từng câu, làm bài đọc hiểu ngay sau khi đọc.";
-        const lvl = input.profile?.vocabLevel ? ` Truyện cấp ${story.readingLevel} (${story.cefrRange}) hợp vốn từ ${input.profile.vocabLevel} của em.` : "";
+        const lvl = input.profile?.vocabLevel ? ` Truyện cấp ${story.readingLevel} (${story.cefrRange}) hợp ${level !== undefined ? `mức lớp ${level}` : `vốn từ ${input.profile.vocabLevel}`} của em.` : "";
         push({ id: `story-${story.slug}-${s.skill}`, kind: "STORY", title: `${story.titleVi} – ${story.title}`, href: `/student/stories/${story.slug}`, skill: s.skill, reason: `${skillLine(s)} ${why}${lvl}`, priority: base - 2 }, `story.exercise|${story.slug}`);
       }
     }

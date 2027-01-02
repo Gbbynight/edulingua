@@ -7,7 +7,7 @@ import { getDb } from "@/server/db/client";
 import { ApiError } from "@/server/http";
 import { getTeacherClass } from "@/server/services/class.service";
 import { classPlacementProfiles } from "@/server/services/placement.service";
-import { BAND_VI, PLACEMENT_SKILLS, PLACEMENT_SKILL_VI, type PlacementSkill } from "@/lib/placement";
+import { BAND_VI, PASS_PERCENT, PLACEMENT_SKILLS, PLACEMENT_SKILL_VI, type PlacementSkill } from "@/lib/placement";
 
 export const metadata: Metadata = { title: "Hồ sơ năng lực lớp" };
 const fmt = new Intl.DateTimeFormat("vi-VN", { dateStyle: "short", timeZone: "Asia/Ho_Chi_Minh" });
@@ -38,7 +38,7 @@ export default async function ClassSkills({ params }: { params: Promise<{ classI
       <Link href={`/teacher/classes/${classId}`} className="flex items-center gap-1 self-start text-sm font-bold text-aurora-blue hover:underline"><ArrowLeft className="h-4 w-4" aria-hidden /> {cls.name}</Link>
       <div>
         <h1 className="font-headline text-2xl font-bold">Hồ sơ năng lực – {cls.name}</h1>
-        <p className="text-sm text-ink-muted">Theo bài kiểm tra đầu vào gần nhất của từng học sinh. {done.length}/{rows.length} học sinh đã làm. Ô màu cam: kỹ năng dưới 50% (cần củng cố).</p>
+        <p className="text-sm text-ink-muted">Theo bài kiểm tra đầu vào gần nhất của từng học sinh. {done.length}/{rows.length} học sinh đã làm. Mức lớp: lớp cao nhất em làm đúng từ {PASS_PERCENT}% số câu. Phần trăm kỹ năng tính trên các chặng từ lớp em đang học trở xuống. Ô màu cam: kỹ năng dưới 50% (cần củng cố).</p>
       </div>
       {done.length > 0 && (
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6" data-testid="class-skill-summary">
@@ -57,7 +57,7 @@ export default async function ClassSkills({ params }: { params: Promise<{ classI
             <tr>
               <th className="px-3 py-2">Học sinh</th>
               {PLACEMENT_SKILLS.map((s) => <th key={s} className="px-2 py-2 text-center">{PLACEMENT_SKILL_VI[s]}</th>)}
-              <th className="px-2 py-2 text-center">Vốn từ</th>
+              <th className="px-2 py-2 text-center">Mức lớp</th>
               <th className="px-2 py-2">Ngày làm</th>
             </tr>
           </thead>
@@ -75,7 +75,7 @@ export default async function ClassSkills({ params }: { params: Promise<{ classI
                         </td>
                       );
                     })}
-                    <td className="px-2 py-2 text-center font-bold">{r.profile.vocabLevel ?? "< A1"}</td>
+                    <td className="px-2 py-2 text-center font-bold">{r.profile.gradeLevel === undefined ? <span className="text-xs font-normal text-ink-muted" title="Làm bài bản cũ, chưa có mức lớp">—</span> : r.profile.gradeLevel === 5 ? "Dưới 6" : r.profile.gradeLevel}</td>
                     <td className="px-2 py-2 text-xs">{r.submittedAt ? fmt.format(r.submittedAt) : ""}</td>
                   </>
                 ) : (
@@ -86,7 +86,7 @@ export default async function ClassSkills({ params }: { params: Promise<{ classI
           </tbody>
         </table>
       </div>
-      <p className="text-xs text-ink-muted">Bài kiểm tra đầu vào là bài ngắn để xếp lộ trình, không thay bài thi. Câu hỏi lấy từ ngân hàng đề tự biên soạn (đang chờ giáo viên rà soát) và từ điển của hệ thống.</p>
+      <p className="text-xs text-ink-muted">Bài kiểm tra đầu vào là bài ngắn để xếp lộ trình, không thay bài thi. Câu hỏi có sẵn do AI biên soạn, chưa được giáo viên rà soát; câu thầy cô đã duyệt ở mục Đề đầu vào được dùng trước.</p>
     </div>
   );
 }

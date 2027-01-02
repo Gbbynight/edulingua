@@ -9,6 +9,7 @@ import { getStudentPath } from "@/server/services/path.service";
 import { RecommendationList, SkillProgress } from "@/components/student/PathViews";
 import { getStudentDashboard } from "@/server/services/student.service";
 import { JoinClassForm } from "@/components/student/JoinClassForm";
+import type { GradeLevel } from "@/lib/placement";
 import { callName, formatDue } from "@/lib/learning";
 import { InstallHint } from "@/components/pwa/InstallGuide";
 import { XuLangAppEntry } from "@/components/discover/DiscoverEntry";
@@ -25,7 +26,9 @@ const MODULE_LABEL: Record<string, string> = {
   DICTIONARY: "Từ điển IPA",
 };
 
-function bandFor(level: string | null) {
+/** Mức lớp từ bài đầu vào mới nhất; chưa có thì theo trình độ ghi ở tài khoản. */
+function bandFor(level: string | null, gradeLevel: GradeLevel | null) {
+  if (gradeLevel) return gradeLevel === 5 ? "Đang củng cố lớp 6" : `Mức tiếng Anh: lớp ${gradeLevel}`;
   if (!level) return "Chưa xếp trình độ";
   return level === "B1" || level === "B2" ? `Trình độ ${level} · hướng HSG` : `Trình độ ${level}`;
 }
@@ -81,7 +84,7 @@ export default async function StudentHome() {
                 <Flame className="h-4 w-4 text-lua" aria-hidden fill="currentColor" />
                 {d.streakDays > 0 ? `${d.streakDays} ngày học liên tiếp` : "Học hôm nay để bắt đầu chuỗi ngày"}
               </span>
-              <span className="inline-flex min-h-8 items-center rounded-full bg-white/10 px-3 text-sm font-semibold text-[#D3DCEC]">{bandFor(user.level)}</span>
+              <span className="inline-flex min-h-8 items-center rounded-full bg-white/10 px-3 text-sm font-semibold text-[#D3DCEC]"><span data-testid="level-chip">{bandFor(user.level, path.gradeLevel)}</span></span>
             </div>
           </div>
           <Hoi state={allDone ? "celebrate" : "welcome"} size={64} className="shrink-0 sm:h-28 sm:w-28" />
@@ -186,7 +189,7 @@ export default async function StudentHome() {
                 </>
               ) : (
                 <>
-                  <p className="text-base text-ink-muted">Làm bài kiểm tra ngắn (~20 phút) để biết em mạnh, yếu ở kỹ năng nào: từ vựng, ngữ pháp, đọc, nghe, phát âm, viết câu.</p>
+                  <p className="text-base text-ink-muted">Làm bài kiểm tra ngắn (~20 phút) để biết em đang ở mức lớp mấy và mạnh, yếu ở kỹ năng nào: từ vựng, ngữ pháp, đọc, nghe, phát âm, viết câu.</p>
                   <ul className="flex flex-wrap gap-2" aria-label="Các kỹ năng sẽ được đánh giá">
                     {["Từ vựng", "Ngữ pháp", "Đọc", "Nghe", "Phát âm", "Viết câu"].map((k, i) => (
                       <li key={k} className={`rounded-full px-3 py-1 text-sm font-semibold ${["bg-sky-100 text-sky-900", "bg-violet-100 text-violet-900", "bg-emerald-100 text-emerald-900", "bg-orange-100 text-orange-900", "bg-rose-100 text-rose-900", "bg-amber-100 text-amber-900"][i]}`}>{k}</li>

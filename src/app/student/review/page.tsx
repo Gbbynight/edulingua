@@ -80,8 +80,7 @@ export default async function ReviewHub({ searchParams }: { searchParams: Promis
           <PausedNotice paused={s.paused} />
           {s.total === 0 && s.paused.count > 0 ? null : s.total === 0 ? (
             <p className="text-base text-ink-muted" data-testid="review-empty">
-              Em chưa có câu sai nào – rất tốt! Hãy làm một đề trong <Link href="/student/hsg" className="font-bold text-ngoc-dam underline">Ngân hàng đề</Link> hoặc{" "}
-              <Link href="/student/placement" className="font-bold text-ngoc-dam underline">bài kiểm tra đầu vào</Link>; câu chưa đúng sẽ tự vào đây.
+              Em chưa có câu sai nào – rất tốt! Hãy làm một đề trong <Link href="/student/hsg" className="font-bold text-ngoc-dam underline">Ngân hàng đề</Link>; câu chưa đúng sẽ tự vào đây.
             </p>
           ) : s.toReview === 0 ? (
             <p className="text-base text-ink-muted">Hôm nay không có câu cần ôn. {s.learningCount > 0 ? `${s.learningCount} câu đang củng cố sẽ quay lại theo lịch.` : ""}</p>

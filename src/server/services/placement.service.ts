@@ -1,129 +1,78 @@
 /**
  * Kiểm tra đầu vào & hồ sơ năng lực (GĐ1 dự thi).
- * - Đề sinh một lần khi bắt đầu, lưu kèm đáp án ở máy chủ; học sinh chỉ nhận bản không đáp án, không lời thoại.
+ * - Làm theo chặng (lib/placement.ts). Câu của chặng lưu kèm đáp án ở máy chủ; học sinh chỉ nhận câu chặng đang làm, không đáp án, không lời thoại.
  * - Chấm ở máy chủ; kỹ năng bị bỏ qua (máy không phát được bài nghe) không tính điểm.
  * - Giáo viên chỉ xem hồ sơ học sinh trong lớp mình.
  */
-import { ENTRANCE_GRADE } from "@/lib/exam-grade";
-import { and, asc, desc, eq, inArray, isNotNull, sql } from "drizzle-orm";
+import { and, asc, desc, eq, inArray, sql } from "drizzle-orm";
 import { z } from "zod";
 import type { DB } from "../db/client";
-import { classMembers, dictionaryEntries, examQuestionGroups, examQuestions, examSets, mistakeEntries, notebookEntries, placementAttempts, placementBankGroups, placementBankItems, users } from "../db/schema";
+import { classMembers, dictionaryEntries, notebookEntries, placementAttempts, placementBankGroups, placementBankItems, users } from "../db/schema";
 import { ApiError } from "../http";
 import { recordActivity } from "./activity.service";
-import { mistakeReactivation, newMistakeSchedule } from "./mistake-schedule";
 import { getTeacherClass } from "./class.service";
 import {
   PLACEMENT_SKILLS,
-  buildVocabItems,
-  examCodeForGrade,
+  PLACEMENT_VERSION,
+  currentStage,
   gradePlacement,
-  mapExamSkill,
+  gradeStage,
+  nextStage,
   publicPlacement,
+  startGrade,
   type PlacementGroup,
   type PlacementItem,
   type PlacementSkill,
   type PlacementTest,
 } from "@/lib/placement";
+import blocksJson from "../../../content/placement/blocks.json";
 
+/** Bản của bài (null = trước v0.32), đọc riêng để không tải cả đề. */
+const version = sql<number | null>`(${placementAttempts.test}->>'version')::int`;
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const notFound = () => new ApiError(404, "NOT_FOUND", "Không tìm thấy bài kiểm tra.");
 
-/** Sinh đề đầu vào cho học sinh khối `grade`. */
-export async function buildPlacementTest(db: DB, grade: number | null, seed: string): Promise<{ code: string; test: PlacementTest }> {
-  let code = examCodeForGrade(grade);
-  let [set] = await db.select().from(examSets).where(eq(examSets.code, code)).limit(1);
-  if (!set) {
-    // Dự phòng: bộ đề có câu hỏi gần khối nhất
-    const rows = await db
-      .select({ s: examSets })
-      .from(examSets)
-      .where(sql`${examSets.grade} <> ${ENTRANCE_GRADE} and exists (select 1 from ${examQuestions} q where q.exam_set_id = ${examSets.id})`)
-      .orderBy(sql`abs(${examSets.grade} - ${grade ?? 7})`)
-      .limit(1);
-    set = rows[0]?.s;
-    if (!set) throw new ApiError(503, "NO_QUESTIONS", "Chưa có ngân hàng câu hỏi để tạo bài kiểm tra đầu vào.");
-    code = set.code;
-  }
-  const [groups, questions] = await Promise.all([
-    db.select().from(examQuestionGroups).where(eq(examQuestionGroups.examSetId, set.id)).orderBy(asc(examQuestionGroups.position)),
-    db.select().from(examQuestions).where(eq(examQuestions.examSetId, set.id)).orderBy(asc(examQuestions.position)),
-  ]);
-  const items: PlacementItem[] = [];
-  const usedGroups = new Set<string>();
-  for (const q of questions) {
-    const skill = mapExamSkill(q.skill, q.type);
-    if (!skill || q.type === "ESSAY") continue;
-    items.push({
-      id: q.id,
-      skill,
-      kind: q.type === "MCQ" ? "MCQ" : "TEXT",
-      prompt: q.prompt,
-      ...(q.options ? { options: q.options } : {}),
-      ...(q.groupId ? { groupId: q.groupId } : {}),
-      answer: q.answer,
-      explanationVi: q.explanationVi,
-    });
-    if (q.groupId) usedGroups.add(q.groupId);
-  }
-  const outGroups: PlacementGroup[] = groups
-    .filter((g) => usedGroups.has(g.id))
-    .map((g) => {
-      const first = items.find((i) => i.groupId === g.id);
-      return {
-        id: g.id,
-        skill: g.part === "LISTENING" ? "LISTENING" : (first?.skill ?? "GRAMMAR"),
-        title: g.title,
-        instructions: g.instructions,
-        passage: g.passage,
-        transcript: g.transcript,
-        audioUrl: g.audioUrl,
-        maxPlays: g.maxPlays,
-      };
-    });
-  // Từ vựng: sinh từ từ điển theo CEFR (chọn ngẫu nhiên cố định theo seed, lấy dư để đủ phương án nhiễu)
-  const cands = await db
-    .select({ id: dictionaryEntries.id, headword: dictionaryEntries.headword, partOfSpeech: dictionaryEntries.partOfSpeech, meaningVi: dictionaryEntries.meaningVi, cefr: dictionaryEntries.cefr })
-    .from(dictionaryEntries)
-    .where(and(isNotNull(dictionaryEntries.cefr), inArray(dictionaryEntries.cefr, ["A1", "A2", "B1", "B2"])))
-    .orderBy(sql`md5(${dictionaryEntries.id}::text || ${seed})`)
-    .limit(400);
-  const vocab = buildVocabItems(cands.map((c) => ({ ...c, cefr: c.cefr ?? "" })), seed);
+type Block = { grade: number; form: string; groups: PlacementGroup[]; items: PlacementItem[] };
+const BLOCKS = blocksJson as unknown as Block[];
+const FORMS = ["A", "B"];
 
-  // Ngân hàng câu theo khối (v0.10.1): kỹ năng có câu ĐÃ DUYỆT cho khối này → thay câu HSG của kỹ năng đó
-  const bank = grade
-    ? await db
-        .select()
-        .from(placementBankItems)
-        .where(and(eq(placementBankItems.grade, grade), eq(placementBankItems.status, "PUBLISHED")))
-        .orderBy(asc(placementBankItems.difficulty), asc(placementBankItems.code))
-    : [];
-  const bankSkills = new Set(bank.map((b) => b.skill));
-  let finalItems = items.filter((i) => !bankSkills.has(i.skill));
-  let finalGroups = outGroups.filter((g) => finalItems.some((i) => i.groupId === g.id));
-  if (bank.length) {
-    const keys = [...new Set(bank.map((b) => b.groupKey).filter(Boolean))] as string[];
-    const bgs = keys.length ? await db.select().from(placementBankGroups).where(inArray(placementBankGroups.key, keys)) : [];
-    finalItems = [
-      ...finalItems,
-      ...bank.map((b) => ({
-        id: b.id,
-        skill: b.skill as PlacementSkill,
-        kind: b.kind === "TEXT" ? ("TEXT" as const) : ("MCQ" as const),
-        prompt: b.prompt,
-        ...(b.options ? { options: b.options } : {}),
-        ...(b.groupKey ? { groupId: `bank:${b.groupKey}` } : {}),
-        difficulty: b.difficulty,
-        answer: b.answer,
-        explanationVi: b.explanationVi,
-      })),
-    ];
-    finalGroups = [
-      ...finalGroups,
-      ...bgs.map((g) => ({ id: `bank:${g.key}`, skill: g.skill as PlacementSkill, title: g.title, instructions: g.instructions, passage: g.passage, transcript: g.transcript, audioUrl: null, maxPlays: 2 })),
-    ];
+/**
+ * Câu hỏi của chặng lớp `grade`. Câu ở Ngân hàng câu đầu vào mà thầy cô ĐÃ DUYỆT được dùng trước, câu có sẵn bù cho đủ số.
+ * Câu đã duyệt (xếp theo độ khó) chia xen kẽ cho hai đề: lần làm lại không gặp câu cũ, và đề nào cũng có câu dễ lẫn câu khó;
+ * bài đọc, bài nghe của ngân hàng chỉ thay khi cả bài có đủ câu đã duyệt.
+ */
+export async function buildStage(db: DB, grade: number, form: string): Promise<{ groups: PlacementGroup[]; items: PlacementItem[] }> {
+  const block = BLOCKS.find((b) => b.grade === grade && b.form === form)!;
+  const bank = await db.select().from(placementBankItems).where(and(eq(placementBankItems.grade, grade), eq(placementBankItems.status, "PUBLISHED"))).orderBy(asc(placementBankItems.difficulty), asc(placementBankItems.code));
+  const turn = Math.max(0, FORMS.indexOf(form));
+  const items: PlacementItem[] = [], groups: PlacementGroup[] = [];
+  for (const skill of PLACEMENT_SKILLS) {
+    const own = block.items.filter((i) => i.skill === skill);
+    const approved = bank.filter((b) => b.skill === skill);
+    const toItem = (b: (typeof bank)[number], groupId?: string): PlacementItem => ({ id: b.id, skill, kind: b.kind === "TEXT" ? "TEXT" : "MCQ", prompt: b.prompt, ...(b.options ? { options: b.options } : {}), ...(groupId ? { groupId } : {}), answer: b.answer, explanationVi: b.explanationVi });
+    if (skill === "READING" || skill === "LISTENING") {
+      const key = [...new Set(approved.map((b) => b.groupKey))].filter((k) => k && approved.filter((b) => b.groupKey === k).length >= own.length)[turn];
+      const [g] = key ? await db.select().from(placementBankGroups).where(eq(placementBankGroups.key, key)) : [];
+      if (g) {
+        groups.push({ id: `bank:${g.key}`, skill, title: g.title, instructions: g.instructions, passage: g.passage, transcript: g.transcript, audioUrl: null, maxPlays: 2 });
+        items.push(...approved.filter((b) => b.groupKey === key).slice(0, own.length).map((b) => toItem(b, `bank:${g.key}`)));
+      } else {
+        groups.push(...block.groups.filter((x) => x.skill === skill));
+        items.push(...own);
+      }
+      continue;
+    }
+    const mine = approved.filter((_, k) => k % FORMS.length === turn);
+    // Nhiều hơn số câu cần: lấy rải từ dễ đến khó
+    const first = (mine.length <= own.length ? mine : own.map((_, k) => mine[Math.round((k * (mine.length - 1)) / (own.length - 1))])).map((b) => toItem(b));
+    items.push(...first, ...own.filter((i) => !first.some((f) => f.prompt === i.prompt && JSON.stringify(f.options) === JSON.stringify(i.options))).slice(0, own.length - first.length));
   }
-  return { code: bank.length ? `${code}+BANK${grade}` : code, test: { groups: finalGroups, items: [...vocab, ...finalItems] } };
+  // Từ vựng: nối với mục từ điển để từ làm sai được đưa vào sổ từ
+  const word = (i: PlacementItem) => (i.skill === "VOCABULARY" && i.kind === "MCQ" ? (i.options?.[i.answer.correctIndex ?? -1] ?? "").toLowerCase() : "");
+  const words = items.map(word).filter((w) => /^[a-z-]+$/.test(w));
+  const entries = words.length ? await db.select({ id: dictionaryEntries.id, headword: dictionaryEntries.headword }).from(dictionaryEntries).where(inArray(sql`lower(${dictionaryEntries.headword})`, words)) : [];
+  const byWord = new Map(entries.map((e) => [e.headword.toLowerCase(), e.id]));
+  return { groups, items: items.map((i) => ({ ...i, grade, ...(byWord.has(word(i)) ? { entryId: byWord.get(word(i)) } : {}) })) };
 }
 
 async function own(db: DB, userId: string, id: string) {
@@ -133,19 +82,26 @@ async function own(db: DB, userId: string, id: string) {
   return a;
 }
 
-/** Bắt đầu (hoặc tiếp tục bài đang làm dở). */
+/** Bắt đầu (hoặc tiếp tục bài đang làm dở). Bài dở của bản trước v0.32 được đổi sang bài mới. */
 export async function startPlacement(db: DB, userId: string) {
-  const [open] = await db
-    .select({ id: placementAttempts.id })
+  const mine = await db
+    .select({ id: placementAttempts.id, status: placementAttempts.status, version })
     .from(placementAttempts)
-    .where(and(eq(placementAttempts.userId, userId), eq(placementAttempts.status, "IN_PROGRESS")))
-    .orderBy(desc(placementAttempts.startedAt))
-    .limit(1);
-  if (open) return { id: open.id, resumed: true };
+    .where(eq(placementAttempts.userId, userId))
+    .orderBy(desc(placementAttempts.startedAt));
+  const open = mine.find((a) => a.status === "IN_PROGRESS");
+  if (open && open.version === PLACEMENT_VERSION) return { id: open.id, resumed: true };
   const [u] = await db.select({ grade: users.grade }).from(users).where(eq(users.id, userId)).limit(1);
-  const seed = `${userId}:${Date.now()}`;
-  const { code, test } = await buildPlacementTest(db, u?.grade ?? null, seed);
-  const [row] = await db.insert(placementAttempts).values({ userId, grade: u?.grade ?? null, sourceCode: code, test }).returning({ id: placementAttempts.id });
+  // Lần làm lại dùng đề còn lại, để không gặp ngay câu cũ
+  const form = FORMS[mine.filter((a) => a.status === "SUBMITTED" && a.version === PLACEMENT_VERSION).length % FORMS.length];
+  const grade = startGrade(u?.grade);
+  const test: PlacementTest = { version: PLACEMENT_VERSION, form, stages: [{ grade }], ...(await buildStage(db, grade, form)) };
+  const values = { grade: u?.grade ?? null, sourceCode: `DV2-${form}`, test };
+  if (open) {
+    await db.update(placementAttempts).set({ ...values, answers: null, skipped: null, listenCounts: {}, durationSeconds: 0, startedAt: new Date() }).where(and(eq(placementAttempts.id, open.id), eq(placementAttempts.status, "IN_PROGRESS")));
+    return { id: open.id, resumed: false };
+  }
+  const [row] = await db.insert(placementAttempts).values({ userId, ...values }).returning({ id: placementAttempts.id });
   return { id: row.id, resumed: false };
 }
 
@@ -160,6 +116,10 @@ export async function getPlacementView(db: DB, userId: string, id: string) {
     startedAt: a.startedAt,
     submittedAt: a.submittedAt,
     listenCounts: a.listenCounts,
+    /** Chặng đang làm (số thứ tự từ 1); null = bài bản cũ hoặc đã nộp. */
+    stage: a.status === "IN_PROGRESS" && a.test.version === PLACEMENT_VERSION ? (a.test.stages?.length ?? 1) : null,
+    /** Đã chọn bỏ qua phần Nghe ở chặng trước: áp dụng cho cả bài. */
+    listeningOff: a.status === "IN_PROGRESS" && (a.skipped ?? []).includes("LISTENING"),
     groups: pub.groups,
     items: pub.items,
     ...(a.status === "SUBMITTED" ? { results: a.results, profile: a.profile, skipped: a.skipped ?? [] } : {}),
@@ -188,6 +148,8 @@ export async function registerPlacementListen(db: DB, userId: string, id: string
 export const submitPlacementSchema = z.object({
   answers: z.record(z.string().max(60), z.union([z.number().int().min(0).max(10), z.string().max(300), z.null()])),
   skipped: z.array(z.enum(PLACEMENT_SKILLS)).max(PLACEMENT_SKILLS.length).optional(),
+  /** Chặng đang nộp – chống bấm hai lần hoặc nộp từ thẻ cũ. */
+  stage: z.number().int().min(1).max(4),
   durationSeconds: z.number().int().min(0).max(6 * 3600).optional(),
 });
 
@@ -203,16 +165,29 @@ export async function submitPlacement(db: DB, userId: string, id: string, input:
       .limit(1);
     if (!a) throw notFound();
     if (a.status === "SUBMITTED") throw new ApiError(409, "ALREADY_SUBMITTED", "Bài đã nộp.");
-    const known = new Set(a.test.items.map((i) => i.id));
-    const answers = Object.fromEntries(Object.entries(data.answers).filter(([k]) => known.has(k)));
-    // Chỉ cho bỏ qua phần Nghe (máy không phát được) – các kỹ năng khác phải chấm
-    const skipped = (data.skipped ?? []).filter((s): s is PlacementSkill => s === "LISTENING");
-    const { results, profile } = gradePlacement(a.test, answers, skipped);
+    const now = currentStage(a.test);
+    const stages = a.test.stages ?? [];
+    if (a.test.version !== PLACEMENT_VERSION || !now) throw new ApiError(409, "OLD_VERSION", "Bài kiểm tra đầu vào đã được làm mới. Em quay lại trang Kiểm tra đầu vào để bắt đầu bài mới nhé.");
+    if (data.stage !== stages.length) throw new ApiError(409, "STALE_STAGE", "Em đã nộp chặng này rồi. Tải lại trang để làm tiếp nhé.");
+    const known = new Set(a.test.items.filter((i) => i.grade === now.grade).map((i) => i.id));
+    const answers = { ...(a.answers ?? {}), ...Object.fromEntries(Object.entries(data.answers).filter(([k]) => known.has(k))) };
+    // Chỉ cho bỏ qua phần Nghe (máy không phát được) – các kỹ năng khác phải chấm. Chặng trước đã bỏ qua thì cả bài không chấm Nghe
+    const skipped = [...new Set([...(a.skipped ?? []), ...(data.skipped ?? [])])].filter((s): s is PlacementSkill => s === "LISTENING");
+    const done = stages.map((s) => gradeStage(a.test, s.grade, answers, skipped));
+    const durationSeconds = Math.min(6 * 3600, a.durationSeconds + (data.durationSeconds ?? 0));
+    const step = nextStage(done);
+    if ("next" in step) {
+      const more = await buildStage(tx as unknown as DB, step.next, a.test.form ?? FORMS[0]);
+      const test: PlacementTest = { ...a.test, stages: [...done, { grade: step.next }], groups: [...a.test.groups, ...more.groups], items: [...a.test.items, ...more.items] };
+      await tx.update(placementAttempts).set({ test, answers, skipped, durationSeconds }).where(eq(placementAttempts.id, id));
+      return { id, done: false as const, stage: done.length + 1 };
+    }
+    const { results, profile } = gradePlacement(a.test, answers, skipped, a.grade);
     await tx
       .update(placementAttempts)
-      .set({ status: "SUBMITTED", answers, skipped, results, profile, durationSeconds: data.durationSeconds ?? 0, submittedAt: new Date() })
+      .set({ status: "SUBMITTED", test: { ...a.test, stages: done }, answers, skipped, results, profile, durationSeconds, submittedAt: new Date() })
       .where(eq(placementAttempts.id, id));
-    // Nối vào ôn tập (v0.10.1): từ vựng làm sai → sổ từ (đến hạn ôn ngay); câu đề HSG làm sai → kho câu sai
+    // Nối vào ôn tập : từ vựng làm sai → sổ từ (đến hạn ôn ngay)
     const missedWords = [...new Set(results.filter((r) => r.skill === "VOCABULARY" && !r.correct && r.entryId).map((r) => r.entryId!))];
     let wordsAdded = 0;
     if (missedWords.length) {
@@ -223,29 +198,15 @@ export async function submitPlacement(db: DB, userId: string, id: string, input:
         .returning({ entryId: notebookEntries.entryId });
       wordsAdded = ins.length;
     }
-    const examIds = new Set(a.test.items.filter((i) => !i.entryId && !i.groupId?.startsWith("bank:") && !("difficulty" in i && i.difficulty)).map((i) => i.id));
-    const wrongExam = results.filter((r) => !r.correct && examIds.has(r.id) && UUID.test(r.id));
-    let mistakesAdded = 0;
-    if (wrongExam.length) {
-      const known = await tx.select({ id: examQuestions.id }).from(examQuestions).where(inArray(examQuestions.id, wrongExam.map((r) => r.id)));
-      const ok = new Set(known.map((k) => k.id));
-      for (const r of wrongExam.filter((x) => ok.has(x.id))) {
-        await tx
-          .insert(mistakeEntries)
-          .values({ userId, questionId: r.id, lastGiven: r.given === null ? null : String(r.given), ...newMistakeSchedule(new Date()) })
-          .onConflictDoUpdate({ target: [mistakeEntries.userId, mistakeEntries.questionId], set: { ...mistakeReactivation(new Date()), lastGiven: r.given === null ? null : String(r.given) } });
-        mistakesAdded++;
-      }
-    }
-    await recordActivity(tx as unknown as DB, userId, "PLACEMENT", "placement.submit", { resourceRef: id, durationSeconds: data.durationSeconds ?? 0 });
-    return { id, profile, wordsAdded, mistakesAdded };
+    await recordActivity(tx as unknown as DB, userId, "PLACEMENT", "placement.submit", { resourceRef: id, durationSeconds });
+    return { id, done: true as const, profile, wordsAdded };
   });
 }
 
 /** Lượt kiểm tra của học sinh (mới nhất trước). */
 export async function listPlacements(db: DB, userId: string) {
   return db
-    .select({ id: placementAttempts.id, status: placementAttempts.status, startedAt: placementAttempts.startedAt, submittedAt: placementAttempts.submittedAt, profile: placementAttempts.profile })
+    .select({ id: placementAttempts.id, status: placementAttempts.status, startedAt: placementAttempts.startedAt, submittedAt: placementAttempts.submittedAt, profile: placementAttempts.profile, version })
     .from(placementAttempts)
     .where(eq(placementAttempts.userId, userId))
     .orderBy(desc(placementAttempts.startedAt))
