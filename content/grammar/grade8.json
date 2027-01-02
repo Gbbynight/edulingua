@@ -290,12 +290,13 @@
   },
   {
    "title": "Câu hỏi, sở thích và so sánh",
-   "note": "Đặt câu hỏi, nói điều mình thích, so sánh cách làm",
+   "note": "Đặt câu hỏi, nói điều mình thích, tả bằng giác quan, so sánh cách làm",
    "topics": [
     "yes-no-questions",
     "wh-questions",
     "liking-gerunds",
     "liking-infinitives",
+    "linking-verbs",
     "comparative-adverbs-short",
     "comparative-adverbs-long-irregular"
    ],
@@ -336,12 +337,33 @@
      {
       "id": "g8-on-tap-2-2",
       "level": "review",
-      "prompt": "Viết thành câu hỏi Có/Không: Tuan speaks two languages. → _____",
-      "accept": [
-       "Does Tuan speak two languages"
+      "prompt": "This medicine tastes _____, and it smells _____ old socks.",
+      "options": [
+       {
+        "id": "A",
+        "text": "badly / like"
+       },
+       {
+        "id": "B",
+        "text": "bad / as"
+       },
+       {
+        "id": "C",
+        "text": "badly / as"
+       },
+       {
+        "id": "D",
+        "text": "bad / like"
+       }
       ],
-      "explain": "Speaks là động từ thường, chủ ngữ số ít nên dùng Does và speak.",
-      "topic": "yes-no-questions"
+      "answer": "D",
+      "explain": "Taste + tính từ; smell like + danh từ: có mùi giống như.",
+      "why": {
+       "A": "Taste là động từ nối nên dùng tính từ bad.",
+       "B": "Giống như mùi tất cũ thì dùng like.",
+       "C": "Cần tính từ bad và like."
+      },
+      "topic": "linking-verbs"
      },
      {
       "id": "g8-on-tap-2-3",
@@ -539,6 +561,7 @@
     "negative-words",
     "present-simple-future-schedules",
     "future-simple",
+    "modal-equivalents",
     "past-continuous",
     "past-simple-vs-continuous"
    ],
@@ -765,12 +788,33 @@
      {
       "id": "g8-on-tap-3-10",
       "level": "review",
-      "prompt": "Điền dạng đúng của động từ: We were having a picnic when it (start) _____ to rain.",
-      "accept": [
-       "started"
+      "prompt": "I _____ call my dad last night because I had lost my key. Next week I will _____ use my new key.",
+      "options": [
+       {
+        "id": "A",
+        "text": "must / be able to"
+       },
+       {
+        "id": "B",
+        "text": "had to / be able to"
+       },
+       {
+        "id": "C",
+        "text": "had to / can"
+       },
+       {
+        "id": "D",
+        "text": "must / can"
+       }
       ],
-      "explain": "Trời mưa là việc xen vào nên dùng quá khứ đơn.",
-      "topic": "past-simple-vs-continuous"
+      "answer": "B",
+      "explain": "Quá khứ của must là had to; sau will, can đổi thành be able to.",
+      "why": {
+       "A": "Nói việc đã phải làm tối qua dùng had to.",
+       "C": "Không đặt will và can cạnh nhau.",
+       "D": "Quá khứ dùng had to; sau will dùng be able to."
+      },
+      "topic": "modal-equivalents"
      }
     ]
    }
@@ -17497,6 +17541,1362 @@
    }
   },
   {
+   "id": "g8-grammar-29",
+   "slug": "linking-verbs",
+   "titleVi": "Động từ nối, like và as",
+   "titleEn": "Linking Verbs, like and as",
+   "core": false,
+   "units": [],
+   "goal": "Dùng tính từ sau look, sound, smell, taste, feel, seem; phân biệt like (giống như) và as (làm nghề gì).",
+   "theory": [
+    {
+     "title": "Động từ nối là gì?",
+     "items": [
+      "Tiếng Việt nói “Cô ấy vui”. Tiếng Anh cần một động từ nối ở giữa: She is happy.",
+      "Động từ nối không chỉ hành động mà nối chủ ngữ với từ tả chủ ngữ: be, look (trông), sound (nghe có vẻ), smell (có mùi), taste (có vị), feel (cảm thấy), seem (có vẻ), become (trở nên).",
+      "Sau động từ nối dùng tính từ, không dùng trạng từ: She looks happy, không nói She looks happily."
+     ]
+    },
+    {
+     "title": "Nhớ theo năm giác quan",
+     "items": [
+      "Mắt: look. Tai: sound. Mũi: smell. Lưỡi: taste. Da: feel.",
+      "The cake looks nice. The music sounds nice. The flower smells nice. The soup tastes nice. The cloth feels nice."
+     ]
+    },
+    {
+     "title": "Cùng một từ, lúc nối lúc hành động",
+     "items": [
+      "The soup tastes good: món súp có vị ngon, taste là động từ nối nên dùng tính từ.",
+      "She tasted the soup quickly: cô ấy nếm, taste là hành động nên dùng trạng từ.",
+      "Cách thử: thay bằng be mà câu vẫn hợp nghĩa thì đó là động từ nối. The soup is good."
+     ]
+    },
+    {
+     "title": "Look, sound, smell, taste, feel + like + danh từ",
+     "items": [
+      "Trước danh từ thêm like: It looks like a dog. This tea tastes like medicine.",
+      "Become và be đi thẳng với danh từ: He became a doctor."
+     ]
+    },
+    {
+     "title": "Like và as",
+     "items": [
+      "Like + danh từ: giống như, nhưng không phải thật. He swims like a fish.",
+      "As + danh từ: với nghề nghiệp, vai trò thật. He works as a teacher."
+     ]
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "S + be / look / feel / smell / taste / sound / seem / become + tính từ",
+     "use": "Nói chủ ngữ như thế nào.",
+     "example": "The milk smells bad."
+    },
+    {
+     "pattern": "S + look / sound / smell / taste / feel + like + danh từ",
+     "use": "Giống một người, một vật.",
+     "example": "Your hat looks like a mushroom."
+    },
+    {
+     "pattern": "work / have a job + as + danh từ chỉ nghề",
+     "use": "Nghề nghiệp, vai trò thật.",
+     "example": "He works as a cook."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The sky *looks dark*.",
+     "vi": "Bầu trời trông tối sầm."
+    },
+    {
+     "en": "Your plan *sounds great*.",
+     "vi": "Kế hoạch của bạn nghe rất hay."
+    },
+    {
+     "en": "This coffee *tastes bitter*.",
+     "vi": "Cà phê này có vị đắng."
+    },
+    {
+     "en": "The old man *seems lonely*.",
+     "vi": "Ông cụ có vẻ cô đơn."
+    },
+    {
+     "en": "He *became famous* in 2020.",
+     "vi": "Anh ấy trở nên nổi tiếng vào năm 2020."
+    },
+    {
+     "en": "That hill *looks like an elephant*.",
+     "vi": "Ngọn đồi kia trông giống con voi."
+    },
+    {
+     "en": "She dances *like a butterfly*.",
+     "vi": "Cô ấy múa như một con bướm."
+    },
+    {
+     "en": "My cousin works *as a pilot*.",
+     "vi": "Anh họ tôi làm phi công."
+    }
+   ],
+   "words": [
+    {
+     "word": "sound",
+     "ipa": "/saʊnd/"
+    },
+    {
+     "word": "smell",
+     "ipa": "/smel/"
+    },
+    {
+     "word": "taste",
+     "ipa": "/teɪst/"
+    },
+    {
+     "word": "seem",
+     "ipa": "/siːm/"
+    },
+    {
+     "word": "become",
+     "ipa": "/bɪˈkʌm/"
+    },
+    {
+     "word": "bitter",
+     "ipa": "/ˈbɪtə(r)/"
+    }
+   ],
+   "errors": [
+    {
+     "wrong": "She very beautiful.",
+     "right": "She is very beautiful.",
+     "why": "Tiếng Anh cần động từ nối is trước tính từ."
+    },
+    {
+     "wrong": "The food smells deliciously.",
+     "right": "The food smells delicious.",
+     "why": "Smell ở đây là động từ nối nên dùng tính từ."
+    },
+    {
+     "wrong": "It looks a horse.",
+     "right": "It looks like a horse.",
+     "why": "Trước danh từ horse cần like."
+    },
+    {
+     "wrong": "She is look sad.",
+     "right": "She looks sad.",
+     "why": "Look đã là động từ, không thêm is."
+    },
+    {
+     "wrong": "He sings as a bird.",
+     "right": "He sings like a bird.",
+     "why": "Giống như chim, không phải chim thật, nên dùng like."
+    },
+    {
+     "wrong": "My mother works like a teacher. (mẹ là giáo viên)",
+     "right": "My mother works as a teacher.",
+     "why": "Nghề thật thì dùng as."
+    }
+   ],
+   "questions": [
+    {
+     "id": "g8-grammar-29-q01",
+     "level": "recognition",
+     "prompt": "This soup smells _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "goodly"
+      },
+      {
+       "id": "B",
+       "text": "good"
+      },
+      {
+       "id": "C",
+       "text": "goodness"
+      },
+      {
+       "id": "D",
+       "text": "well"
+      }
+     ],
+     "answer": "B",
+     "explain": "Sau look, sound, smell, taste, feel, seem, become dùng tính từ, không dùng trạng từ hay danh từ."
+    },
+    {
+     "id": "g8-grammar-29-q02",
+     "level": "recognition",
+     "prompt": "My sister _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "is very kindly"
+      },
+      {
+       "id": "B",
+       "text": "very kind"
+      },
+      {
+       "id": "C",
+       "text": "is very kind"
+      },
+      {
+       "id": "D",
+       "text": "does very kind"
+      }
+     ],
+     "answer": "C",
+     "explain": "Khi tả người, vật thế nào, tiếng Anh cần am, is, are, was, were trước tính từ. Tiếng Việt không có từ này nên hay bị quên."
+    },
+    {
+     "id": "g8-grammar-29-q03",
+     "level": "recognition",
+     "prompt": "The chef tasted the soup _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "noisy"
+      },
+      {
+       "id": "B",
+       "text": "noisily"
+      },
+      {
+       "id": "C",
+       "text": "noise"
+      },
+      {
+       "id": "D",
+       "text": "noisiness"
+      }
+     ],
+     "answer": "B",
+     "explain": "Động từ chỉ hành động (nhìn vào, nếm, sờ) đi với trạng từ. Động từ nối (trông, có vị, nghe có vẻ) đi với tính từ."
+    },
+    {
+     "id": "g8-grammar-29-q04",
+     "level": "recognition",
+     "prompt": "That cloud _____ a rabbit.",
+     "options": [
+      {
+       "id": "A",
+       "text": "looks as"
+      },
+      {
+       "id": "B",
+       "text": "is look like"
+      },
+      {
+       "id": "C",
+       "text": "look like"
+      },
+      {
+       "id": "D",
+       "text": "looks like"
+      }
+     ],
+     "answer": "D",
+     "explain": "Look, sound, smell, taste, feel + like + danh từ. Chủ ngữ số ít thì động từ thêm -s; không thêm is, không dùng as."
+    },
+    {
+     "id": "g8-grammar-29-q05",
+     "level": "recognition",
+     "prompt": "My aunt is a nurse. She has worked _____ a nurse for ten years.",
+     "options": [
+      {
+       "id": "A",
+       "text": "to"
+      },
+      {
+       "id": "B",
+       "text": "like"
+      },
+      {
+       "id": "C",
+       "text": "as"
+      },
+      {
+       "id": "D",
+       "text": "is"
+      }
+     ],
+     "answer": "C",
+     "explain": "Like: giống như nhưng không phải thật. As: nghề nghiệp, vai trò thật."
+    },
+    {
+     "id": "g8-grammar-29-q06",
+     "level": "recognition",
+     "prompt": "You look _____ today.",
+     "options": [
+      {
+       "id": "A",
+       "text": "tiredly"
+      },
+      {
+       "id": "B",
+       "text": "tiredness"
+      },
+      {
+       "id": "C",
+       "text": "to tire"
+      },
+      {
+       "id": "D",
+       "text": "tired"
+      }
+     ],
+     "answer": "D",
+     "explain": "Sau look, sound, smell, taste, feel, seem, become dùng tính từ, không dùng trạng từ hay danh từ."
+    },
+    {
+     "id": "g8-grammar-29-q07",
+     "level": "recognition",
+     "prompt": "The streets _____ wet after the rain.",
+     "options": [
+      {
+       "id": "A",
+       "text": "do"
+      },
+      {
+       "id": "B",
+       "text": "are"
+      },
+      {
+       "id": "C",
+       "text": "does"
+      },
+      {
+       "id": "D",
+       "text": "is"
+      }
+     ],
+     "answer": "B",
+     "explain": "Khi tả người, vật thế nào, tiếng Anh cần am, is, are, was, were trước tính từ. Tiếng Việt không có từ này nên hay bị quên."
+    },
+    {
+     "id": "g8-grammar-29-q08",
+     "level": "recognition",
+     "prompt": "The doctor felt my arm _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "gently"
+      },
+      {
+       "id": "B",
+       "text": "gentler"
+      },
+      {
+       "id": "C",
+       "text": "gentle"
+      },
+      {
+       "id": "D",
+       "text": "gentleness"
+      }
+     ],
+     "answer": "A",
+     "explain": "Động từ chỉ hành động (nhìn vào, nếm, sờ) đi với trạng từ. Động từ nối (trông, có vị, nghe có vẻ) đi với tính từ."
+    },
+    {
+     "id": "g8-grammar-29-q09",
+     "level": "recognition",
+     "prompt": "This juice _____ mango.",
+     "options": [
+      {
+       "id": "A",
+       "text": "taste like"
+      },
+      {
+       "id": "B",
+       "text": "tastes as"
+      },
+      {
+       "id": "C",
+       "text": "tastes like"
+      },
+      {
+       "id": "D",
+       "text": "is taste like"
+      }
+     ],
+     "answer": "C",
+     "explain": "Look, sound, smell, taste, feel + like + danh từ. Chủ ngữ số ít thì động từ thêm -s; không thêm is, không dùng as."
+    },
+    {
+     "id": "g8-grammar-29-q10",
+     "level": "recognition",
+     "prompt": "He isn't a fish, but he swims _____ a fish.",
+     "options": [
+      {
+       "id": "A",
+       "text": "like"
+      },
+      {
+       "id": "B",
+       "text": "is"
+      },
+      {
+       "id": "C",
+       "text": "than"
+      },
+      {
+       "id": "D",
+       "text": "as"
+      }
+     ],
+     "answer": "A",
+     "explain": "Like: giống như nhưng không phải thật. As: nghề nghiệp, vai trò thật."
+    },
+    {
+     "id": "g8-grammar-29-t1",
+     "level": "recognition",
+     "prompt": "Điền like hoặc as: Minh isn't a bird, but he wants to fly _____ a bird.",
+     "accept": [
+      "like"
+     ],
+     "explain": "Giống như chim, không phải chim thật."
+    },
+    {
+     "id": "g8-grammar-29-q11",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Her idea sounds interest.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Her idea sounds interestedly."
+      },
+      {
+       "id": "B",
+       "text": "Her idea sounds interestingly."
+      },
+      {
+       "id": "C",
+       "text": "Her idea sounds interest."
+      },
+      {
+       "id": "D",
+       "text": "Her idea sounds interesting."
+      }
+     ],
+     "answer": "D",
+     "explain": "Sau look, sound, smell, taste, feel, seem, become dùng tính từ, không dùng trạng từ hay danh từ."
+    },
+    {
+     "id": "g8-grammar-29-q12",
+     "level": "understanding",
+     "prompt": "Câu này sai: “I have hungry.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "I do hungry."
+      },
+      {
+       "id": "B",
+       "text": "I is hungry."
+      },
+      {
+       "id": "C",
+       "text": "I am hungry."
+      },
+      {
+       "id": "D",
+       "text": "I have hungry."
+      }
+     ],
+     "answer": "C",
+     "explain": "Khi tả người, vật thế nào, tiếng Anh cần am, is, are, was, were trước tính từ. Tiếng Việt không có từ này nên hay bị quên."
+    },
+    {
+     "id": "g8-grammar-29-q13",
+     "level": "understanding",
+     "prompt": "Câu này sai: “He looked at the map careful.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "He looked at the map care."
+      },
+      {
+       "id": "B",
+       "text": "He looked at the map carefully."
+      },
+      {
+       "id": "C",
+       "text": "He looked at the map carefulness."
+      },
+      {
+       "id": "D",
+       "text": "He looked at the map careful."
+      }
+     ],
+     "answer": "B",
+     "explain": "Động từ chỉ hành động (nhìn vào, nếm, sờ) đi với trạng từ. Động từ nối (trông, có vị, nghe có vẻ) đi với tính từ."
+    },
+    {
+     "id": "g8-grammar-29-q14",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Your voice sounds is your mother's.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Your voice sounds to your mother's."
+      },
+      {
+       "id": "B",
+       "text": "Your voice sounds as your mother's."
+      },
+      {
+       "id": "C",
+       "text": "Your voice sounds like your mother's."
+      },
+      {
+       "id": "D",
+       "text": "Your voice sounds is your mother's."
+      }
+     ],
+     "answer": "C",
+     "explain": "Look, sound, smell, taste, feel + like + danh từ. Chủ ngữ số ít thì động từ thêm -s; không thêm is, không dùng as."
+    },
+    {
+     "id": "g8-grammar-29-q15",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Tom isn't a robot, but he talks than a robot.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Tom isn't a robot, but he talks as a robot."
+      },
+      {
+       "id": "B",
+       "text": "Tom isn't a robot, but he talks like a robot."
+      },
+      {
+       "id": "C",
+       "text": "Tom isn't a robot, but he talks is a robot."
+      },
+      {
+       "id": "D",
+       "text": "Tom isn't a robot, but he talks than a robot."
+      }
+     ],
+     "answer": "B",
+     "explain": "Like: giống như nhưng không phải thật. As: nghề nghiệp, vai trò thật."
+    },
+    {
+     "id": "g8-grammar-29-q16",
+     "level": "understanding",
+     "prompt": "Câu này sai: “The cake tastes sweetness.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The cake tastes sweet."
+      },
+      {
+       "id": "B",
+       "text": "The cake tastes sweetness."
+      },
+      {
+       "id": "C",
+       "text": "The cake tastes sweeten."
+      },
+      {
+       "id": "D",
+       "text": "The cake tastes sweetly."
+      }
+     ],
+     "answer": "A",
+     "explain": "Sau look, sound, smell, taste, feel, seem, become dùng tính từ, không dùng trạng từ hay danh từ."
+    },
+    {
+     "id": "g8-grammar-29-q17",
+     "level": "understanding",
+     "prompt": "Câu này sai: “The weather has cold yesterday.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The weather has cold yesterday."
+      },
+      {
+       "id": "B",
+       "text": "The weather were cold yesterday."
+      },
+      {
+       "id": "C",
+       "text": "The weather was cold yesterday."
+      },
+      {
+       "id": "D",
+       "text": "The weather did cold yesterday."
+      }
+     ],
+     "answer": "C",
+     "explain": "Khi tả người, vật thế nào, tiếng Anh cần am, is, are, was, were trước tính từ. Tiếng Việt không có từ này nên hay bị quên."
+    },
+    {
+     "id": "g8-grammar-29-q18",
+     "level": "understanding",
+     "prompt": "Câu này sai: “The boy's hands feel very coldly.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The boy's hands feel very coldly."
+      },
+      {
+       "id": "B",
+       "text": "The boy's hands feel very coldness."
+      },
+      {
+       "id": "C",
+       "text": "The boy's hands feel very coldest."
+      },
+      {
+       "id": "D",
+       "text": "The boy's hands feel very cold."
+      }
+     ],
+     "answer": "D",
+     "explain": "Động từ chỉ hành động (nhìn vào, nếm, sờ) đi với trạng từ. Động từ nối (trông, có vị, nghe có vẻ) đi với tính từ."
+    },
+    {
+     "id": "g8-grammar-29-q19",
+     "level": "understanding",
+     "prompt": "Câu này sai: “This candle smells is honey.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "This candle smells is honey."
+      },
+      {
+       "id": "B",
+       "text": "This candle smells like honey."
+      },
+      {
+       "id": "C",
+       "text": "This candle smells to honey."
+      },
+      {
+       "id": "D",
+       "text": "This candle smells as honey."
+      }
+     ],
+     "answer": "B",
+     "explain": "Look, sound, smell, taste, feel + like + danh từ. Chủ ngữ số ít thì động từ thêm -s; không thêm is, không dùng as."
+    },
+    {
+     "id": "g8-grammar-29-q20",
+     "level": "understanding",
+     "prompt": "Câu này sai: “My brother got a summer job to a waiter.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "My brother got a summer job as a waiter."
+      },
+      {
+       "id": "B",
+       "text": "My brother got a summer job to a waiter."
+      },
+      {
+       "id": "C",
+       "text": "My brother got a summer job like a waiter."
+      },
+      {
+       "id": "D",
+       "text": "My brother got a summer job is a waiter."
+      }
+     ],
+     "answer": "A",
+     "explain": "Like: giống như nhưng không phải thật. As: nghề nghiệp, vai trò thật."
+    },
+    {
+     "id": "g8-grammar-29-t2",
+     "level": "understanding",
+     "prompt": "Điền dạng đúng của từ: This bread smells (freshly) _____.",
+     "accept": [
+      "fresh"
+     ],
+     "explain": "Smell là động từ nối nên dùng tính từ fresh."
+    },
+    {
+     "id": "g8-grammar-29-q21",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Bài kiểm tra có vẻ dễ.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The test seems easily."
+      },
+      {
+       "id": "B",
+       "text": "The test seems ease."
+      },
+      {
+       "id": "C",
+       "text": "The test seems easiness."
+      },
+      {
+       "id": "D",
+       "text": "The test seems easy."
+      }
+     ],
+     "answer": "D",
+     "explain": "Sau look, sound, smell, taste, feel, seem, become dùng tính từ, không dùng trạng từ hay danh từ."
+    },
+    {
+     "id": "g8-grammar-29-q22",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Bố tôi rất bận.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My father very is busy."
+      },
+      {
+       "id": "B",
+       "text": "My father is very busily."
+      },
+      {
+       "id": "C",
+       "text": "My father is very busy."
+      },
+      {
+       "id": "D",
+       "text": "My father very busy."
+      }
+     ],
+     "answer": "C",
+     "explain": "Khi tả người, vật thế nào, tiếng Anh cần am, is, are, was, were trước tính từ. Tiếng Việt không có từ này nên hay bị quên."
+    },
+    {
+     "id": "g8-grammar-29-q23",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Cô ấy trông giận dữ.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "She looks angers."
+      },
+      {
+       "id": "B",
+       "text": "She looks angry."
+      },
+      {
+       "id": "C",
+       "text": "She looks angrily."
+      },
+      {
+       "id": "D",
+       "text": "She looks anger."
+      }
+     ],
+     "answer": "B",
+     "explain": "Động từ chỉ hành động (nhìn vào, nếm, sờ) đi với trạng từ. Động từ nối (trông, có vị, nghe có vẻ) đi với tính từ."
+    },
+    {
+     "id": "g8-grammar-29-q24",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Em bé trông giống bố.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The baby looks like his father."
+      },
+      {
+       "id": "B",
+       "text": "The baby looks as his father."
+      },
+      {
+       "id": "C",
+       "text": "The baby look like his father."
+      },
+      {
+       "id": "D",
+       "text": "The baby looks at his father."
+      }
+     ],
+     "answer": "A",
+     "explain": "Look, sound, smell, taste, feel + like + danh từ. Chủ ngữ số ít thì động từ thêm -s; không thêm is, không dùng as."
+    },
+    {
+     "id": "g8-grammar-29-q25",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Chị tôi làm hướng dẫn viên du lịch.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My sister works is a tour guide."
+      },
+      {
+       "id": "B",
+       "text": "My sister works for a tour guide."
+      },
+      {
+       "id": "C",
+       "text": "My sister works like a tour guide."
+      },
+      {
+       "id": "D",
+       "text": "My sister works as a tour guide."
+      }
+     ],
+     "answer": "D",
+     "explain": "Like: giống như nhưng không phải thật. As: nghề nghiệp, vai trò thật."
+    },
+    {
+     "id": "g8-grammar-29-q26",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Tấm vải này sờ thấy mềm.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "This cloth feels soften."
+      },
+      {
+       "id": "B",
+       "text": "This cloth feels soft."
+      },
+      {
+       "id": "C",
+       "text": "This cloth feels softly."
+      },
+      {
+       "id": "D",
+       "text": "This cloth feels softness."
+      }
+     ],
+     "answer": "B",
+     "explain": "Sau look, sound, smell, taste, feel, seem, become dùng tính từ, không dùng trạng từ hay danh từ."
+    },
+    {
+     "id": "g8-grammar-29-q27",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Những quả cam này rất chua.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "These oranges very sour."
+      },
+      {
+       "id": "B",
+       "text": "These oranges are very sour."
+      },
+      {
+       "id": "C",
+       "text": "These oranges is very sour."
+      },
+      {
+       "id": "D",
+       "text": "These oranges are very sourly."
+      }
+     ],
+     "answer": "B",
+     "explain": "Khi tả người, vật thế nào, tiếng Anh cần am, is, are, was, were trước tính từ. Tiếng Việt không có từ này nên hay bị quên."
+    },
+    {
+     "id": "g8-grammar-29-q28",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Con chó ngửi cái túi rất nhanh.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The dog smelled the bag very quickly."
+      },
+      {
+       "id": "B",
+       "text": "The dog smelled the bag very quicken."
+      },
+      {
+       "id": "C",
+       "text": "The dog smelled the bag very quickest."
+      },
+      {
+       "id": "D",
+       "text": "The dog smelled the bag very quickness."
+      }
+     ],
+     "answer": "A",
+     "explain": "Động từ chỉ hành động (nhìn vào, nếm, sờ) đi với trạng từ. Động từ nối (trông, có vị, nghe có vẻ) đi với tính từ."
+    },
+    {
+     "id": "g8-grammar-29-q29",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Nghe có vẻ là một ý hay.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "That is sound like a good idea."
+      },
+      {
+       "id": "B",
+       "text": "That sound like a good idea."
+      },
+      {
+       "id": "C",
+       "text": "That sounds as a good idea."
+      },
+      {
+       "id": "D",
+       "text": "That sounds like a good idea."
+      }
+     ],
+     "answer": "D",
+     "explain": "Look, sound, smell, taste, feel + like + danh từ. Chủ ngữ số ít thì động từ thêm -s; không thêm is, không dùng as."
+    },
+    {
+     "id": "g8-grammar-29-q30",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Anh ấy chạy nhanh như gió.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "He runs as the wind."
+      },
+      {
+       "id": "B",
+       "text": "He runs is the wind."
+      },
+      {
+       "id": "C",
+       "text": "He runs like the wind."
+      },
+      {
+       "id": "D",
+       "text": "He runs than the wind."
+      }
+     ],
+     "answer": "C",
+     "explain": "Like: giống như nhưng không phải thật. As: nghề nghiệp, vai trò thật."
+    },
+    {
+     "id": "g8-grammar-29-t3",
+     "level": "application",
+     "prompt": "Viết tiếp câu, dùng look: Everyone thinks my sister is a film star because she _____ one.",
+     "accept": [
+      "looks like"
+     ],
+     "explain": "Look + like + danh từ; chủ ngữ she nên thêm -s."
+    },
+    {
+     "id": "g8-grammar-29-m01",
+     "level": "test",
+     "prompt": "The children became _____ when the teacher came in.",
+     "options": [
+      {
+       "id": "A",
+       "text": "quiet"
+      },
+      {
+       "id": "B",
+       "text": "quietness"
+      },
+      {
+       "id": "C",
+       "text": "quieten"
+      },
+      {
+       "id": "D",
+       "text": "quietly"
+      }
+     ],
+     "answer": "A",
+     "explain": "Sau look, sound, smell, taste, feel, seem, become dùng tính từ, không dùng trạng từ hay danh từ.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-29-m02",
+     "level": "test",
+     "prompt": "Lan and Mai _____ good at maths.",
+     "options": [
+      {
+       "id": "A",
+       "text": "was"
+      },
+      {
+       "id": "B",
+       "text": "are"
+      },
+      {
+       "id": "C",
+       "text": "is"
+      },
+      {
+       "id": "D",
+       "text": "do"
+      }
+     ],
+     "answer": "B",
+     "explain": "Khi tả người, vật thế nào, tiếng Anh cần am, is, are, was, were trước tính từ. Tiếng Việt không có từ này nên hay bị quên.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-29-m03",
+     "level": "test",
+     "prompt": "He sounded _____ on the phone.",
+     "options": [
+      {
+       "id": "A",
+       "text": "nervously"
+      },
+      {
+       "id": "B",
+       "text": "nervousness"
+      },
+      {
+       "id": "C",
+       "text": "nervous"
+      },
+      {
+       "id": "D",
+       "text": "nerve"
+      }
+     ],
+     "answer": "C",
+     "explain": "Động từ chỉ hành động (nhìn vào, nếm, sờ) đi với trạng từ. Động từ nối (trông, có vị, nghe có vẻ) đi với tính từ.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-29-m04",
+     "level": "test",
+     "prompt": "The sky is dark. It _____ rain.",
+     "options": [
+      {
+       "id": "A",
+       "text": "looks like"
+      },
+      {
+       "id": "B",
+       "text": "looks as"
+      },
+      {
+       "id": "C",
+       "text": "is look like"
+      },
+      {
+       "id": "D",
+       "text": "look like"
+      }
+     ],
+     "answer": "A",
+     "explain": "Look, sound, smell, taste, feel + like + danh từ. Chủ ngữ số ít thì động từ thêm -s; không thêm is, không dùng as.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-29-m05",
+     "level": "test",
+     "prompt": "My uncle drives a bus in Hanoi. He works _____ a bus driver.",
+     "options": [
+      {
+       "id": "A",
+       "text": "to"
+      },
+      {
+       "id": "B",
+       "text": "as"
+      },
+      {
+       "id": "C",
+       "text": "like"
+      },
+      {
+       "id": "D",
+       "text": "is"
+      }
+     ],
+     "answer": "B",
+     "explain": "Like: giống như nhưng không phải thật. As: nghề nghiệp, vai trò thật.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-29-m06",
+     "level": "test",
+     "prompt": "Câu này sai: “The flowers smell wonder.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The flowers smell wonderful."
+      },
+      {
+       "id": "B",
+       "text": "The flowers smell wonderfully."
+      },
+      {
+       "id": "C",
+       "text": "The flowers smell wonder."
+      },
+      {
+       "id": "D",
+       "text": "The flowers smell wonders."
+      }
+     ],
+     "answer": "A",
+     "explain": "Sau look, sound, smell, taste, feel, seem, become dùng tính từ, không dùng trạng từ hay danh từ.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-29-m07",
+     "level": "test",
+     "prompt": "Câu này sai: “My bag have heavy.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "My bag does heavy."
+      },
+      {
+       "id": "B",
+       "text": "My bag have heavy."
+      },
+      {
+       "id": "C",
+       "text": "My bag are heavy."
+      },
+      {
+       "id": "D",
+       "text": "My bag is heavy."
+      }
+     ],
+     "answer": "D",
+     "explain": "Khi tả người, vật thế nào, tiếng Anh cần am, is, are, was, were trước tính từ. Tiếng Việt không có từ này nên hay bị quên.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-29-m08",
+     "level": "test",
+     "prompt": "Câu này sai: “The nurse felt my hand very lightness.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The nurse felt my hand very lights."
+      },
+      {
+       "id": "B",
+       "text": "The nurse felt my hand very lightness."
+      },
+      {
+       "id": "C",
+       "text": "The nurse felt my hand very lighten."
+      },
+      {
+       "id": "D",
+       "text": "The nurse felt my hand very lightly."
+      }
+     ],
+     "answer": "D",
+     "explain": "Động từ chỉ hành động (nhìn vào, nếm, sờ) đi với trạng từ. Động từ nối (trông, có vị, nghe có vẻ) đi với tính từ.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-29-m09",
+     "level": "test",
+     "prompt": "Câu này sai: “This stone feels is glass.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "This stone feels as glass."
+      },
+      {
+       "id": "B",
+       "text": "This stone feels like glass."
+      },
+      {
+       "id": "C",
+       "text": "This stone feels is glass."
+      },
+      {
+       "id": "D",
+       "text": "This stone feels to glass."
+      }
+     ],
+     "answer": "B",
+     "explain": "Look, sound, smell, taste, feel + like + danh từ. Chủ ngữ số ít thì động từ thêm -s; không thêm is, không dùng as.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-29-m10",
+     "level": "test",
+     "prompt": "Câu này sai: “My little sister is only four, but she talks than an adult.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "My little sister is only four, but she talks is an adult."
+      },
+      {
+       "id": "B",
+       "text": "My little sister is only four, but she talks than an adult."
+      },
+      {
+       "id": "C",
+       "text": "My little sister is only four, but she talks as an adult."
+      },
+      {
+       "id": "D",
+       "text": "My little sister is only four, but she talks like an adult."
+      }
+     ],
+     "answer": "D",
+     "explain": "Like: giống như nhưng không phải thật. As: nghề nghiệp, vai trò thật.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-29-m11",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Ông tôi trông khoẻ mạnh.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My grandfather looks healthiness."
+      },
+      {
+       "id": "B",
+       "text": "My grandfather looks healthily."
+      },
+      {
+       "id": "C",
+       "text": "My grandfather looks healthy."
+      },
+      {
+       "id": "D",
+       "text": "My grandfather looks health."
+      }
+     ],
+     "answer": "C",
+     "explain": "Sau look, sound, smell, taste, feel, seem, become dùng tính từ, không dùng trạng từ hay danh từ.",
+     "of": "application"
+    },
+    {
+     "id": "g8-grammar-29-m12",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Căn phòng này rộng và sáng.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "This room large and bright."
+      },
+      {
+       "id": "B",
+       "text": "This room is large and bright."
+      },
+      {
+       "id": "C",
+       "text": "This room does large and bright."
+      },
+      {
+       "id": "D",
+       "text": "This room is largely and brightly."
+      }
+     ],
+     "answer": "B",
+     "explain": "Khi tả người, vật thế nào, tiếng Anh cần am, is, are, was, were trước tính từ. Tiếng Việt không có từ này nên hay bị quên.",
+     "of": "application"
+    },
+    {
+     "id": "g8-grammar-29-m13",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Món này có vị rất lạ.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "This dish tastes very strangeness."
+      },
+      {
+       "id": "B",
+       "text": "This dish tastes very stranger."
+      },
+      {
+       "id": "C",
+       "text": "This dish tastes very strangely."
+      },
+      {
+       "id": "D",
+       "text": "This dish tastes very strange."
+      }
+     ],
+     "answer": "D",
+     "explain": "Động từ chỉ hành động (nhìn vào, nếm, sờ) đi với trạng từ. Động từ nối (trông, có vị, nghe có vẻ) đi với tính từ.",
+     "of": "application"
+    },
+    {
+     "id": "g8-grammar-29-m14",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Ngôi nhà này trông giống một con thuyền.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "This house looks at a boat."
+      },
+      {
+       "id": "B",
+       "text": "This house look like a boat."
+      },
+      {
+       "id": "C",
+       "text": "This house looks like a boat."
+      },
+      {
+       "id": "D",
+       "text": "This house looks as a boat."
+      }
+     ],
+     "answer": "C",
+     "explain": "Look, sound, smell, taste, feel + like + danh từ. Chủ ngữ số ít thì động từ thêm -s; không thêm is, không dùng as.",
+     "of": "application"
+    },
+    {
+     "id": "g8-grammar-29-m15",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Bố tôi là bếp trưởng của khách sạn này.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My father works in this hotel like the head chef."
+      },
+      {
+       "id": "B",
+       "text": "My father works in this hotel is the head chef."
+      },
+      {
+       "id": "C",
+       "text": "My father works in this hotel as the head chef."
+      },
+      {
+       "id": "D",
+       "text": "My father works in this hotel to the head chef."
+      }
+     ],
+     "answer": "C",
+     "explain": "Like: giống như nhưng không phải thật. As: nghề nghiệp, vai trò thật.",
+     "of": "application"
+    }
+   ],
+   "map": {
+    "title": "Sau động từ nối là gì?",
+    "branches": [
+     {
+      "when": "Nói ai, cái gì như thế nào",
+      "use": "be, look, feel, smell, seem + tính từ",
+      "example": "The soup smells good."
+     },
+     {
+      "when": "So với một vật, một người",
+      "use": "look, sound, smell + like + danh từ",
+      "example": "It looks like a cat."
+     },
+     {
+      "when": "Động từ chỉ hành động",
+      "use": "dùng trạng từ",
+      "example": "He looked at me angrily."
+     },
+     {
+      "when": "Giống như, không phải thật",
+      "use": "like + danh từ",
+      "example": "She runs like a deer."
+     },
+     {
+      "when": "Làm nghề gì, với vai trò gì",
+      "use": "as + danh từ",
+      "example": "She works as a nurse."
+     }
+    ]
+   }
+  },
+  {
    "id": "g8-grammar-03",
    "slug": "comparative-adverbs-short",
    "titleVi": "So sánh hơn của trạng từ ngắn",
@@ -26068,6 +27468,1370 @@
       }
      ]
     }
+   }
+  },
+  {
+   "id": "g8-grammar-30",
+   "slug": "modal-equivalents",
+   "titleVi": "Be able to, have to, had better",
+   "titleEn": "Be able to, Have to and Had better",
+   "core": false,
+   "units": [],
+   "goal": "Nói “có thể”, “phải” ở quá khứ và tương lai; phân biệt mustn't và don't have to; khuyên bằng had better.",
+   "theory": [
+    {
+     "title": "Không đặt hai từ này cạnh nhau",
+     "items": [
+      "Can, must, will, may, might, should là động từ khuyết thiếu. Mỗi cụm động từ chỉ có một từ.",
+      "I will can do it → I will be able to do it.",
+      "I will must do it → I will have to do it."
+     ]
+    },
+    {
+     "title": "Nói về quá khứ",
+     "items": [
+      "Must không có dạng quá khứ riêng, dùng had to: I had to work yesterday.",
+      "Can → could: nói khả năng chung trong quá khứ: I could swim at six.",
+      "Một lần cụ thể đã làm được thì dùng was, were able to: The door was stuck, but we were able to open it.",
+      "Phủ định: couldn't dùng được cho cả hai."
+     ]
+    },
+    {
+     "title": "Mustn't khác don't have to",
+     "items": [
+      "Mustn't: cấm. You mustn't swim here.",
+      "Don't have to, doesn't have to: không bắt buộc, làm hay không cũng được. You don't have to come early.",
+      "Câu hỏi và phủ định với have to phải mượn do, does, did: Did you have to wait?"
+     ]
+    },
+    {
+     "title": "Had better: nên ... kẻo",
+     "items": [
+      "Had better + V: khuyên trong một tình huống cụ thể, mạnh hơn should. You had better take a coat.",
+      "Phủ định: had better not + V. You had better not go out.",
+      "Có chữ had nhưng nói về hiện tại hoặc tương lai. Viết gọn: You'd better hurry."
+     ]
+    },
+    {
+     "title": "Have to thay đổi theo chủ ngữ và thì",
+     "items": [
+      "I have to, she has to, they had to, we will have to.",
+      "Be able to cũng vậy: am, is, are, was, were able to."
+     ]
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "will / might / should + be able to + V",
+     "use": "Sẽ, có lẽ, chắc là làm được việc gì.",
+     "example": "The baby will be able to walk soon."
+    },
+    {
+     "pattern": "had to / didn't have to + V",
+     "use": "Đã phải, đã không phải làm gì.",
+     "example": "We had to run."
+    },
+    {
+     "pattern": "had better (not) + V",
+     "use": "Nên (đừng) làm gì, kẻo có chuyện.",
+     "example": "You had better ask your mum."
+    }
+   ],
+   "examples": [
+    {
+     "en": "She *will be able to* drive next year.",
+     "vi": "Năm sau cô ấy sẽ lái được xe."
+    },
+    {
+     "en": "We *will have to* buy a new lamp.",
+     "vi": "Chúng tôi sẽ phải mua đèn mới."
+    },
+    {
+     "en": "He *had to* sell his bike.",
+     "vi": "Anh ấy đã phải bán xe đạp."
+    },
+    {
+     "en": "Mum *doesn't have to* work today.",
+     "vi": "Hôm nay mẹ không phải đi làm."
+    },
+    {
+     "en": "You *mustn't* park here.",
+     "vi": "Bạn không được đỗ xe ở đây."
+    },
+    {
+     "en": "I *was able to* fix the radio.",
+     "vi": "Tôi đã sửa được cái đài."
+    },
+    {
+     "en": "We *had better* leave now.",
+     "vi": "Chúng ta nên đi ngay thôi."
+    },
+    {
+     "en": "You *had better not* tell him.",
+     "vi": "Bạn đừng nói với anh ấy thì hơn."
+    }
+   ],
+   "words": [
+    {
+     "word": "able",
+     "ipa": "/ˈeɪbl/"
+    },
+    {
+     "word": "better",
+     "ipa": "/ˈbetə(r)/"
+    },
+    {
+     "word": "mustn't",
+     "ipa": "/ˈmʌsnt/"
+    },
+    {
+     "word": "might",
+     "ipa": "/maɪt/"
+    },
+    {
+     "word": "necessary",
+     "ipa": "/ˈnesəsəri/"
+    },
+    {
+     "word": "could",
+     "ipa": "/kʊd/"
+    }
+   ],
+   "errors": [
+    {
+     "wrong": "I will can help you.",
+     "right": "I will be able to help you.",
+     "why": "Không đặt will và can cạnh nhau."
+    },
+    {
+     "wrong": "Yesterday I must go home early.",
+     "right": "Yesterday I had to go home early.",
+     "why": "Quá khứ của must là had to."
+    },
+    {
+     "wrong": "She don't have to cook.",
+     "right": "She doesn't have to cook.",
+     "why": "Với she phải mượn doesn't."
+    },
+    {
+     "wrong": "You have better go now.",
+     "right": "You had better go now.",
+     "why": "Cụm này luôn dùng had."
+    },
+    {
+     "wrong": "You had better to rest.",
+     "right": "You had better rest.",
+     "why": "Sau had better là động từ không có to."
+    },
+    {
+     "wrong": "He was able find his shoes.",
+     "right": "He was able to find his shoes.",
+     "why": "Able phải có to đi cùng."
+    }
+   ],
+   "questions": [
+    {
+     "id": "g8-grammar-30-q01",
+     "level": "recognition",
+     "prompt": "You will _____ swim soon.",
+     "options": [
+      {
+       "id": "A",
+       "text": "be able to"
+      },
+      {
+       "id": "B",
+       "text": "able to"
+      },
+      {
+       "id": "C",
+       "text": "be can"
+      },
+      {
+       "id": "D",
+       "text": "can"
+      }
+     ],
+     "answer": "A",
+     "explain": "Không đặt hai động từ khuyết thiếu cạnh nhau. Sau will, might, may, should: can đổi thành be able to, must đổi thành have to."
+    },
+    {
+     "id": "g8-grammar-30-q02",
+     "level": "recognition",
+     "prompt": "Yesterday I _____ stay at home because I was ill.",
+     "options": [
+      {
+       "id": "A",
+       "text": "must to"
+      },
+      {
+       "id": "B",
+       "text": "must"
+      },
+      {
+       "id": "C",
+       "text": "had to"
+      },
+      {
+       "id": "D",
+       "text": "have to"
+      }
+     ],
+     "answer": "C",
+     "explain": "Nói “phải” trong quá khứ dùng had to + động từ nguyên thể. Câu hỏi: Did ... have to? Phủ định: didn't have to."
+    },
+    {
+     "id": "g8-grammar-30-q03",
+     "level": "recognition",
+     "prompt": "My brother could _____ when he was four.",
+     "options": [
+      {
+       "id": "A",
+       "text": "reads"
+      },
+      {
+       "id": "B",
+       "text": "read"
+      },
+      {
+       "id": "C",
+       "text": "to read"
+      },
+      {
+       "id": "D",
+       "text": "reading"
+      }
+     ],
+     "answer": "B",
+     "explain": "Quá khứ của can là could + động từ nguyên thể, phủ định couldn't. Was, were able to + động từ nguyên thể: đã làm được việc gì."
+    },
+    {
+     "id": "g8-grammar-30-q04",
+     "level": "recognition",
+     "prompt": "It's Sunday and there is no school. You _____ get up early.",
+     "options": [
+      {
+       "id": "A",
+       "text": "doesn't have to"
+      },
+      {
+       "id": "B",
+       "text": "must"
+      },
+      {
+       "id": "C",
+       "text": "don't have to"
+      },
+      {
+       "id": "D",
+       "text": "mustn't"
+      }
+     ],
+     "answer": "C",
+     "explain": "Mustn't là cấm. Don't have to, doesn't have to là không bắt buộc. Sau các cụm này là động từ nguyên thể."
+    },
+    {
+     "id": "g8-grammar-30-q05",
+     "level": "recognition",
+     "prompt": "It's getting late. You _____ go home.",
+     "options": [
+      {
+       "id": "A",
+       "text": "better had"
+      },
+      {
+       "id": "B",
+       "text": "had better"
+      },
+      {
+       "id": "C",
+       "text": "have better"
+      },
+      {
+       "id": "D",
+       "text": "has better"
+      }
+     ],
+     "answer": "B",
+     "explain": "Had better + động từ nguyên thể không to. Phủ định: had better not. Luôn dùng had, không dùng have, has."
+    },
+    {
+     "id": "g8-grammar-30-q06",
+     "level": "recognition",
+     "prompt": "We will _____ leave early tomorrow.",
+     "options": [
+      {
+       "id": "A",
+       "text": "have to"
+      },
+      {
+       "id": "B",
+       "text": "must"
+      },
+      {
+       "id": "C",
+       "text": "has to"
+      },
+      {
+       "id": "D",
+       "text": "be must"
+      }
+     ],
+     "answer": "A",
+     "explain": "Không đặt hai động từ khuyết thiếu cạnh nhau. Sau will, might, may, should: can đổi thành be able to, must đổi thành have to."
+    },
+    {
+     "id": "g8-grammar-30-q07",
+     "level": "recognition",
+     "prompt": "When she was young, my grandmother _____ walk to school.",
+     "options": [
+      {
+       "id": "A",
+       "text": "has to"
+      },
+      {
+       "id": "B",
+       "text": "musted"
+      },
+      {
+       "id": "C",
+       "text": "had to"
+      },
+      {
+       "id": "D",
+       "text": "must"
+      }
+     ],
+     "answer": "C",
+     "explain": "Nói “phải” trong quá khứ dùng had to + động từ nguyên thể. Câu hỏi: Did ... have to? Phủ định: didn't have to."
+    },
+    {
+     "id": "g8-grammar-30-q08",
+     "level": "recognition",
+     "prompt": "She _____ open the door at last.",
+     "options": [
+      {
+       "id": "A",
+       "text": "able to"
+      },
+      {
+       "id": "B",
+       "text": "were able to"
+      },
+      {
+       "id": "C",
+       "text": "was able"
+      },
+      {
+       "id": "D",
+       "text": "was able to"
+      }
+     ],
+     "answer": "D",
+     "explain": "Quá khứ của can là could + động từ nguyên thể, phủ định couldn't. Was, were able to + động từ nguyên thể: đã làm được việc gì."
+    },
+    {
+     "id": "g8-grammar-30-q09",
+     "level": "recognition",
+     "prompt": "Someone is sleeping. You _____ make any noise.",
+     "options": [
+      {
+       "id": "A",
+       "text": "don't have to"
+      },
+      {
+       "id": "B",
+       "text": "must"
+      },
+      {
+       "id": "C",
+       "text": "have to"
+      },
+      {
+       "id": "D",
+       "text": "mustn't"
+      }
+     ],
+     "answer": "D",
+     "explain": "Mustn't là cấm. Don't have to, doesn't have to là không bắt buộc. Sau các cụm này là động từ nguyên thể."
+    },
+    {
+     "id": "g8-grammar-30-q10",
+     "level": "recognition",
+     "prompt": "The road is icy. We had better _____ slowly.",
+     "options": [
+      {
+       "id": "A",
+       "text": "driving"
+      },
+      {
+       "id": "B",
+       "text": "drive"
+      },
+      {
+       "id": "C",
+       "text": "drove"
+      },
+      {
+       "id": "D",
+       "text": "to drive"
+      }
+     ],
+     "answer": "B",
+     "explain": "Had better + động từ nguyên thể không to. Phủ định: had better not. Luôn dùng had, không dùng have, has."
+    },
+    {
+     "id": "g8-grammar-30-t1",
+     "level": "recognition",
+     "prompt": "Điền hai từ có nghĩa “đã phải”: I was ill yesterday, so I _____ stay in bed.",
+     "accept": [
+      "had to"
+     ],
+     "explain": "Quá khứ của must, have to là had to."
+    },
+    {
+     "id": "g8-grammar-30-q11",
+     "level": "understanding",
+     "prompt": "Câu này sai: “He might able to help us.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "He might be able to help us."
+      },
+      {
+       "id": "B",
+       "text": "He might be able help us."
+      },
+      {
+       "id": "C",
+       "text": "He might can help us."
+      },
+      {
+       "id": "D",
+       "text": "He might able to help us."
+      }
+     ],
+     "answer": "A",
+     "explain": "Không đặt hai động từ khuyết thiếu cạnh nhau. Sau will, might, may, should: can đổi thành be able to, must đổi thành have to."
+    },
+    {
+     "id": "g8-grammar-30-q12",
+     "level": "understanding",
+     "prompt": "Câu này sai: “We had wait two hours last night.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "We had to wait two hours last night."
+      },
+      {
+       "id": "B",
+       "text": "We must wait two hours last night."
+      },
+      {
+       "id": "C",
+       "text": "We must to wait two hours last night."
+      },
+      {
+       "id": "D",
+       "text": "We had wait two hours last night."
+      }
+     ],
+     "answer": "A",
+     "explain": "Nói “phải” trong quá khứ dùng had to + động từ nguyên thể. Câu hỏi: Did ... have to? Phủ định: didn't have to."
+    },
+    {
+     "id": "g8-grammar-30-q13",
+     "level": "understanding",
+     "prompt": "Câu này sai: “They was able to catch the last bus.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "They were able catch the last bus."
+      },
+      {
+       "id": "B",
+       "text": "They were able to catch the last bus."
+      },
+      {
+       "id": "C",
+       "text": "They able to catch the last bus."
+      },
+      {
+       "id": "D",
+       "text": "They was able to catch the last bus."
+      }
+     ],
+     "answer": "B",
+     "explain": "Quá khứ của can là could + động từ nguyên thể, phủ định couldn't. Was, were able to + động từ nguyên thể: đã làm được việc gì."
+    },
+    {
+     "id": "g8-grammar-30-q14",
+     "level": "understanding",
+     "prompt": "Câu này sai: “The water is dirty. You must to drink it.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The water is dirty. You mustn't drink it."
+      },
+      {
+       "id": "B",
+       "text": "The water is dirty. You mustn't to drink it."
+      },
+      {
+       "id": "C",
+       "text": "The water is dirty. You don't must drink it."
+      },
+      {
+       "id": "D",
+       "text": "The water is dirty. You must to drink it."
+      }
+     ],
+     "answer": "A",
+     "explain": "Mustn't là cấm. Don't have to, doesn't have to là không bắt buộc. Sau các cụm này là động từ nguyên thể."
+    },
+    {
+     "id": "g8-grammar-30-q15",
+     "level": "understanding",
+     "prompt": "Câu này sai: “You look ill. You had better to see a doctor.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "You look ill. You have better see a doctor."
+      },
+      {
+       "id": "B",
+       "text": "You look ill. You had better see a doctor."
+      },
+      {
+       "id": "C",
+       "text": "You look ill. You has better see a doctor."
+      },
+      {
+       "id": "D",
+       "text": "You look ill. You had better to see a doctor."
+      }
+     ],
+     "answer": "B",
+     "explain": "Had better + động từ nguyên thể không to. Phủ định: had better not. Luôn dùng had, không dùng have, has."
+    },
+    {
+     "id": "g8-grammar-30-q16",
+     "level": "understanding",
+     "prompt": "Câu này sai: “She may has to stay in hospital.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "She may has to stay in hospital."
+      },
+      {
+       "id": "B",
+       "text": "She may having to stay in hospital."
+      },
+      {
+       "id": "C",
+       "text": "She may must stay in hospital."
+      },
+      {
+       "id": "D",
+       "text": "She may have to stay in hospital."
+      }
+     ],
+     "answer": "D",
+     "explain": "Không đặt hai động từ khuyết thiếu cạnh nhau. Sau will, might, may, should: can đổi thành be able to, must đổi thành have to."
+    },
+    {
+     "id": "g8-grammar-30-q17",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Do you had to work last Sunday?” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Do you had to work last Sunday?"
+      },
+      {
+       "id": "B",
+       "text": "Must you work last Sunday?"
+      },
+      {
+       "id": "C",
+       "text": "Did you have to work last Sunday?"
+      },
+      {
+       "id": "D",
+       "text": "Did you had to work last Sunday?"
+      }
+     ],
+     "answer": "C",
+     "explain": "Nói “phải” trong quá khứ dùng had to + động từ nguyên thể. Câu hỏi: Did ... have to? Phủ định: didn't have to."
+    },
+    {
+     "id": "g8-grammar-30-q18",
+     "level": "understanding",
+     "prompt": "Câu này sai: “I can't sleep last night.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "I can't sleep last night."
+      },
+      {
+       "id": "B",
+       "text": "I didn't can sleep last night."
+      },
+      {
+       "id": "C",
+       "text": "I couldn't sleep last night."
+      },
+      {
+       "id": "D",
+       "text": "I wasn't can sleep last night."
+      }
+     ],
+     "answer": "C",
+     "explain": "Quá khứ của can là could + động từ nguyên thể, phủ định couldn't. Was, were able to + động từ nguyên thể: đã làm được việc gì."
+    },
+    {
+     "id": "g8-grammar-30-q19",
+     "level": "understanding",
+     "prompt": "Câu này sai: “She doesn't must wear a uniform on Saturdays.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "She doesn't must wear a uniform on Saturdays."
+      },
+      {
+       "id": "B",
+       "text": "She doesn't has to wear a uniform on Saturdays."
+      },
+      {
+       "id": "C",
+       "text": "She don't have to wear a uniform on Saturdays."
+      },
+      {
+       "id": "D",
+       "text": "She doesn't have to wear a uniform on Saturdays."
+      }
+     ],
+     "answer": "D",
+     "explain": "Mustn't là cấm. Don't have to, doesn't have to là không bắt buộc. Sau các cụm này là động từ nguyên thể."
+    },
+    {
+     "id": "g8-grammar-30-q20",
+     "level": "understanding",
+     "prompt": "Câu này sai: “You had better no eat that old bread.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "You had better no eat that old bread."
+      },
+      {
+       "id": "B",
+       "text": "You had better don't eat that old bread."
+      },
+      {
+       "id": "C",
+       "text": "You had better not to eat that old bread."
+      },
+      {
+       "id": "D",
+       "text": "You had better not eat that old bread."
+      }
+     ],
+     "answer": "D",
+     "explain": "Had better + động từ nguyên thể không to. Phủ định: had better not. Luôn dùng had, không dùng have, has."
+    },
+    {
+     "id": "g8-grammar-30-t2",
+     "level": "understanding",
+     "prompt": "Sửa chữ can cho đúng: You will can do it. → You will _____ do it.",
+     "accept": [
+      "be able to"
+     ],
+     "explain": "Sau will không dùng can mà dùng be able to."
+    },
+    {
+     "id": "g8-grammar-30-q21",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Ngày mai bạn sẽ phải dậy sớm.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "You will must get up early tomorrow."
+      },
+      {
+       "id": "B",
+       "text": "You will have get up early tomorrow."
+      },
+      {
+       "id": "C",
+       "text": "You will have to get up early tomorrow."
+      },
+      {
+       "id": "D",
+       "text": "You will has to get up early tomorrow."
+      }
+     ],
+     "answer": "C",
+     "explain": "Không đặt hai động từ khuyết thiếu cạnh nhau. Sau will, might, may, should: can đổi thành be able to, must đổi thành have to."
+    },
+    {
+     "id": "g8-grammar-30-q22",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Hôm qua Nam phải làm lại bài tập.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Nam has to do his homework again yesterday."
+      },
+      {
+       "id": "B",
+       "text": "Nam had do his homework again yesterday."
+      },
+      {
+       "id": "C",
+       "text": "Nam must do his homework again yesterday."
+      },
+      {
+       "id": "D",
+       "text": "Nam had to do his homework again yesterday."
+      }
+     ],
+     "answer": "D",
+     "explain": "Nói “phải” trong quá khứ dùng had to + động từ nguyên thể. Câu hỏi: Did ... have to? Phủ định: didn't have to."
+    },
+    {
+     "id": "g8-grammar-30-q23",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Hồi năm tuổi tôi đã biết bơi.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I could to swim when I was five."
+      },
+      {
+       "id": "B",
+       "text": "I can swim when I was five."
+      },
+      {
+       "id": "C",
+       "text": "I could swim when I was five."
+      },
+      {
+       "id": "D",
+       "text": "I could swam when I was five."
+      }
+     ],
+     "answer": "C",
+     "explain": "Quá khứ của can là could + động từ nguyên thể, phủ định couldn't. Was, were able to + động từ nguyên thể: đã làm được việc gì."
+    },
+    {
+     "id": "g8-grammar-30-q24",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Vé miễn phí. Bạn không phải trả tiền.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The tickets are free. You don't have to pay."
+      },
+      {
+       "id": "B",
+       "text": "The tickets are free. You mustn't pay."
+      },
+      {
+       "id": "C",
+       "text": "The tickets are free. You must pay."
+      },
+      {
+       "id": "D",
+       "text": "The tickets are free. You can't pay."
+      }
+     ],
+     "answer": "A",
+     "explain": "Mustn't là cấm. Don't have to, doesn't have to là không bắt buộc. Sau các cụm này là động từ nguyên thể."
+    },
+    {
+     "id": "g8-grammar-30-q25",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Bạn nên mang ô, không thì ướt.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "You had better take an umbrella, or you will get wet."
+      },
+      {
+       "id": "B",
+       "text": "You had better taking an umbrella, or you will get wet."
+      },
+      {
+       "id": "C",
+       "text": "You had better took an umbrella, or you will get wet."
+      },
+      {
+       "id": "D",
+       "text": "You had better to take an umbrella, or you will get wet."
+      }
+     ],
+     "answer": "A",
+     "explain": "Had better + động từ nguyên thể không to. Phủ định: had better not. Luôn dùng had, không dùng have, has."
+    },
+    {
+     "id": "g8-grammar-30-q26",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Năm sau tôi sẽ lái được xe.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Next year I will be able drive."
+      },
+      {
+       "id": "B",
+       "text": "Next year I will can drive."
+      },
+      {
+       "id": "C",
+       "text": "Next year I will be able to drive."
+      },
+      {
+       "id": "D",
+       "text": "Next year I will able to drive."
+      }
+     ],
+     "answer": "C",
+     "explain": "Không đặt hai động từ khuyết thiếu cạnh nhau. Sau will, might, may, should: can đổi thành be able to, must đổi thành have to."
+    },
+    {
+     "id": "g8-grammar-30-q27",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Tuần trước tôi không phải đi học.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I mustn't go to school last week."
+      },
+      {
+       "id": "B",
+       "text": "I didn't had to go to school last week."
+      },
+      {
+       "id": "C",
+       "text": "I don't have to go to school last week."
+      },
+      {
+       "id": "D",
+       "text": "I didn't have to go to school last week."
+      }
+     ],
+     "answer": "D",
+     "explain": "Nói “phải” trong quá khứ dùng had to + động từ nguyên thể. Câu hỏi: Did ... have to? Phủ định: didn't have to."
+    },
+    {
+     "id": "g8-grammar-30-q28",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Cuối cùng anh ấy cũng tìm được con chó.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "He was able find his dog in the end."
+      },
+      {
+       "id": "B",
+       "text": "He was able to find his dog in the end."
+      },
+      {
+       "id": "C",
+       "text": "He were able to find his dog in the end."
+      },
+      {
+       "id": "D",
+       "text": "He can find his dog in the end."
+      }
+     ],
+     "answer": "B",
+     "explain": "Quá khứ của can là could + động từ nguyên thể, phủ định couldn't. Was, were able to + động từ nguyên thể: đã làm được việc gì."
+    },
+    {
+     "id": "g8-grammar-30-q29",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Không được chạm vào dây điện.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "You needn't touch the wire."
+      },
+      {
+       "id": "B",
+       "text": "You mustn't touch the wire."
+      },
+      {
+       "id": "C",
+       "text": "You don't have to touch the wire."
+      },
+      {
+       "id": "D",
+       "text": "You must touch the wire."
+      }
+     ],
+     "answer": "B",
+     "explain": "Mustn't là cấm. Don't have to, doesn't have to là không bắt buộc. Sau các cụm này là động từ nguyên thể."
+    },
+    {
+     "id": "g8-grammar-30-q30",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Chúng ta tốt hơn là đừng làm ồn.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "We had better don't make noise."
+      },
+      {
+       "id": "B",
+       "text": "We had better not to make noise."
+      },
+      {
+       "id": "C",
+       "text": "We had better not making noise."
+      },
+      {
+       "id": "D",
+       "text": "We had better not make noise."
+      }
+     ],
+     "answer": "D",
+     "explain": "Had better + động từ nguyên thể không to. Phủ định: had better not. Luôn dùng had, không dùng have, has."
+    },
+    {
+     "id": "g8-grammar-30-t3",
+     "level": "application",
+     "prompt": "Viết lại câu, giữ nguyên nghĩa: It isn't necessary for you to come early. → You _____ come early.",
+     "accept": [
+      "don't have to",
+      "do not have to",
+      "don't need to",
+      "do not need to",
+      "needn't",
+      "need not"
+     ],
+     "explain": "Không cần thiết, không bắt buộc: don't have to."
+    },
+    {
+     "id": "g8-grammar-30-m01",
+     "level": "test",
+     "prompt": "If you practise every day, you will _____ speak English well.",
+     "options": [
+      {
+       "id": "A",
+       "text": "able to"
+      },
+      {
+       "id": "B",
+       "text": "be can"
+      },
+      {
+       "id": "C",
+       "text": "can"
+      },
+      {
+       "id": "D",
+       "text": "be able to"
+      }
+     ],
+     "answer": "D",
+     "explain": "Không đặt hai động từ khuyết thiếu cạnh nhau. Sau will, might, may, should: can đổi thành be able to, must đổi thành have to.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-30-m02",
+     "level": "test",
+     "prompt": "Yesterday the lift was broken, so we _____ use the stairs.",
+     "options": [
+      {
+       "id": "A",
+       "text": "must to"
+      },
+      {
+       "id": "B",
+       "text": "must"
+      },
+      {
+       "id": "C",
+       "text": "have to"
+      },
+      {
+       "id": "D",
+       "text": "had to"
+      }
+     ],
+     "answer": "D",
+     "explain": "Nói “phải” trong quá khứ dùng had to + động từ nguyên thể. Câu hỏi: Did ... have to? Phủ định: didn't have to.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-30-m03",
+     "level": "test",
+     "prompt": "It was so dark that we _____ see anything.",
+     "options": [
+      {
+       "id": "A",
+       "text": "can't"
+      },
+      {
+       "id": "B",
+       "text": "couldn't"
+      },
+      {
+       "id": "C",
+       "text": "didn't can"
+      },
+      {
+       "id": "D",
+       "text": "couldn't to"
+      }
+     ],
+     "answer": "B",
+     "explain": "Quá khứ của can là could + động từ nguyên thể, phủ định couldn't. Was, were able to + động từ nguyên thể: đã làm được việc gì.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-30-m04",
+     "level": "test",
+     "prompt": "You can bring some food if you like, but you _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "must to"
+      },
+      {
+       "id": "B",
+       "text": "doesn't have to"
+      },
+      {
+       "id": "C",
+       "text": "don't have to"
+      },
+      {
+       "id": "D",
+       "text": "mustn't"
+      }
+     ],
+     "answer": "C",
+     "explain": "Mustn't là cấm. Don't have to, doesn't have to là không bắt buộc. Sau các cụm này là động từ nguyên thể.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-30-m05",
+     "level": "test",
+     "prompt": "She had better _____, or she will miss the train.",
+     "options": [
+      {
+       "id": "A",
+       "text": "hurrying"
+      },
+      {
+       "id": "B",
+       "text": "to hurry"
+      },
+      {
+       "id": "C",
+       "text": "hurry"
+      },
+      {
+       "id": "D",
+       "text": "hurries"
+      }
+     ],
+     "answer": "C",
+     "explain": "Had better + động từ nguyên thể không to. Phủ định: had better not. Luôn dùng had, không dùng have, has.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-30-m06",
+     "level": "test",
+     "prompt": "Câu này sai: “They should able to finish today.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "They should can finish today."
+      },
+      {
+       "id": "B",
+       "text": "They should be able to finish today."
+      },
+      {
+       "id": "C",
+       "text": "They should able to finish today."
+      },
+      {
+       "id": "D",
+       "text": "They should be able finish today."
+      }
+     ],
+     "answer": "B",
+     "explain": "Không đặt hai động từ khuyết thiếu cạnh nhau. Sau will, might, may, should: can đổi thành be able to, must đổi thành have to.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-30-m07",
+     "level": "test",
+     "prompt": "Câu này sai: “He has to climb in through the window last night because he had no key.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "He musted climb in through the window last night because he had no key."
+      },
+      {
+       "id": "B",
+       "text": "He has to climb in through the window last night because he had no key."
+      },
+      {
+       "id": "C",
+       "text": "He had to climb in through the window last night because he had no key."
+      },
+      {
+       "id": "D",
+       "text": "He must climb in through the window last night because he had no key."
+      }
+     ],
+     "answer": "C",
+     "explain": "Nói “phải” trong quá khứ dùng had to + động từ nguyên thể. Câu hỏi: Did ... have to? Phủ định: didn't have to.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-30-m08",
+     "level": "test",
+     "prompt": "Câu này sai: “After the rain stopped, we was able to go out.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "After the rain stopped, we able to go out."
+      },
+      {
+       "id": "B",
+       "text": "After the rain stopped, we was able to go out."
+      },
+      {
+       "id": "C",
+       "text": "After the rain stopped, we were able to go out."
+      },
+      {
+       "id": "D",
+       "text": "After the rain stopped, we were able go out."
+      }
+     ],
+     "answer": "C",
+     "explain": "Quá khứ của can là could + động từ nguyên thể, phủ định couldn't. Was, were able to + động từ nguyên thể: đã làm được việc gì.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-30-m09",
+     "level": "test",
+     "prompt": "Câu này sai: “He doesn't has to cook tonight.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "He don't have to cook tonight."
+      },
+      {
+       "id": "B",
+       "text": "He doesn't have to cook tonight."
+      },
+      {
+       "id": "C",
+       "text": "He doesn't has to cook tonight."
+      },
+      {
+       "id": "D",
+       "text": "He doesn't must cook tonight."
+      }
+     ],
+     "answer": "B",
+     "explain": "Mustn't là cấm. Don't have to, doesn't have to là không bắt buộc. Sau các cụm này là động từ nguyên thể.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-30-m10",
+     "level": "test",
+     "prompt": "Câu này sai: “The boss is coming. They has better stop talking.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The boss is coming. They had better stop talking."
+      },
+      {
+       "id": "B",
+       "text": "The boss is coming. They had better to stop talking."
+      },
+      {
+       "id": "C",
+       "text": "The boss is coming. They has better stop talking."
+      },
+      {
+       "id": "D",
+       "text": "The boss is coming. They have better stop talking."
+      }
+     ],
+     "answer": "A",
+     "explain": "Had better + động từ nguyên thể không to. Phủ định: had better not. Luôn dùng had, không dùng have, has.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-30-m11",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Có lẽ chúng ta phải đợi.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "We might has to wait."
+      },
+      {
+       "id": "B",
+       "text": "We might must wait."
+      },
+      {
+       "id": "C",
+       "text": "We might have wait."
+      },
+      {
+       "id": "D",
+       "text": "We might have to wait."
+      }
+     ],
+     "answer": "D",
+     "explain": "Không đặt hai động từ khuyết thiếu cạnh nhau. Sau will, might, may, should: can đổi thành be able to, must đổi thành have to.",
+     "of": "application"
+    },
+    {
+     "id": "g8-grammar-30-m12",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Hôm qua bố tôi phải làm việc muộn.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My father had to work late yesterday."
+      },
+      {
+       "id": "B",
+       "text": "My father must work late yesterday."
+      },
+      {
+       "id": "C",
+       "text": "My father has to work late yesterday."
+      },
+      {
+       "id": "D",
+       "text": "My father had work late yesterday."
+      }
+     ],
+     "answer": "A",
+     "explain": "Nói “phải” trong quá khứ dùng had to + động từ nguyên thể. Câu hỏi: Did ... have to? Phủ định: didn't have to.",
+     "of": "application"
+    },
+    {
+     "id": "g8-grammar-30-m13",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Hôm qua tôi không mở được cái hộp.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I couldn't opened the box yesterday."
+      },
+      {
+       "id": "B",
+       "text": "I didn't can open the box yesterday."
+      },
+      {
+       "id": "C",
+       "text": "I can't open the box yesterday."
+      },
+      {
+       "id": "D",
+       "text": "I couldn't open the box yesterday."
+      }
+     ],
+     "answer": "D",
+     "explain": "Quá khứ của can là could + động từ nguyên thể, phủ định couldn't. Was, were able to + động từ nguyên thể: đã làm được việc gì.",
+     "of": "application"
+    },
+    {
+     "id": "g8-grammar-30-m14",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Các em không được nói chuyện trong giờ thi.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "You needn't talk during the exam."
+      },
+      {
+       "id": "B",
+       "text": "You mustn't talk during the exam."
+      },
+      {
+       "id": "C",
+       "text": "You don't have to talk during the exam."
+      },
+      {
+       "id": "D",
+       "text": "You must talk during the exam."
+      }
+     ],
+     "answer": "B",
+     "explain": "Mustn't là cấm. Don't have to, doesn't have to là không bắt buộc. Sau các cụm này là động từ nguyên thể.",
+     "of": "application"
+    },
+    {
+     "id": "g8-grammar-30-m15",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Bạn nên xin lỗi cô giáo đi.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "You had better say sorry to your teacher."
+      },
+      {
+       "id": "B",
+       "text": "You have better say sorry to your teacher."
+      },
+      {
+       "id": "C",
+       "text": "You had better to say sorry to your teacher."
+      },
+      {
+       "id": "D",
+       "text": "You had better saying sorry to your teacher."
+      }
+     ],
+     "answer": "A",
+     "explain": "Had better + động từ nguyên thể không to. Phủ định: had better not. Luôn dùng had, không dùng have, has.",
+     "of": "application"
+    }
+   ],
+   "map": {
+    "title": "Can, must không dùng được thì thay bằng gì?",
+    "branches": [
+     {
+      "when": "Sau will, might, should cần nói “có thể”",
+      "use": "be able to + V",
+      "example": "You will be able to swim."
+     },
+     {
+      "when": "Sau will, might cần nói “phải”",
+      "use": "have to + V",
+      "example": "We will have to wait."
+     },
+     {
+      "when": "Phải làm gì trong quá khứ",
+      "use": "had to + V",
+      "example": "I had to go home."
+     },
+     {
+      "when": "Không bắt buộc",
+      "use": "don't / doesn't have to + V",
+      "example": "You don't have to pay."
+     },
+     {
+      "when": "Khuyên mạnh, không nghe thì có chuyện",
+      "use": "had better + V",
+      "example": "You had better hurry."
+     }
+    ]
    }
   },
   {
