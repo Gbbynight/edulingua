@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## [0.31.2] – 02/01/2027 – Bấm vào bài đang khóa thì quay lại bài thi dở
+- Khi học sinh đang thi dở một đề, các bài luyện của đề đó (Kĩ năng nghe, Luyện nghe 6 bước và các kĩ năng khác, lớp 6 đến 9) vẫn khóa để không lộ đáp án, nhưng giờ ghi rõ **"Nộp bài xong sẽ luyện được"** và có dòng **Làm tiếp bài thi**: bấm vào là về đúng bài đang dở. Trước đây bấm vào không có gì xảy ra.
+- Không đổi cách chấm, cách khóa hay kết quả. Không có migration, không cần `db:update-content`.
+
 ## [0.31.1] – 02/01/2027 – Nhập hàng loạt phần Nghe lớp 7
 - **100 file Bộ đề lớp 7** nhập được phần Nghe bằng cách chọn nhiều file một lượt, như lớp 6 và lớp 8. Trước đó trang bỏ qua vì ghi chú nguồn trong file khác với đề đang có.
 
