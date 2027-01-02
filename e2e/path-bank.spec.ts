@@ -13,7 +13,7 @@ test("giáo viên duyệt câu AI soạn nháp → bảng phủ kỹ năng cập
   const cov = page.getByTestId("bank-coverage");
   await expect(cov).toBeVisible();
   const row7 = cov.getByRole("row", { name: /Lớp 7/ });
-  await expect(row7.getByRole("cell").nth(1)).toHaveText("HSG"); // chưa duyệt câu Ngữ pháp nào
+  await expect(row7.getByRole("cell").nth(1)).toHaveText("Có sẵn"); // chưa duyệt câu Ngữ pháp nào
   await page.getByRole("link", { name: /^Lớp 7/ }).click();
   const card = page.getByTestId(`bank-${code}`);
   await expect(card.getByTestId("bank-status")).toHaveText(/Chờ duyệt/);

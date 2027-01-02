@@ -25,7 +25,7 @@ afterAll(async () => {
   await closeDb();
 });
 
-type TestItem = { id: string; skill: string; kind: string; groupId?: string; entryId?: string; difficulty?: number; answer: { correctIndex?: number; accepted?: string[] } };
+type TestItem = { id: string; skill: string; kind: string; groupId?: string; prompt: string; grade: number; entryId?: string; answer: { correctIndex?: number; accepted?: string[] } };
 async function testOf(id: string) {
   const r = await db.execute(sql`select test from placement_attempts where id = ${id}`);
   return (r.rows[0] as { test: { items: TestItem[] } }).test;
@@ -39,25 +39,35 @@ describe("Ngân hàng câu đầu vào theo khối & độ khó", () => {
 
   it("câu chưa duyệt KHÔNG dùng trong bài kiểm tra; duyệt xong mới dùng (đúng khối)", async () => {
     const grade = (await db.execute(sql`select grade from users where id = ${S()}`)).rows[0] as { grade: number };
+    const UUID = /^[0-9a-f-]{36}$/; // mã câu của ngân hàng; câu có sẵn có mã dạng p7A-gra1
     const before = await placement.startPlacement(db, S());
-    expect((await testOf(before.id)).items.some((i) => i.difficulty)).toBe(false);
+    expect((await testOf(before.id)).items.some((i) => UUID.test(i.id))).toBe(false);
     await db.execute(sql`delete from placement_attempts where id = ${before.id}`);
 
-    // Giáo viên duyệt toàn bộ câu Ngữ pháp của khối học sinh
+    // Giáo viên duyệt toàn bộ câu Ngữ pháp và một câu Viết của khối học sinh
     const list = await bank.listBank(db, { grade: grade.grade, status: "IN_REVIEW" });
     const gram = list.items.filter((i) => i.skill === "GRAMMAR");
     expect(gram).toHaveLength(6);
-    for (const i of gram) await bank.updateBankItem(db, ids["gv.lananh"], i.id, { status: "PUBLISHED" });
+    const writing = list.items.find((i) => i.skill === "WRITING")!;
+    const reading = list.items.find((i) => i.skill === "READING")!;
+    for (const i of [...gram, writing, reading]) await bank.updateBankItem(db, ids["gv.lananh"], i.id, { status: "PUBLISHED" });
 
-    const after = await placement.startPlacement(db, S());
-    const t = await testOf(after.id);
-    const g = t.items.filter((i) => i.skill === "GRAMMAR");
-    expect(g).toHaveLength(6);
-    expect(g.every((i) => i.difficulty)).toBe(true); // toàn bộ phần ngữ pháp lấy từ ngân hàng
-    expect(new Set(g.map((i) => i.difficulty))).toEqual(new Set([1, 2, 3]));
-    expect(t.items.some((i) => i.skill === "READING" && !i.difficulty)).toBe(true); // kỹ năng chưa duyệt vẫn dùng đề HSG
+    const t = await testOf((await placement.startPlacement(db, S())).id);
+    const from = (skill: string) => t.items.filter((i) => i.skill === skill).map((i) => UUID.test(i.id));
+    expect(from("GRAMMAR")).toEqual([true, true, true, false]); // 6 câu đã duyệt chia đều cho hai đề
+    const other = await placement.buildStage(db, grade.grade, "B");
+    const ids2 = other.items.filter((i) => i.skill === "GRAMMAR" && UUID.test(i.id)).map((i) => i.id);
+    expect(ids2).toHaveLength(3);
+    expect(t.items.some((i) => ids2.includes(i.id))).toBe(false); // lần làm lại không gặp câu cũ
+    const level = (list: string[]) => new Set(gram.filter((x) => list.includes(x.id)).map((x) => x.difficulty));
+    expect(level(ids2)).toEqual(new Set([1, 2, 3]));
+    expect(level(t.items.map((i) => i.id))).toEqual(new Set([1, 2, 3]));
+    expect(from("WRITING")).toEqual([true, false, false]); // một câu đã duyệt, còn lại bù bằng câu có sẵn
+    expect(from("READING")).toEqual([false, false, false]); // bài đọc chưa duyệt đủ câu thì giữ nguyên bài có sẵn
+    expect(t.items).toHaveLength(18);
+    expect(t.items.every((i) => i.grade === grade.grade)).toBe(true);
     const audit = await db.execute(sql`select count(*)::int n from audit_logs where action = 'placement_bank.published'`);
-    expect((audit.rows[0] as { n: number }).n).toBe(6);
+    expect((audit.rows[0] as { n: number }).n).toBe(8);
   });
 
   it("sửa câu: kiểm tra đáp án hợp lệ, ghi nguồn 'AI soạn, giáo viên đã sửa'", async () => {
@@ -70,24 +80,22 @@ describe("Ngân hàng câu đầu vào theo khối & độ khó", () => {
 });
 
 describe("Kết quả đầu vào nối vào ôn tập và lộ trình", () => {
-  it("nộp bài: từ vựng làm sai vào sổ từ (đến hạn ngay), câu HSG làm sai vào kho câu sai", async () => {
+  it("nộp bài: từ vựng làm sai của các chặng đã làm vào sổ từ, đến hạn ôn ngay", async () => {
     const open = await placement.startPlacement(db, S()); // bài đang dở từ ca trước
-    const r = await placement.submitPlacement(db, S(), open.id, { answers: {}, skipped: ["LISTENING"] });
-    const t = await testOf(open.id);
-    const vocabWords = new Set(t.items.filter((i) => i.entryId).map((i) => i.entryId));
-    expect(r.wordsAdded).toBe(vocabWords.size);
+    let r = await placement.submitPlacement(db, S(), open.id, { stage: 1, answers: {}, skipped: ["LISTENING"] });
+    for (let n = 2; !r.done; n++) r = await placement.submitPlacement(db, S(), open.id, { stage: n, answers: {} });
+    expect(r.profile.gradeLevel).toBe(5);
+    const words = new Set((await testOf(open.id)).items.filter((i) => i.entryId).map((i) => i.entryId));
+    expect(words.size).toBeGreaterThan(0);
+    expect(r.wordsAdded).toBe(words.size);
     const nb = await db.execute(sql`select count(*)::int n from notebook_entries where user_id = ${S()} and source = 'PLACEMENT' and next_review_at <= now()`);
-    expect((nb.rows[0] as { n: number }).n).toBe(vocabWords.size);
-    expect(r.mistakesAdded).toBeGreaterThan(0);
-    // Câu từ ngân hàng không có trong kho câu sai HSG
-    const bankIds = t.items.filter((i) => i.difficulty).map((i) => i.id);
-    const m = await db.execute(sql`select question_id from mistake_entries where user_id = ${S()}`);
-    expect((m.rows as { question_id: string }[]).some((x) => bankIds.includes(x.question_id))).toBe(false);
+    expect((nb.rows[0] as { n: number }).n).toBe(words.size);
   });
 
   it("lộ trình dùng số liệu thật: nhiệm vụ, lý do có %, ôn từ nhắc từ chưa biết ở đầu vào", async () => {
     const p = await path.getStudentPath(db, S());
     expect(p.hasProfile).toBe(true);
+    expect(p.gradeLevel).toBe(5);
     expect(p.missions.length).toBe(3);
     expect(p.skills.every((s) => s.current === 0)).toBe(true); // bỏ trống toàn bộ → 0%, không có điểm dựng sẵn
     const rv = p.recommendations.find((r) => r.kind === "REVIEW_WORDS")!;

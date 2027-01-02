@@ -26,10 +26,10 @@ export function SkillProfile({ profile, compact = false }: { profile: PlacementP
       </ul>
       {!compact && (
         <div className="flex flex-col gap-1.5 text-sm">
-          <p>
+          {profile.gradeLevel === undefined && <p>
             <b>Vốn từ ước lượng:</b>{" "}
             {profile.vocabLevel ? <>trình độ <b>{profile.vocabLevel}</b> (đúng ít nhất 2/3 câu ở mỗi bậc từ A1 tới {profile.vocabLevel})</> : "chưa đạt bậc A1 trong bài này"}
-          </p>
+          </p>}
           {profile.focus.length > 0 ? (
             <p><b>Nên ưu tiên củng cố:</b> {profile.focus.map((s) => PLACEMENT_SKILL_VI[s]).join(", ")}.</p>
           ) : (
