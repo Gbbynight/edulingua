@@ -10,5 +10,5 @@ title: AI hỗ trợ giáo viên soạn đề
 
 ## PROGRESS
 - **Đã làm:** Giai đoạn 4 của chức năng Đăng đề: gọi AI của Anthropic từ máy chủ, sổ chi phí và trần tháng, gợi ý chờ duyệt, đề tương tự, trạng thái AI ở trang Kiểm tra cấu hình.
-- **Đã kiểm tra:** kiểm thử đơn vị, tích hợp và trình duyệt với máy chủ AI giả lập (đáp án khác nhau, AI hỏng, hết ngân sách, bấm trùng, quyền truy cập).
+- **Đã kiểm tra:** kiểm thử đơn vị, tích hợp và trình duyệt với máy chủ AI giả lập (đáp án khác nhau, AI hỏng, hết ngân sách, bấm trùng, quyền truy cập, che thông tin cá nhân). Đã rà soát độc lập và sửa các lỗi tìm được.
 - **Còn thiếu:** chưa gọi AI thật vì chưa có khóa, nên chưa đánh giá chất lượng câu trả lời và chi phí thực tế; AI chưa đọc hình, chưa nghe file tiếng, chưa chấm bài của học sinh.
