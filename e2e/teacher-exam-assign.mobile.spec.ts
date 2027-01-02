@@ -37,7 +37,12 @@ test("điện thoại 390px: giao đề, làm bài, kết quả, chấm bài, tr
   await check(hs, "hs-doc");
   await hs.getByTestId("next-group").click();
   await hs.getByLabel("Bài làm câu 8").fill("My school is small but very nice and quiet");
+  // Em đang ở cuối trang: hộp hỏi nộp bài phải hiện ngay trước mắt, không nằm khuất trên đầu trang
+  await hs.evaluate(() => scrollTo(0, document.body.scrollHeight));
+  await expect.poll(() => hs.evaluate(() => scrollY)).toBeGreaterThan(200);
   await hs.getByTestId("submit").click();
+  await expect(hs.getByTestId("submit-yes")).toBeInViewport({ ratio: 1 });
+  await expect(hs.getByTestId("submit-box").getByRole("heading")).toBeFocused();
   await check(hs, "hs-nop");
   await hs.getByTestId("submit-yes").click();
   await expect(hs.getByTestId("score")).toBeVisible();
