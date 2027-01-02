@@ -4,9 +4,11 @@ import { cookies } from "next/headers";
 import { RotateCcw } from "lucide-react";
 import { requireRole } from "@/server/auth/current";
 import { getDb } from "@/server/db/client";
+import { getBadges } from "@/server/services/badge.service";
 import { getJourneyData } from "@/server/services/journey.service";
 import { buildJourney, GRADE_COOKIE, initialGrade, REVIEW_BATCH } from "@/lib/journey";
 import { JourneyMap, StageList } from "@/components/student/JourneyMap";
+import { BadgeShelf } from "@/components/student/BadgeShelf";
 import { SkillPicker } from "@/components/student/SkillPicker";
 
 export const metadata: Metadata = { title: "Hành trình" };
@@ -16,6 +18,7 @@ export default async function JourneyPage() {
   const user = await requireRole(["STUDENT"], "/student/journey");
   const [d, jar] = await Promise.all([getJourneyData(getDb(), user.id), cookies()]);
   const journey = buildJourney({ ...d, grade: initialGrade(undefined, user.id, user.grade) });
+  const badges = await getBadges(getDb(), user.id, d, journey);
   const percent = Object.fromEntries(d.skills.map((s) => [s.skill, s.current]));
   const batch = Math.min(REVIEW_BATCH, d.dueToday);
   return (
@@ -49,6 +52,7 @@ export default async function JourneyPage() {
           <SkillPicker userId={user.id} grade={initialGrade(jar.get(GRADE_COOKIE)?.value, user.id, user.grade)} percent={percent} />
           {d.skills.length > 0 && <p className="text-sm text-ink-muted">Phần trăm là tỉ lệ câu đúng ở bài đầu vào, bài học và bài tập truyện 30 ngày gần đây, tính chung cho mọi lớp.</p>}
         </section>
+        <BadgeShelf badges={badges} />
       </div>
     </>
   );

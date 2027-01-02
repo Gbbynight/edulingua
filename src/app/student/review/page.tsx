@@ -63,7 +63,7 @@ export default async function ReviewHub({ searchParams }: { searchParams: Promis
         Icon={Brain}
         title="Ôn tập thông minh"
         subtitle="Câu em làm sai được ôn lại đúng lúc: đúng thì giãn dần 1 – 3 – 7 – 14 – 30 ngày, sai thì ôn lại ngay. Đúng 6 lần đúng hạn là đã ghi nhớ."
-        mascot="thinking"
+        mascot
         back={{ href: "/student/hsg", label: "Ôn luyện HSG" }}
         overlap
         stats={[

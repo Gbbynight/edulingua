@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { ArrowRight, BookOpen, Check, ClipboardCheck, Flame, Map as MapIcon, RotateCcw, Trophy, type LucideIcon } from "lucide-react";
-import { starPath } from "@/lib/mascot";
+import { ArrowRight, BookOpen, Check, ClipboardCheck, Flame, Map as MapIcon, Medal, RotateCcw, Trophy, type LucideIcon } from "lucide-react";
+import { starPath } from "@/lib/star-anise";
+import { Fox } from "@/components/brand/Fox";
 import type { weekDays } from "@/lib/learning";
 import type { Journey } from "@/lib/journey";
 
@@ -9,7 +10,7 @@ const ICONS: LucideIcon[] = [ClipboardCheck, RotateCcw, BookOpen, Trophy];
 const SHORT = ["Đầu vào", "Ôn câu sai", "Kĩ năng", "Thi thử"];
 
 /** Tuần này của em: mỗi ngày có học là một bông hoa hồi vàng (ngày có hoạt động học thật). */
-export function WeekCard({ streak, week }: { streak: number; week: ReturnType<typeof weekDays> }) {
+export function WeekCard({ streak, toSteady, week }: { streak: number; /** Còn mấy ngày liền nữa thì nhận huy hiệu Đều đặn; null: đã nhận hoặc hôm nay chưa làm bài. */ toSteady: number | null; week: ReturnType<typeof weekDays> }) {
   const studiedToday = week.some((d) => d.today && d.studied);
   return (
     <section className="flex flex-col gap-3 rounded-3xl bg-[#fff0c9] p-5" aria-labelledby="week-h" data-testid="week-card">
@@ -29,13 +30,13 @@ export function WeekCard({ streak, week }: { streak: number; week: ReturnType<ty
           </li>
         ))}
       </ol>
-      <p className="mt-auto text-base">{studiedToday ? "Hôm nay em đã học rồi. Giữ nhịp nhé!" : streak > 0 ? "Học một bài hôm nay để giữ chuỗi ngày." : week.some((d) => d.studied) ? "Học một bài hôm nay để bắt đầu lại chuỗi ngày." : "Học một bài để bông hoa đầu tiên sáng lên."}</p>
+      <p className="mt-auto text-base">{studiedToday ? toSteady ? `Học thêm ${toSteady} ngày liền nữa để nhận huy hiệu Đều đặn.` : "Hôm nay em đã học rồi. Giữ nhịp nhé!" : streak > 0 ? "Học một bài hôm nay để giữ chuỗi ngày." : week.some((d) => d.studied) ? "Học một bài hôm nay để bắt đầu lại chuỗi ngày." : "Học một bài để bông hoa đầu tiên sáng lên."}</p>
     </section>
   );
 }
 
 /** Bốn chặng thu nhỏ trên nền tranh Mẫu Sơn; bấm vào để mở trang Hành trình. */
-export function JourneyStrip({ journey }: { journey: Journey }) {
+export function JourneyStrip({ journey, badges }: { journey: Journey; badges: number }) {
   return (
     <section className="relative overflow-hidden rounded-3xl bg-[#a9d9ea]" aria-labelledby="strip-h" data-testid="journey-strip">
       {/* eslint-disable-next-line @next/next/no-img-element -- ảnh tĩnh đã nén, dùng chung với trang Hành trình */}
@@ -60,8 +61,12 @@ export function JourneyStrip({ journey }: { journey: Journey }) {
           })}
         </ol>
         </div>
-        <Link href="/student/journey" className="inline-flex min-h-11 items-center gap-1 self-start text-base font-bold text-ngoc-dam underline underline-offset-4">Mở bản đồ <ArrowRight className="h-4 w-4" aria-hidden /></Link>
+        <div className="flex flex-wrap items-center justify-between gap-x-4">
+          <Link href="/student/journey" className="inline-flex min-h-11 items-center gap-1 text-base font-bold text-ngoc-dam underline underline-offset-4">Mở bản đồ <ArrowRight className="h-4 w-4" aria-hidden /></Link>
+          <span className="inline-flex items-center gap-1.5 text-[15px] font-bold" data-testid="strip-badges"><Medal className="h-5 w-5 text-[#b4500f]" aria-hidden /> {badges}/6 huy hiệu</span>
+        </div>
       </div>
+      <Fox lazy sizes="170px" className="absolute bottom-3 right-[2.5%] hidden h-40 lg:block" />
     </section>
   );
 }
