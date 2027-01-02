@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## [0.34.1] – 02/01/2027 – Chỉ đăng bản chính thức lên Vercel
+- Vercel chỉ đăng khi mã vào `main`, bỏ qua các nhánh nháp, để không hết 100 lần đăng mỗi ngày của gói miễn phí. PR không còn đường link xem thử.
+- Giao diện, đề thi và kết quả học không đổi. Không có migration, không cần `db:update-content`.
+
 ## [0.34.0] – 02/01/2027 – Kiểm tra đầu vào mới – biết em đang ở mức lớp 6, 7, 8 hay 9
 - Bài làm theo chặng, mỗi chặng là một lớp với 18 câu: từ vựng, ngữ pháp, phát âm – trọng âm, đọc, nghe, viết. Bắt đầu ở lớp em đang học; đúng từ 60% thì sang lớp trên, chưa đủ thì về lớp dưới. Thường 2 chặng, nhiều nhất 4.
 - Kết quả nói rõ mức lớp của em, căn cứ từng chặng, bảng kỹ năng theo lớp và nên học tiếp lớp nào. Mức lớp hiện ở trang chủ của học sinh và bảng năng lực lớp của thầy cô.
