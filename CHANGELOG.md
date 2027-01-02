@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## [0.33.0] – 02/01/2027 – Kiểm tra đầu vào mới – biết em đang ở mức lớp 6, 7, 8 hay 9
+- Bài làm theo chặng, mỗi chặng là một lớp với 18 câu: từ vựng, ngữ pháp, phát âm – trọng âm, đọc, nghe, viết. Bắt đầu ở lớp em đang học; đúng từ 60% thì sang lớp trên, chưa đủ thì về lớp dưới. Thường 2 chặng, nhiều nhất 4.
+- Kết quả nói rõ mức lớp của em, căn cứ từng chặng, bảng kỹ năng theo lớp và nên học tiếp lớp nào. Mức lớp hiện ở trang chủ của học sinh và bảng năng lực lớp của thầy cô.
+- 144 câu hỏi mới, 8 bài đọc, 8 bài nghe có file tiếng, chia thành 2 đề để lần làm lại không gặp ngay câu cũ.
+- Câu thầy cô duyệt ở mục Đề đầu vào được dùng trước, còn thiếu thì lấy từ bộ câu có sẵn.
+- Bài đang làm dở của bản trước được thay bằng bài mới; kết quả cũ vẫn xem được.
+- Câu làm sai ở bài đầu vào không còn tự vào mục Ôn câu sai (Smart Review), vì câu hỏi mới không thuộc ngân hàng đề. Từ vựng làm sai vẫn vào sổ từ; mọi câu xem lại được kèm lời giải ở trang kết quả.
+
 ## [0.32.0] – 02/01/2027 – Mind map từ vựng thêm 88 chủ đề, lọc mức dễ, vừa, khó
 - Mind map từ vựng thêm 88 sơ đồ chủ đề hay gặp trong đề thi: môi trường, sức khỏe, công nghệ, giáo dục, cảm xúc và đời sống. Cả ba kiểu hiện có 325 sơ đồ, khoảng 2.100 từ.
 - Danh sách sơ đồ có nút lọc **Dễ, Vừa, Khó**. Kết quả học và lịch ôn cũ giữ nguyên.
