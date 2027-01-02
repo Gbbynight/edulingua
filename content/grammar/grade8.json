@@ -9,6 +9,7 @@
     "noun-modifiers",
     "articles-a-an-the",
     "zero-article",
+    "the-places-people",
     "possessive-pronouns",
     "prepositions-place",
     "prepositions-time"
@@ -112,12 +113,33 @@
      {
       "id": "g8-on-tap-1-4",
       "level": "review",
-      "prompt": "Điền a, an hoặc the: Mount Fansipan is _____ highest mountain in Vietnam.",
-      "accept": [
-       "the"
+      "prompt": "A plumber went to _____ to mend a pipe while the nurses were looking after _____.",
+      "options": [
+       {
+        "id": "A",
+        "text": "hospital / the sick"
+       },
+       {
+        "id": "B",
+        "text": "the hospital / the sicks"
+       },
+       {
+        "id": "C",
+        "text": "hospital / the sicks"
+       },
+       {
+        "id": "D",
+        "text": "the hospital / the sick"
+       }
       ],
-      "explain": "So sánh nhất đi với the.",
-      "topic": "articles-a-an-the"
+      "answer": "D",
+      "explain": "Đến vì việc khác thì dùng the hospital; the sick là người ốm.",
+      "why": {
+       "A": "Thợ đến để sửa ống nước, không phải để chữa bệnh, nên cần the hospital.",
+       "B": "Tính từ trong the sick không thêm -s.",
+       "C": "Cần the hospital; the sick không thêm -s."
+      },
+      "topic": "the-places-people"
      },
      {
       "id": "g8-on-tap-1-5",
@@ -6626,6 +6648,1363 @@
       "when": "Vài tên nước; sông, biển, đại dương",
       "use": "the",
       "example": "the United Kingdom, the Red River"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g8-grammar-27",
+   "slug": "the-places-people",
+   "titleVi": "The với nơi chốn và nhóm người",
+   "titleEn": "The with Places and Groups of People",
+   "core": false,
+   "units": [],
+   "goal": "Phân biệt go to school và go to the school. Dùng the rich, the poor để nói về cả một nhóm người.",
+   "theory": [
+    {
+     "title": "Đến để làm gì?",
+     "items": [
+      "Không có the khi đến để làm việc chính ở nơi đó: go to school (đi học), go to bed (đi ngủ), go to hospital (nhập viện), go to church (đi lễ).",
+      "Có the khi chỉ nói đến toà nhà, đồ vật, hoặc đến vì việc khác: go to the school to fix the roof, sit on the bed.",
+      "Người Mỹ thường nói in the hospital cả khi nằm viện. Trong bài này, em theo cách nói của người Anh."
+     ]
+    },
+    {
+     "title": "Nói rõ là trường nào thì dùng the",
+     "items": [
+      "The không phải lúc nào cũng nghĩa là “không đi học”. Khi nói rõ trường nào, đi học vẫn dùng the: She goes to the school near the market.",
+      "Dấu hiệu thường gặp: sau danh từ có cụm near ..., next to ..., in our town, hoặc mệnh đề that, where.",
+      "Nếu chỉ nói một trường nào đó, người nghe chưa biết là trường nào, thì dùng a: She goes to a school near the market."
+     ]
+    },
+    {
+     "title": "Những cụm nên học thuộc",
+     "items": [
+      "Không có the: at home, go home, at work, go to work, by bus, on foot, have lunch.",
+      "Có the: go to the cinema, go to the market, go to the dentist, in the morning."
+     ]
+    },
+    {
+     "title": "The + tính từ: cả một nhóm người",
+     "items": [
+      "the rich (người giàu), the poor (người nghèo), the old, the elderly (người già), the young (người trẻ), the sick (người ốm), the blind (người mù), the unemployed (người thất nghiệp).",
+      "Là số nhiều nên động từ không thêm -s: The rich have big houses.",
+      "Tính từ không thêm -s: không nói the poors."
+     ]
+    },
+    {
+     "title": "Chỉ dùng với một số tính từ",
+     "items": [
+      "Mẫu này dùng cho những nhóm quen thuộc trong xã hội. Không phải tính từ nào cũng ghép được: nói happy people, không nói the happy khi chỉ những người vui vẻ.",
+      "Chỉ một người thì phải có danh từ: a rich man, a blind girl, không nói a rich, a blind."
+     ]
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "go to / be in + school, bed, hospital",
+     "use": "Đến để học, ngủ, chữa bệnh.",
+     "example": "The baby is in bed."
+    },
+    {
+     "pattern": "the + nơi chốn + cụm nói rõ",
+     "use": "Nói rõ nơi nào hoặc đến vì việc khác.",
+     "example": "The hospital in Hue is big."
+    },
+    {
+     "pattern": "the + tính từ + V số nhiều",
+     "use": "Nói về cả một nhóm người.",
+     "example": "The young like new things."
+    }
+   ],
+   "examples": [
+    {
+     "en": "My cousins *go to school* in Hanoi.",
+     "vi": "Các em họ tôi đi học ở Hà Nội."
+    },
+    {
+     "en": "The postman *went to the school* with a parcel.",
+     "vi": "Người đưa thư đến trường để giao một bưu kiện."
+    },
+    {
+     "en": "He *stayed in bed* until noon.",
+     "vi": "Anh ấy nằm trên giường đến trưa."
+    },
+    {
+     "en": "Your phone is under *the bed*.",
+     "vi": "Điện thoại của bạn ở dưới gầm giường."
+    },
+    {
+     "en": "*The school on our street* has a big library.",
+     "vi": "Ngôi trường trên phố chúng tôi có một thư viện lớn."
+    },
+    {
+     "en": "We travelled to Hue *by train*.",
+     "vi": "Chúng tôi đi Huế bằng tàu hoả."
+    },
+    {
+     "en": "*The sick* need rest.",
+     "vi": "Người ốm cần nghỉ ngơi."
+    },
+    {
+     "en": "They collect warm clothes for *the homeless*.",
+     "vi": "Họ quyên góp quần áo ấm cho người vô gia cư."
+    }
+   ],
+   "words": [
+    {
+     "word": "hospital",
+     "ipa": "/ˈhɒspɪtl/"
+    },
+    {
+     "word": "church",
+     "ipa": "/tʃɜːtʃ/"
+    },
+    {
+     "word": "elderly",
+     "ipa": "/ˈeldəli/"
+    },
+    {
+     "word": "blind",
+     "ipa": "/blaɪnd/"
+    },
+    {
+     "word": "unemployed",
+     "ipa": "/ˌʌnɪmˈplɔɪd/"
+    },
+    {
+     "word": "dentist",
+     "ipa": "/ˈdentɪst/"
+    }
+   ],
+   "errors": [
+    {
+     "wrong": "I go to the bed at ten every night.",
+     "right": "I go to bed at ten every night.",
+     "why": "Lên giường để ngủ thì không dùng the."
+    },
+    {
+     "wrong": "She studies at school near the lake.",
+     "right": "She studies at the school near the lake.",
+     "why": "Near the lake nói rõ trường nào nên không để school đứng một mình; ở đây dùng the."
+    },
+    {
+     "wrong": "The poor needs our help.",
+     "right": "The poor need our help.",
+     "why": "The poor là cả nhóm người, số nhiều."
+    },
+    {
+     "wrong": "We help the olds.",
+     "right": "We help the old.",
+     "why": "Tính từ không thêm -s."
+    },
+    {
+     "wrong": "I saw a blind at the bus stop.",
+     "right": "I saw a blind man at the bus stop.",
+     "why": "Nói về một người thì cần có danh từ man."
+    },
+    {
+     "wrong": "Dad goes to the work by car.",
+     "right": "Dad goes to work by car.",
+     "why": "Go to work là cụm không có the."
+    }
+   ],
+   "questions": [
+    {
+     "id": "g8-grammar-27-q01",
+     "level": "recognition",
+     "prompt": "My little sister is tired. She wants to go to _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "a bed"
+      },
+      {
+       "id": "B",
+       "text": "bed"
+      },
+      {
+       "id": "C",
+       "text": "beds"
+      },
+      {
+       "id": "D",
+       "text": "the bed"
+      }
+     ],
+     "answer": "B",
+     "explain": "Đến để học, ngủ, chữa bệnh thì không dùng mạo từ: go to school, go to bed, be in hospital."
+    },
+    {
+     "id": "g8-grammar-27-q02",
+     "level": "recognition",
+     "prompt": "The police drove to _____ to look for a thief.",
+     "options": [
+      {
+       "id": "A",
+       "text": "an school"
+      },
+      {
+       "id": "B",
+       "text": "school"
+      },
+      {
+       "id": "C",
+       "text": "a schools"
+      },
+      {
+       "id": "D",
+       "text": "the school"
+      }
+     ],
+     "answer": "D",
+     "explain": "Đến vì việc khác, hoặc nói về chính toà nhà, cái giường, thì dùng the."
+    },
+    {
+     "id": "g8-grammar-27-q03",
+     "level": "recognition",
+     "prompt": "She studies at _____ next to the post office.",
+     "options": [
+      {
+       "id": "A",
+       "text": "the school"
+      },
+      {
+       "id": "B",
+       "text": "school"
+      },
+      {
+       "id": "C",
+       "text": "a schools"
+      },
+      {
+       "id": "D",
+       "text": "an school"
+      }
+     ],
+     "answer": "A",
+     "explain": "Sau danh từ có phần nói rõ nơi nào (next to ..., in our town, that ...) thì dùng the, dù đến để học hay chữa bệnh."
+    },
+    {
+     "id": "g8-grammar-27-q04",
+     "level": "recognition",
+     "prompt": "My parents go to _____ at seven.",
+     "options": [
+      {
+       "id": "A",
+       "text": "a work"
+      },
+      {
+       "id": "B",
+       "text": "works"
+      },
+      {
+       "id": "C",
+       "text": "the work"
+      },
+      {
+       "id": "D",
+       "text": "work"
+      }
+     ],
+     "answer": "D",
+     "explain": "Học cả cụm. Không có the: go to work, by bus, have lunch, at home, go home, on foot. Có the: the cinema, the dentist, in the morning."
+    },
+    {
+     "id": "g8-grammar-27-q05",
+     "level": "recognition",
+     "prompt": "The old _____ our care.",
+     "options": [
+      {
+       "id": "A",
+       "text": "has needed"
+      },
+      {
+       "id": "B",
+       "text": "needs"
+      },
+      {
+       "id": "C",
+       "text": "need"
+      },
+      {
+       "id": "D",
+       "text": "is needing"
+      }
+     ],
+     "answer": "C",
+     "explain": "The + tính từ chỉ cả nhóm người: the old, the poor, the rich, the sick. Tính từ không thêm -s, động từ ở số nhiều."
+    },
+    {
+     "id": "g8-grammar-27-q06",
+     "level": "recognition",
+     "prompt": "Children in Vietnam start _____ at the age of six.",
+     "options": [
+      {
+       "id": "A",
+       "text": "school"
+      },
+      {
+       "id": "B",
+       "text": "the school"
+      },
+      {
+       "id": "C",
+       "text": "an school"
+      },
+      {
+       "id": "D",
+       "text": "a schools"
+      }
+     ],
+     "answer": "A",
+     "explain": "Đến để học, ngủ, chữa bệnh thì không dùng mạo từ: go to school, go to bed, be in hospital."
+    },
+    {
+     "id": "g8-grammar-27-q07",
+     "level": "recognition",
+     "prompt": "An engineer went to _____ to repair a machine.",
+     "options": [
+      {
+       "id": "A",
+       "text": "an hospital"
+      },
+      {
+       "id": "B",
+       "text": "a hospitals"
+      },
+      {
+       "id": "C",
+       "text": "the hospital"
+      },
+      {
+       "id": "D",
+       "text": "hospital"
+      }
+     ],
+     "answer": "C",
+     "explain": "Đến vì việc khác, hoặc nói về chính toà nhà, cái giường, thì dùng the."
+    },
+    {
+     "id": "g8-grammar-27-q08",
+     "level": "recognition",
+     "prompt": "_____ in our town is very modern.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Hospitals"
+      },
+      {
+       "id": "B",
+       "text": "The hospital"
+      },
+      {
+       "id": "C",
+       "text": "Hospital"
+      },
+      {
+       "id": "D",
+       "text": "An hospital"
+      }
+     ],
+     "answer": "B",
+     "explain": "Sau danh từ có phần nói rõ nơi nào (next to ..., in our town, that ...) thì dùng the, dù đến để học hay chữa bệnh."
+    },
+    {
+     "id": "g8-grammar-27-q09",
+     "level": "recognition",
+     "prompt": "We went to _____ last night.",
+     "options": [
+      {
+       "id": "A",
+       "text": "the cinema"
+      },
+      {
+       "id": "B",
+       "text": "cinema"
+      },
+      {
+       "id": "C",
+       "text": "an cinema"
+      },
+      {
+       "id": "D",
+       "text": "a cinemas"
+      }
+     ],
+     "answer": "A",
+     "explain": "Học cả cụm. Không có the: go to work, by bus, have lunch, at home, go home, on foot. Có the: the cinema, the dentist, in the morning."
+    },
+    {
+     "id": "g8-grammar-27-q10",
+     "level": "recognition",
+     "prompt": "This organisation helps _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "the poors"
+      },
+      {
+       "id": "B",
+       "text": "a poor"
+      },
+      {
+       "id": "C",
+       "text": "the poor"
+      },
+      {
+       "id": "D",
+       "text": "poor"
+      }
+     ],
+     "answer": "C",
+     "explain": "The + tính từ chỉ cả nhóm người: the old, the poor, the rich, the sick. Tính từ không thêm -s, động từ ở số nhiều."
+    },
+    {
+     "id": "g8-grammar-27-t1",
+     "level": "recognition",
+     "prompt": "Điền the hoặc dấu x nếu không cần mạo từ: Lan is sleepy. She is going to _____ bed.",
+     "accept": [
+      "x"
+     ],
+     "explain": "Đi ngủ là go to bed, không có the."
+    },
+    {
+     "id": "g8-grammar-27-q11",
+     "level": "understanding",
+     "prompt": "Câu này sai: “My brother usually goes to a bed at ten o'clock.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "My brother usually goes to beds at ten o'clock."
+      },
+      {
+       "id": "B",
+       "text": "My brother usually goes to bed at ten o'clock."
+      },
+      {
+       "id": "C",
+       "text": "My brother usually goes to the bed at ten o'clock."
+      },
+      {
+       "id": "D",
+       "text": "My brother usually goes to a bed at ten o'clock."
+      }
+     ],
+     "answer": "B",
+     "explain": "Đến để học, ngủ, chữa bệnh thì không dùng mạo từ: go to school, go to bed, be in hospital."
+    },
+    {
+     "id": "g8-grammar-27-q12",
+     "level": "understanding",
+     "prompt": "Câu này sai: “My father is going to an school to fix the roof.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "My father is going to the school to fix the roof."
+      },
+      {
+       "id": "B",
+       "text": "My father is going to school to fix the roof."
+      },
+      {
+       "id": "C",
+       "text": "My father is going to a schools to fix the roof."
+      },
+      {
+       "id": "D",
+       "text": "My father is going to an school to fix the roof."
+      }
+     ],
+     "answer": "A",
+     "explain": "Đến vì việc khác, hoặc nói về chính toà nhà, cái giường, thì dùng the."
+    },
+    {
+     "id": "g8-grammar-27-q13",
+     "level": "understanding",
+     "prompt": "Câu này sai: “School that my mother went to is now a museum.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "An school that my mother went to is now a museum."
+      },
+      {
+       "id": "B",
+       "text": "Schools that my mother went to is now a museum."
+      },
+      {
+       "id": "C",
+       "text": "The school that my mother went to is now a museum."
+      },
+      {
+       "id": "D",
+       "text": "School that my mother went to is now a museum."
+      }
+     ],
+     "answer": "C",
+     "explain": "Sau danh từ có phần nói rõ nơi nào (next to ..., in our town, that ...) thì dùng the, dù đến để học hay chữa bệnh."
+    },
+    {
+     "id": "g8-grammar-27-q14",
+     "level": "understanding",
+     "prompt": "Câu này sai: “I usually go to school by a bus.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "I usually go to school by an bus."
+      },
+      {
+       "id": "B",
+       "text": "I usually go to school by bus."
+      },
+      {
+       "id": "C",
+       "text": "I usually go to school by the bus."
+      },
+      {
+       "id": "D",
+       "text": "I usually go to school by a bus."
+      }
+     ],
+     "answer": "B",
+     "explain": "Học cả cụm. Không có the: go to work, by bus, have lunch, at home, go home, on foot. Có the: the cinema, the dentist, in the morning."
+    },
+    {
+     "id": "g8-grammar-27-q15",
+     "level": "understanding",
+     "prompt": "Câu này sai: “The rich has not always happy.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The rich are not always happy."
+      },
+      {
+       "id": "B",
+       "text": "The rich is not always happy."
+      },
+      {
+       "id": "C",
+       "text": "The rich was not always happy."
+      },
+      {
+       "id": "D",
+       "text": "The rich has not always happy."
+      }
+     ],
+     "answer": "A",
+     "explain": "The + tính từ chỉ cả nhóm người: the old, the poor, the rich, the sick. Tính từ không thêm -s, động từ ở số nhiều."
+    },
+    {
+     "id": "g8-grammar-27-q16",
+     "level": "understanding",
+     "prompt": "Câu này sai: “After high school, Mai hopes to go to a universities.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "After high school, Mai hopes to go to a universities."
+      },
+      {
+       "id": "B",
+       "text": "After high school, Mai hopes to go to an universities."
+      },
+      {
+       "id": "C",
+       "text": "After high school, Mai hopes to go to an university."
+      },
+      {
+       "id": "D",
+       "text": "After high school, Mai hopes to go to university."
+      }
+     ],
+     "answer": "D",
+     "explain": "Đến để học, ngủ, chữa bệnh thì không dùng mạo từ: go to school, go to bed, be in hospital."
+    },
+    {
+     "id": "g8-grammar-27-q17",
+     "level": "understanding",
+     "prompt": "Câu này sai: “There is a bus stop outside a hospitals.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "There is a bus stop outside a hospitals."
+      },
+      {
+       "id": "B",
+       "text": "There is a bus stop outside hospital."
+      },
+      {
+       "id": "C",
+       "text": "There is a bus stop outside the hospital."
+      },
+      {
+       "id": "D",
+       "text": "There is a bus stop outside an hospital."
+      }
+     ],
+     "answer": "C",
+     "explain": "Đến vì việc khác, hoặc nói về chính toà nhà, cái giường, thì dùng the."
+    },
+    {
+     "id": "g8-grammar-27-q18",
+     "level": "understanding",
+     "prompt": "Câu này sai: “I like bed in my new room.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "I like bed in my new room."
+      },
+      {
+       "id": "B",
+       "text": "I like a beds in my new room."
+      },
+      {
+       "id": "C",
+       "text": "I like an bed in my new room."
+      },
+      {
+       "id": "D",
+       "text": "I like the bed in my new room."
+      }
+     ],
+     "answer": "D",
+     "explain": "Sau danh từ có phần nói rõ nơi nào (next to ..., in our town, that ...) thì dùng the, dù đến để học hay chữa bệnh."
+    },
+    {
+     "id": "g8-grammar-27-q19",
+     "level": "understanding",
+     "prompt": "Câu này sai: “What time do you usually have a lunches?” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "What time do you usually have a lunches?"
+      },
+      {
+       "id": "B",
+       "text": "What time do you usually have an lunch?"
+      },
+      {
+       "id": "C",
+       "text": "What time do you usually have lunch?"
+      },
+      {
+       "id": "D",
+       "text": "What time do you usually have the lunch?"
+      }
+     ],
+     "answer": "C",
+     "explain": "Học cả cụm. Không có the: go to work, by bus, have lunch, at home, go home, on foot. Có the: the cinema, the dentist, in the morning."
+    },
+    {
+     "id": "g8-grammar-27-q20",
+     "level": "understanding",
+     "prompt": "Câu này sai: “They opened a special library for a blind.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "They opened a special library for the blind."
+      },
+      {
+       "id": "B",
+       "text": "They opened a special library for a blind."
+      },
+      {
+       "id": "C",
+       "text": "They opened a special library for the blinds."
+      },
+      {
+       "id": "D",
+       "text": "They opened a special library for blind."
+      }
+     ],
+     "answer": "A",
+     "explain": "The + tính từ chỉ cả nhóm người: the old, the poor, the rich, the sick. Tính từ không thêm -s, động từ ở số nhiều."
+    },
+    {
+     "id": "g8-grammar-27-t2",
+     "level": "understanding",
+     "prompt": "Điền the hoặc dấu x nếu không cần mạo từ: The builders went to _____ school to mend the roof.",
+     "accept": [
+      "the"
+     ],
+     "explain": "Thợ xây đến để sửa mái nhà, không phải để học."
+    },
+    {
+     "id": "g8-grammar-27-q21",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Ông tôi bị ốm và phải nằm viện.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My grandfather is ill and he is in a hospitals."
+      },
+      {
+       "id": "B",
+       "text": "My grandfather is ill and he is in an hospital."
+      },
+      {
+       "id": "C",
+       "text": "My grandfather is ill and he is in hospitals."
+      },
+      {
+       "id": "D",
+       "text": "My grandfather is ill and he is in hospital."
+      }
+     ],
+     "answer": "D",
+     "explain": "Đến để học, ngủ, chữa bệnh thì không dùng mạo từ: go to school, go to bed, be in hospital."
+    },
+    {
+     "id": "g8-grammar-27-q22",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Con mèo nhảy lên giường.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The cat jumped onto the bed."
+      },
+      {
+       "id": "B",
+       "text": "The cat jumped onto a beds."
+      },
+      {
+       "id": "C",
+       "text": "The cat jumped onto an bed."
+      },
+      {
+       "id": "D",
+       "text": "The cat jumped onto bed."
+      }
+     ],
+     "answer": "A",
+     "explain": "Đến vì việc khác, hoặc nói về chính toà nhà, cái giường, thì dùng the."
+    },
+    {
+     "id": "g8-grammar-27-q23",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Ngôi trường trên đồi có hai trăm học sinh.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Schools on the hill has two hundred students."
+      },
+      {
+       "id": "B",
+       "text": "The school on the hill has two hundred students."
+      },
+      {
+       "id": "C",
+       "text": "School on the hill has two hundred students."
+      },
+      {
+       "id": "D",
+       "text": "An school on the hill has two hundred students."
+      }
+     ],
+     "answer": "B",
+     "explain": "Sau danh từ có phần nói rõ nơi nào (next to ..., in our town, that ...) thì dùng the, dù đến để học hay chữa bệnh."
+    },
+    {
+     "id": "g8-grammar-27-q24",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Tối qua tôi ở nhà.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I was at home last night."
+      },
+      {
+       "id": "B",
+       "text": "I was at the home last night."
+      },
+      {
+       "id": "C",
+       "text": "I was at a home last night."
+      },
+      {
+       "id": "D",
+       "text": "I was at homes last night."
+      }
+     ],
+     "answer": "A",
+     "explain": "Học cả cụm. Không có the: go to work, by bus, have lunch, at home, go home, on foot. Có the: the cinema, the dentist, in the morning."
+    },
+    {
+     "id": "g8-grammar-27-q25",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Người trẻ học nhanh.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The youngs learn quickly."
+      },
+      {
+       "id": "B",
+       "text": "The young learn quickly."
+      },
+      {
+       "id": "C",
+       "text": "Young learns quickly."
+      },
+      {
+       "id": "D",
+       "text": "The young learns quickly."
+      }
+     ],
+     "answer": "B",
+     "explain": "The + tính từ chỉ cả nhóm người: the old, the poor, the rich, the sick. Tính từ không thêm -s, động từ ở số nhiều."
+    },
+    {
+     "id": "g8-grammar-27-q26",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Chúng tôi đi học bằng xe đạp.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "We go to school by bike."
+      },
+      {
+       "id": "B",
+       "text": "We go to schools by bike."
+      },
+      {
+       "id": "C",
+       "text": "We go to the school by bike."
+      },
+      {
+       "id": "D",
+       "text": "We go to an school by bike."
+      }
+     ],
+     "answer": "A",
+     "explain": "Đến để học, ngủ, chữa bệnh thì không dùng mạo từ: go to school, go to bed, be in hospital."
+    },
+    {
+     "id": "g8-grammar-27-q27",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Bác thợ sơn đến trường để sơn cổng.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The painter came to school to paint the gate."
+      },
+      {
+       "id": "B",
+       "text": "The painter came to an school to paint the gate."
+      },
+      {
+       "id": "C",
+       "text": "The painter came to the school to paint the gate."
+      },
+      {
+       "id": "D",
+       "text": "The painter came to a schools to paint the gate."
+      }
+     ],
+     "answer": "C",
+     "explain": "Đến vì việc khác, hoặc nói về chính toà nhà, cái giường, thì dùng the."
+    },
+    {
+     "id": "g8-grammar-27-q28",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Trường đại học ở thành phố này rất nổi tiếng.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "An university in this city is very famous."
+      },
+      {
+       "id": "B",
+       "text": "Universities in this city is very famous."
+      },
+      {
+       "id": "C",
+       "text": "University in this city is very famous."
+      },
+      {
+       "id": "D",
+       "text": "The university in this city is very famous."
+      }
+     ],
+     "answer": "D",
+     "explain": "Sau danh từ có phần nói rõ nơi nào (next to ..., in our town, that ...) thì dùng the, dù đến để học hay chữa bệnh."
+    },
+    {
+     "id": "g8-grammar-27-q29",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Bà tôi đi chợ vào buổi sáng.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My grandmother goes to the market on morning."
+      },
+      {
+       "id": "B",
+       "text": "My grandmother goes to the market in morning."
+      },
+      {
+       "id": "C",
+       "text": "My grandmother goes to the market in the morning."
+      },
+      {
+       "id": "D",
+       "text": "My grandmother goes to the market in a morning."
+      }
+     ],
+     "answer": "C",
+     "explain": "Học cả cụm. Không có the: go to work, by bus, have lunch, at home, go home, on foot. Có the: the cinema, the dentist, in the morning."
+    },
+    {
+     "id": "g8-grammar-27-q30",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Các y tá chăm sóc người ốm.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Nurses look after the sicks."
+      },
+      {
+       "id": "B",
+       "text": "Nurses look after the sick."
+      },
+      {
+       "id": "C",
+       "text": "Nurses look after sick."
+      },
+      {
+       "id": "D",
+       "text": "Nurses look after a sick."
+      }
+     ],
+     "answer": "B",
+     "explain": "The + tính từ chỉ cả nhóm người: the old, the poor, the rich, the sick. Tính từ không thêm -s, động từ ở số nhiều."
+    },
+    {
+     "id": "g8-grammar-27-t3",
+     "level": "application",
+     "prompt": "Viết lại câu, giữ nguyên nghĩa: We should help poor people. → We should help the _____.",
+     "accept": [
+      "poor"
+     ],
+     "explain": "The poor nghĩa là người nghèo, không thêm -s."
+    },
+    {
+     "id": "g8-grammar-27-m01",
+     "level": "test",
+     "prompt": "It's very late. Why aren't you in _____?",
+     "options": [
+      {
+       "id": "A",
+       "text": "bed"
+      },
+      {
+       "id": "B",
+       "text": "a beds"
+      },
+      {
+       "id": "C",
+       "text": "an bed"
+      },
+      {
+       "id": "D",
+       "text": "beds"
+      }
+     ],
+     "answer": "A",
+     "explain": "Đến để học, ngủ, chữa bệnh thì không dùng mạo từ: go to school, go to bed, be in hospital.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-27-m02",
+     "level": "test",
+     "prompt": "Your clean clothes are on _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "an bed"
+      },
+      {
+       "id": "B",
+       "text": "bed"
+      },
+      {
+       "id": "C",
+       "text": "the bed"
+      },
+      {
+       "id": "D",
+       "text": "a beds"
+      }
+     ],
+     "answer": "C",
+     "explain": "Đến vì việc khác, hoặc nói về chính toà nhà, cái giường, thì dùng the.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-27-m03",
+     "level": "test",
+     "prompt": "Do you know _____ where Lan was born?",
+     "options": [
+      {
+       "id": "A",
+       "text": "hospital"
+      },
+      {
+       "id": "B",
+       "text": "the hospital"
+      },
+      {
+       "id": "C",
+       "text": "an hospital"
+      },
+      {
+       "id": "D",
+       "text": "a hospitals"
+      }
+     ],
+     "answer": "B",
+     "explain": "Sau danh từ có phần nói rõ nơi nào (next to ..., in our town, that ...) thì dùng the, dù đến để học hay chữa bệnh.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-27-m04",
+     "level": "test",
+     "prompt": "I had toothache, so I went to _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "the dentist"
+      },
+      {
+       "id": "B",
+       "text": "an dentist"
+      },
+      {
+       "id": "C",
+       "text": "a dentists"
+      },
+      {
+       "id": "D",
+       "text": "dentist"
+      }
+     ],
+     "answer": "A",
+     "explain": "Học cả cụm. Không có the: go to work, by bus, have lunch, at home, go home, on foot. Có the: the cinema, the dentist, in the morning.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-27-m05",
+     "level": "test",
+     "prompt": "We should give these seats to _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "an elderly"
+      },
+      {
+       "id": "B",
+       "text": "the elderly"
+      },
+      {
+       "id": "C",
+       "text": "elderly"
+      },
+      {
+       "id": "D",
+       "text": "the elderlies"
+      }
+     ],
+     "answer": "B",
+     "explain": "The + tính từ chỉ cả nhóm người: the old, the poor, the rich, the sick. Tính từ không thêm -s, động từ ở số nhiều.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-27-m06",
+     "level": "test",
+     "prompt": "Câu này sai: “Lan is never late for a schools.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Lan is never late for the school."
+      },
+      {
+       "id": "B",
+       "text": "Lan is never late for a schools."
+      },
+      {
+       "id": "C",
+       "text": "Lan is never late for school."
+      },
+      {
+       "id": "D",
+       "text": "Lan is never late for an school."
+      }
+     ],
+     "answer": "C",
+     "explain": "Đến để học, ngủ, chữa bệnh thì không dùng mạo từ: go to school, go to bed, be in hospital.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-27-m07",
+     "level": "test",
+     "prompt": "Câu này sai: “Firefighters ran to a schools to put out a fire.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Firefighters ran to the school to put out a fire."
+      },
+      {
+       "id": "B",
+       "text": "Firefighters ran to an school to put out a fire."
+      },
+      {
+       "id": "C",
+       "text": "Firefighters ran to a schools to put out a fire."
+      },
+      {
+       "id": "D",
+       "text": "Firefighters ran to school to put out a fire."
+      }
+     ],
+     "answer": "A",
+     "explain": "Đến vì việc khác, hoặc nói về chính toà nhà, cái giường, thì dùng the.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-27-m08",
+     "level": "test",
+     "prompt": "Câu này sai: “Church near my house is very old.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Churches near my house is very old."
+      },
+      {
+       "id": "B",
+       "text": "Church near my house is very old."
+      },
+      {
+       "id": "C",
+       "text": "An church near my house is very old."
+      },
+      {
+       "id": "D",
+       "text": "The church near my house is very old."
+      }
+     ],
+     "answer": "D",
+     "explain": "Sau danh từ có phần nói rõ nơi nào (next to ..., in our town, that ...) thì dùng the, dù đến để học hay chữa bệnh.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-27-m09",
+     "level": "test",
+     "prompt": "Câu này sai: “It's late. Let's go to home now.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "It's late. Let's go to the home now."
+      },
+      {
+       "id": "B",
+       "text": "It's late. Let's go to home now."
+      },
+      {
+       "id": "C",
+       "text": "It's late. Let's go the home now."
+      },
+      {
+       "id": "D",
+       "text": "It's late. Let's go home now."
+      }
+     ],
+     "answer": "D",
+     "explain": "Học cả cụm. Không có the: go to work, by bus, have lunch, at home, go home, on foot. Có the: the cinema, the dentist, in the morning.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-27-m10",
+     "level": "test",
+     "prompt": "Câu này sai: “In this city, the unemployed has got free training.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "In this city, the unemployed is getting free training."
+      },
+      {
+       "id": "B",
+       "text": "In this city, the unemployed has got free training."
+      },
+      {
+       "id": "C",
+       "text": "In this city, the unemployed gets free training."
+      },
+      {
+       "id": "D",
+       "text": "In this city, the unemployed get free training."
+      }
+     ],
+     "answer": "D",
+     "explain": "The + tính từ chỉ cả nhóm người: the old, the poor, the rich, the sick. Tính từ không thêm -s, động từ ở số nhiều.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-27-m11",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Em trai tôi ba tuổi, chưa đi học.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My brother is three. He doesn't go to a schools yet."
+      },
+      {
+       "id": "B",
+       "text": "My brother is three. He doesn't go to the school yet."
+      },
+      {
+       "id": "C",
+       "text": "My brother is three. He doesn't go to school yet."
+      },
+      {
+       "id": "D",
+       "text": "My brother is three. He doesn't go to an school yet."
+      }
+     ],
+     "answer": "C",
+     "explain": "Đến để học, ngủ, chữa bệnh thì không dùng mạo từ: go to school, go to bed, be in hospital.",
+     "of": "application"
+    },
+    {
+     "id": "g8-grammar-27-m12",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Chú tôi đến bệnh viện để giao hoa.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My uncle went to hospital to deliver flowers."
+      },
+      {
+       "id": "B",
+       "text": "My uncle went to an hospital to deliver flowers."
+      },
+      {
+       "id": "C",
+       "text": "My uncle went to the hospital to deliver flowers."
+      },
+      {
+       "id": "D",
+       "text": "My uncle went to a hospitals to deliver flowers."
+      }
+     ],
+     "answer": "C",
+     "explain": "Đến vì việc khác, hoặc nói về chính toà nhà, cái giường, thì dùng the.",
+     "of": "application"
+    },
+    {
+     "id": "g8-grammar-27-m13",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Anh ấy dạy ở ngôi trường cạnh bờ sông.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "He teaches at an school by the river."
+      },
+      {
+       "id": "B",
+       "text": "He teaches at a schools by the river."
+      },
+      {
+       "id": "C",
+       "text": "He teaches at school by the river."
+      },
+      {
+       "id": "D",
+       "text": "He teaches at the school by the river."
+      }
+     ],
+     "answer": "D",
+     "explain": "Sau danh từ có phần nói rõ nơi nào (next to ..., in our town, that ...) thì dùng the, dù đến để học hay chữa bệnh.",
+     "of": "application"
+    },
+    {
+     "id": "g8-grammar-27-m14",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Chúng tôi đi bộ đến công viên.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "We went to the park on foot."
+      },
+      {
+       "id": "B",
+       "text": "We went to the park on feet."
+      },
+      {
+       "id": "C",
+       "text": "We went to the park on the foot."
+      },
+      {
+       "id": "D",
+       "text": "We went to the park by the foot."
+      }
+     ],
+     "answer": "A",
+     "explain": "Học cả cụm. Không có the: go to work, by bus, have lunch, at home, go home, on foot. Có the: the cinema, the dentist, in the morning.",
+     "of": "application"
+    },
+    {
+     "id": "g8-grammar-27-m15",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Người giàu nên giúp người nghèo.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The riches should help the poor."
+      },
+      {
+       "id": "B",
+       "text": "The rich should help the poor."
+      },
+      {
+       "id": "C",
+       "text": "Rich should help the poor."
+      },
+      {
+       "id": "D",
+       "text": "A rich should help the poor."
+      }
+     ],
+     "answer": "B",
+     "explain": "The + tính từ chỉ cả nhóm người: the old, the poor, the rich, the sick. Tính từ không thêm -s, động từ ở số nhiều.",
+     "of": "application"
+    }
+   ],
+   "map": {
+    "title": "Đến trường: go to school hay go to the school?",
+    "branches": [
+     {
+      "when": "Đến để học (việc chính ở đó)",
+      "use": "không dùng the",
+      "example": "I go to school every day."
+     },
+     {
+      "when": "Đến vì việc khác",
+      "use": "the",
+      "example": "Mum went to the school to meet my teacher."
+     },
+     {
+      "when": "Nói rõ là trường nào",
+      "use": "the",
+      "example": "the school near the market"
+     },
+     {
+      "when": "Cụm quen thuộc",
+      "use": "học cả cụm",
+      "example": "at home, go to the cinema"
+     },
+     {
+      "when": "Cả một nhóm người",
+      "use": "the + tính từ",
+      "example": "the rich, the poor"
      }
     ]
    }

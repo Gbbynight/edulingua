@@ -9,6 +9,7 @@
     "possessive-adjectives-pronouns",
     "articles",
     "countable-uncountable",
+    "noun-check",
     "some-any",
     "indefinite-pronouns",
     "quantifiers",
@@ -51,12 +52,33 @@
      {
       "id": "g7-on-tap-1-2",
       "level": "review",
-      "prompt": "Điền am, is hoặc are: My father and my uncle _____ doctors.",
-      "accept": [
-       "are"
+      "prompt": "I lost _____, but I still have two _____.",
+      "options": [
+       {
+        "id": "A",
+        "text": "key / pens"
+       },
+       {
+        "id": "B",
+        "text": "my key / pens"
+       },
+       {
+        "id": "C",
+        "text": "the my key / pens"
+       },
+       {
+        "id": "D",
+        "text": "my key / pen"
+       }
       ],
-      "explain": "Hai người nối bằng and là số nhiều nên dùng are.",
-      "topic": "simple-sentences"
+      "answer": "B",
+      "explain": "Nhìn trước: my key; ngó sau: two pens.",
+      "why": {
+       "A": "Key đếm được, số ít nên phía trước cần my hoặc a.",
+       "C": "Chỉ dùng một trong hai từ the, my.",
+       "D": "Sau two cần danh từ số nhiều."
+      },
+      "topic": "noun-check"
      },
      {
       "id": "g7-on-tap-1-3",
@@ -6495,6 +6517,1366 @@
       "when": "Muốn đếm chất",
       "use": "đơn vị + of + danh từ",
       "example": "two bottles of milk"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g7-grammar-27",
+   "slug": "noun-check",
+   "titleVi": "Nhìn trước, ngó sau: kiểm tra danh từ",
+   "titleEn": "Checking Nouns: a, my, this, these and Plural -s",
+   "core": true,
+   "units": [],
+   "goal": "Không để danh từ đứng trơ: nhìn trước có a, the, my, this chưa, ngó sau có -s chưa. Dùng đúng this, that, these, those.",
+   "theory": [
+    {
+     "title": "Hai bước: nhìn trước, ngó sau",
+     "items": [
+      "Tiếng Việt nói “Tôi mua sách” là đủ. Tiếng Anh không nói I buy book.",
+      "Nhìn trước: có a, an, the, my, this, that chưa? I buy a book. I buy this book.",
+      "Nếu phía trước không có gì thì ngó sau: có -s chưa? I buy books.",
+      "Với danh từ đếm được, cả hai phía đều trống thì câu sai.",
+      "Một số cụm quen thuộc không theo quy tắc này: go to school, go to bed, by bus."
+     ]
+    },
+    {
+     "title": "Ngó sau không phải lúc nào cũng thấy s",
+     "items": [
+      "Một số danh từ có dạng số nhiều riêng: child → children, person → people, man → men, woman → women, foot → feet, tooth → teeth.",
+      "Các dạng này đã là số nhiều, không thêm -s nữa."
+     ]
+    },
+    {
+     "title": "This, that, these, those",
+     "items": [
+      "This (này), that (kia) đi với một vật hoặc danh từ không đếm được: this book, that water.",
+      "These (những ... này), those (những ... kia) đi với danh từ số nhiều: these books, those houses.",
+      "This, these chỉ vật ở gần; that, those chỉ vật ở xa."
+     ]
+    },
+    {
+     "title": "Phía trước chỉ cần một từ",
+     "items": [
+      "Chọn một trong các từ a, the, my, this: my book, this book, the book.",
+      "Không dùng hai từ cùng lúc: không nói the my book, this my book.",
+      "Tính từ đứng giữa vẫn được: my new book, this old house."
+     ]
+    },
+    {
+     "title": "Danh từ không đếm được thì khác",
+     "items": [
+      "Đứng một mình được khi nói chung: I need money. Water is important.",
+      "Vẫn dùng được the, my, this: the money, my homework, this milk.",
+      "Không dùng a, an, không thêm -s: không nói an advice, homeworks."
+     ]
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "a / an / the / my / this + (tính từ) + danh từ số ít",
+     "use": "Danh từ đếm được số ít luôn cần một từ đứng trước.",
+     "example": "We have a new teacher."
+    },
+    {
+     "pattern": "danh từ số nhiều",
+     "use": "Nói chung thì đứng một mình được.",
+     "example": "Cows eat grass."
+    },
+    {
+     "pattern": "these / those + danh từ số nhiều",
+     "use": "Chỉ những người, vật ở gần hoặc ở xa.",
+     "example": "Those men are farmers."
+    }
+   ],
+   "examples": [
+    {
+     "en": "My uncle drives *a truck*.",
+     "vi": "Chú tôi lái một chiếc xe tải."
+    },
+    {
+     "en": "There are *two parks* in our town.",
+     "vi": "Thị trấn tôi có hai công viên."
+    },
+    {
+     "en": "*These mangoes* are sweet.",
+     "vi": "Những quả xoài này ngọt."
+    },
+    {
+     "en": "*That mountain* is very high.",
+     "vi": "Ngọn núi kia rất cao."
+    },
+    {
+     "en": "I love *my village*.",
+     "vi": "Tôi yêu làng của tôi."
+    },
+    {
+     "en": "The *women* are singing.",
+     "vi": "Những người phụ nữ đang hát."
+    },
+    {
+     "en": "He puts *sugar* in his tea.",
+     "vi": "Anh ấy cho đường vào trà."
+    },
+    {
+     "en": "*Dogs* are good friends.",
+     "vi": "Chó là những người bạn tốt."
+    }
+   ],
+   "words": [
+    {
+     "word": "these",
+     "ipa": "/ðiːz/"
+    },
+    {
+     "word": "those",
+     "ipa": "/ðəʊz/"
+    },
+    {
+     "word": "children",
+     "ipa": "/ˈtʃɪldrən/"
+    },
+    {
+     "word": "people",
+     "ipa": "/ˈpiːpl/"
+    },
+    {
+     "word": "women",
+     "ipa": "/ˈwɪmɪn/"
+    },
+    {
+     "word": "advice",
+     "ipa": "/ədˈvaɪs/"
+    }
+   ],
+   "errors": [
+    {
+     "wrong": "I buy book.",
+     "right": "I buy a book.",
+     "why": "Book đếm được, số ít nên phía trước cần a."
+    },
+    {
+     "wrong": "I have three sister.",
+     "right": "I have three sisters.",
+     "why": "Từ hai trở lên thì thêm -s."
+    },
+    {
+     "wrong": "This is the my room.",
+     "right": "This is my room.",
+     "why": "Đã có my thì không dùng the."
+    },
+    {
+     "wrong": "These book are new.",
+     "right": "These books are new.",
+     "why": "These đi với danh từ số nhiều."
+    },
+    {
+     "wrong": "I need an information.",
+     "right": "I need some information.",
+     "why": "Information không đếm được nên không đi với an."
+    },
+    {
+     "wrong": "The childrens are playing.",
+     "right": "The children are playing.",
+     "why": "Children đã là số nhiều, không thêm -s."
+    }
+   ],
+   "questions": [
+    {
+     "id": "g7-grammar-27-q01",
+     "level": "recognition",
+     "prompt": "I have _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "a bikes"
+      },
+      {
+       "id": "B",
+       "text": "a bike"
+      },
+      {
+       "id": "C",
+       "text": "an bike"
+      },
+      {
+       "id": "D",
+       "text": "bike"
+      }
+     ],
+     "answer": "B",
+     "explain": "Danh từ đếm được số ít không đứng một mình. Nhìn trước phải có a, an, the, my, this; sau a, an không thêm -s."
+    },
+    {
+     "id": "g7-grammar-27-q02",
+     "level": "recognition",
+     "prompt": "I have three _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "a cousin"
+      },
+      {
+       "id": "B",
+       "text": "cousin"
+      },
+      {
+       "id": "C",
+       "text": "cousins"
+      },
+      {
+       "id": "D",
+       "text": "cousines"
+      }
+     ],
+     "answer": "C",
+     "explain": "Từ hai trở lên thì ngó sau: danh từ thêm -s, -es hoặc có dạng số nhiều riêng như children, people, feet, teeth."
+    },
+    {
+     "id": "g7-grammar-27-q03",
+     "level": "recognition",
+     "prompt": "_____ shoes are too small for me.",
+     "options": [
+      {
+       "id": "A",
+       "text": "This"
+      },
+      {
+       "id": "B",
+       "text": "These"
+      },
+      {
+       "id": "C",
+       "text": "That"
+      },
+      {
+       "id": "D",
+       "text": "A"
+      }
+     ],
+     "answer": "B",
+     "explain": "This, that đi với số ít hoặc danh từ không đếm được. These, those đi với số nhiều. This, these ở gần; that, those ở xa."
+    },
+    {
+     "id": "g7-grammar-27-q04",
+     "level": "recognition",
+     "prompt": "_____ school is near the river.",
+     "options": [
+      {
+       "id": "A",
+       "text": "A my"
+      },
+      {
+       "id": "B",
+       "text": "My the"
+      },
+      {
+       "id": "C",
+       "text": "The my"
+      },
+      {
+       "id": "D",
+       "text": "My"
+      }
+     ],
+     "answer": "D",
+     "explain": "Trước danh từ chỉ dùng một trong các từ a, the, my, this. Đã có my, his, this, that thì bỏ a và the."
+    },
+    {
+     "id": "g7-grammar-27-q05",
+     "level": "recognition",
+     "prompt": "We need _____ to live.",
+     "options": [
+      {
+       "id": "A",
+       "text": "many water"
+      },
+      {
+       "id": "B",
+       "text": "a water"
+      },
+      {
+       "id": "C",
+       "text": "an water"
+      },
+      {
+       "id": "D",
+       "text": "water"
+      }
+     ],
+     "answer": "D",
+     "explain": "Danh từ không đếm được (water, advice, homework, bread, money, information): không đi với a, an, many và không thêm -s."
+    },
+    {
+     "id": "g7-grammar-27-q06",
+     "level": "recognition",
+     "prompt": "My sister wants _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "an umbrella"
+      },
+      {
+       "id": "B",
+       "text": "umbrella"
+      },
+      {
+       "id": "C",
+       "text": "a umbrella"
+      },
+      {
+       "id": "D",
+       "text": "an umbrellas"
+      }
+     ],
+     "answer": "A",
+     "explain": "Danh từ đếm được số ít không đứng một mình. Nhìn trước phải có a, an, the, my, this; sau a, an không thêm -s."
+    },
+    {
+     "id": "g7-grammar-27-q07",
+     "level": "recognition",
+     "prompt": "These _____ are very polite.",
+     "options": [
+      {
+       "id": "A",
+       "text": "childrens"
+      },
+      {
+       "id": "B",
+       "text": "child"
+      },
+      {
+       "id": "C",
+       "text": "childs"
+      },
+      {
+       "id": "D",
+       "text": "children"
+      }
+     ],
+     "answer": "D",
+     "explain": "Từ hai trở lên thì ngó sau: danh từ thêm -s, -es hoặc có dạng số nhiều riêng như children, people, feet, teeth."
+    },
+    {
+     "id": "g7-grammar-27-q08",
+     "level": "recognition",
+     "prompt": "_____ bag is mine.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Many"
+      },
+      {
+       "id": "B",
+       "text": "These"
+      },
+      {
+       "id": "C",
+       "text": "This"
+      },
+      {
+       "id": "D",
+       "text": "Those"
+      }
+     ],
+     "answer": "C",
+     "explain": "This, that đi với số ít hoặc danh từ không đếm được. These, those đi với số nhiều. This, these ở gần; that, those ở xa."
+    },
+    {
+     "id": "g7-grammar-27-q09",
+     "level": "recognition",
+     "prompt": "_____ photo is lovely.",
+     "options": [
+      {
+       "id": "A",
+       "text": "This"
+      },
+      {
+       "id": "B",
+       "text": "This a"
+      },
+      {
+       "id": "C",
+       "text": "The this"
+      },
+      {
+       "id": "D",
+       "text": "A this"
+      }
+     ],
+     "answer": "A",
+     "explain": "Trước danh từ chỉ dùng một trong các từ a, the, my, this. Đã có my, his, this, that thì bỏ a và the."
+    },
+    {
+     "id": "g7-grammar-27-q10",
+     "level": "recognition",
+     "prompt": "He gave me _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "good advice"
+      },
+      {
+       "id": "B",
+       "text": "good advices"
+      },
+      {
+       "id": "C",
+       "text": "a good advices"
+      },
+      {
+       "id": "D",
+       "text": "a good advice"
+      }
+     ],
+     "answer": "A",
+     "explain": "Danh từ không đếm được (water, advice, homework, bread, money, information): không đi với a, an, many và không thêm -s."
+    },
+    {
+     "id": "g7-grammar-27-t1",
+     "level": "recognition",
+     "prompt": "Điền a, an hoặc dấu x nếu không cần: She has _____ old bicycle.",
+     "accept": [
+      "an"
+     ],
+     "explain": "Bicycle đếm được, số ít; từ đứng ngay sau là old, bắt đầu bằng âm nguyên âm nên dùng an."
+    },
+    {
+     "id": "g7-grammar-27-q11",
+     "level": "understanding",
+     "prompt": "Câu này sai: “There is a cats under the table.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "There is an cat under the table."
+      },
+      {
+       "id": "B",
+       "text": "There is a cat under the table."
+      },
+      {
+       "id": "C",
+       "text": "There is cat under the table."
+      },
+      {
+       "id": "D",
+       "text": "There is a cats under the table."
+      }
+     ],
+     "answer": "B",
+     "explain": "Danh từ đếm được số ít không đứng một mình. Nhìn trước phải có a, an, the, my, this; sau a, an không thêm -s."
+    },
+    {
+     "id": "g7-grammar-27-q12",
+     "level": "understanding",
+     "prompt": "Câu này sai: “She has many friendes.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "She has many friend."
+      },
+      {
+       "id": "B",
+       "text": "She has many a friend."
+      },
+      {
+       "id": "C",
+       "text": "She has many friends."
+      },
+      {
+       "id": "D",
+       "text": "She has many friendes."
+      }
+     ],
+     "answer": "C",
+     "explain": "Từ hai trở lên thì ngó sau: danh từ thêm -s, -es hoặc có dạng số nhiều riêng như children, people, feet, teeth."
+    },
+    {
+     "id": "g7-grammar-27-q13",
+     "level": "understanding",
+     "prompt": "Câu này sai: “That birds over there are beautiful.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "This birds over there are beautiful."
+      },
+      {
+       "id": "B",
+       "text": "A birds over there are beautiful."
+      },
+      {
+       "id": "C",
+       "text": "That birds over there are beautiful."
+      },
+      {
+       "id": "D",
+       "text": "Those birds over there are beautiful."
+      }
+     ],
+     "answer": "D",
+     "explain": "This, that đi với số ít hoặc danh từ không đếm được. These, those đi với số nhiều. This, these ở gần; that, those ở xa."
+    },
+    {
+     "id": "g7-grammar-27-q14",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Nam forgot a his lunch this morning.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Nam forgot his the lunch this morning."
+      },
+      {
+       "id": "B",
+       "text": "Nam forgot the his lunch this morning."
+      },
+      {
+       "id": "C",
+       "text": "Nam forgot his lunch this morning."
+      },
+      {
+       "id": "D",
+       "text": "Nam forgot a his lunch this morning."
+      }
+     ],
+     "answer": "C",
+     "explain": "Trước danh từ chỉ dùng một trong các từ a, the, my, this. Đã có my, his, this, that thì bỏ a và the."
+    },
+    {
+     "id": "g7-grammar-27-q15",
+     "level": "understanding",
+     "prompt": "Câu này sai: “I have many homework to do tonight.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "I have a homework to do tonight."
+      },
+      {
+       "id": "B",
+       "text": "I have homeworks to do tonight."
+      },
+      {
+       "id": "C",
+       "text": "I have many homework to do tonight."
+      },
+      {
+       "id": "D",
+       "text": "I have homework to do tonight."
+      }
+     ],
+     "answer": "D",
+     "explain": "Danh từ không đếm được (water, advice, homework, bread, money, information): không đi với a, an, many và không thêm -s."
+    },
+    {
+     "id": "g7-grammar-27-q16",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Can I borrow your a pen?” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Can I borrow your a pen?"
+      },
+      {
+       "id": "B",
+       "text": "Can I borrow your pen?"
+      },
+      {
+       "id": "C",
+       "text": "Can I borrow an pen?"
+      },
+      {
+       "id": "D",
+       "text": "Can I borrow pen?"
+      }
+     ],
+     "answer": "B",
+     "explain": "Danh từ đếm được số ít không đứng một mình. Nhìn trước phải có a, an, the, my, this; sau a, an không thêm -s."
+    },
+    {
+     "id": "g7-grammar-27-q17",
+     "level": "understanding",
+     "prompt": "Câu này sai: “My grandfather lost two teeths.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "My grandfather lost two teeths."
+      },
+      {
+       "id": "B",
+       "text": "My grandfather lost two tooths."
+      },
+      {
+       "id": "C",
+       "text": "My grandfather lost two teeth."
+      },
+      {
+       "id": "D",
+       "text": "My grandfather lost two tooth."
+      }
+     ],
+     "answer": "C",
+     "explain": "Từ hai trở lên thì ngó sau: danh từ thêm -s, -es hoặc có dạng số nhiều riêng như children, people, feet, teeth."
+    },
+    {
+     "id": "g7-grammar-27-q18",
+     "level": "understanding",
+     "prompt": "Câu này sai: “I like this songs.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "I like this song."
+      },
+      {
+       "id": "B",
+       "text": "I like this songs."
+      },
+      {
+       "id": "C",
+       "text": "I like this a song."
+      },
+      {
+       "id": "D",
+       "text": "I like this the song."
+      }
+     ],
+     "answer": "A",
+     "explain": "This, that đi với số ít hoặc danh từ không đếm được. These, those đi với số nhiều. This, these ở gần; that, those ở xa."
+    },
+    {
+     "id": "g7-grammar-27-q19",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Their the garden is full of roses.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Their the garden is full of roses."
+      },
+      {
+       "id": "B",
+       "text": "A their garden is full of roses."
+      },
+      {
+       "id": "C",
+       "text": "The their garden is full of roses."
+      },
+      {
+       "id": "D",
+       "text": "Their garden is full of roses."
+      }
+     ],
+     "answer": "D",
+     "explain": "Trước danh từ chỉ dùng một trong các từ a, the, my, this. Đã có my, his, this, that thì bỏ a và the."
+    },
+    {
+     "id": "g7-grammar-27-q20",
+     "level": "understanding",
+     "prompt": "Câu này sai: “There is many bread on the table.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "There is bread on the table."
+      },
+      {
+       "id": "B",
+       "text": "There is many bread on the table."
+      },
+      {
+       "id": "C",
+       "text": "There is a bread on the table."
+      },
+      {
+       "id": "D",
+       "text": "There is breads on the table."
+      }
+     ],
+     "answer": "A",
+     "explain": "Danh từ không đếm được (water, advice, homework, bread, money, information): không đi với a, an, many và không thêm -s."
+    },
+    {
+     "id": "g7-grammar-27-t2",
+     "level": "understanding",
+     "prompt": "Viết lại từ sai cho đúng: I have two brother. → I have two _____.",
+     "accept": [
+      "brothers"
+     ],
+     "explain": "Sau two dùng danh từ số nhiều."
+    },
+    {
+     "id": "g7-grammar-27-q21",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Bố tôi là nông dân.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My father is farmer."
+      },
+      {
+       "id": "B",
+       "text": "My father is a farmers."
+      },
+      {
+       "id": "C",
+       "text": "My father is an farmer."
+      },
+      {
+       "id": "D",
+       "text": "My father is a farmer."
+      }
+     ],
+     "answer": "D",
+     "explain": "Danh từ đếm được số ít không đứng một mình. Nhìn trước phải có a, an, the, my, this; sau a, an không thêm -s."
+    },
+    {
+     "id": "g7-grammar-27-q22",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Có bốn cái ghế trong phòng.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "There are four a chair in the room."
+      },
+      {
+       "id": "B",
+       "text": "There are four chaires in the room."
+      },
+      {
+       "id": "C",
+       "text": "There are four chairs in the room."
+      },
+      {
+       "id": "D",
+       "text": "There are four chair in the room."
+      }
+     ],
+     "answer": "C",
+     "explain": "Từ hai trở lên thì ngó sau: danh từ thêm -s, -es hoặc có dạng số nhiều riêng như children, people, feet, teeth."
+    },
+    {
+     "id": "g7-grammar-27-q23",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Những bông hoa này rất thơm.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "This flower smell nice."
+      },
+      {
+       "id": "B",
+       "text": "These flowers smell nice."
+      },
+      {
+       "id": "C",
+       "text": "This flowers smell nice."
+      },
+      {
+       "id": "D",
+       "text": "These flower smell nice."
+      }
+     ],
+     "answer": "B",
+     "explain": "This, that đi với số ít hoặc danh từ không đếm được. These, those đi với số nhiều. This, these ở gần; that, those ở xa."
+    },
+    {
+     "id": "g7-grammar-27-q24",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Mẹ tôi làm việc ở bệnh viện này.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My mother works in this hospital."
+      },
+      {
+       "id": "B",
+       "text": "My mother works in this the hospital."
+      },
+      {
+       "id": "C",
+       "text": "My mother works in the this hospital."
+      },
+      {
+       "id": "D",
+       "text": "My mother works in a this hospital."
+      }
+     ],
+     "answer": "A",
+     "explain": "Trước danh từ chỉ dùng một trong các từ a, the, my, this. Đã có my, his, this, that thì bỏ a và the."
+    },
+    {
+     "id": "g7-grammar-27-q25",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Chúng tôi ăn cơm mỗi ngày.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "We eat rices every day."
+      },
+      {
+       "id": "B",
+       "text": "We eat an rice every day."
+      },
+      {
+       "id": "C",
+       "text": "We eat a rice every day."
+      },
+      {
+       "id": "D",
+       "text": "We eat rice every day."
+      }
+     ],
+     "answer": "D",
+     "explain": "Danh từ không đếm được (water, advice, homework, bread, money, information): không đi với a, an, many và không thêm -s."
+    },
+    {
+     "id": "g7-grammar-27-q26",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Tôi đã mua một chiếc mũ mới.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I bought a new hat."
+      },
+      {
+       "id": "B",
+       "text": "I bought an new hat."
+      },
+      {
+       "id": "C",
+       "text": "I bought new hat."
+      },
+      {
+       "id": "D",
+       "text": "I bought a new hats."
+      }
+     ],
+     "answer": "A",
+     "explain": "Danh từ đếm được số ít không đứng một mình. Nhìn trước phải có a, an, the, my, this; sau a, an không thêm -s."
+    },
+    {
+     "id": "g7-grammar-27-q27",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Nhiều người đang đợi xe buýt.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Many person are waiting for the bus."
+      },
+      {
+       "id": "B",
+       "text": "Many people are waiting for the bus."
+      },
+      {
+       "id": "C",
+       "text": "Many peoples are waiting for the bus."
+      },
+      {
+       "id": "D",
+       "text": "Many a person are waiting for the bus."
+      }
+     ],
+     "answer": "B",
+     "explain": "Từ hai trở lên thì ngó sau: danh từ thêm -s, -es hoặc có dạng số nhiều riêng như children, people, feet, teeth."
+    },
+    {
+     "id": "g7-grammar-27-q28",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Ngôi nhà kia là của bác tôi.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "That houses is my uncle's."
+      },
+      {
+       "id": "B",
+       "text": "That house is my uncle's."
+      },
+      {
+       "id": "C",
+       "text": "Those houses is my uncle's."
+      },
+      {
+       "id": "D",
+       "text": "Those house is my uncle's."
+      }
+     ],
+     "answer": "B",
+     "explain": "This, that đi với số ít hoặc danh từ không đếm được. These, those đi với số nhiều. This, these ở gần; that, those ở xa."
+    },
+    {
+     "id": "g7-grammar-27-q29",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Em gái cô ấy năm tuổi.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "A her sister is five years old."
+      },
+      {
+       "id": "B",
+       "text": "The her sister is five years old."
+      },
+      {
+       "id": "C",
+       "text": "Her sister is five years old."
+      },
+      {
+       "id": "D",
+       "text": "Her the sister is five years old."
+      }
+     ],
+     "answer": "C",
+     "explain": "Trước danh từ chỉ dùng một trong các từ a, the, my, this. Đã có my, his, this, that thì bỏ a và the."
+    },
+    {
+     "id": "g7-grammar-27-q30",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Tôi đang nghe nhạc.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I am listening to music."
+      },
+      {
+       "id": "B",
+       "text": "I am listening to a music."
+      },
+      {
+       "id": "C",
+       "text": "I am listening to musics."
+      },
+      {
+       "id": "D",
+       "text": "I am listening to an music."
+      }
+     ],
+     "answer": "A",
+     "explain": "Danh từ không đếm được (water, advice, homework, bread, money, information): không đi với a, an, many và không thêm -s."
+    },
+    {
+     "id": "g7-grammar-27-t3",
+     "level": "application",
+     "prompt": "Điền this, that, these hoặc those: Come here and look at _____ pictures in my hand.",
+     "accept": [
+      "these"
+     ],
+     "explain": "Pictures là số nhiều và ở gần nên dùng these."
+    },
+    {
+     "id": "g7-grammar-27-m01",
+     "level": "test",
+     "prompt": "We live in _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "a small houses"
+      },
+      {
+       "id": "B",
+       "text": "a small house"
+      },
+      {
+       "id": "C",
+       "text": "an small house"
+      },
+      {
+       "id": "D",
+       "text": "small house"
+      }
+     ],
+     "answer": "B",
+     "explain": "Danh từ đếm được số ít không đứng một mình. Nhìn trước phải có a, an, the, my, this; sau a, an không thêm -s.",
+     "of": "recognition"
+    },
+    {
+     "id": "g7-grammar-27-m02",
+     "level": "test",
+     "prompt": "I walked all day and both my _____ hurt.",
+     "options": [
+      {
+       "id": "A",
+       "text": "feet"
+      },
+      {
+       "id": "B",
+       "text": "feets"
+      },
+      {
+       "id": "C",
+       "text": "foot"
+      },
+      {
+       "id": "D",
+       "text": "foots"
+      }
+     ],
+     "answer": "A",
+     "explain": "Từ hai trở lên thì ngó sau: danh từ thêm -s, -es hoặc có dạng số nhiều riêng như children, people, feet, teeth.",
+     "of": "recognition"
+    },
+    {
+     "id": "g7-grammar-27-m03",
+     "level": "test",
+     "prompt": "Look at _____ clouds in the sky!",
+     "options": [
+      {
+       "id": "A",
+       "text": "that"
+      },
+      {
+       "id": "B",
+       "text": "this"
+      },
+      {
+       "id": "C",
+       "text": "a"
+      },
+      {
+       "id": "D",
+       "text": "those"
+      }
+     ],
+     "answer": "D",
+     "explain": "This, that đi với số ít hoặc danh từ không đếm được. These, those đi với số nhiều. This, these ở gần; that, those ở xa.",
+     "of": "recognition"
+    },
+    {
+     "id": "g7-grammar-27-m04",
+     "level": "test",
+     "prompt": "We painted _____ classroom yesterday.",
+     "options": [
+      {
+       "id": "A",
+       "text": "our the"
+      },
+      {
+       "id": "B",
+       "text": "our"
+      },
+      {
+       "id": "C",
+       "text": "an our"
+      },
+      {
+       "id": "D",
+       "text": "the our"
+      }
+     ],
+     "answer": "B",
+     "explain": "Trước danh từ chỉ dùng một trong các từ a, the, my, this. Đã có my, his, this, that thì bỏ a và the.",
+     "of": "recognition"
+    },
+    {
+     "id": "g7-grammar-27-m05",
+     "level": "test",
+     "prompt": "She doesn't have _____ with her today.",
+     "options": [
+      {
+       "id": "A",
+       "text": "many money"
+      },
+      {
+       "id": "B",
+       "text": "a money"
+      },
+      {
+       "id": "C",
+       "text": "moneys"
+      },
+      {
+       "id": "D",
+       "text": "money"
+      }
+     ],
+     "answer": "D",
+     "explain": "Danh từ không đếm được (water, advice, homework, bread, money, information): không đi với a, an, many và không thêm -s.",
+     "of": "recognition"
+    },
+    {
+     "id": "g7-grammar-27-m06",
+     "level": "test",
+     "prompt": "Câu này sai: “She is making a sandwiches.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "She is making sandwich."
+      },
+      {
+       "id": "B",
+       "text": "She is making a sandwiches."
+      },
+      {
+       "id": "C",
+       "text": "She is making a sandwich."
+      },
+      {
+       "id": "D",
+       "text": "She is making an sandwich."
+      }
+     ],
+     "answer": "C",
+     "explain": "Danh từ đếm được số ít không đứng một mình. Nhìn trước phải có a, an, the, my, this; sau a, an không thêm -s.",
+     "of": "understanding"
+    },
+    {
+     "id": "g7-grammar-27-m07",
+     "level": "test",
+     "prompt": "Câu này sai: “There are some a box on the floor.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "There are some boxes on the floor."
+      },
+      {
+       "id": "B",
+       "text": "There are some box on the floor."
+      },
+      {
+       "id": "C",
+       "text": "There are some a box on the floor."
+      },
+      {
+       "id": "D",
+       "text": "There are some boxs on the floor."
+      }
+     ],
+     "answer": "A",
+     "explain": "Từ hai trở lên thì ngó sau: danh từ thêm -s, -es hoặc có dạng số nhiều riêng như children, people, feet, teeth.",
+     "of": "understanding"
+    },
+    {
+     "id": "g7-grammar-27-m08",
+     "level": "test",
+     "prompt": "Câu này sai: “These milk is cold.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "These milks is cold."
+      },
+      {
+       "id": "B",
+       "text": "These milk is cold."
+      },
+      {
+       "id": "C",
+       "text": "This milk is cold."
+      },
+      {
+       "id": "D",
+       "text": "This milks is cold."
+      }
+     ],
+     "answer": "C",
+     "explain": "This, that đi với số ít hoặc danh từ không đếm được. These, those đi với số nhiều. This, these ở gần; that, those ở xa.",
+     "of": "understanding"
+    },
+    {
+     "id": "g7-grammar-27-m09",
+     "level": "test",
+     "prompt": "Câu này sai: “Can you open that the window?” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Can you open the that window?"
+      },
+      {
+       "id": "B",
+       "text": "Can you open that the window?"
+      },
+      {
+       "id": "C",
+       "text": "Can you open that window?"
+      },
+      {
+       "id": "D",
+       "text": "Can you open a that window?"
+      }
+     ],
+     "answer": "C",
+     "explain": "Trước danh từ chỉ dùng một trong các từ a, the, my, this. Đã có my, his, this, that thì bỏ a và the.",
+     "of": "understanding"
+    },
+    {
+     "id": "g7-grammar-27-m10",
+     "level": "test",
+     "prompt": "Câu này sai: “This website has an useful information.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "This website has useful information."
+      },
+      {
+       "id": "B",
+       "text": "This website has useful informations."
+      },
+      {
+       "id": "C",
+       "text": "This website has an useful information."
+      },
+      {
+       "id": "D",
+       "text": "This website has a useful information."
+      }
+     ],
+     "answer": "A",
+     "explain": "Danh từ không đếm được (water, advice, homework, bread, money, information): không đi với a, an, many và không thêm -s.",
+     "of": "understanding"
+    },
+    {
+     "id": "g7-grammar-27-m11",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Anh ấy đang đợi ở trạm xe buýt.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "He is waiting at the bus stop."
+      },
+      {
+       "id": "B",
+       "text": "He is waiting at an bus stop."
+      },
+      {
+       "id": "C",
+       "text": "He is waiting at bus stop."
+      },
+      {
+       "id": "D",
+       "text": "He is waiting at a bus stops."
+      }
+     ],
+     "answer": "A",
+     "explain": "Danh từ đếm được số ít không đứng một mình. Nhìn trước phải có a, an, the, my, this; sau a, an không thêm -s.",
+     "of": "application"
+    },
+    {
+     "id": "g7-grammar-27-m12",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Tôi thích mèo.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I like cat."
+      },
+      {
+       "id": "B",
+       "text": "I like cats."
+      },
+      {
+       "id": "C",
+       "text": "I like an cats."
+      },
+      {
+       "id": "D",
+       "text": "I like a cats."
+      }
+     ],
+     "answer": "B",
+     "explain": "Từ hai trở lên thì ngó sau: danh từ thêm -s, -es hoặc có dạng số nhiều riêng như children, people, feet, teeth.",
+     "of": "application"
+    },
+    {
+     "id": "g7-grammar-27-m13",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Tôi muốn mua những quyển vở này.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I want to buy these notebook."
+      },
+      {
+       "id": "B",
+       "text": "I want to buy this notebook."
+      },
+      {
+       "id": "C",
+       "text": "I want to buy these notebooks."
+      },
+      {
+       "id": "D",
+       "text": "I want to buy this notebooks."
+      }
+     ],
+     "answer": "C",
+     "explain": "This, that đi với số ít hoặc danh từ không đếm được. These, those đi với số nhiều. This, these ở gần; that, those ở xa.",
+     "of": "application"
+    },
+    {
+     "id": "g7-grammar-27-m14",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Tôi thích giọng hát của bạn.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "I like a your voice."
+      },
+      {
+       "id": "B",
+       "text": "I like the your voice."
+      },
+      {
+       "id": "C",
+       "text": "I like your the voice."
+      },
+      {
+       "id": "D",
+       "text": "I like your voice."
+      }
+     ],
+     "answer": "D",
+     "explain": "Trước danh từ chỉ dùng một trong các từ a, the, my, this. Đã có my, his, this, that thì bỏ a và the.",
+     "of": "application"
+    },
+    {
+     "id": "g7-grammar-27-m15",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Cô ấy thích thời tiết ấm.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "She likes a warm weather."
+      },
+      {
+       "id": "B",
+       "text": "She likes warm weather."
+      },
+      {
+       "id": "C",
+       "text": "She likes warm weathers."
+      },
+      {
+       "id": "D",
+       "text": "She likes an warm weather."
+      }
+     ],
+     "answer": "B",
+     "explain": "Danh từ không đếm được (water, advice, homework, bread, money, information): không đi với a, an, many và không thêm -s.",
+     "of": "application"
+    }
+   ],
+   "map": {
+    "title": "Trước khi viết danh từ, em kiểm tra gì?",
+    "branches": [
+     {
+      "when": "Đếm được, chỉ một",
+      "use": "nhìn trước: phải có a, an, the, my, this",
+      "example": "I have a bike."
+     },
+     {
+      "when": "Đếm được, từ hai trở lên",
+      "use": "ngó sau: phải có -s hoặc dạng số nhiều đặc biệt",
+      "example": "I have two bikes."
+     },
+     {
+      "when": "Không đếm được",
+      "use": "không có a, an; không thêm -s",
+      "example": "I drink milk."
+     },
+     {
+      "when": "Gần em",
+      "use": "this + một, these + nhiều",
+      "example": "this pen, these pens"
+     },
+     {
+      "when": "Xa em",
+      "use": "that + một, those + nhiều",
+      "example": "that tree, those trees"
      }
     ]
    }
