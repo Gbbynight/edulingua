@@ -2,13 +2,13 @@ import type { Puzzle } from "./comparison";
 import type { Contrast } from "./prepositions";
 
 /**
- * Hòa hợp chủ ngữ – động từ, danh từ đứng trước danh từ, ba cách nối câu, mạo từ, kiểm tra danh từ, hai chữ to, từ phủ định, đảo ngữ (lớp 6–9).
+ * Hòa hợp chủ ngữ – động từ, danh từ đứng trước danh từ, ba cách nối câu, mạo từ, kiểm tra danh từ, hai chữ to, từ phủ định, đảo ngữ, động từ nối, used to (lớp 6–9). Khung đổi dạng câu: `sentence-forms.ts`.
  * Khóa là "lớp/slug". Mọi phần ở đây để luyện, không ghi điểm.
  */
 export type Choice = { /** Chỗ trống viết là ___ */ en: string; vi?: string; options: string[]; answer: string; why: string };
 /** Chủ ngữ cắt thành từng cụm; `main` là cụm quyết định động từ. */
 export type Finder = { parts: string[]; main: number; verbs: [right: string, wrong: string]; rest: string; why: string };
-export type AgreementLab = { contrasts?: Contrast[]; drill: { title: string; note: string; items: Choice[] }; puzzles: Puzzle[]; maker?: boolean; finder?: boolean; checker?: boolean; orders?: boolean };
+export type AgreementLab = { contrasts?: Contrast[]; drill: { title: string; note: string; items: Choice[] }; puzzles: Puzzle[]; maker?: boolean; finder?: boolean; checker?: boolean };
 
 export const STARTS = [["some", "nào đó"], ["any", "bất kì"], ["no", "không"], ["every", "mọi"]] as const;
 export const ENDS = [["body", "người"], ["one", "người"], ["thing", "vật, việc"]] as const;
@@ -55,6 +55,81 @@ const nouns = "chủ ngữ, động từ, từ nói rõ loại nào, rồi danh 
 const join = "câu thứ nhất, từ nối, rồi câu thứ hai";
 
 export const AGREEMENT: Record<string, AgreementLab> = {
+  "8/linking-verbs": {
+    contrasts: [
+      { a: { en: "He works *like* a horse.", vi: "Anh ấy làm việc quần quật (như ngựa)." }, b: { en: "He works *as* a farmer.", vi: "Anh ấy làm nông dân." }, tip: "Like: giống như, không phải thật. As: nghề thật." },
+      { a: { en: "You look *good*.", vi: "Trông bạn ổn đấy, đẹp đấy." }, b: { en: "You cook *well*.", vi: "Bạn nấu ăn giỏi." }, tip: "Look là động từ nối, đi với tính từ good. Cook là hành động, đi với trạng từ well." },
+      { a: { en: "The idea *is* new.", vi: "Ý tưởng đó mới." }, b: { en: "The idea *sounds* new.", vi: "Ý tưởng đó nghe có vẻ mới." }, tip: "Chỉ cần một động từ nối: is hoặc sounds, không nói is sounds." },
+    ],
+    drill: {
+      title: "Luyện trộn: sau động từ này là gì?", note: "Hỏi: từ này nối hay chỉ hành động?",
+      items: [
+        c("Your new shoes look ___.", "expensively / expensive", "expensive", "Look là động từ nối nên dùng tính từ."),
+        c("The wind sounds ___ a wolf.", "like / as", "like", "Nghe giống như sói, không phải sói thật."),
+        c("He answered the question ___.", "polite / politely", "politely", "Answer là hành động nên dùng trạng từ."),
+        c("My neighbour works ___ a postman.", "as / like", "as", "Postman là nghề thật của người đó."),
+        c("The milk ___ sour.", "is taste / tastes", "tastes", "Taste đã là động từ, không thêm is."),
+        c("The lake ___ calm this morning.", "seems / seems like", "seems", "Calm là tính từ nên không cần like."),
+        c("They ___ very happy with the result.", "do / are", "are", "Trước tính từ happy cần be."),
+        c("The dog smelled the meat ___.", "hungrily / hungry", "hungrily", "Ở đây con chó ngửi, là hành động, nên dùng trạng từ."),
+      ],
+    },
+    puzzles: [
+      p("Cái gối này sờ rất mềm.", "softly. / very / This pillow / soft. / feels", "This pillow / feels / very / soft.", "softly.", "Sau feel dùng tính từ soft.", "chủ ngữ, động từ nối, very, rồi tính từ"),
+      p("Bạn hát như một ngôi sao.", "a star. / sing / You / as / like", "You / sing / like / a star.", "as", "Giống như, không phải ngôi sao thật, nên dùng like.", "chủ ngữ, động từ, like, rồi danh từ"),
+      p("Hòn đá kia trông giống con rùa.", "a turtle. / looks / That rock / is / like", "That rock / looks / like / a turtle.", "is", "Look đã là động từ, không thêm is.", "chủ ngữ, looks, like, rồi danh từ"),
+    ],
+  },
+  "8/modal-equivalents": {
+    contrasts: [
+      { a: { en: "You *mustn't* eat this.", vi: "Bạn không được ăn cái này." }, b: { en: "You *don't have to* eat this.", vi: "Bạn không bắt buộc phải ăn cái này." }, tip: "Mustn't là cấm. Don't have to là tuỳ bạn, ăn hay không cũng được." },
+      { a: { en: "You *should* read more.", vi: "Bạn nên đọc nhiều hơn." }, b: { en: "You *had better* run. The bus is leaving.", vi: "Bạn chạy nhanh đi. Xe sắp chạy rồi." }, tip: "Should là lời khuyên chung. Had better dùng cho việc cần làm ngay, kẻo có chuyện." },
+      { a: { en: "I *could* climb trees as a child.", vi: "Hồi nhỏ tôi biết trèo cây." }, b: { en: "I *was able to* climb out of the hole.", vi: "Tôi đã trèo ra được khỏi cái hố." }, tip: "Could: khả năng chung. Was able to: một lần cụ thể đã làm được." },
+    ],
+    drill: {
+      title: "Luyện trộn: chọn cách nói đúng", note: "Nhìn thời điểm và từ đứng trước.",
+      items: [
+        c("One day people will ___ live on Mars.", "can / be able to", "be able to", "Không đặt will và can cạnh nhau."),
+        c("We ___ walk home last night because there were no buses.", "had to / must", "had to", "Last night là quá khứ nên dùng had to."),
+        c("This is a library. You ___ shout.", "don't have to / mustn't", "mustn't", "Trong thư viện cấm hét to."),
+        c("You had better ___ that hot pan.", "not touch / don't touch", "not touch", "Phủ định: had better not + V."),
+        c("She ___ have to wear glasses.", "don't / doesn't", "doesn't", "Với she mượn doesn't."),
+        c("Everyone ___ get out before the fire spread.", "was able to / could to", "was able to", "Sau could không có to."),
+        c("The shop is open all day, so we ___ hurry.", "mustn't / don't have to", "don't have to", "Không cần vội, không phải cấm."),
+        c("You ___ better put on a hat. It's very hot.", "had / have", "had", "Cụm này luôn dùng had."),
+      ],
+    },
+    puzzles: [
+      p("Tối mai tôi sẽ phải học.", "must / tomorrow night. / I will / study / have to", "I will / have to / study / tomorrow night.", "must", "Không đặt will và must cạnh nhau, dùng have to.", "chủ ngữ và will, have to, động từ, rồi thời gian"),
+      p("Hôm nay em ấy không phải rửa bát.", "the dishes / doesn't / have to / today. / She / wash / has to", "She / doesn't / have to / wash / the dishes / today.", "has to", "Đã mượn doesn't thì viết have to.", "chủ ngữ, doesn't, have to, động từ, rồi phần còn lại"),
+      p("Chúng ta nên gọi bác sĩ ngay.", "call / We / a doctor / to call / had better / now.", "We / had better / call / a doctor / now.", "to call", "Sau had better là động từ không có to.", "chủ ngữ, had better, động từ, rồi phần còn lại"),
+    ],
+  },
+  "9/used-to": {
+    contrasts: [
+      { a: { en: "They *used to work* on a ship.", vi: "Trước đây họ làm việc trên tàu." }, b: { en: "They *are used to working* on a ship.", vi: "Họ quen làm việc trên tàu." }, tip: "Không có be: chuyện trước đây, theo sau là V. Có be: quen với, theo sau là V-ing." },
+      { a: { en: "My dad *is used to using* this saw.", vi: "Bố tôi quen dùng cái cưa này." }, b: { en: "This saw *is used to cut* metal.", vi: "Cái cưa này được dùng để cắt kim loại." }, tip: "Người quen làm gì: V-ing. Đồ vật được dùng để làm gì: V." },
+      { a: { en: "I *used to* play tennis.", vi: "Trước đây tôi chơi quần vợt (nay không)." }, b: { en: "I *usually* play tennis.", vi: "Tôi thường chơi quần vợt (bây giờ)." }, tip: "Used to chỉ nói chuyện quá khứ. Thói quen hiện tại dùng usually." },
+    ],
+    drill: {
+      title: "Luyện trộn: V hay V-ing?", note: "Nhìn xem trước used có be, get không.",
+      items: [
+        c("My uncle used to ___ in the army.", "being / be", "be", "Không có be đi trước used nên dùng động từ nguyên thể."),
+        c("Are you used to ___ spicy noodles?", "eat / eating", "eating", "Are you used to: quen với, đi với V-ing."),
+        c("Scissors are used to ___ paper.", "cut / cutting", "cut", "Đồ vật được dùng để làm gì: to + V."),
+        c("It took me a month to get used to ___ a uniform.", "wear / wearing", "wearing", "Get used to + V-ing: dần quen."),
+        c("We didn't ___ have a television.", "use to / used to", "use to", "Trong bài thi, sau didn't viết use to."),
+        c("He grew up on a farm, so he ___ hard work.", "used to / is used to", "is used to", "Quen với công việc nặng: be used to + danh từ."),
+        c("___ you use to be in the school band?", "Did / Were", "Did", "Câu hỏi về trước đây: Did ... use to ...?"),
+        c("My sister ___ bite her nails, but she has stopped.", "is used to / used to", "used to", "Việc trước đây, nay đã thôi."),
+      ],
+    },
+    puzzles: [
+      p("Trước đây chị tôi chơi vĩ cầm.", "playing / used to / the violin. / My sister / play", "My sister / used to / play / the violin.", "playing", "Used to không có be đi trước nên theo sau là play.", "chủ ngữ, used to, động từ, rồi phần còn lại"),
+      p("Chúng tôi quen chờ đợi.", "wait. / are / We / waiting. / used to", "We / are / used to / waiting.", "wait.", "Are used to (quen với) đi với V-ing.", "chủ ngữ, be, used to, rồi V-ing"),
+      p("Trước đây ở đây có chợ không?", "be / Was / Did / use to / there / a market here?", "Did / there / use to / be / a market here?", "Was", "Câu hỏi với use to mượn did.", "did, there, use to, động từ, rồi phần còn lại"),
+    ],
+  },
   "8/negative-words": {
     contrasts: [
       { a: { en: "I *no longer* eat meat.", vi: "Tôi không còn ăn thịt nữa." }, b: { en: "I *don't* eat meat *any more*.", vi: "Tôi không ăn thịt nữa." }, tip: "Hai câu cùng nghĩa. No longer đứng trước động từ; any more đứng cuối và phía trước phải có not." },
@@ -81,7 +156,6 @@ export const AGREEMENT: Record<string, AgreementLab> = {
     ],
   },
   "9/inversion": {
-    orders: true,
     contrasts: [
       { a: { en: "I *have never* heard this song.", vi: "Tôi chưa bao giờ nghe bài hát này." }, b: { en: "*Never have* I heard this song.", vi: "Chưa bao giờ tôi nghe bài hát này." }, tip: "Never ở giữa câu: trật tự thường. Never đứng đầu câu: đảo ngữ, nhấn mạnh hơn." },
       { a: { en: "He isn't rich, *and he isn't* famous.", vi: "Anh ấy không giàu và cũng không nổi tiếng." }, b: { en: "He isn't rich, *nor is he* famous.", vi: "Anh ấy không giàu và cũng không nổi tiếng." }, tip: "Nor thay cho and ... not, nên sau nor không còn not." },

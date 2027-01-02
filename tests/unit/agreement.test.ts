@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { AGREEMENT, describeWord, ENDS, finderSentence, FINDERS, STARTS } from "@/lib/agreement";
 import { checkPuzzle } from "@/lib/comparison";
-import { ORDER_VIEWS, ORDERS } from "@/lib/inversion";
+import { FORM_TABLES } from "@/lib/sentence-forms";
 import { checkNoun, FRONTS, NOUNS, type Noun } from "@/lib/noun-check";
 import { isChoice, normalizeAnswer, type GrammarBook } from "@/lib/grammar";
 import grade6 from "../../content/grammar/grade6.json";
@@ -29,14 +29,24 @@ describe("hòa hợp chủ ngữ – động từ, danh từ ghép, nối câu",
     const ok = FRONTS.flatMap((f) => (Object.keys(NOUNS) as Noun[]).flatMap((n) => [false, true].map((s) => checkNoun(f, n, s)))).filter((x) => x.ok).map((x) => x.sentence);
     expect(ok.sort()).toEqual(["I need a book.", "I need books.", "I need money.", "I need my book.", "I need my books.", "I need my money.", "I need the book.", "I need the books.", "I need the money.", "I need these books.", "I need this book.", "I need this money."].sort());
   });
-  it("ba trật tự câu: câu hỏi và đảo ngữ cùng một trợ động từ, đứng ngay trước chủ ngữ", () => {
-    for (const x of ORDER_VIEWS) {
-      for (const [k] of ORDERS) expect([1, 3], x[k][0]).toContain(x[k][0].split("*").length);
+  it("khung đổi dạng câu: gắn đúng bài, đủ dạng, phần cần nhìn được đánh dấu, có lời giải thích", () => {
+    for (const [key, t] of Object.entries(FORM_TABLES)) {
+      expect(AGREEMENT, key).toHaveProperty([key]);
+      for (const v of t.views) {
+        expect(v.forms, v.name).toHaveLength(t.kinds.length);
+        for (const [en, vi, why] of v.forms) {
+          expect([1, 3, 5], en).toContain(en.split("*").length);
+          expect(vi && (why ?? v.why), en).toBeTruthy();
+        }
+      }
+    }
+  });
+  it("đảo ngữ: câu hỏi và đảo ngữ cùng một trợ động từ, đứng ngay trước chủ ngữ", () => {
+    for (const { forms: [, [question], [inversion]] } of FORM_TABLES["9/inversion"].views) {
       const aux = (s: string) => s.split("*")[1].toLowerCase();
-      expect(aux(x.question[0])).toBe(aux(x.inversion[0]));
-      expect(x.question[0]).toMatch(/^\*.+\?$/);
-      expect(x.inversion[0]).toMatch(/\b(nor|Never|Rarely|Not only) \*/);
-      expect(x.inversion[0]).toMatch(/\.$/);
+      expect(aux(question)).toBe(aux(inversion));
+      expect(question).toMatch(/^\*.+\?$/);
+      expect(inversion).toMatch(/\b(nor|Never|Rarely|Not only) \*.*\.$/);
     }
   });
   it("tìm từ quyết định: chỉ neither ... nor chia theo phần sau", () => {
@@ -59,7 +69,7 @@ describe("hòa hợp chủ ngữ – động từ, danh từ ghép, nối câu",
   });
   it.each(labs.flatMap(([key, l]) => l.puzzles.map((p) => [`${key}: ${p.vi}`, p] as const)))("%s: mảnh ghép = đáp án + một từ bẫy", (_, p) => {
     expect([...p.tiles].sort()).toEqual([...p.answer, p.trap].sort());
-    expect(p.answer.at(-1)).toMatch(/\.$/);
+    expect(p.answer.at(-1)).toMatch(/[.?]$/);
     expect(checkPuzzle(p, p.answer).ok).toBe(true);
     expect(checkPuzzle(p, p.tiles)).toEqual({ ok: false, message: p.why });
   });
