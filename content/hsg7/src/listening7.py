@@ -51,7 +51,7 @@ def build(n, s):
     old = [g for g in d["groups"] if g["part"] != "LISTENING"]
     for i, g in enumerate(old, 3): g["title"] = re.sub(r"^Bài \d+\.", f"Bài {i}.", g["title"])
     d["groups"], d["durationMinutes"] = new + old, 85
-    d["sourceNote"] = d["sourceNote"].replace("ngữ cảnh và bài đọc được", "ngữ cảnh, bài đọc và bài nghe được")
+    # Giữ nguyên sourceNote: đổi thì trang quản trị không coi là "chỉ thêm phần Nghe" và bỏ qua khi nhập nhiều file
     path.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return [len(" ".join(x.split(": ", 1)[1] for x in t.split("\n")).split()) for t in (ta, tb)]
 

@@ -20,6 +20,7 @@ describe.each(CODES)("%s", (code) => {
     expect(exam.groups.map((g) => g.questions.length)).toEqual([5, 5, 5, 5, 10, 5, 5, 5, 5, 5, 5, 5, 5]);
     expect(exam.groups.map((g) => g.part === "LISTENING")).toEqual(exam.groups.map((_, i) => i < 2));
     expect(new Set(exam.groups.map((g) => g.part))).toEqual(new Set(["LISTENING", "LANGUAGE", "READING", "WRITING"]));
+    expect(exam.sourceNote).not.toContain("bài nghe"); // đổi ghi chú nguồn thì trang không nhận là "chỉ thêm phần Nghe"
     exam.groups.forEach((g, i) => expect(g.title).toMatch(new RegExp(`^Bài ${i + 1}\\. `)));
   });
   it("đủ dữ liệu để luyện từng câu", () => {
