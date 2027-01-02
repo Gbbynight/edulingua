@@ -25,10 +25,10 @@ for (const [path, hrefs] of Object.entries(PAGES)) test(`${path}: đủ lối v�
     // Tên lớp rất dài: chữ phải nằm trọn trong thẻ và không chạm nút mũi tên
     await cards.first().locator("span > span:nth-child(2)").first().evaluate((e) => { e.setAttribute("data-old", e.textContent ?? ""); e.textContent = "Lớp 8A1 – Đội tuyển học sinh giỏi tiếng Anh cấp huyện năm học 2026–2027, 8A2 – Câu lạc bộ, LopTenRatDaiKhongCoDauCachNaoCaDeThuXuongDong"; });
     const clipped = await cards.evaluateAll((els) => els.flatMap((card) => {
-      const c = card.getBoundingClientRect(), arrow = card.querySelector("svg.lucide-chevron-right")!.parentElement!.getBoundingClientRect();
-      return [...card.querySelectorAll("span")].filter((t) => !t.children.length && t.textContent).filter((t) => { const r = document.createRange(); r.selectNodeContents(t); const b = r.getBoundingClientRect(); return b.left < c.left || b.top < c.top || b.bottom > c.bottom || b.right > c.right || (b.right > arrow.left && b.bottom > arrow.top && b.top < arrow.bottom); }).map((t) => t.textContent);
+      const c = card.getBoundingClientRect(), pics = [...card.querySelectorAll("img")].map((i) => i.getBoundingClientRect()).filter((i) => i.width), arrow = card.querySelector("svg.lucide-chevron-right")!.parentElement!.getBoundingClientRect();
+      return [...card.querySelectorAll("span")].filter((t) => !t.children.length && t.textContent).filter((t) => { const r = document.createRange(); r.selectNodeContents(t); const b = r.getBoundingClientRect(); return b.left < c.left || b.top < c.top || b.bottom > c.bottom || b.right > c.right || [arrow, ...pics].some((o) => b.right > o.left && b.left < o.right && b.bottom > o.top && b.top < o.bottom) || pics.some((o) => o.top < c.top || o.bottom > c.bottom || o.left < c.left); }).map((t) => t.textContent);
     }));
-    expect(clipped, `chữ tràn khỏi thẻ @${w}`).toEqual([]);
+    expect(clipped, `chữ tràn khỏi thẻ hoặc chạm hình, mũi tên @${w}`).toEqual([]);
     await cards.first().locator("[data-old]").evaluate((e) => { e.textContent = e.getAttribute("data-old"); });
     if (process.env.LISTEN_SHOTS) await page.screenshot({ path: `${process.env.LISTEN_SHOTS}/${path.split("/").pop()}-${w}.png`, fullPage: true });
   }

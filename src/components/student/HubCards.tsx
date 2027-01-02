@@ -114,7 +114,7 @@ export function PictureCard({ item, tone, picture, tall = false }: { item: Omit<
   return (
     <Link href={item.href} className={`${PRESS} min-h-28 gap-3 p-3 pr-4 text-cham sm:gap-4 ${tall ? "md:flex-col md:items-start md:justify-between md:p-5" : "lg:min-h-40 lg:px-5"} ${t.card}`} data-testid="hub-item">
       {picture === "fox" ? (
-        <span className={`grid place-items-center ${size}`}><Fox sizes="130px" className="h-full" /></span>
+        <span className={`grid place-items-center ${size}`}><Fox sizes="130px" className="h-[74px] min-[400px]:h-[88px] lg:h-[118px]" /></span>
       ) : (
         // eslint-disable-next-line @next/next/no-img-element -- ảnh tĩnh đã nén sẵn, dưới 11 KB
         <img src={`/images/student/${picture}.webp`} width={190} height={190} alt="" className={size} />
