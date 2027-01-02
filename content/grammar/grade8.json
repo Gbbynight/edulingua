@@ -3,9 +3,10 @@
  "stages": [
   {
    "title": "Danh từ và giới từ",
-   "note": "Đếm đồ vật, dùng mạo từ, nói vật của ai, ở đâu, khi nào",
+   "note": "Đếm đồ vật, ghép danh từ, dùng mạo từ, nói vật của ai, ở đâu, khi nào",
    "topics": [
     "countable-uncountable-quantifiers",
+    "noun-modifiers",
     "articles-a-an-the",
     "zero-article",
     "possessive-pronouns",
@@ -49,12 +50,33 @@
      {
       "id": "g8-on-tap-1-2",
       "level": "review",
-      "prompt": "Điền a few hoặc a little: We have _____ minutes before the show starts.",
-      "accept": [
-       "a few"
+      "prompt": "We took a _____ trip and visited an old _____.",
+      "options": [
+       {
+        "id": "A",
+        "text": "three-days / car factory"
+       },
+       {
+        "id": "B",
+        "text": "three-day / cars factory"
+       },
+       {
+        "id": "C",
+        "text": "three-day / car factory"
+       },
+       {
+        "id": "D",
+        "text": "three days / factory car"
+       }
       ],
-      "explain": "Minutes là danh từ số nhiều nên dùng a few.",
-      "topic": "countable-uncountable-quantifiers"
+      "answer": "C",
+      "explain": "Số-danh từ không thêm -s; danh từ đứng trước để số ít, danh từ chính đứng cuối.",
+      "why": {
+       "A": "Có gạch nối đứng trước danh từ thì không thêm -s.",
+       "B": "Danh từ đứng trước để số ít: car.",
+       "D": "Trước trip cần three-day; danh từ chính factory đứng cuối."
+      },
+      "topic": "noun-modifiers"
      },
      {
       "id": "g8-on-tap-1-3",
@@ -2544,6 +2566,1369 @@
       "when": "Có đủ dùng hay quá ít?",
       "use": "a few, a little (có một ít); few, little (quá ít)",
       "example": "I have a few eggs."
+     }
+    ]
+   }
+  },
+  {
+   "id": "g8-grammar-26",
+   "slug": "noun-modifiers",
+   "titleVi": "Danh từ đứng trước danh từ",
+   "titleEn": "Nouns Used Before Nouns",
+   "core": false,
+   "units": [],
+   "goal": "Dùng danh từ đứng trước để nói rõ loại nào, như bus stop, gold ring. Phân biệt với tính từ và viết đúng a two-day trip.",
+   "theory": [
+    {
+     "title": "Danh từ chính đứng cuối",
+     "items": [
+      "Trong hai danh từ đứng cạnh nhau, từ cuối là vật chính, từ đứng trước nói rõ loại nào.",
+      "A coffee cup là cái cốc để uống cà phê. Một cốc cà phê (có cà phê bên trong) là a cup of coffee.",
+      "Tiếng Việt nói ngược lại: cửa hàng hoa, trạm xe buýt. Khi dịch, em đọc từ phải sang trái."
+     ]
+    },
+    {
+     "title": "Danh từ đứng trước cho biết gì?",
+     "items": [
+      "Để làm gì: a shopping bag, a bus stop",
+      "Chất liệu: a gold ring, a paper bag",
+      "Nơi chốn: a city park, the kitchen door",
+      "Thời gian: a summer holiday, the evening news"
+     ]
+    },
+    {
+     "title": "Từ đứng trước ở số ít",
+     "items": [
+      "Dù có nhiều giày, vẫn nói a shoe shop, không nói a shoes shop.",
+      "Muốn nói nhiều thì chỉ đổi từ cuối: two shoe shops.",
+      "Một số từ vốn có s thì giữ nguyên: a sports shop, a clothes shop, a goods train."
+     ]
+    },
+    {
+     "title": "So cặp để thấy khác nghĩa",
+     "items": [
+      "a yellow ring: nhẫn màu vàng; a gold ring: nhẫn bằng vàng",
+      "a beautiful salon: một tiệm đẹp; a beauty salon: tiệm làm đẹp",
+      "a healthy child: đứa trẻ khoẻ mạnh; a health centre: trung tâm y tế"
+     ]
+    },
+    {
+     "title": "Số-danh từ đứng trước một danh từ khác",
+     "items": [
+      "Cụm số + danh từ đứng trước một danh từ khác: có gạch nối, không thêm -s. a two-day trip, a ten-year-old boy",
+      "Đứng sau be: viết rời, có -s. The boy is ten years old. The trip is two days long."
+     ]
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "danh từ 1 (số ít) + danh từ 2",
+     "use": "Từ sau là vật chính, từ trước nói loại nào.",
+     "example": "We waited at the train station."
+    },
+    {
+     "pattern": "số-danh từ + danh từ",
+     "use": "Có gạch nối, không thêm -s.",
+     "example": "It's a ten-minute walk."
+    },
+    {
+     "pattern": "be + số + danh từ số nhiều + tính từ",
+     "use": "Viết rời, có -s.",
+     "example": "The bridge is ninety metres long."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I need a new *school bag*.",
+     "vi": "Tôi cần một cái cặp đi học mới."
+    },
+    {
+     "en": "She is wearing a *silk dress*.",
+     "vi": "Cô ấy mặc một chiếc váy lụa."
+    },
+    {
+     "en": "My grandparents love *village life*.",
+     "vi": "Ông bà tôi thích cuộc sống ở làng quê."
+    },
+    {
+     "en": "We talked about our *summer plans*.",
+     "vi": "Chúng tôi nói về kế hoạch mùa hè."
+    },
+    {
+     "en": "There are two *bookshops* in our town.",
+     "vi": "Thị trấn tôi có hai hiệu sách."
+    },
+    {
+     "en": "He has a *twelve-year-old* sister.",
+     "vi": "Anh ấy có em gái mười hai tuổi."
+    },
+    {
+     "en": "The *garden gate* is broken.",
+     "vi": "Cổng vườn bị hỏng."
+    },
+    {
+     "en": "This *mountain path* is dangerous.",
+     "vi": "Con đường núi này nguy hiểm."
+    }
+   ],
+   "words": [
+    {
+     "word": "salon",
+     "ipa": "/ˈsælɒn/"
+    },
+    {
+     "word": "health",
+     "ipa": "/helθ/"
+    },
+    {
+     "word": "stadium",
+     "ipa": "/ˈsteɪdiəm/"
+    },
+    {
+     "word": "cupboard",
+     "ipa": "/ˈkʌbəd/"
+    },
+    {
+     "word": "festival",
+     "ipa": "/ˈfestɪvl/"
+    },
+    {
+     "word": "storey",
+     "ipa": "/ˈstɔːri/"
+    }
+   ],
+   "errors": [
+    {
+     "wrong": "a shop shoe",
+     "right": "a shoe shop",
+     "why": "Vật chính là shop nên đứng cuối."
+    },
+    {
+     "wrong": "a shoes shop",
+     "right": "a shoe shop",
+     "why": "Danh từ đứng trước để số ít."
+    },
+    {
+     "wrong": "a three-days holiday",
+     "right": "a three-day holiday",
+     "why": "Có gạch nối đứng trước danh từ thì không thêm -s."
+    },
+    {
+     "wrong": "She works in a healthy centre.",
+     "right": "She works in a health centre.",
+     "why": "Trung tâm y tế dùng danh từ health; healthy nghĩa là khoẻ mạnh."
+    },
+    {
+     "wrong": "The school gates is open.",
+     "right": "The school gates are open.",
+     "why": "Động từ chia theo danh từ cuối gates, số nhiều."
+    },
+    {
+     "wrong": "My brother is ten-year-old.",
+     "right": "My brother is ten years old.",
+     "why": "Sau be viết rời và có -s."
+    }
+   ],
+   "questions": [
+    {
+     "id": "g8-grammar-26-q01",
+     "level": "recognition",
+     "prompt": "We watched the match at the _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "footballs stadium"
+      },
+      {
+       "id": "B",
+       "text": "stadium footballs"
+      },
+      {
+       "id": "C",
+       "text": "football stadium"
+      },
+      {
+       "id": "D",
+       "text": "stadium football"
+      }
+     ],
+     "answer": "C",
+     "explain": "Vật chính đứng cuối, từ đứng trước nói rõ loại nào: football stadium là sân vận động để đá bóng."
+    },
+    {
+     "id": "g8-grammar-26-q02",
+     "level": "recognition",
+     "prompt": "There is a new _____ on our street.",
+     "options": [
+      {
+       "id": "A",
+       "text": "shop shoe"
+      },
+      {
+       "id": "B",
+       "text": "shoes shop"
+      },
+      {
+       "id": "C",
+       "text": "shoe shop"
+      },
+      {
+       "id": "D",
+       "text": "shoe's shop"
+      }
+     ],
+     "answer": "C",
+     "explain": "Danh từ đứng trước để số ít: shoe shop, apple tree, egg sandwich. Ngoại lệ hay gặp giữ nguyên s: sports, clothes, goods."
+    },
+    {
+     "id": "g8-grammar-26-q03",
+     "level": "recognition",
+     "prompt": "I was ill, so my mother took me to the _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "health centre"
+      },
+      {
+       "id": "B",
+       "text": "healthy centre"
+      },
+      {
+       "id": "C",
+       "text": "healthily centre"
+      },
+      {
+       "id": "D",
+       "text": "health's centre"
+      }
+     ],
+     "answer": "A",
+     "explain": "Tính từ nói vật đó thế nào và đi được với very: a very beautiful picture. Danh từ đứng trước nói loại gì, để làm gì, bằng gì: a beauty salon, a gold ring, a health centre."
+    },
+    {
+     "id": "g8-grammar-26-q04",
+     "level": "recognition",
+     "prompt": "We went on a _____ trip to Sa Pa.",
+     "options": [
+      {
+       "id": "A",
+       "text": "two days"
+      },
+      {
+       "id": "B",
+       "text": "second-day"
+      },
+      {
+       "id": "C",
+       "text": "two-days"
+      },
+      {
+       "id": "D",
+       "text": "two-day"
+      }
+     ],
+     "answer": "D",
+     "explain": "Cụm số + danh từ đứng trước một danh từ khác: có gạch nối, không thêm -s (a two-day trip). Đứng sau be: viết rời, có -s (six years old)."
+    },
+    {
+     "id": "g8-grammar-26-q05",
+     "level": "recognition",
+     "prompt": "There are three _____ near here.",
+     "options": [
+      {
+       "id": "A",
+       "text": "bus stops"
+      },
+      {
+       "id": "B",
+       "text": "bus stop"
+      },
+      {
+       "id": "C",
+       "text": "buses stop"
+      },
+      {
+       "id": "D",
+       "text": "buses stops"
+      }
+     ],
+     "answer": "A",
+     "explain": "Danh từ cuối quyết định: muốn nói nhiều thì đổi từ cuối (two bus stops), động từ cũng chia theo từ cuối (The bus stops are)."
+    },
+    {
+     "id": "g8-grammar-26-q06",
+     "level": "recognition",
+     "prompt": "My uncle broke his favourite _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "coffee cup"
+      },
+      {
+       "id": "B",
+       "text": "cup coffee"
+      },
+      {
+       "id": "C",
+       "text": "coffees cup"
+      },
+      {
+       "id": "D",
+       "text": "cups coffee"
+      }
+     ],
+     "answer": "A",
+     "explain": "Vật chính đứng cuối, từ đứng trước nói rõ loại nào: football stadium là sân vận động để đá bóng."
+    },
+    {
+     "id": "g8-grammar-26-q07",
+     "level": "recognition",
+     "prompt": "We picked fruit from the _____ in the garden.",
+     "options": [
+      {
+       "id": "A",
+       "text": "apples tree"
+      },
+      {
+       "id": "B",
+       "text": "apple trees"
+      },
+      {
+       "id": "C",
+       "text": "trees apple"
+      },
+      {
+       "id": "D",
+       "text": "apples trees"
+      }
+     ],
+     "answer": "B",
+     "explain": "Danh từ đứng trước để số ít: shoe shop, apple tree, egg sandwich. Ngoại lệ hay gặp giữ nguyên s: sports, clothes, goods."
+    },
+    {
+     "id": "g8-grammar-26-q08",
+     "level": "recognition",
+     "prompt": "My grandfather lives a very _____ life.",
+     "options": [
+      {
+       "id": "A",
+       "text": "healths"
+      },
+      {
+       "id": "B",
+       "text": "health"
+      },
+      {
+       "id": "C",
+       "text": "healthy"
+      },
+      {
+       "id": "D",
+       "text": "healthily"
+      }
+     ],
+     "answer": "C",
+     "explain": "Tính từ nói vật đó thế nào và đi được với very: a very beautiful picture. Danh từ đứng trước nói loại gì, để làm gì, bằng gì: a beauty salon, a gold ring, a health centre."
+    },
+    {
+     "id": "g8-grammar-26-q09",
+     "level": "recognition",
+     "prompt": "My cousin is a _____ boy.",
+     "options": [
+      {
+       "id": "A",
+       "text": "ten-years-old"
+      },
+      {
+       "id": "B",
+       "text": "ten-year-old"
+      },
+      {
+       "id": "C",
+       "text": "ten years old"
+      },
+      {
+       "id": "D",
+       "text": "ten-year-olds"
+      }
+     ],
+     "answer": "B",
+     "explain": "Cụm số + danh từ đứng trước một danh từ khác: có gạch nối, không thêm -s (a two-day trip). Đứng sau be: viết rời, có -s (six years old)."
+    },
+    {
+     "id": "g8-grammar-26-q10",
+     "level": "recognition",
+     "prompt": "The kitchen windows _____ open.",
+     "options": [
+      {
+       "id": "A",
+       "text": "was"
+      },
+      {
+       "id": "B",
+       "text": "has"
+      },
+      {
+       "id": "C",
+       "text": "is"
+      },
+      {
+       "id": "D",
+       "text": "are"
+      }
+     ],
+     "answer": "D",
+     "explain": "Danh từ cuối quyết định: muốn nói nhiều thì đổi từ cuối (two bus stops), động từ cũng chia theo từ cuối (The bus stops are)."
+    },
+    {
+     "id": "g8-grammar-26-t1",
+     "level": "recognition",
+     "prompt": "Điền một từ: A shop that sells books is a _____.",
+     "accept": [
+      "bookshop",
+      "book shop",
+      "bookstore",
+      "book store"
+     ],
+     "explain": "Book đứng trước, để số ít."
+    },
+    {
+     "id": "g8-grammar-26-q11",
+     "level": "understanding",
+     "prompt": "Câu này sai: “I left my bag at the buses stop.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "I left my bag at the stop buses."
+      },
+      {
+       "id": "B",
+       "text": "I left my bag at the stop bus."
+      },
+      {
+       "id": "C",
+       "text": "I left my bag at the buses stop."
+      },
+      {
+       "id": "D",
+       "text": "I left my bag at the bus stop."
+      }
+     ],
+     "answer": "D",
+     "explain": "Vật chính đứng cuối, từ đứng trước nói rõ loại nào: football stadium là sân vận động để đá bóng."
+    },
+    {
+     "id": "g8-grammar-26-q12",
+     "level": "understanding",
+     "prompt": "Câu này sai: “My mother is making vegetables soups.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "My mother is making vegetables soup."
+      },
+      {
+       "id": "B",
+       "text": "My mother is making soup vegetable."
+      },
+      {
+       "id": "C",
+       "text": "My mother is making vegetable soup."
+      },
+      {
+       "id": "D",
+       "text": "My mother is making vegetables soups."
+      }
+     ],
+     "answer": "C",
+     "explain": "Danh từ đứng trước để số ít: shoe shop, apple tree, egg sandwich. Ngoại lệ hay gặp giữ nguyên s: sports, clothes, goods."
+    },
+    {
+     "id": "g8-grammar-26-q13",
+     "level": "understanding",
+     "prompt": "Câu này sai: “She gave me a very beauty picture.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "She gave me a very beautifully picture."
+      },
+      {
+       "id": "B",
+       "text": "She gave me a very beautify picture."
+      },
+      {
+       "id": "C",
+       "text": "She gave me a very beautiful picture."
+      },
+      {
+       "id": "D",
+       "text": "She gave me a very beauty picture."
+      }
+     ],
+     "answer": "C",
+     "explain": "Tính từ nói vật đó thế nào và đi được với very: a very beautiful picture. Danh từ đứng trước nói loại gì, để làm gì, bằng gì: a beauty salon, a gold ring, a health centre."
+    },
+    {
+     "id": "g8-grammar-26-q14",
+     "level": "understanding",
+     "prompt": "Câu này sai: “They stayed in a five stars hotel.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "They stayed in a fives-star hotel."
+      },
+      {
+       "id": "B",
+       "text": "They stayed in a five-stars hotel."
+      },
+      {
+       "id": "C",
+       "text": "They stayed in a five stars hotel."
+      },
+      {
+       "id": "D",
+       "text": "They stayed in a five-star hotel."
+      }
+     ],
+     "answer": "D",
+     "explain": "Cụm số + danh từ đứng trước một danh từ khác: có gạch nối, không thêm -s (a two-day trip). Đứng sau be: viết rời, có -s (six years old)."
+    },
+    {
+     "id": "g8-grammar-26-q15",
+     "level": "understanding",
+     "prompt": "Câu này sai: “The flower shop have opened at seven every day.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The flower shop open at seven every day."
+      },
+      {
+       "id": "B",
+       "text": "The flower shop opens at seven every day."
+      },
+      {
+       "id": "C",
+       "text": "The flower shop are opening at seven every day."
+      },
+      {
+       "id": "D",
+       "text": "The flower shop have opened at seven every day."
+      }
+     ],
+     "answer": "B",
+     "explain": "Danh từ cuối quyết định: muốn nói nhiều thì đổi từ cuối (two bus stops), động từ cũng chia theo từ cuối (The bus stops are)."
+    },
+    {
+     "id": "g8-grammar-26-q16",
+     "level": "understanding",
+     "prompt": "Câu này sai: “She bought a ticket trains to Hue.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "She bought a ticket trains to Hue."
+      },
+      {
+       "id": "B",
+       "text": "She bought a trains tickets to Hue."
+      },
+      {
+       "id": "C",
+       "text": "She bought a train ticket to Hue."
+      },
+      {
+       "id": "D",
+       "text": "She bought a trains ticket to Hue."
+      }
+     ],
+     "answer": "C",
+     "explain": "Vật chính đứng cuối, từ đứng trước nói rõ loại nào: football stadium là sân vận động để đá bóng."
+    },
+    {
+     "id": "g8-grammar-26-q17",
+     "level": "understanding",
+     "prompt": "Câu này sai: “He works in a factories car.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "He works in a car factory."
+      },
+      {
+       "id": "B",
+       "text": "He works in a factories car."
+      },
+      {
+       "id": "C",
+       "text": "He works in a cars factory."
+      },
+      {
+       "id": "D",
+       "text": "He works in a factory cars."
+      }
+     ],
+     "answer": "A",
+     "explain": "Danh từ đứng trước để số ít: shoe shop, apple tree, egg sandwich. Ngoại lệ hay gặp giữ nguyên s: sports, clothes, goods."
+    },
+    {
+     "id": "g8-grammar-26-q18",
+     "level": "understanding",
+     "prompt": "Câu này sai: “We live on a very noise street.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "We live on a very noise street."
+      },
+      {
+       "id": "B",
+       "text": "We live on a very noisily street."
+      },
+      {
+       "id": "C",
+       "text": "We live on a very noises street."
+      },
+      {
+       "id": "D",
+       "text": "We live on a very noisy street."
+      }
+     ],
+     "answer": "D",
+     "explain": "Tính từ nói vật đó thế nào và đi được với very: a very beautiful picture. Danh từ đứng trước nói loại gì, để làm gì, bằng gì: a beauty salon, a gold ring, a health centre."
+    },
+    {
+     "id": "g8-grammar-26-q19",
+     "level": "understanding",
+     "prompt": "Câu này sai: “She wrote a 300 words essay.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "She wrote a 300-word essay."
+      },
+      {
+       "id": "B",
+       "text": "She wrote a 300 words essay."
+      },
+      {
+       "id": "C",
+       "text": "She wrote a 300-wording essay."
+      },
+      {
+       "id": "D",
+       "text": "She wrote a 300-words essay."
+      }
+     ],
+     "answer": "A",
+     "explain": "Cụm số + danh từ đứng trước một danh từ khác: có gạch nối, không thêm -s (a two-day trip). Đứng sau be: viết rời, có -s (six years old)."
+    },
+    {
+     "id": "g8-grammar-26-q20",
+     "level": "understanding",
+     "prompt": "Câu này sai: “I need two toothbrush for my trip.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "I need two toothbrush for my trip."
+      },
+      {
+       "id": "B",
+       "text": "I need two toothbrushes for my trip."
+      },
+      {
+       "id": "C",
+       "text": "I need two toothsbrush for my trip."
+      },
+      {
+       "id": "D",
+       "text": "I need two teethbrush for my trip."
+      }
+     ],
+     "answer": "B",
+     "explain": "Danh từ cuối quyết định: muốn nói nhiều thì đổi từ cuối (two bus stops), động từ cũng chia theo từ cuối (The bus stops are)."
+    },
+    {
+     "id": "g8-grammar-26-t2",
+     "level": "understanding",
+     "prompt": "Viết bằng hai từ: a race for horses → a _____",
+     "accept": [
+      "horse race"
+     ],
+     "explain": "Race là danh từ chính nên đứng cuối; horse để số ít."
+    },
+    {
+     "id": "g8-grammar-26-q21",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Chị tôi là giáo viên dạy nhạc.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My sister is a teacher music."
+      },
+      {
+       "id": "B",
+       "text": "My sister is a music teacher."
+      },
+      {
+       "id": "C",
+       "text": "My sister is a teacher musics."
+      },
+      {
+       "id": "D",
+       "text": "My sister is a musics teacher."
+      }
+     ],
+     "answer": "B",
+     "explain": "Vật chính đứng cuối, từ đứng trước nói rõ loại nào: football stadium là sân vận động để đá bóng."
+    },
+    {
+     "id": "g8-grammar-26-q22",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Bố tôi đóng cho tôi một cái giá sách.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My father made me a bookshelf."
+      },
+      {
+       "id": "B",
+       "text": "My father made me a books shelf."
+      },
+      {
+       "id": "C",
+       "text": "My father made me a shelf book."
+      },
+      {
+       "id": "D",
+       "text": "My father made me a booksshelf."
+      }
+     ],
+     "answer": "A",
+     "explain": "Danh từ đứng trước để số ít: shoe shop, apple tree, egg sandwich. Ngoại lệ hay gặp giữ nguyên s: sports, clothes, goods."
+    },
+    {
+     "id": "g8-grammar-26-q23",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Cô ấy đeo một chiếc nhẫn bằng vàng.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "She wears a ring yellow."
+      },
+      {
+       "id": "B",
+       "text": "She wears a yellow ring."
+      },
+      {
+       "id": "C",
+       "text": "She wears a gold ring."
+      },
+      {
+       "id": "D",
+       "text": "She wears a ring gold."
+      }
+     ],
+     "answer": "C",
+     "explain": "Tính từ nói vật đó thế nào và đi được với very: a very beautiful picture. Danh từ đứng trước nói loại gì, để làm gì, bằng gì: a beauty salon, a gold ring, a health centre."
+    },
+    {
+     "id": "g8-grammar-26-q24",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Chúng tôi nghỉ giải lao mười phút.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "We had a ten-minutes break."
+      },
+      {
+       "id": "B",
+       "text": "We had a ten minutes break."
+      },
+      {
+       "id": "C",
+       "text": "We had a tenth-minute break."
+      },
+      {
+       "id": "D",
+       "text": "We had a ten-minute break."
+      }
+     ],
+     "answer": "D",
+     "explain": "Cụm số + danh từ đứng trước một danh từ khác: có gạch nối, không thêm -s (a two-day trip). Đứng sau be: viết rời, có -s (six years old)."
+    },
+    {
+     "id": "g8-grammar-26-q25",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Những cây táo này rất già.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "These apple trees be very old."
+      },
+      {
+       "id": "B",
+       "text": "These apple trees was very old."
+      },
+      {
+       "id": "C",
+       "text": "These apple trees are very old."
+      },
+      {
+       "id": "D",
+       "text": "These apple trees is very old."
+      }
+     ],
+     "answer": "C",
+     "explain": "Danh từ cuối quyết định: muốn nói nhiều thì đổi từ cuối (two bus stops), động từ cũng chia theo từ cuối (The bus stops are)."
+    },
+    {
+     "id": "g8-grammar-26-q26",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Có một cửa hàng hoa ở cuối phố.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "There is a flowers shop at the end of the street."
+      },
+      {
+       "id": "B",
+       "text": "There is a shop flower at the end of the street."
+      },
+      {
+       "id": "C",
+       "text": "There is a shop flowers at the end of the street."
+      },
+      {
+       "id": "D",
+       "text": "There is a flower shop at the end of the street."
+      }
+     ],
+     "answer": "D",
+     "explain": "Vật chính đứng cuối, từ đứng trước nói rõ loại nào: football stadium là sân vận động để đá bóng."
+    },
+    {
+     "id": "g8-grammar-26-q27",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Em trai tôi cần đôi giày thể thao mới.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My brother needs new sports shoes."
+      },
+      {
+       "id": "B",
+       "text": "My brother needs new sport's shoes."
+      },
+      {
+       "id": "C",
+       "text": "My brother needs new shoes sport."
+      },
+      {
+       "id": "D",
+       "text": "My brother needs new shoes sports."
+      }
+     ],
+     "answer": "A",
+     "explain": "Danh từ đứng trước để số ít: shoe shop, apple tree, egg sandwich. Ngoại lệ hay gặp giữ nguyên s: sports, clothes, goods."
+    },
+    {
+     "id": "g8-grammar-26-q28",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Mẹ tôi làm ở một tiệm làm đẹp.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My mother works in a beautifully salon."
+      },
+      {
+       "id": "B",
+       "text": "My mother works in a salon beauty."
+      },
+      {
+       "id": "C",
+       "text": "My mother works in a beautiful salon."
+      },
+      {
+       "id": "D",
+       "text": "My mother works in a beauty salon."
+      }
+     ],
+     "answer": "D",
+     "explain": "Tính từ nói vật đó thế nào và đi được với very: a very beautiful picture. Danh từ đứng trước nói loại gì, để làm gì, bằng gì: a beauty salon, a gold ring, a health centre."
+    },
+    {
+     "id": "g8-grammar-26-q29",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Em gái tôi sáu tuổi.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My sister is six-years."
+      },
+      {
+       "id": "B",
+       "text": "My sister is six years old."
+      },
+      {
+       "id": "C",
+       "text": "My sister is six-year-old."
+      },
+      {
+       "id": "D",
+       "text": "My sister is six year old."
+      }
+     ],
+     "answer": "B",
+     "explain": "Cụm số + danh từ đứng trước một danh từ khác: có gạch nối, không thêm -s (a two-day trip). Đứng sau be: viết rời, có -s (six years old)."
+    },
+    {
+     "id": "g8-grammar-26-q30",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Hai chị tôi đều là giáo viên tiếng Anh.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My two sisters are English teachers."
+      },
+      {
+       "id": "B",
+       "text": "My two sisters are English teacher."
+      },
+      {
+       "id": "C",
+       "text": "My two sisters are teachers English."
+      },
+      {
+       "id": "D",
+       "text": "My two sisters are Englishes teachers."
+      }
+     ],
+     "answer": "A",
+     "explain": "Danh từ cuối quyết định: muốn nói nhiều thì đổi từ cuối (two bus stops), động từ cũng chia theo từ cuối (The bus stops are)."
+    },
+    {
+     "id": "g8-grammar-26-t3",
+     "level": "application",
+     "prompt": "Viết lại bằng một từ có gạch nối: The holiday lasted five days. → It was a _____ holiday.",
+     "accept": [
+      "five-day",
+      "5-day"
+     ],
+     "explain": "Số-danh từ đứng trước danh từ thì không thêm -s."
+    },
+    {
+     "id": "g8-grammar-26-m01",
+     "level": "test",
+     "prompt": "Please put the plates in the _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "kitchens cupboard"
+      },
+      {
+       "id": "B",
+       "text": "kitchen cupboard"
+      },
+      {
+       "id": "C",
+       "text": "cupboard kitchens"
+      },
+      {
+       "id": "D",
+       "text": "cupboard kitchen"
+      }
+     ],
+     "answer": "B",
+     "explain": "Vật chính đứng cuối, từ đứng trước nói rõ loại nào: football stadium là sân vận động để đá bóng.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-26-m02",
+     "level": "test",
+     "prompt": "They are queuing at the _____.",
+     "options": [
+      {
+       "id": "A",
+       "text": "offices ticket"
+      },
+      {
+       "id": "B",
+       "text": "tickets office"
+      },
+      {
+       "id": "C",
+       "text": "office ticket"
+      },
+      {
+       "id": "D",
+       "text": "ticket office"
+      }
+     ],
+     "answer": "D",
+     "explain": "Danh từ đứng trước để số ít: shoe shop, apple tree, egg sandwich. Ngoại lệ hay gặp giữ nguyên s: sports, clothes, goods.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-26-m03",
+     "level": "test",
+     "prompt": "Be careful with that _____ bowl. It breaks easily.",
+     "options": [
+      {
+       "id": "A",
+       "text": "glassy"
+      },
+      {
+       "id": "B",
+       "text": "glass"
+      },
+      {
+       "id": "C",
+       "text": "glasses"
+      },
+      {
+       "id": "D",
+       "text": "glassed"
+      }
+     ],
+     "answer": "B",
+     "explain": "Tính từ nói vật đó thế nào và đi được với very: a very beautiful picture. Danh từ đứng trước nói loại gì, để làm gì, bằng gì: a beauty salon, a gold ring, a health centre.",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-26-m04",
+     "level": "test",
+     "prompt": "It is a _____ flight.",
+     "options": [
+      {
+       "id": "A",
+       "text": "three hours"
+      },
+      {
+       "id": "B",
+       "text": "third-hour"
+      },
+      {
+       "id": "C",
+       "text": "three-hour"
+      },
+      {
+       "id": "D",
+       "text": "three-hours"
+      }
+     ],
+     "answer": "C",
+     "explain": "Cụm số + danh từ đứng trước một danh từ khác: có gạch nối, không thêm -s (a two-day trip). Đứng sau be: viết rời, có -s (six years old).",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-26-m05",
+     "level": "test",
+     "prompt": "The sports shop _____ next to the cinema.",
+     "options": [
+      {
+       "id": "A",
+       "text": "have"
+      },
+      {
+       "id": "B",
+       "text": "are"
+      },
+      {
+       "id": "C",
+       "text": "is"
+      },
+      {
+       "id": "D",
+       "text": "were"
+      }
+     ],
+     "answer": "C",
+     "explain": "Danh từ cuối quyết định: muốn nói nhiều thì đổi từ cuối (two bus stops), động từ cũng chia theo từ cuối (The bus stops are).",
+     "of": "recognition"
+    },
+    {
+     "id": "g8-grammar-26-m06",
+     "level": "test",
+     "prompt": "Câu này sai: “We had a birthdays party for Grandma.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "We had a party birthday for Grandma."
+      },
+      {
+       "id": "B",
+       "text": "We had a birthday party for Grandma."
+      },
+      {
+       "id": "C",
+       "text": "We had a birthdays party for Grandma."
+      },
+      {
+       "id": "D",
+       "text": "We had a party birthdays for Grandma."
+      }
+     ],
+     "answer": "B",
+     "explain": "Vật chính đứng cuối, từ đứng trước nói rõ loại nào: football stadium là sân vận động để đá bóng.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-26-m07",
+     "level": "test",
+     "prompt": "Câu này sai: “I had a sandwich eggs for breakfast.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "I had an eggs sandwiches for breakfast."
+      },
+      {
+       "id": "B",
+       "text": "I had a sandwich eggs for breakfast."
+      },
+      {
+       "id": "C",
+       "text": "I had an eggs sandwich for breakfast."
+      },
+      {
+       "id": "D",
+       "text": "I had an egg sandwich for breakfast."
+      }
+     ],
+     "answer": "D",
+     "explain": "Danh từ đứng trước để số ít: shoe shop, apple tree, egg sandwich. Ngoại lệ hay gặp giữ nguyên s: sports, clothes, goods.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-26-m08",
+     "level": "test",
+     "prompt": "Câu này sai: “This is a very danger road.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "This is a very dangers road."
+      },
+      {
+       "id": "B",
+       "text": "This is a very dangerous road."
+      },
+      {
+       "id": "C",
+       "text": "This is a very danger road."
+      },
+      {
+       "id": "D",
+       "text": "This is a very dangerously road."
+      }
+     ],
+     "answer": "B",
+     "explain": "Tính từ nói vật đó thế nào và đi được với very: a very beautiful picture. Danh từ đứng trước nói loại gì, để làm gì, bằng gì: a beauty salon, a gold ring, a health centre.",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-26-m09",
+     "level": "test",
+     "prompt": "Câu này sai: “He is a fourteen years old student.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "He is a fourteen-years-old student."
+      },
+      {
+       "id": "B",
+       "text": "He is a fourteen years old student."
+      },
+      {
+       "id": "C",
+       "text": "He is a fourteen-year-olds student."
+      },
+      {
+       "id": "D",
+       "text": "He is a fourteen-year-old student."
+      }
+     ],
+     "answer": "D",
+     "explain": "Cụm số + danh từ đứng trước một danh từ khác: có gạch nối, không thêm -s (a two-day trip). Đứng sau be: viết rời, có -s (six years old).",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-26-m10",
+     "level": "test",
+     "prompt": "Câu này sai: “Our classroom has two computer screen.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Our classroom has two computer screens."
+      },
+      {
+       "id": "B",
+       "text": "Our classroom has two computers screens."
+      },
+      {
+       "id": "C",
+       "text": "Our classroom has two computer screen."
+      },
+      {
+       "id": "D",
+       "text": "Our classroom has two computers screen."
+      }
+     ],
+     "answer": "A",
+     "explain": "Danh từ cuối quyết định: muốn nói nhiều thì đổi từ cuối (two bus stops), động từ cũng chia theo từ cuối (The bus stops are).",
+     "of": "understanding"
+    },
+    {
+     "id": "g8-grammar-26-m11",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Làng tôi có một lễ hội mùa xuân.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My village has a festival springs."
+      },
+      {
+       "id": "B",
+       "text": "My village has a festival spring."
+      },
+      {
+       "id": "C",
+       "text": "My village has a spring festival."
+      },
+      {
+       "id": "D",
+       "text": "My village has a springs festival."
+      }
+     ],
+     "answer": "C",
+     "explain": "Vật chính đứng cuối, từ đứng trước nói rõ loại nào: football stadium là sân vận động để đá bóng.",
+     "of": "application"
+    },
+    {
+     "id": "g8-grammar-26-m12",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Mẹ tôi mở một cửa hàng quần áo.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My mother opened a clothes shop."
+      },
+      {
+       "id": "B",
+       "text": "My mother opened a clothe shop."
+      },
+      {
+       "id": "C",
+       "text": "My mother opened a clothes's shop."
+      },
+      {
+       "id": "D",
+       "text": "My mother opened a shop clothes."
+      }
+     ],
+     "answer": "A",
+     "explain": "Danh từ đứng trước để số ít: shoe shop, apple tree, egg sandwich. Ngoại lệ hay gặp giữ nguyên s: sports, clothes, goods.",
+     "of": "application"
+    },
+    {
+     "id": "g8-grammar-26-m13",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Anh ấy mặc chiếc áo khoác màu vàng.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "He is wearing a yellow jacket."
+      },
+      {
+       "id": "B",
+       "text": "He is wearing a yellows jacket."
+      },
+      {
+       "id": "C",
+       "text": "He is wearing a jacket yellows."
+      },
+      {
+       "id": "D",
+       "text": "He is wearing a jacket yellow."
+      }
+     ],
+     "answer": "A",
+     "explain": "Tính từ nói vật đó thế nào và đi được với very: a very beautiful picture. Danh từ đứng trước nói loại gì, để làm gì, bằng gì: a beauty salon, a gold ring, a health centre.",
+     "of": "application"
+    },
+    {
+     "id": "g8-grammar-26-m14",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Bác tôi sống trong một ngôi nhà hai tầng.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "My uncle lives in a two-storey house."
+      },
+      {
+       "id": "B",
+       "text": "My uncle lives in a twice-storey house."
+      },
+      {
+       "id": "C",
+       "text": "My uncle lives in a two-storeys house."
+      },
+      {
+       "id": "D",
+       "text": "My uncle lives in a two storeys house."
+      }
+     ],
+     "answer": "A",
+     "explain": "Cụm số + danh từ đứng trước một danh từ khác: có gạch nối, không thêm -s (a two-day trip). Đứng sau be: viết rời, có -s (six years old).",
+     "of": "application"
+    },
+    {
+     "id": "g8-grammar-26-m15",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Phòng vé đóng cửa lúc chín giờ tối.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The ticket office close at nine in the evening."
+      },
+      {
+       "id": "B",
+       "text": "The ticket office are closing at nine in the evening."
+      },
+      {
+       "id": "C",
+       "text": "The ticket office have closed at nine in the evening."
+      },
+      {
+       "id": "D",
+       "text": "The ticket office closes at nine in the evening."
+      }
+     ],
+     "answer": "D",
+     "explain": "Danh từ cuối quyết định: muốn nói nhiều thì đổi từ cuối (two bus stops), động từ cũng chia theo từ cuối (The bus stops are).",
+     "of": "application"
+    }
+   ],
+   "map": {
+    "title": "Từ đứng trước danh từ là loại nào?",
+    "branches": [
+     {
+      "when": "Nó thế nào (tính chất, màu sắc)?",
+      "use": "tính từ",
+      "example": "a beautiful garden"
+     },
+     {
+      "when": "Để làm gì, loại gì?",
+      "use": "danh từ",
+      "example": "a coffee cup"
+     },
+     {
+      "when": "Bằng chất liệu gì?",
+      "use": "danh từ",
+      "example": "a gold ring"
+     },
+     {
+      "when": "Ở đâu, khi nào?",
+      "use": "danh từ",
+      "example": "a city park, a summer holiday"
+     },
+     {
+      "when": "Dài bao lâu, bao nhiêu tuổi?",
+      "use": "số-danh từ",
+      "example": "a two-day trip"
      }
     ]
    }
@@ -26507,6 +27892,15 @@
      "title": "Nor",
      "items": [
       "Thêm một ý phủ định, trợ động từ đứng trước chủ ngữ: He didn't call, nor did he write."
+     ]
+    },
+    {
+     "title": "Ba cách nối hai câu",
+     "items": [
+      "Dấu phẩy + từ nối ngắn: It rained, so we stayed in. Bảy từ nối ngắn là for, and, nor, but, or, yet, so; ghép chữ đầu thành FANBOYS.",
+      "Dấu chấm phẩy, không cần từ nối: It rained; we stayed in.",
+      "Dấu chấm phẩy + trạng từ nối + dấu phẩy: It rained; therefore, we stayed in.",
+      "Trạng từ nối hay gặp: moreover (hơn nữa), however (tuy nhiên), therefore (vì vậy). Chúng cũng đứng đầu câu mới được: It rained. Therefore, we stayed in."
      ]
     }
    ],

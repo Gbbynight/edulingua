@@ -248,7 +248,7 @@
   },
   {
    "title": "Động từ, cụm động từ và giới từ",
-   "note": "Dùng to V, V-ing, các cụm động từ và cụm giới từ hay gặp",
+   "note": "Dùng to V, V-ing, các cụm động từ, cụm giới từ hay gặp; chia động từ theo chủ ngữ dài",
    "topics": [
     "verb-to-infinitive",
     "verb-gerund",
@@ -256,7 +256,8 @@
     "question-words-to-infinitive",
     "phrasal-verbs-community",
     "phrasal-verbs-city",
-    "preposition-phrases"
+    "preposition-phrases",
+    "subject-verb-agreement"
    ],
    "review": {
     "slug": "on-tap-2",
@@ -377,12 +378,33 @@
      {
       "id": "g9-on-tap-2-6",
       "level": "review",
-      "prompt": "Điền dạng đúng của động từ: The baby is sleeping. Please stop (sing) _____.",
-      "accept": [
-       "singing"
+      "prompt": "One of the boys who sit behind me _____ late every day, and waiting for him _____ me angry.",
+      "options": [
+       {
+        "id": "A",
+        "text": "come / makes"
+       },
+       {
+        "id": "B",
+        "text": "comes / make"
+       },
+       {
+        "id": "C",
+        "text": "come / make"
+       },
+       {
+        "id": "D",
+        "text": "comes / makes"
+       }
       ],
-      "explain": "Muốn việc đang làm ngừng hẳn: stop + V-ing.",
-      "topic": "gerund-vs-infinitive"
+      "answer": "D",
+      "explain": "One of the boys và waiting for him đều đi với động từ số ít.",
+      "why": {
+       "A": "Chủ ngữ chính là one nên cần comes.",
+       "B": "Waiting for him là một việc nên cần makes.",
+       "C": "Cả one và waiting for him đều là số ít."
+      },
+      "topic": "subject-verb-agreement"
      },
      {
       "id": "g9-on-tap-2-7",
@@ -21678,6 +21700,1366 @@
       "when": "Có next, last, every hoặc discuss, enter?",
       "use": "không dùng giới từ",
       "example": "We discussed the plan."
+     }
+    ]
+   }
+  },
+  {
+   "id": "g9-grammar-28",
+   "slug": "subject-verb-agreement",
+   "titleVi": "Hòa hợp chủ ngữ và động từ trong câu dài",
+   "titleEn": "Subject and Verb Agreement in Longer Sentences",
+   "core": true,
+   "units": [],
+   "goal": "Tìm đúng từ quyết định động từ khi chủ ngữ dài, là V-ing, hoặc trông như số nhiều.",
+   "theory": [
+    {
+     "title": "Hỏi: cái gì, ai làm việc này?",
+     "items": [
+      "The box of apples is heavy. Cái gì nặng? Cái hộp, nên dùng is.",
+      "Gạch bỏ phần chen giữa rồi đọc lại: The box is heavy.",
+      "Phần chen giữa có thể là cụm giới từ (of apples), mệnh đề who, which, that, hoặc cụm with, together with, as well as."
+     ]
+    },
+    {
+     "title": "V-ing làm chủ ngữ",
+     "items": [
+      "Trong tiếng Việt, động từ đứng đầu câu được: Học tiếng Anh rất vui. Tiếng Anh phải đổi thành V-ing: Learning English is fun.",
+      "Một việc là số ít, dù sau V-ing là danh từ số nhiều: Reading books is fun.",
+      "To V cũng làm chủ ngữ được và đi với động từ số ít: To learn English takes time. Cách này trang trọng, ít dùng hơn. V-ing là danh động từ; to V là động từ nguyên thể có to."
+     ]
+    },
+    {
+     "title": "Những từ luôn là số ít",
+     "items": [
+      "One of + danh từ số nhiều: One of my friends lives here.",
+      "Each, every, everyone, nobody: Each student has a book.",
+      "Trái lại, both và many đi với số nhiều: Both of them are here."
+     ]
+    },
+    {
+     "title": "Trông như số nhiều",
+     "items": [
+      "News, maths, physics có s nhưng là số ít: The news is bad.",
+      "Khoảng thời gian, số tiền, khoảng cách tính là một khối: Ten kilometres is a long way.",
+      "Furniture, information, advice không đếm được: số ít.",
+      "People, children, police không có s nhưng là số nhiều: The police are here."
+     ]
+    },
+    {
+     "title": "Number of, or, nor",
+     "items": [
+      "The number of (con số): số ít. The number of cars is rising.",
+      "A number of (nhiều): số nhiều. A number of cars are parked here.",
+      "Either ... or, neither ... nor: nhìn danh từ gần động từ nhất."
+     ]
+    }
+   ],
+   "formulas": [
+    {
+     "pattern": "danh từ chính + (phần chen giữa) + V",
+     "use": "Chia theo danh từ chính.",
+     "example": "The keys that you lost are here."
+    },
+    {
+     "pattern": "V-ing + (danh từ) + V số ít",
+     "use": "Một việc là số ít.",
+     "example": "Collecting stamps is fun."
+    },
+    {
+     "pattern": "one of / each of + danh từ số nhiều + V số ít",
+     "use": "Chỉ nói đến một người hoặc vật.",
+     "example": "One of the lifts is broken."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The colour *of the curtains is* too dark.",
+     "vi": "Màu của rèm cửa tối quá."
+    },
+    {
+     "en": "The man *who sells these cakes is* my uncle.",
+     "vi": "Người đàn ông bán những cái bánh này là chú tôi."
+    },
+    {
+     "en": "*Cooking* for ten people *takes* hours.",
+     "vi": "Nấu ăn cho mười người mất hàng giờ."
+    },
+    {
+     "en": "*One of* my teachers *comes* from Hue.",
+     "vi": "Một trong những giáo viên của tôi quê ở Huế."
+    },
+    {
+     "en": "*Every* child *needs* love.",
+     "vi": "Mọi đứa trẻ đều cần tình yêu thương."
+    },
+    {
+     "en": "*Maths is* easier than I thought.",
+     "vi": "Môn Toán dễ hơn tôi nghĩ."
+    },
+    {
+     "en": "*Twenty minutes is* enough for this task.",
+     "vi": "Hai mươi phút là đủ cho bài này."
+    },
+    {
+     "en": "*The number of* visitors *has* doubled.",
+     "vi": "Số lượng khách tham quan đã tăng gấp đôi."
+    }
+   ],
+   "words": [
+    {
+     "word": "police",
+     "ipa": "/pəˈliːs/"
+    },
+    {
+     "word": "physics",
+     "ipa": "/ˈfɪzɪks/"
+    },
+    {
+     "word": "information",
+     "ipa": "/ˌɪnfəˈmeɪʃn/"
+    },
+    {
+     "word": "furniture",
+     "ipa": "/ˈfɜːnɪtʃə(r)/"
+    },
+    {
+     "word": "neither",
+     "ipa": "/ˈnaɪðə(r)/"
+    },
+    {
+     "word": "quality",
+     "ipa": "/ˈkwɒləti/"
+    }
+   ],
+   "errors": [
+    {
+     "wrong": "The list of names are long.",
+     "right": "The list of names is long.",
+     "why": "Cái dài là list, không phải names."
+    },
+    {
+     "wrong": "Learn English is fun.",
+     "right": "Learning English is fun.",
+     "why": "Động từ làm chủ ngữ phải đổi thành V-ing."
+    },
+    {
+     "wrong": "Watching films are relaxing.",
+     "right": "Watching films is relaxing.",
+     "why": "Xem phim là một việc nên dùng is."
+    },
+    {
+     "wrong": "One of my brother is a pilot.",
+     "right": "One of my brothers is a pilot.",
+     "why": "Sau one of là danh từ số nhiều, động từ vẫn là số ít."
+    },
+    {
+     "wrong": "The news are surprising.",
+     "right": "The news is surprising.",
+     "why": "News có s nhưng là danh từ không đếm được."
+    },
+    {
+     "wrong": "The police is coming.",
+     "right": "The police are coming.",
+     "why": "Police luôn đi với động từ số nhiều."
+    }
+   ],
+   "questions": [
+    {
+     "id": "g9-grammar-28-q01",
+     "level": "recognition",
+     "prompt": "The book that my friends gave me _____ very useful.",
+     "options": [
+      {
+       "id": "A",
+       "text": "were"
+      },
+      {
+       "id": "B",
+       "text": "be"
+      },
+      {
+       "id": "C",
+       "text": "are"
+      },
+      {
+       "id": "D",
+       "text": "is"
+      }
+     ],
+     "answer": "D",
+     "explain": "Gạch bỏ phần chen giữa (cụm giới từ, mệnh đề who, which, that, cụm together with, as well as) rồi chia theo danh từ chính."
+    },
+    {
+     "id": "g9-grammar-28-q02",
+     "level": "recognition",
+     "prompt": "Learning new words _____ time.",
+     "options": [
+      {
+       "id": "A",
+       "text": "have taken"
+      },
+      {
+       "id": "B",
+       "text": "take"
+      },
+      {
+       "id": "C",
+       "text": "takes"
+      },
+      {
+       "id": "D",
+       "text": "are taking"
+      }
+     ],
+     "answer": "C",
+     "explain": "Động từ làm chủ ngữ thì đổi thành V-ing. Một việc là số ít nên động từ sau đó là is, takes, makes, dù có danh từ số nhiều đứng cạnh."
+    },
+    {
+     "id": "g9-grammar-28-q03",
+     "level": "recognition",
+     "prompt": "One of my friends _____ in Da Nang.",
+     "options": [
+      {
+       "id": "A",
+       "text": "live"
+      },
+      {
+       "id": "B",
+       "text": "are living"
+      },
+      {
+       "id": "C",
+       "text": "have lived"
+      },
+      {
+       "id": "D",
+       "text": "lives"
+      }
+     ],
+     "answer": "D",
+     "explain": "One of + danh từ số nhiều, each, every, nobody, everyone: động từ số ít. Both: động từ số nhiều."
+    },
+    {
+     "id": "g9-grammar-28-q04",
+     "level": "recognition",
+     "prompt": "The news about the storm _____ on TV last night.",
+     "options": [
+      {
+       "id": "A",
+       "text": "are"
+      },
+      {
+       "id": "B",
+       "text": "was"
+      },
+      {
+       "id": "C",
+       "text": "have been"
+      },
+      {
+       "id": "D",
+       "text": "were"
+      }
+     ],
+     "answer": "B",
+     "explain": "News, maths, physics, khoảng thời gian, số tiền và danh từ không đếm được đi với động từ số ít. People, police đi với động từ số nhiều."
+    },
+    {
+     "id": "g9-grammar-28-q05",
+     "level": "recognition",
+     "prompt": "The number of tourists _____ increasing every year.",
+     "options": [
+      {
+       "id": "A",
+       "text": "have been"
+      },
+      {
+       "id": "B",
+       "text": "are"
+      },
+      {
+       "id": "C",
+       "text": "is"
+      },
+      {
+       "id": "D",
+       "text": "were"
+      }
+     ],
+     "answer": "C",
+     "explain": "The number of: con số, động từ số ít. A number of: nhiều, động từ số nhiều. Either ... or, neither ... nor: chia theo danh từ gần động từ nhất."
+    },
+    {
+     "id": "g9-grammar-28-q06",
+     "level": "recognition",
+     "prompt": "The teacher, together with her students, _____ cleaning the playground.",
+     "options": [
+      {
+       "id": "A",
+       "text": "are"
+      },
+      {
+       "id": "B",
+       "text": "is"
+      },
+      {
+       "id": "C",
+       "text": "were"
+      },
+      {
+       "id": "D",
+       "text": "have"
+      }
+     ],
+     "answer": "B",
+     "explain": "Gạch bỏ phần chen giữa (cụm giới từ, mệnh đề who, which, that, cụm together with, as well as) rồi chia theo danh từ chính."
+    },
+    {
+     "id": "g9-grammar-28-q07",
+     "level": "recognition",
+     "prompt": "Growing vegetables _____ my grandfather happy.",
+     "options": [
+      {
+       "id": "A",
+       "text": "are making"
+      },
+      {
+       "id": "B",
+       "text": "have made"
+      },
+      {
+       "id": "C",
+       "text": "makes"
+      },
+      {
+       "id": "D",
+       "text": "make"
+      }
+     ],
+     "answer": "C",
+     "explain": "Động từ làm chủ ngữ thì đổi thành V-ing. Một việc là số ít nên động từ sau đó là is, takes, makes, dù có danh từ số nhiều đứng cạnh."
+    },
+    {
+     "id": "g9-grammar-28-q08",
+     "level": "recognition",
+     "prompt": "Each student _____ a different topic.",
+     "options": [
+      {
+       "id": "A",
+       "text": "has"
+      },
+      {
+       "id": "B",
+       "text": "having"
+      },
+      {
+       "id": "C",
+       "text": "have"
+      },
+      {
+       "id": "D",
+       "text": "are having"
+      }
+     ],
+     "answer": "A",
+     "explain": "One of + danh từ số nhiều, each, every, nobody, everyone: động từ số ít. Both: động từ số nhiều."
+    },
+    {
+     "id": "g9-grammar-28-q09",
+     "level": "recognition",
+     "prompt": "Physics _____ my favourite subject.",
+     "options": [
+      {
+       "id": "A",
+       "text": "is"
+      },
+      {
+       "id": "B",
+       "text": "are"
+      },
+      {
+       "id": "C",
+       "text": "were"
+      },
+      {
+       "id": "D",
+       "text": "be"
+      }
+     ],
+     "answer": "A",
+     "explain": "News, maths, physics, khoảng thời gian, số tiền và danh từ không đếm được đi với động từ số ít. People, police đi với động từ số nhiều."
+    },
+    {
+     "id": "g9-grammar-28-q10",
+     "level": "recognition",
+     "prompt": "A number of students _____ absent yesterday.",
+     "options": [
+      {
+       "id": "A",
+       "text": "is"
+      },
+      {
+       "id": "B",
+       "text": "were"
+      },
+      {
+       "id": "C",
+       "text": "has been"
+      },
+      {
+       "id": "D",
+       "text": "was"
+      }
+     ],
+     "answer": "B",
+     "explain": "The number of: con số, động từ số ít. A number of: nhiều, động từ số nhiều. Either ... or, neither ... nor: chia theo danh từ gần động từ nhất."
+    },
+    {
+     "id": "g9-grammar-28-t1",
+     "level": "recognition",
+     "prompt": "Chia động từ ở hiện tại đơn: The flowers in my mother's garden (smell) _____ wonderful.",
+     "accept": [
+      "smell"
+     ],
+     "explain": "Danh từ chính là flowers, số nhiều nên không thêm -s."
+    },
+    {
+     "id": "g9-grammar-28-q11",
+     "level": "understanding",
+     "prompt": "Câu này sai: “The students who sit next to the door was often cold.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The students who sit next to the door has often cold."
+      },
+      {
+       "id": "B",
+       "text": "The students who sit next to the door is often cold."
+      },
+      {
+       "id": "C",
+       "text": "The students who sit next to the door was often cold."
+      },
+      {
+       "id": "D",
+       "text": "The students who sit next to the door are often cold."
+      }
+     ],
+     "answer": "D",
+     "explain": "Gạch bỏ phần chen giữa (cụm giới từ, mệnh đề who, which, that, cụm together with, as well as) rồi chia theo danh từ chính."
+    },
+    {
+     "id": "g9-grammar-28-q12",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Swims every day is good for your health.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Swim every day is good for your health."
+      },
+      {
+       "id": "B",
+       "text": "Swam every day is good for your health."
+      },
+      {
+       "id": "C",
+       "text": "Swimming every day is good for your health."
+      },
+      {
+       "id": "D",
+       "text": "Swims every day is good for your health."
+      }
+     ],
+     "answer": "C",
+     "explain": "Động từ làm chủ ngữ thì đổi thành V-ing. Một việc là số ít nên động từ sau đó là is, takes, makes, dù có danh từ số nhiều đứng cạnh."
+    },
+    {
+     "id": "g9-grammar-28-q13",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Every room in the hotel have a balcony.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Every room in the hotel having a balcony."
+      },
+      {
+       "id": "B",
+       "text": "Every room in the hotel are having a balcony."
+      },
+      {
+       "id": "C",
+       "text": "Every room in the hotel has a balcony."
+      },
+      {
+       "id": "D",
+       "text": "Every room in the hotel have a balcony."
+      }
+     ],
+     "answer": "C",
+     "explain": "One of + danh từ số nhiều, each, every, nobody, everyone: động từ số ít. Both: động từ số nhiều."
+    },
+    {
+     "id": "g9-grammar-28-q14",
+     "level": "understanding",
+     "prompt": "Câu này sai: “The furniture in these rooms are looking old.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The furniture in these rooms have looked old."
+      },
+      {
+       "id": "B",
+       "text": "The furniture in these rooms look old."
+      },
+      {
+       "id": "C",
+       "text": "The furniture in these rooms are looking old."
+      },
+      {
+       "id": "D",
+       "text": "The furniture in these rooms looks old."
+      }
+     ],
+     "answer": "D",
+     "explain": "News, maths, physics, khoảng thời gian, số tiền và danh từ không đếm được đi với động từ số ít. People, police đi với động từ số nhiều."
+    },
+    {
+     "id": "g9-grammar-28-q15",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Neither my brother nor my parents has liked horror films.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Neither my brother nor my parents like horror films."
+      },
+      {
+       "id": "B",
+       "text": "Neither my brother nor my parents likes horror films."
+      },
+      {
+       "id": "C",
+       "text": "Neither my brother nor my parents is liking horror films."
+      },
+      {
+       "id": "D",
+       "text": "Neither my brother nor my parents has liked horror films."
+      }
+     ],
+     "answer": "A",
+     "explain": "The number of: con số, động từ số ít. A number of: nhiều, động từ số nhiều. Either ... or, neither ... nor: chia theo danh từ gần động từ nhất."
+    },
+    {
+     "id": "g9-grammar-28-q16",
+     "level": "understanding",
+     "prompt": "Câu này sai: “The quality of these shoes were not good.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The quality of these shoes were not good."
+      },
+      {
+       "id": "B",
+       "text": "The quality of these shoes is not good."
+      },
+      {
+       "id": "C",
+       "text": "The quality of these shoes have not good."
+      },
+      {
+       "id": "D",
+       "text": "The quality of these shoes are not good."
+      }
+     ],
+     "answer": "B",
+     "explain": "Gạch bỏ phần chen giữa (cụm giới từ, mệnh đề who, which, that, cụm together with, as well as) rồi chia theo danh từ chính."
+    },
+    {
+     "id": "g9-grammar-28-q17",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Reading comics be my little brother's favourite hobby.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Reading comics is my little brother's favourite hobby."
+      },
+      {
+       "id": "B",
+       "text": "Reading comics be my little brother's favourite hobby."
+      },
+      {
+       "id": "C",
+       "text": "Reading comics are my little brother's favourite hobby."
+      },
+      {
+       "id": "D",
+       "text": "Reading comics were my little brother's favourite hobby."
+      }
+     ],
+     "answer": "A",
+     "explain": "Động từ làm chủ ngữ thì đổi thành V-ing. Một việc là số ít nên động từ sau đó là is, takes, makes, dù có danh từ số nhiều đứng cạnh."
+    },
+    {
+     "id": "g9-grammar-28-q18",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Nobody in these two classes know the answer.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Nobody in these two classes know the answer."
+      },
+      {
+       "id": "B",
+       "text": "Nobody in these two classes are knowing the answer."
+      },
+      {
+       "id": "C",
+       "text": "Nobody in these two classes knows the answer."
+      },
+      {
+       "id": "D",
+       "text": "Nobody in these two classes have known the answer."
+      }
+     ],
+     "answer": "C",
+     "explain": "One of + danh từ số nhiều, each, every, nobody, everyone: động từ số ít. Both: động từ số nhiều."
+    },
+    {
+     "id": "g9-grammar-28-q19",
+     "level": "understanding",
+     "prompt": "Câu này sai: “The police was looking for the thief.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The police was looking for the thief."
+      },
+      {
+       "id": "B",
+       "text": "The police has been looking for the thief."
+      },
+      {
+       "id": "C",
+       "text": "The police is looking for the thief."
+      },
+      {
+       "id": "D",
+       "text": "The police are looking for the thief."
+      }
+     ],
+     "answer": "D",
+     "explain": "News, maths, physics, khoảng thời gian, số tiền và danh từ không đếm được đi với động từ số ít. People, police đi với động từ số nhiều."
+    },
+    {
+     "id": "g9-grammar-28-q20",
+     "level": "understanding",
+     "prompt": "Câu này sai: “Either the teachers or the head teacher having the key.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Either the teachers or the head teacher having the key."
+      },
+      {
+       "id": "B",
+       "text": "Either the teachers or the head teacher has the key."
+      },
+      {
+       "id": "C",
+       "text": "Either the teachers or the head teacher have the key."
+      },
+      {
+       "id": "D",
+       "text": "Either the teachers or the head teacher are having the key."
+      }
+     ],
+     "answer": "B",
+     "explain": "The number of: con số, động từ số ít. A number of: nhiều, động từ số nhiều. Either ... or, neither ... nor: chia theo danh từ gần động từ nhất."
+    },
+    {
+     "id": "g9-grammar-28-t2",
+     "level": "understanding",
+     "prompt": "Điền is hoặc are: Taking photos of birds _____ his hobby.",
+     "accept": [
+      "is"
+     ],
+     "explain": "Chủ ngữ là việc taking photos, số ít."
+    },
+    {
+     "id": "g9-grammar-28-q21",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Hộp đựng những bức ảnh cũ ở trên nóc tủ.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The box of old photos are on top of the cupboard."
+      },
+      {
+       "id": "B",
+       "text": "The box of old photos were on top of the cupboard."
+      },
+      {
+       "id": "C",
+       "text": "The box of old photos is on top of the cupboard."
+      },
+      {
+       "id": "D",
+       "text": "The box of old photos be on top of the cupboard."
+      }
+     ],
+     "answer": "C",
+     "explain": "Gạch bỏ phần chen giữa (cụm giới từ, mệnh đề who, which, that, cụm together with, as well as) rồi chia theo danh từ chính."
+    },
+    {
+     "id": "g9-grammar-28-q22",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Ăn quá nhiều kẹo có hại cho răng.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Eating too many sweets were bad for your teeth."
+      },
+      {
+       "id": "B",
+       "text": "Eating too many sweets is bad for your teeth."
+      },
+      {
+       "id": "C",
+       "text": "Eating too many sweets be bad for your teeth."
+      },
+      {
+       "id": "D",
+       "text": "Eating too many sweets are bad for your teeth."
+      }
+     ],
+     "answer": "B",
+     "explain": "Động từ làm chủ ngữ thì đổi thành V-ing. Một việc là số ít nên động từ sau đó là is, takes, makes, dù có danh từ số nhiều đứng cạnh."
+    },
+    {
+     "id": "g9-grammar-28-q23",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Một trong các cửa sổ bị vỡ.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "One of the window are broken."
+      },
+      {
+       "id": "B",
+       "text": "One of the window is broken."
+      },
+      {
+       "id": "C",
+       "text": "One of the windows are broken."
+      },
+      {
+       "id": "D",
+       "text": "One of the windows is broken."
+      }
+     ],
+     "answer": "D",
+     "explain": "One of + danh từ số nhiều, each, every, nobody, everyone: động từ số ít. Both: động từ số nhiều."
+    },
+    {
+     "id": "g9-grammar-28-q24",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Năm mươi nghìn đồng là quá nhiều cho một cốc nước.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Fifty thousand dong are too much for a glass of water."
+      },
+      {
+       "id": "B",
+       "text": "Fifty thousand dong were too much for a glass of water."
+      },
+      {
+       "id": "C",
+       "text": "Fifty thousand dong be too much for a glass of water."
+      },
+      {
+       "id": "D",
+       "text": "Fifty thousand dong is too much for a glass of water."
+      }
+     ],
+     "answer": "D",
+     "explain": "News, maths, physics, khoảng thời gian, số tiền và danh từ không đếm được đi với động từ số ít. People, police đi với động từ số nhiều."
+    },
+    {
+     "id": "g9-grammar-28-q25",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Số học sinh trong lớp tôi là ba mươi lăm.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The number of students in my class were thirty-five."
+      },
+      {
+       "id": "B",
+       "text": "The number of students in my class be thirty-five."
+      },
+      {
+       "id": "C",
+       "text": "The number of students in my class are thirty-five."
+      },
+      {
+       "id": "D",
+       "text": "The number of students in my class is thirty-five."
+      }
+     ],
+     "answer": "D",
+     "explain": "The number of: con số, động từ số ít. A number of: nhiều, động từ số nhiều. Either ... or, neither ... nor: chia theo danh từ gần động từ nhất."
+    },
+    {
+     "id": "g9-grammar-28-q26",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Người phụ nữ sống cạnh nhà bố mẹ tôi là bác sĩ.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The woman who lives next to my parents is a doctor."
+      },
+      {
+       "id": "B",
+       "text": "The woman who lives next to my parents be a doctor."
+      },
+      {
+       "id": "C",
+       "text": "The woman who lives next to my parents are a doctor."
+      },
+      {
+       "id": "D",
+       "text": "The woman who lives next to my parents were a doctor."
+      }
+     ],
+     "answer": "A",
+     "explain": "Gạch bỏ phần chen giữa (cụm giới từ, mệnh đề who, which, that, cụm together with, as well as) rồi chia theo danh từ chính."
+    },
+    {
+     "id": "g9-grammar-28-q27",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Giúp đỡ người khác khiến tôi vui.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Helping others make me happy."
+      },
+      {
+       "id": "B",
+       "text": "Helping others are making me happy."
+      },
+      {
+       "id": "C",
+       "text": "Helping others makes me happy."
+      },
+      {
+       "id": "D",
+       "text": "Helping others making me happy."
+      }
+     ],
+     "answer": "C",
+     "explain": "Động từ làm chủ ngữ thì đổi thành V-ing. Một việc là số ít nên động từ sau đó là is, takes, makes, dù có danh từ số nhiều đứng cạnh."
+    },
+    {
+     "id": "g9-grammar-28-q28",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Cả hai chị tôi đều là y tá.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Both of my sisters was nurses."
+      },
+      {
+       "id": "B",
+       "text": "Both of my sisters are nurses."
+      },
+      {
+       "id": "C",
+       "text": "Both of my sisters be nurses."
+      },
+      {
+       "id": "D",
+       "text": "Both of my sisters is nurses."
+      }
+     ],
+     "answer": "B",
+     "explain": "One of + danh từ số nhiều, each, every, nobody, everyone: động từ số ít. Both: động từ số nhiều."
+    },
+    {
+     "id": "g9-grammar-28-q29",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Nhiều người ở đây trồng chè.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Many people here grow tea."
+      },
+      {
+       "id": "B",
+       "text": "Many people here has grown tea."
+      },
+      {
+       "id": "C",
+       "text": "Many people here grows tea."
+      },
+      {
+       "id": "D",
+       "text": "Many people here is growing tea."
+      }
+     ],
+     "answer": "A",
+     "explain": "News, maths, physics, khoảng thời gian, số tiền và danh từ không đếm được đi với động từ số ít. People, police đi với động từ số nhiều."
+    },
+    {
+     "id": "g9-grammar-28-q30",
+     "level": "application",
+     "prompt": "Chọn câu đúng nghĩa: “Cả Lan lẫn các bạn của Lan đều không biết tin này.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Neither Lan nor her friends knows the news."
+      },
+      {
+       "id": "B",
+       "text": "Neither Lan nor her friends know the news."
+      },
+      {
+       "id": "C",
+       "text": "Neither Lan nor her friends is knowing the news."
+      },
+      {
+       "id": "D",
+       "text": "Neither Lan nor her friends has known the news."
+      }
+     ],
+     "answer": "B",
+     "explain": "The number of: con số, động từ số ít. A number of: nhiều, động từ số nhiều. Either ... or, neither ... nor: chia theo danh từ gần động từ nhất."
+    },
+    {
+     "id": "g9-grammar-28-t3",
+     "level": "application",
+     "prompt": "Viết lại câu, giữ nguyên nghĩa: It is fun to make paper lanterns. → Making paper lanterns _____.",
+     "accept": [
+      "is fun"
+     ],
+     "explain": "Making paper lanterns là một việc nên dùng is."
+    },
+    {
+     "id": "g9-grammar-28-m01",
+     "level": "test",
+     "prompt": "Mr Hai, as well as his two sons, _____ the guitar.",
+     "options": [
+      {
+       "id": "A",
+       "text": "are playing"
+      },
+      {
+       "id": "B",
+       "text": "have played"
+      },
+      {
+       "id": "C",
+       "text": "play"
+      },
+      {
+       "id": "D",
+       "text": "plays"
+      }
+     ],
+     "answer": "D",
+     "explain": "Gạch bỏ phần chen giữa (cụm giới từ, mệnh đề who, which, that, cụm together with, as well as) rồi chia theo danh từ chính.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-28-m02",
+     "level": "test",
+     "prompt": "Playing video games all night _____ a bad idea.",
+     "options": [
+      {
+       "id": "A",
+       "text": "have been"
+      },
+      {
+       "id": "B",
+       "text": "are"
+      },
+      {
+       "id": "C",
+       "text": "is"
+      },
+      {
+       "id": "D",
+       "text": "were"
+      }
+     ],
+     "answer": "C",
+     "explain": "Động từ làm chủ ngữ thì đổi thành V-ing. Một việc là số ít nên động từ sau đó là is, takes, makes, dù có danh từ số nhiều đứng cạnh.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-28-m03",
+     "level": "test",
+     "prompt": "Each of the players _____ a medal.",
+     "options": [
+      {
+       "id": "A",
+       "text": "get"
+      },
+      {
+       "id": "B",
+       "text": "gets"
+      },
+      {
+       "id": "C",
+       "text": "are getting"
+      },
+      {
+       "id": "D",
+       "text": "getting"
+      }
+     ],
+     "answer": "B",
+     "explain": "One of + danh từ số nhiều, each, every, nobody, everyone: động từ số ít. Both: động từ số nhiều.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-28-m04",
+     "level": "test",
+     "prompt": "Two hours _____ a long time to wait for a bus.",
+     "options": [
+      {
+       "id": "A",
+       "text": "is"
+      },
+      {
+       "id": "B",
+       "text": "were"
+      },
+      {
+       "id": "C",
+       "text": "have been"
+      },
+      {
+       "id": "D",
+       "text": "are"
+      }
+     ],
+     "answer": "A",
+     "explain": "News, maths, physics, khoảng thời gian, số tiền và danh từ không đếm được đi với động từ số ít. People, police đi với động từ số nhiều.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-28-m05",
+     "level": "test",
+     "prompt": "Either my aunt or my uncles _____ going to meet us at the station.",
+     "options": [
+      {
+       "id": "A",
+       "text": "has"
+      },
+      {
+       "id": "B",
+       "text": "is"
+      },
+      {
+       "id": "C",
+       "text": "are"
+      },
+      {
+       "id": "D",
+       "text": "was"
+      }
+     ],
+     "answer": "C",
+     "explain": "The number of: con số, động từ số ít. A number of: nhiều, động từ số nhiều. Either ... or, neither ... nor: chia theo danh từ gần động từ nhất.",
+     "of": "recognition"
+    },
+    {
+     "id": "g9-grammar-28-m06",
+     "level": "test",
+     "prompt": "Câu này sai: “The results of the test is surprising.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The results of the test was surprising."
+      },
+      {
+       "id": "B",
+       "text": "The results of the test is surprising."
+      },
+      {
+       "id": "C",
+       "text": "The results of the test has been surprising."
+      },
+      {
+       "id": "D",
+       "text": "The results of the test were surprising."
+      }
+     ],
+     "answer": "D",
+     "explain": "Gạch bỏ phần chen giữa (cụm giới từ, mệnh đề who, which, that, cụm together with, as well as) rồi chia theo danh từ chính.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-28-m07",
+     "level": "test",
+     "prompt": "Câu này sai: “Keeps a diary helps me remember good days.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "Keeping a diary helps me remember good days."
+      },
+      {
+       "id": "B",
+       "text": "Kept a diary helps me remember good days."
+      },
+      {
+       "id": "C",
+       "text": "Keeps a diary helps me remember good days."
+      },
+      {
+       "id": "D",
+       "text": "Keep a diary helps me remember good days."
+      }
+     ],
+     "answer": "A",
+     "explain": "Động từ làm chủ ngữ thì đổi thành V-ing. Một việc là số ít nên động từ sau đó là is, takes, makes, dù có danh từ số nhiều đứng cạnh.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-28-m08",
+     "level": "test",
+     "prompt": "Câu này sai: “One of these song is very old.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "One of these song are very old."
+      },
+      {
+       "id": "B",
+       "text": "One of these songs is very old."
+      },
+      {
+       "id": "C",
+       "text": "One of these song is very old."
+      },
+      {
+       "id": "D",
+       "text": "One of these songs are very old."
+      }
+     ],
+     "answer": "B",
+     "explain": "One of + danh từ số nhiều, each, every, nobody, everyone: động từ số ít. Both: động từ số nhiều.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-28-m09",
+     "level": "test",
+     "prompt": "Câu này sai: “The information on these websites were useful.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "The information on these websites are useful."
+      },
+      {
+       "id": "B",
+       "text": "The information on these websites is useful."
+      },
+      {
+       "id": "C",
+       "text": "The information on these websites were useful."
+      },
+      {
+       "id": "D",
+       "text": "The information on these websites have been useful."
+      }
+     ],
+     "answer": "B",
+     "explain": "News, maths, physics, khoảng thời gian, số tiền và danh từ không đếm được đi với động từ số ít. People, police đi với động từ số nhiều.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-28-m10",
+     "level": "test",
+     "prompt": "Câu này sai: “A number of old houses in the town was been rebuilt.” Chọn câu đã sửa đúng.",
+     "options": [
+      {
+       "id": "A",
+       "text": "A number of old houses in the town is been rebuilt."
+      },
+      {
+       "id": "B",
+       "text": "A number of old houses in the town was been rebuilt."
+      },
+      {
+       "id": "C",
+       "text": "A number of old houses in the town have been rebuilt."
+      },
+      {
+       "id": "D",
+       "text": "A number of old houses in the town has been rebuilt."
+      }
+     ],
+     "answer": "C",
+     "explain": "The number of: con số, động từ số ít. A number of: nhiều, động từ số nhiều. Either ... or, neither ... nor: chia theo danh từ gần động từ nhất.",
+     "of": "understanding"
+    },
+    {
+     "id": "g9-grammar-28-m11",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Những người hàng xóm sống ở tầng trên cùng rất thân thiện.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The neighbours who live on the top floor be very friendly."
+      },
+      {
+       "id": "B",
+       "text": "The neighbours who live on the top floor are very friendly."
+      },
+      {
+       "id": "C",
+       "text": "The neighbours who live on the top floor is very friendly."
+      },
+      {
+       "id": "D",
+       "text": "The neighbours who live on the top floor was very friendly."
+      }
+     ],
+     "answer": "B",
+     "explain": "Gạch bỏ phần chen giữa (cụm giới từ, mệnh đề who, which, that, cụm together with, as well as) rồi chia theo danh từ chính.",
+     "of": "application"
+    },
+    {
+     "id": "g9-grammar-28-m12",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Học hai ngôn ngữ cùng lúc không dễ.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Learning two languages at the same time are not easy."
+      },
+      {
+       "id": "B",
+       "text": "Learning two languages at the same time were not easy."
+      },
+      {
+       "id": "C",
+       "text": "Learning two languages at the same time is not easy."
+      },
+      {
+       "id": "D",
+       "text": "Learning two languages at the same time be not easy."
+      }
+     ],
+     "answer": "C",
+     "explain": "Động từ làm chủ ngữ thì đổi thành V-ing. Một việc là số ít nên động từ sau đó là is, takes, makes, dù có danh từ số nhiều đứng cạnh.",
+     "of": "application"
+    },
+    {
+     "id": "g9-grammar-28-m13",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Hôm qua mọi người trong hai đội đều mệt.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Everyone in both teams are tired yesterday."
+      },
+      {
+       "id": "B",
+       "text": "Everyone in both teams be tired yesterday."
+      },
+      {
+       "id": "C",
+       "text": "Everyone in both teams were tired yesterday."
+      },
+      {
+       "id": "D",
+       "text": "Everyone in both teams was tired yesterday."
+      }
+     ],
+     "answer": "D",
+     "explain": "One of + danh từ số nhiều, each, every, nobody, everyone: động từ số ít. Both: động từ số nhiều.",
+     "of": "application"
+    },
+    {
+     "id": "g9-grammar-28-m14",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Môn Toán không khó đối với tôi.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "Maths isn't difficult for me."
+      },
+      {
+       "id": "B",
+       "text": "Maths don't difficult for me."
+      },
+      {
+       "id": "C",
+       "text": "Maths aren't difficult for me."
+      },
+      {
+       "id": "D",
+       "text": "Maths weren't difficult for me."
+      }
+     ],
+     "answer": "A",
+     "explain": "News, maths, physics, khoảng thời gian, số tiền và danh từ không đếm được đi với động từ số ít. People, police đi với động từ số nhiều.",
+     "of": "application"
+    },
+    {
+     "id": "g9-grammar-28-m15",
+     "level": "test",
+     "prompt": "Chọn câu đúng nghĩa: “Số vụ tai nạn đã giảm trong năm nay.”",
+     "options": [
+      {
+       "id": "A",
+       "text": "The number of accidents have fallen this year."
+      },
+      {
+       "id": "B",
+       "text": "The number of accidents are fallen this year."
+      },
+      {
+       "id": "C",
+       "text": "The number of accidents were fallen this year."
+      },
+      {
+       "id": "D",
+       "text": "The number of accidents has fallen this year."
+      }
+     ],
+     "answer": "D",
+     "explain": "The number of: con số, động từ số ít. A number of: nhiều, động từ số nhiều. Either ... or, neither ... nor: chia theo danh từ gần động từ nhất.",
+     "of": "application"
+    }
+   ],
+   "map": {
+    "title": "Động từ chia theo từ nào?",
+    "branches": [
+     {
+      "when": "Chủ ngữ dài",
+      "use": "danh từ chính, bỏ qua phần chen giữa",
+      "example": "The box of apples is heavy."
+     },
+     {
+      "when": "Chủ ngữ là V-ing",
+      "use": "động từ số ít",
+      "example": "Reading books is fun."
+     },
+     {
+      "when": "One of, each, everyone",
+      "use": "động từ số ít",
+      "example": "One of my friends is ill."
+     },
+     {
+      "when": "News, maths, ten dollars",
+      "use": "động từ số ít",
+      "example": "The news is good."
+     },
+     {
+      "when": "Or, nor",
+      "use": "danh từ gần động từ nhất",
+      "example": "Neither Nam nor his brothers are here."
      }
     ]
    }

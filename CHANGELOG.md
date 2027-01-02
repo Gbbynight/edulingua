@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## [0.35.0] – 02/01/2027 – Ngữ pháp – thêm 3 chuyên đề hòa hợp chủ ngữ, động từ và danh từ ghép
+- Lớp 7: Everyone, nobody, something và động từ. Ghép 7 mảnh thành 12 từ, chia động từ số ít, vị trí tính từ, chỉ phủ định một lần.
+- Lớp 8: Danh từ đứng trước danh từ. Phân biệt gold ring và yellow ring, beauty salon và beautiful salon; viết đúng a two-day trip.
+- Lớp 9: Hòa hợp chủ ngữ và động từ trong câu dài. Chủ ngữ bị chen giữa, V-ing làm chủ ngữ, one of, news, the number of, neither ... nor.
+- Lớp 8, bài Liên từ đẳng lập và từ nối: thêm ba cách nối hai câu, có moreover và dấu chấm phẩy.
+- Mỗi chuyên đề mới có 48 câu bài tập và kiểm tra, thêm bài luyện chọn nhanh và ghép câu có giải thích ngay. Bài ôn tập chặng có câu của chuyên đề mới.
+
 ## [0.34.1] – 02/01/2027 – Chỉ đăng bản chính thức lên Vercel
 - Vercel chỉ đăng khi mã vào `main`, bỏ qua các nhánh nháp, để không hết 100 lần đăng mỗi ngày của gói miễn phí. PR không còn đường link xem thử.
 - Giao diện, đề thi và kết quả học không đổi. Không có migration, không cần `db:update-content`.
